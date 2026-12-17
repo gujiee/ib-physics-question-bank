@@ -1,0 +1,534 @@
+{
+  "questions": [
+    {
+      "id": "p1-2024m-tz1-q01",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "measurement",
+      "subtopic": "面积分数不确定度之比",
+      "syllabus": "1.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The diameter of a particular circle is equal to the length of the side of a square. The length of one side of the square is $d \\pm \\Delta d$.\n\nThe area of the circle is $\\pi \\times \\dfrac{d^{2}}{4}$.\n\nWhat is the $\\dfrac{\\text{fractional uncertainty in the area of the square}}{\\text{fractional uncertainty in the area of the circle}}$?",
+      "figure": {
+        "src": "figures/p1-2024m-tz1-q01-fig1.png",
+        "alt": "一个正方形和它的内切圆：圆的直径等于正方形的边长（自动裁图仅含正方形与圆，未含上方 d 尺寸箭头）",
+        "caption": "正方形与内切圆"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{4}{\\pi}$",
+        "B": "$1$",
+        "C": "$\\dfrac{\\pi}{4}$",
+        "D": "$\\dfrac{1}{2}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "正方形面积 $A_{\\text{square}}=d^{2}$，由幂函数的不确定度传递规则，它的分数不确定度为 $\\frac{\\Delta A}{A}=2\\frac{\\Delta d}{d}$；圆面积 $A_{\\text{circle}}=\\frac{\\pi d^{2}}{4}$ 中也只含 $d^{2}$ 因子，常数 $\\frac{\\pi}{4}$ 不贡献不确定度，故圆的分数不确定度同样是 $2\\frac{\\Delta d}{d}$。两者之比为 $\\frac{2\\Delta d/d}{2\\Delta d/d}=1$，选 B。A、C 分别把两图形的面积比 $\\frac{4}{\\pi}$、$\\frac{\\pi}{4}$ 误当成不确定度之比；D 误以为圆面积只与 $d$ 的一次方成正比（或只对其中一个图形取一次相对误差）而得 $\\frac{1}{2}$。",
+      "tags": [
+        "fractional-uncertainty",
+        "error-propagation",
+        "area",
+        "measurement"
+      ],
+      "covers": [
+        "uncertainty"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "uncertainty",
+          "why": "把正方形与圆的面积之比 $\\frac{4}{\\pi}$ 直接当成答案，误以为不确定度随面积大小（含 $\\pi$ 因子）而变；常数因子和面积比例不改变分数不确定度。"
+        },
+        "C": {
+          "gap": "uncertainty",
+          "why": "把面积比 $\\frac{\\pi}{4}$ 当成答案（或以为圆面积含 $\\pi$ 使相对误差要乘 $\\frac{\\pi}{4}$）；分数不确定度只由 $d^{2}$ 决定，与常数 $\\frac{\\pi}{4}$ 无关。"
+        },
+        "D": {
+          "gap": "uncertainty",
+          "why": "把面积误当成与 $d$ 的一次方成正比（$\\frac{\\Delta A}{A}=\\frac{\\Delta d}{d}$），或只对其中一个图形取一次相对误差，得到 $\\frac{1}{2}$；面积 $\\propto d^{2}$ 应给出 $2\\frac{\\Delta d}{d}$。"
+        }
+      },
+      "review_note": "配图取自自动裁图 q01-fig1.png（正方形与内切圆完整）；原卷图上方的 d 尺寸箭头未被裁入，但题干已写明边长为 $d \\pm \\Delta d$，$d$ 的含义明确，不影响作答。"
+    },
+    {
+      "id": "p1-2024m-tz1-q02",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 2,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "抛体回落到同高度时的速度分量",
+      "syllabus": "2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An object is launched upwards at an initial velocity $+u$ at an angle of $\\theta$ to the horizontal. Air resistance is negligible.\n\nAt a later time the object has a vertical displacement of zero.\n\nWhat are the horizontal component of the velocity and the vertical component of the velocity at this later time?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Horizontal $u\\cos\\theta$; vertical $u\\sin\\theta$",
+        "B": "Horizontal $u\\cos\\theta$; vertical $-u\\sin\\theta$",
+        "C": "Horizontal $u\\sin\\theta$; vertical $u\\cos\\theta$",
+        "D": "Horizontal $u\\sin\\theta$; vertical $-u\\cos\\theta$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "抛体运动可分解为水平方向的匀速运动与竖直方向的匀变速运动：水平分速度恒为 $u\\cos\\theta$，竖直初速度为 $u\\sin\\theta$（向上为正）。当竖直位移回到零（落回发射高度）时，由竖直运动的对称性（或由 $v_y=u\\sin\\theta-gt$、$t=\\frac{2u\\sin\\theta}{g}$）得 $v_y=u\\sin\\theta-g\\cdot\\frac{2u\\sin\\theta}{g}=-u\\sin\\theta$，即大小不变、方向向下，故选 B。A 把末态速度当成初速度（忽略了重力使竖直速度先减为零再反向）；C、D 把水平分量与竖直分量对调，误用 $u\\sin\\theta$ 作水平、$u\\cos\\theta$ 作竖直，其中 C 还漏了竖直速度已反向。",
+      "tags": [
+        "projectile-motion",
+        "velocity-components",
+        "symmetry"
+      ],
+      "covers": [
+        "projectile"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "projectile",
+          "why": "只记得初速度的分量 $u\\sin\\theta$，忽略重力使竖直速度先减小到零再反向增大；落回同高度时竖直分量大小仍为 $u\\sin\\theta$ 但方向向下，应为 $-u\\sin\\theta$。"
+        },
+        "C": {
+          "gap": "projectile",
+          "why": "把 $\\sin$ 与 $\\cos$ 对应的分量弄反：与水平成 $\\theta$ 时水平分量是 $u\\cos\\theta$、竖直分量是 $u\\sin\\theta$；同时忽略了竖直速度在落回同高度时已经反向。"
+        },
+        "D": {
+          "gap": "projectile",
+          "why": "既把水平、竖直分量对调（水平误写 $u\\sin\\theta$、竖直误写 $u\\cos\\theta$），又只保留了负号；落回同高度时竖直分速度大小为 $u\\sin\\theta$、方向向下。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q03",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 3,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "斜面与粗糙水平面的能量守恒",
+      "syllabus": "2.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An object is released from rest and slides down a frictionless ramp. The object then leaves the ramp and slides along a rough horizontal surface. The object stops in a distance $s$ along the ramp.\n\nThe coefficient of dynamic friction between the object and the rough horizontal surface is $\\mu$.\n\nWhat is the height of the ramp?",
+      "figure": {
+        "src": "figures/p1-2024m-tz1-q03-full.png",
+        "alt": "题干与配图（原卷整题截图）：物块从高度待求的光滑斜面顶端由静止滑下，离开斜面后在粗糙水平面上滑行距离 s 停下；图中标注了 object、height of ramp（带双向箭头）与 s。",
+        "caption": "斜面—粗糙水平面模型（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\mu gs$",
+        "B": "$\\dfrac{s}{2g\\mu}$",
+        "C": "$\\dfrac{s}{\\mu}$",
+        "D": "$\\mu s$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "物块在光滑斜面上滑下时只有重力做功，机械能守恒：$mgh=\\frac{1}{2}mv^{2}$，即到达水平面时的动能 $\\frac{1}{2}mv^{2}=mgh$。在粗糙水平面上支持力 $N=mg$，滑动摩擦力 $f=\\mu N=\\mu mg$，滑行 $s$ 后停下，由动能定理 $-\\mu mgs=0-\\frac{1}{2}mv^{2}$，与上式联立得 $\\mu mgs=mgh$，解得 $h=\\mu s$，选 D。A $\\mu gs$ 多乘了一个 $g$，量纲不是长度（由 $mgh=\\mu mgs$ 应得 $\\mu s$）；B $\\frac{s}{2g\\mu}$ 把匀减速公式与 $h$ 的关系错搭，量纲也不是长度；C $\\frac{s}{\\mu}$ 把 $\\mu$ 的位置写反，$\\mu<1$ 时 $h$ 应小于 $s$，不符合实际。",
+      "tags": [
+        "work-energy-theorem",
+        "friction",
+        "conservation-of-energy",
+        "ramp"
+      ],
+      "covers": [
+        "energy-work",
+        "friction"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-work",
+          "why": "写出摩擦力 $\\mu mg$ 与摩擦功 $\\mu mgs$ 后，误把 $h$ 与 $\\mu gs$ 等同（多乘一次 $g$），没有正确除以 $mg$；$\\mu gs$ 的量纲也不是长度。"
+        },
+        "B": {
+          "gap": "kin-equations",
+          "why": "把匀减速运动学关系 $v^{2}=2as$ 与 $h=\\frac{v^{2}}{2g}$ 错搭、并多除了 $\\mu$，得到 $\\frac{s}{2g\\mu}$；该式量纲不是长度，可先用量纲排除。"
+        },
+        "C": {
+          "gap": "energy-work",
+          "why": "能量方程 $mgh=\\mu mgs$ 解错，把 $\\mu$ 移到分母得 $h=\\frac{s}{\\mu}$；正确应为 $h=\\mu s$，且 $\\mu<1$ 时应有 $h<s$，与图相符。"
+        }
+      },
+      "review_note": "（1）原卷题干末句印为 “The object stops in a distance s along the ramp.”，但图中 s 标在粗糙水平面上（应为沿水平面滑行的距离），系原卷措辞瑕疵；已按原卷照录，按图意与官方答案 D（$h=\\mu s$）作答，不影响结果。（2）自动裁图 q03-fig1.png 不完整（缺 height of ramp 高度箭头与 object 标注），按 BRIEF §3 改用整题截图 p1-2024m-tz1-q03-full.png 作 figure。"
+    },
+    {
+      "id": "p1-2024m-tz1-q04",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 4,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "收尾速度时物体对空气做功",
+      "syllabus": "2.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "An object with mass $m$ falls through the air with a terminal speed $v$ for a short time $t$.\n\nWhat is the work done on the air by the falling object during this time?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$mgvt$",
+        "B": "$mgt$",
+        "C": "$\\dfrac{mgv}{t}$",
+        "D": "$\\dfrac{mv}{t}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "物体以收尾速度下落时加速度为零，重力与空气阻力平衡：$mg=f$（$f$ 为空气对物体的阻力）。由牛顿第三定律，物体对空气的力大小也为 $mg$、方向向下；在时间 $t$ 内物体下落距离 $d=vt$，故对空气做的功 $W=fd=mgvt$，选 A。B $mgt$ 是力乘时间，等于重力的冲量（单位 N·s）而不是功；C $\\frac{mgv}{t}$ 中 $mgv$ 已是阻力做功的功率，再除以 $t$ 既不是功也不是功率；D $\\frac{mv}{t}$ 形如动量变化率，是力（单位 N）而不是功。",
+      "tags": [
+        "terminal-velocity",
+        "work",
+        "drag-force",
+        "power"
+      ],
+      "covers": [
+        "energy-work",
+        "newton-laws"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "momentum",
+          "why": "把“力 × 时间” $mgt$ 当成功；$mgt$ 是重力的冲量（单位 N·s），功应为力乘沿力方向的位移 $mg\\cdot vt$。"
+        },
+        "C": {
+          "gap": "energy-work",
+          "why": "混淆功率与功：收尾速度时阻力做功的功率是 $mgv$，再除以 $t$ 得到的量纲是 W/s，既不是功也不是功率。"
+        },
+        "D": {
+          "gap": "momentum",
+          "why": "把动量变化率 $\\frac{mv}{t}$ 当作功；$\\frac{mv}{t}$ 是合力（单位 N，对应冲量/动量变化率），且收尾速度时合力为零、空气阻力应为 $mg$ 而非 $mv/t$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q05",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 5,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "电机效率与有用功率输出",
+      "syllabus": "2.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An electric motor has an energy of $1.8\\,\\mathrm{kJ}$ transferred to it in $0.50$ minutes. The efficiency of the motor is $40\\,\\%$.\n\nWhat is the useful power output of the motor?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$1.5\\,\\mathrm{W}$",
+        "B": "$24\\,\\mathrm{W}$",
+        "C": "$150\\,\\mathrm{W}$",
+        "D": "$360\\,\\mathrm{W}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "输入总能量 $E=1.8\\,\\mathrm{kJ}=1800\\,\\mathrm{J}$，时间 $t=0.50\\,\\mathrm{min}=30\\,\\mathrm{s}$，输入功率 $P_{\\text{in}}=\\frac{E}{t}=\\frac{1800}{30}=60\\,\\mathrm{W}$。有用功率 $P_{\\text{out}}=\\eta P_{\\text{in}}=0.40\\times 60=24\\,\\mathrm{W}$，选 B。A $1.5\\,\\mathrm{W}$ 是没做单位换算：把 $1.8\\,\\mathrm{kJ}$ 当 $1.8\\,\\mathrm{J}$、$0.50\\,\\mathrm{min}$ 当 $0.50\\,\\mathrm{s}$，得 $\\frac{1.8}{0.5}\\times0.40\\approx1.5\\,\\mathrm{W}$；C $150\\,\\mathrm{W}$ 把效率用反，用 $\\frac{60}{0.40}=150\\,\\mathrm{W}$；D $360\\,\\mathrm{W}$ 把 $0.50\\,\\mathrm{min}$ 误当成 $5\\,\\mathrm{s}$ 且漏乘效率，得 $\\frac{1800}{5}=360\\,\\mathrm{W}$。",
+      "tags": [
+        "efficiency",
+        "power",
+        "energy-conversion",
+        "unit-conversion"
+      ],
+      "covers": [
+        "power-efficiency",
+        "energy-work"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "power-efficiency",
+          "why": "单位没换算：把 $1.8\\,\\mathrm{kJ}$ 当成 $1.8\\,\\mathrm{J}$、$0.50\\,\\mathrm{min}$ 当成 $0.50\\,\\mathrm{s}$，算得 $\\frac{1.8}{0.5}\\times0.40\\approx1.5\\,\\mathrm{W}$。"
+        },
+        "C": {
+          "gap": "power-efficiency",
+          "why": "把效率用反：用输入功率 $60\\,\\mathrm{W}$ 除以 $0.40$ 得 $150\\,\\mathrm{W}$；效率小于 1 时有用功率应小于输入功率。"
+        },
+        "D": {
+          "gap": "power-efficiency",
+          "why": "时间换算错误（把 $0.50\\,\\mathrm{min}$ 当成 $5\\,\\mathrm{s}$）并且漏乘效率：$\\frac{1800}{5}=360\\,\\mathrm{W}$；正确应为 $1800/30\\times0.40=24\\,\\mathrm{W}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q06",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 6,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "电荷间作用力与牛顿第三定律",
+      "syllabus": "2.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "A particle X has a small positive charge and is free to move. Y has a large positive charge and is fixed. X is initially moving towards Y.\n\nY exerts an electric force $F$ on X. Gravitational forces are negligible.\n\nThe magnitude of the force exerted by X on Y is",
+      "figure": {
+        "src": "figures/p1-2024m-tz1-q06-full.png",
+        "alt": "题干与配图（原卷整题截图）：带小正电荷的粒子 X 沿曲线路径自左向右运动、靠近右下方用实心圆点表示的固定大正电荷 Y；图中 X 在路径某点受电场力 F（箭头指向左上方），并标有 path of X、X、F、Y。",
+        "caption": "X 的运动路径、受力 F 与固定电荷 Y（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "zero.",
+        "B": "less than the magnitude of $F$.",
+        "C": "equal to the magnitude of $F$.",
+        "D": "greater than the magnitude of $F$."
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "由牛顿第三定律，X 对 Y 的力与 Y 对 X 的力是一对作用力与反作用力：同时产生、大小相等、方向相反，且与两电荷电量谁大谁小、谁固定谁运动无关。Y 对 X 的力大小为 $F$，故 X 对 Y 的力大小也为 $F$，选 C。A 误以为固定的 Y 不受力或小电荷不能对 Y 施力（固定只表示 Y 受到的其他力使其保持静止，并不表示它不受力）；B、D 误以为力的大小随施力电荷的电量大小而变，把“大电荷对小电荷的力更大（或更小）”当成结论；库仑力 $F=k\\frac{q_Xq_Y}{r^{2}}$ 对双方是同一个大小。",
+      "tags": [
+        "newton-third-law",
+        "action-reaction",
+        "coulomb-force",
+        "electric-force"
+      ],
+      "covers": [
+        "newton-laws"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "newton-laws",
+          "why": "误以为 Y 固定不动就不受力，或小电荷 X 不能对 Y 施力；作用力与反作用力同时存在，固定只表示 Y 的合加速度为零。"
+        },
+        "B": {
+          "gap": "newton-laws",
+          "why": "误以为小电荷 X 对大电荷 Y 的力更小（把力归因于“主动”的大电荷）；一对作用力与反作用力永远大小相等，与电荷量无关。"
+        },
+        "D": {
+          "gap": "newton-laws",
+          "why": "误以为电荷量大的 Y 受到的力更大，把 $F\\propto q$ 错当成“受力随自身电量增大”；库仑力大小 $k\\frac{q_Xq_Y}{r^{2}}$ 对两电荷相同。"
+        }
+      },
+      "review_note": "自动裁图 q06-fig1.png 不完整（漏掉固定的电荷 Y 及其标注，并截断 path of X 字样），按 BRIEF §3 改用整题截图 p1-2024m-tz1-q06-full.png 作 figure；已核对截图中 Y 位于 X 的右下方，与原卷一致，不影响作答。"
+    },
+    {
+      "id": "p1-2024m-tz1-q07",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 7,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "反弹小球的冲量与动量变化量",
+      "syllabus": "2.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A ball, moving horizontally, strikes a vertical wall. The ball rebounds horizontally.\n\nThe mass of the ball is $M$ and the change in magnitude of the momentum of the ball is $\\Delta p$.\n\nWhat is the magnitude of the impulse acting on the wall due to the ball?",
+      "figure": {
+        "src": "figures/p1-2024m-tz1-q07-full.png",
+        "alt": "题干与配图（原卷整题截图）：左侧为标注 ball 的小球，下方有向下的重力箭头 Mg；右侧为带点状填充的竖直墙；小球与墙之间画有指向右（入射）和指向左（反弹）的两个水平箭头。",
+        "caption": "小球水平撞墙并反弹（含重力 Mg 标注，整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$Mg + \\Delta p$",
+        "B": "$Mg - \\Delta p$",
+        "C": "$2\\Delta p$",
+        "D": "$\\Delta p$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "碰撞过程中球与墙之间的冲量等于球动量的变化量。球反弹前后动量方向相反，动量变化量的大小即题干给出的 $\\Delta p$（按官方答案，$\\Delta p$ 指动量变化量的大小 $|\\Delta\\vec p|=Mv+Mv'$）；墙对球的冲量大小为 $\\Delta p$，由牛顿第三定律，球对墙的冲量大小也是 $\\Delta p$，选 D。重力 $Mg$ 竖直向下、由地球施加，它只改变球的竖直方向动量，不属于球与墙之间的水平相互作用冲量，因此不能把 $Mg$ 与 $\\Delta p$ 相加或相减，A、B 错；C $2\\Delta p$ 是把 $\\Delta p$ 误当成单方向的动量大小（如以为 $\\Delta p=Mv$）再多乘 2，而题干已直接给出动量变化量的大小为 $\\Delta p$。",
+      "tags": [
+        "impulse",
+        "momentum-change",
+        "newton-third-law",
+        "collision"
+      ],
+      "covers": [
+        "momentum"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "momentum",
+          "why": "把重力冲量也叠加进去，误以为墙受到的冲量等于重力 $Mg$（或重力冲量）加上动量变化 $\\Delta p$；重力竖直且由地球施加，不参与球与墙之间的水平冲量。"
+        },
+        "B": {
+          "gap": "momentum",
+          "why": "把 $Mg$ 当成与动量变化相减的一项（或以为重力“抵消”了一部分冲量）；竖直的重力不改变水平冲量，球对墙的冲量大小就等于其动量变化量的大小。"
+        },
+        "C": {
+          "gap": "momentum",
+          "why": "把 $\\Delta p$ 误当成单方向的动量大小 $Mv$，再按“反弹反向、动量变化为 2 倍”得 $2\\Delta p$；题干已给出动量变化量本身就是 $\\Delta p$，冲量大小直接等于它。"
+        }
+      },
+      "review_note": "官方 key 为 D，与推导一致。措辞提醒：题干 “the change in magnitude of the momentum of the ball is Δp” 按官方答案应理解为“动量变化量的大小”（反弹前后动量反向，$|\\Delta\\vec p|=Mv+Mv'$）；若按字面理解为“动量大小的变化量”$M(v-v')$，则四个选项都不成立。建议人工留意此措辞，答案按官方记 D。另：本题配图未被 extract_paper 自动裁出（draft 无 q07-fig*.png），按 BRIEF §3 用整题截图 p1-2024m-tz1-q07-full.png 作 figure。"
+    },
+    {
+      "id": "p1-2024m-tz1-q08",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 8,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "理想气体分子动模型的基本假设",
+      "syllabus": "3.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "An assumption of the kinetic model of an ideal gas is that each gas particle",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "has the same speed as all the others.",
+        "B": "collides elastically with the container walls.",
+        "C": "travels parallel to the container walls.",
+        "D": "has a momentum that does not change."
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "理想气体分子动模型的基本假设包括：气体由大量做无规则热运动的分子组成，分子本身线度远小于分子间距，除碰撞瞬间外分子间作用力可忽略，分子与器壁以及分子之间的碰撞是完全弹性的（动能不损失）。因此“每个气体分子与容器壁发生弹性碰撞”是模型的假设，选 B。A 错：分子速率服从麦克斯韦分布，有快有慢，模型只要求平均动能由温度决定；C 错：分子沿各个方向随机运动，不会都平行于器壁，正是分子垂直撞击器壁产生压强；D 错：分子与器壁碰撞时速度反向，动量改变（只是动能、速率不变），动量改变正是器壁受到压力的原因。",
+      "tags": [
+        "kinetic-theory",
+        "ideal-gas",
+        "elastic-collision",
+        "assumptions"
+      ],
+      "covers": [
+        "kinetic-theory"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kinetic-theory",
+          "why": "把“温度由分子平均动能决定”误解为“所有分子速率相同”；实际上分子速率服从统计分布，同温度下只有平均动能相同。"
+        },
+        "C": {
+          "gap": "kinetic-theory",
+          "why": "把分子想象成沿器壁定向运动；模型要求分子做无规则运动、向各方向运动，分子垂直撞击器壁才产生压强。"
+        },
+        "D": {
+          "gap": "kinetic-theory",
+          "why": "把“弹性碰撞”误解为“动量不变”；弹性碰撞中动能守恒，但分子撞壁后速度反向、动量改变，这正是气体压强的来源。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q09",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 9,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "连通容器中理想气体的质量比",
+      "syllabus": "3.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two containers X and Y are filled with the same ideal gas and connected by a tube of negligible volume. The volume of X is twice the volume of Y.\n\nX is held at a temperature of $150\\,\\mathrm{K}$ and Y is held at a temperature of $300\\,\\mathrm{K}$.\n\nWhat is $\\dfrac{\\text{mass of gas in X}}{\\text{mass of gas in Y}}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{1}{4}$",
+        "B": "$1$",
+        "C": "$2$",
+        "D": "$4$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "两容器用细管连通，平衡时两侧压强相同（设为 $p$）；同种理想气体的摩尔质量 $M$ 相同，由 $pV=nRT=\\frac{m}{M}RT$ 得 $m=\\frac{pVM}{RT}$。设 Y 的体积为 $V$，则 X 的体积为 $2V$，故 $\\frac{m_X}{m_Y}=\\frac{p\\cdot 2V/(R\\cdot150\\,\\mathrm{K})}{p\\cdot V/(R\\cdot300\\,\\mathrm{K})}=\\frac{2}{150}\\times300=4$，选 D。A $\\frac{1}{4}$ 把比值倒置（算成了 Y 与 X 之比）；B 只看到同种气体、忽略了两容器温度不同；C 只用了体积比 $2$，忘了同压强下 X 的温度只有 Y 的一半、气体更稠密，质量还要再乘 $\\frac{300}{150}=2$。",
+      "tags": [
+        "ideal-gas-law",
+        "connected-vessels",
+        "mass-density",
+        "ratio"
+      ],
+      "covers": [
+        "ideal-gas-law"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "ideal-gas-law",
+          "why": "把比值倒置（算成 Y 与 X 的质量比 $\\frac{1}{4}$），或误用 $m\\propto \\frac{T}{V}$；同压强同体积时质量与温度成反比，X 温度低应更重。"
+        },
+        "B": {
+          "gap": "ideal-gas-law",
+          "why": "只看到同种气体、同压强，忽略了两容器温度相差一倍（$150\\,\\mathrm{K}$ 与 $300\\,\\mathrm{K}$），误以为质量相同。"
+        },
+        "C": {
+          "gap": "ideal-gas-law",
+          "why": "只用体积比 $\\frac{2V}{V}=2$ 得 $m_X/m_Y=2$，忘了由 $pV=nRT$，$T_X=150\\,\\mathrm{K}$ 只有 $T_Y$ 的一半，同压强下 X 中气体质量还要再乘 2 倍。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q10",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 10,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "p–θ 图像求 nR/V",
+      "syllabus": "3.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The graph shows the variation of pressure $p$ with Celsius temperature $\\theta$ for $n$ moles of an ideal gas. The volume $V$ of the gas is constant.\n\nWhat is $\\dfrac{nR}{V}$ for the gas?",
+      "figure": {
+        "src": "figures/p1-2024m-tz1-q10-full.png",
+        "alt": "题干与配图（原卷整题截图）：p–θ 图像，纵轴为压强 p/Pa，横轴为摄氏温度 θ/°C；一条倾斜直线在 θ=27°C 处对应 p=100 Pa（有虚线标出），直线向左下以虚线延伸交纵轴于 0°C 上方某值；横轴标有 0 与 27。",
+        "caption": "恒容下 p 随摄氏温度 θ 变化的直线（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$0.27$",
+        "B": "$0.33$",
+        "C": "$3.0$",
+        "D": "$3.7$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "由理想气体状态方程 $pV=nRT$，体积不变时 $p=\\frac{nR}{V}T$，故 $\\frac{nR}{V}=\\frac{p}{T}$，其中 $T$ 必须是热力学温度。由图读数：$\\theta=27^{\\circ}\\mathrm{C}$ 时 $p=100\\,\\mathrm{Pa}$，对应 $T=27+273=300\\,\\mathrm{K}$，所以 $\\frac{nR}{V}=\\frac{100}{300}\\approx0.33\\,\\mathrm{Pa\\,K^{-1}}$，选 B。D $3.7$ 直接用摄氏温度 $\\frac{100}{27}\\approx3.7$，忘了换算成开氏温度；C $3.0$ 把比值倒置成 $\\frac{T}{p}=\\frac{300}{100}=3.0$；A $0.27$ 既用摄氏温度又把比值倒置（$\\frac{27}{100}=0.27$）。",
+      "tags": [
+        "ideal-gas-law",
+        "p-T-graph",
+        "kelvin-conversion",
+        "graph-reading"
+      ],
+      "covers": [
+        "ideal-gas-law",
+        "graph-analysis"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "ideal-gas-law",
+          "why": "既用摄氏温度又把比值倒置：$\\frac{\\theta}{p}=\\frac{27}{100}=0.27$；应先把 $27^{\\circ}\\mathrm{C}$ 换成 $300\\,\\mathrm{K}$ 再算 $\\frac{p}{T}$。"
+        },
+        "C": {
+          "gap": "ideal-gas-law",
+          "why": "把比值倒置成 $\\frac{T}{p}=\\frac{300\\,\\mathrm{K}}{100\\,\\mathrm{Pa}}=3.0$；由 $p=\\frac{nR}{V}T$ 知 $\\frac{nR}{V}$ 是 $p$ 对 $T$ 的斜率，应等于 $\\frac{p}{T}$。"
+        },
+        "D": {
+          "gap": "ideal-gas-law",
+          "why": "直接用摄氏温度 $\\frac{p}{\\theta}=\\frac{100}{27}\\approx3.7$，没有把 $27^{\\circ}\\mathrm{C}$ 换算成热力学温度 $300\\,\\mathrm{K}$；理想气体定律中的 $T$ 必须是开氏温度。"
+        }
+      },
+      "review_note": "本题配图（p–θ 图像）未被 extract_paper 自动裁出（draft 无 q10-fig*.png），按 BRIEF §3 用整题截图 p1-2024m-tz1-q10-full.png 作 figure；图中虚线明确标出 θ=27°C 时 p=100 Pa，读数清楚，不影响作答。"
+    }
+  ],
+  "image_option_questions": [],
+  "note": "2024 年 5 月 Paper 1 (HL) TZ1，q01–q10（part A）；答案依据官方 mark scheme（_tmp/ms/2024m-tz1.pdf，q01–q10 key = BBDABCDBDB），answer_source 均为 official，逐题独立推导核对一致。本批次无选项为图的题目（image_option_questions 为空）。配图：q01 用自动裁图（缺上方 d 尺寸箭头，题干已定义 d）；q03、q06 自动裁图不完整，按 BRIEF §3 改用整题截图；q07、q10 配图未被自动裁出，按 BRIEF §3 用整题截图作 figure。以上均在各题 review_note 说明。"
+}

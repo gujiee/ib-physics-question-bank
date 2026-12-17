@@ -1,0 +1,492 @@
+{
+  "version": 1,
+  "title": "IB Physics HL 题库",
+  "subtitle": "按知识点与难度整理的高中物理选择题",
+  "topics": [
+    {
+      "id": "measurement",
+      "name": "测量与不确定度",
+      "name_en": "Measurements & uncertainties",
+      "syllabus": "1",
+      "color": "#0f766e"
+    },
+    {
+      "id": "mechanics",
+      "name": "力学",
+      "name_en": "Mechanics",
+      "syllabus": "2",
+      "color": "#1d4ed8"
+    },
+    {
+      "id": "thermal",
+      "name": "热学",
+      "name_en": "Thermal physics",
+      "syllabus": "3 / 8.2",
+      "color": "#b45309"
+    },
+    {
+      "id": "waves",
+      "name": "振动与波",
+      "name_en": "Waves & oscillations",
+      "syllabus": "4 / 9",
+      "color": "#7c3aed"
+    },
+    {
+      "id": "electricity",
+      "name": "电学",
+      "name_en": "Electricity & magnetism",
+      "syllabus": "5 / 11",
+      "color": "#be123c"
+    },
+    {
+      "id": "fields",
+      "name": "场与万有引力",
+      "name_en": "Fields & gravitation",
+      "syllabus": "6 / 10",
+      "color": "#0369a1"
+    },
+    {
+      "id": "modern",
+      "name": "原子核与量子",
+      "name_en": "Atomic, nuclear & quantum",
+      "syllabus": "7 / 12",
+      "color": "#4d7c0f"
+    },
+    {
+      "id": "energy",
+      "name": "能源与热传递",
+      "name_en": "Energy production & transfer",
+      "syllabus": "8",
+      "color": "#a16207"
+    },
+    {
+      "id": "relativity",
+      "name": "相对论",
+      "name_en": "Option A · Relativity",
+      "syllabus": "Option A",
+      "color": "#7f1d1d",
+      "option": "A"
+    },
+    {
+      "id": "engineering",
+      "name": "工程物理",
+      "name_en": "Option B · Engineering physics",
+      "syllabus": "Option B",
+      "color": "#334155",
+      "option": "B"
+    },
+    {
+      "id": "imaging",
+      "name": "医学影像",
+      "name_en": "Option C · Imaging",
+      "syllabus": "Option C",
+      "color": "#0e7490",
+      "option": "C"
+    },
+    {
+      "id": "astrophysics",
+      "name": "天体物理",
+      "name_en": "Option D · Astrophysics",
+      "syllabus": "Option D",
+      "color": "#5b21b6",
+      "option": "D"
+    }
+  ],
+  "difficulty": [
+    {
+      "level": 1,
+      "name": "基本知识点",
+      "en": "Recall",
+      "desc": "直接调用单个概念、定义、单位或公式；一步即可判断。"
+    },
+    {
+      "level": 2,
+      "name": "单一公式应用",
+      "en": "Single-step application",
+      "desc": "选定一个公式代入数据；或读一张简单图表。含简单单位/比例换算。"
+    },
+    {
+      "level": 3,
+      "name": "两步推理",
+      "en": "Two-step reasoning",
+      "desc": "需要两步推导、一次比例/百分比换算，或在两个相近概念间辨析。"
+    },
+    {
+      "level": 4,
+      "name": "多步综合",
+      "en": "Multi-step synthesis",
+      "desc": "两个以上物理关系联立，或需要从图像/几何中自行提取信息（HL 专有内容常在此档）。"
+    },
+    {
+      "level": 5,
+      "name": "综合压轴",
+      "en": "Extended synthesis",
+      "desc": "陌生情境 + 多步建模 + 论证；通常对应 Paper 2/3 的多问综合题，Paper 1 极少出现。"
+    }
+  ],
+  "gaps": {
+    "kin-graph": {
+      "name": "运动图像（斜率与面积）",
+      "topic": "mechanics",
+      "advice": "复习位移–时间图与速度–时间图：斜率分别代表速度、加速度，图线下的面积代表位移。"
+    },
+    "kin-equations": {
+      "name": "匀变速直线运动公式",
+      "topic": "mechanics",
+      "advice": "把五个匀变速公式整理成卡片，练“已知三个量求第四个量”的题型；注意公式只在加速度恒定时成立。"
+    },
+    "projectile": {
+      "name": "抛体运动与速度分解",
+      "topic": "mechanics",
+      "advice": "水平方向匀速、竖直方向匀变速要分开列式；先由竖直方向求飞行时间，再求水平距离。"
+    },
+    "newton-laws": {
+      "name": "牛顿定律与受力分析",
+      "topic": "mechanics",
+      "advice": "先画受力图，再对每个物体单独列 F=ma；注意作用力与反作用力作用在不同物体上。"
+    },
+    "friction": {
+      "name": "摩擦、斜面与支持力",
+      "topic": "mechanics",
+      "advice": "斜面问题把重力分解成沿斜面 mg sinθ 与垂直斜面 mg cosθ；匀速时合力为零，f=μN。"
+    },
+    "momentum": {
+      "name": "动量、冲量与碰撞",
+      "topic": "mechanics",
+      "advice": "动量是矢量，先规定正方向；动量变化 = 末动量 − 初动量，碰墙、落地反弹这类题最容易漏符号。"
+    },
+    "energy-work": {
+      "name": "功、能量与功率",
+      "topic": "mechanics",
+      "advice": "功率 P=Fv 只适用于力与速度同向且恒定的情形；弹簧储能 ½kx² 与伸长量的平方成正比。"
+    },
+    "circular": {
+      "name": "圆周运动与向心力",
+      "topic": "mechanics",
+      "advice": "向心力不是新的力，而是其他力的合力：水平圆周找水平方向的合力，圆锥摆则分解张力。"
+    },
+    "units-si": {
+      "name": "SI 单位与量纲",
+      "advice": "把基本单位、导出单位的推导练熟：F=ma、W=Fs、P=W/t。"
+    },
+    "uncertainty": {
+      "name": "不确定度与误差传递",
+      "advice": "先写相对不确定度相加的规则，再做乘法/除法合成。"
+    },
+    "sig-figs": {
+      "name": "有效数字",
+      "advice": "结果的有效数字由最不精确的输入决定。"
+    },
+    "graph-analysis": {
+      "name": "图像分析",
+      "advice": "看清横纵轴物理量与单位，斜率和面积都有物理意义。"
+    },
+    "ideal-gas-law": {
+      "name": "理想气体定律",
+      "advice": "先判断哪个量不变（p、V、T），再选 pV=nRT 的变形。"
+    },
+    "kinetic-theory": {
+      "name": "气体动理论",
+      "advice": "把宏观量（p、T）与微观量（分子速率、动能）对应起来。"
+    },
+    "specific-heat-latent": {
+      "name": "比热与潜热",
+      "advice": "分段处理升温与相变：Q=mcΔT、Q=mL。"
+    },
+    "thermal-transfer": {
+      "name": "热传递",
+      "advice": "区分传导、对流、辐射；黑体辐射用 Wien 与 Stefan-Boltzmann。"
+    },
+    "wave-basics": {
+      "name": "波的描述",
+      "advice": "v=fλ、周期与频率、相位差与波程差的关系要能互换。"
+    },
+    "shm": {
+      "name": "简谐运动",
+      "advice": "位移、速度、加速度的相位关系，以及能量随位置的变化。"
+    },
+    "superposition-interference": {
+      "name": "叠加与干涉",
+      "advice": "先求波程差，再判断相长/相消条件。"
+    },
+    "standing-waves": {
+      "name": "驻波",
+      "advice": "边界条件决定允许的波长，弦与管要分开记。"
+    },
+    "doppler": {
+      "name": "多普勒效应",
+      "advice": "先判断源/观察者相对运动方向，再代公式。"
+    },
+    "polarization": {
+      "name": "偏振",
+      "advice": "自然光过偏振片强度减半，再用 Malus 定律 I=I₀cos²θ。"
+    },
+    "diffraction-grating": {
+      "name": "光栅与衍射",
+      "advice": "d sinθ=nλ，注意 d 是缝间距、n 是级数。"
+    },
+    "circuit-analysis": {
+      "name": "电路分析",
+      "advice": "串并联化简，注意电流表内阻、电压表内阻的影响。"
+    },
+    "resistance-resistivity": {
+      "name": "电阻与电阻率",
+      "advice": "R=ρL/A，长度和截面积变化要平方/反比处理。"
+    },
+    "emf-internal-resistance": {
+      "name": "电动势与内阻",
+      "advice": "端电压 U=ε−Ir，注意电流方向。"
+    },
+    "capacitance": {
+      "name": "电容",
+      "advice": "C=Q/V，充放电时间常数 τ=RC。"
+    },
+    "electric-field": {
+      "name": "电场",
+      "advice": "E=F/q 与 E=kQ/r² 分清楚，场强叠加用矢量。"
+    },
+    "gravitational-field": {
+      "name": "引力场",
+      "advice": "g=GM/r²，势能 −GMm/r。"
+    },
+    "orbital-motion": {
+      "name": "轨道运动",
+      "advice": "万有引力提供向心力，再联立周期、速度、能量。"
+    },
+    "photoelectric-effect": {
+      "name": "光电效应",
+      "advice": "hf=Φ+Eₖ，注意截止电压与逸出功。"
+    },
+    "energy-levels": {
+      "name": "能级与光谱",
+      "advice": "ΔE=hf，谱线对应能级差。"
+    },
+    "radioactive-decay": {
+      "name": "放射性衰变",
+      "advice": "N=N₀e^(−λt)，半衰期与衰变常数互为倒数关系。"
+    },
+    "nuclear-energy": {
+      "name": "核能与结合能",
+      "advice": "质量亏损 Δm 乘 c²，注意单位 MeV。"
+    },
+    "particles": {
+      "name": "粒子物理",
+      "advice": "记住夸克组成与守恒量（电荷、重子数、轻子数）。"
+    },
+    "energy-sources": {
+      "name": "能源",
+      "advice": "效率、功率与实际发电量之间的关系。"
+    },
+    "power-efficiency": {
+      "name": "功率与效率",
+      "advice": "先算输入功率，再算有用输出占比。"
+    },
+    "relativity-frames": {
+      "name": "相对论时空（同时性、时间膨胀、长度收缩）",
+      "topic": "relativity",
+      "advice": "先明确参考系，再用洛伦兹因子 γ；注意“固有时/固有长度”的判定。"
+    },
+    "relativity-energy": {
+      "name": "相对论能量与动量",
+      "topic": "relativity",
+      "advice": "E=γmc²、E²=(pc)²+(mc²)²、动能=(γ−1)mc²；区分静能与总能。"
+    },
+    "eng-thermo": {
+      "name": "工程热力学（循环、熵、绝热）",
+      "topic": "engineering",
+      "advice": "先判断过程（等温/绝热/等压），再列 pV=nRT、Q=ΔU+W、ΔS=Q/T。"
+    },
+    "eng-fluids": {
+      "name": "流体力学（伯努利、连续性）",
+      "topic": "engineering",
+      "advice": "同一流线上用 p+½ρv²+ρgh=常量；管径变细处流速大、压强小。"
+    },
+    "eng-rotation": {
+      "name": "刚体转动（力矩、转动惯量、角动量）",
+      "topic": "engineering",
+      "advice": "力矩 τ=Iα，角动量 L=Iω，转动动能 ½Iω²；先求转动惯量再列方程。"
+    },
+    "imaging-optics": {
+      "name": "几何光学与成像（透镜/面镜、放大率）",
+      "topic": "imaging",
+      "advice": "先画光路图；用 1/f=1/u+1/v 与 m=v/u，注意符号约定（实正虚负）。"
+    },
+    "imaging-instruments": {
+      "name": "光学仪器与分辨率（望远镜、显微镜、衍射极限）",
+      "topic": "imaging",
+      "advice": "分辨率受 λ/D 限制；放大率是角放大与线放大的组合。"
+    },
+    "imaging-techniques": {
+      "name": "医学成像物理（X 射线、超声、NMR）",
+      "topic": "imaging",
+      "advice": "比较各技术的物理原理、衰减/共振机制与电离性。"
+    },
+    "astro-stars": {
+      "name": "恒星物理（光度、温度、赫罗图、双星）",
+      "topic": "astrophysics",
+      "advice": "L=4πR²σT⁴、维恩定律、视差与距离模数、双星用开普勒第三定律。"
+    },
+    "astro-cosmology": {
+      "name": "宇宙学（红移、哈勃定律、临界密度）",
+      "topic": "astrophysics",
+      "advice": "z=Δλ/λ、v=Hd，临界密度 ρc=3H²/(8πG)。"
+    }
+  },
+  "sessions": {
+    "p1-2023n": {
+      "label": "2023 年 11 月 · Paper 1 HL · TZ1",
+      "paper": "Paper 1 (HL)",
+      "session": "2023 November (TZ1)"
+    },
+    "p1-2023m": {
+      "label": "2023 年 5 月 · Paper 1 HL · TZ1",
+      "paper": "Paper 1 (HL)",
+      "session": "2023 May (TZ1)"
+    },
+    "p1-2022n": {
+      "label": "2022 年 11 月 · Paper 1 HL",
+      "paper": "Paper 1 (HL)",
+      "session": "2022 November"
+    },
+    "p1-2019n2": {
+      "label": "2019 年 11 月 · Paper 1 HL",
+      "paper": "Paper 1 (HL)",
+      "session": "2019 November"
+    },
+    "p2-2019n2": {
+      "label": "2019 年 11 月 · Paper 2 HL",
+      "paper": "Paper 2 (HL)",
+      "session": "N19/4/PHYSI/HP2/ENG/TZ0/XX"
+    },
+    "p3-2019n2": {
+      "label": "2019 年 11 月 · Paper 3 HL",
+      "paper": "Paper 3 (HL)",
+      "session": "N19/4/PHYSI/HP3/ENG/TZ0/XX"
+    },
+    "p2-2022n2": {
+      "label": "2022 年 11 月 · Paper 2 HL",
+      "paper": "Paper 2 (HL)",
+      "session": "N22"
+    },
+    "p1-2024m-tz1": {
+      "label": "2024 年 5 月 · Paper 1 HL · TZ1",
+      "paper": "Paper 1 (HL)",
+      "session": "2024 May (TZ1)"
+    },
+    "p1-2024m-tz2": {
+      "label": "2024 年 5 月 · Paper 1 HL · TZ2",
+      "paper": "Paper 1 (HL)",
+      "session": "2024 May (TZ2)"
+    },
+    "p1-2024n": {
+      "label": "2024 年 11 月 · Paper 1 HL",
+      "paper": "Paper 1 (HL)",
+      "session": "2024 November"
+    },
+    "p1a-2025m-tz1": {
+      "label": "2025 年 5 月 · Paper 1A HL · TZ1",
+      "paper": "Paper 1A (HL)",
+      "session": "2025 May (TZ1)"
+    },
+    "p1a-2025m-tz2": {
+      "label": "2025 年 5 月 · Paper 1A HL · TZ2",
+      "paper": "Paper 1A (HL)",
+      "session": "2025 May (TZ2)"
+    },
+    "p1a-2025m-tz3": {
+      "label": "2025 年 5 月 · Paper 1A HL · TZ3",
+      "paper": "Paper 1A (HL)",
+      "session": "2025 May (TZ3)"
+    },
+    "p1a-2025n-tz1": {
+      "label": "2025 年 11 月 · Paper 1A HL · TZ1",
+      "paper": "Paper 1A (HL)",
+      "session": "2025 November (TZ1)"
+    },
+    "p1a-2025n-tz3": {
+      "label": "2025 年 11 月 · Paper 1A HL · TZ3",
+      "paper": "Paper 1A (HL)",
+      "session": "2025 November (TZ3)"
+    },
+    "p2-2024m-tz1": {
+      "label": "2024 年 5 月 · Paper 2 HL · TZ1",
+      "paper": "Paper 2 (HL)",
+      "session": "2024 May (TZ1)"
+    },
+    "p2-2024m-tz2": {
+      "label": "2024 年 5 月 · Paper 2 HL · TZ2",
+      "paper": "Paper 2 (HL)",
+      "session": "2024 May (TZ2)"
+    },
+    "p3-2024m-tz1": {
+      "label": "2024 年 5 月 · Paper 3 HL · TZ1",
+      "paper": "Paper 3 (HL)",
+      "session": "2024 May (TZ1)"
+    },
+    "p3-2024m-tz2": {
+      "label": "2024 年 5 月 · Paper 3 HL · TZ2",
+      "paper": "Paper 3 (HL)",
+      "session": "2024 May (TZ2)"
+    },
+    "p2-2024n": {
+      "label": "2024 年 11 月 · Paper 2 HL",
+      "paper": "Paper 2 (HL)",
+      "session": "2024 November"
+    },
+    "p3-2024n": {
+      "label": "2024 年 11 月 · Paper 3 HL",
+      "paper": "Paper 3 (HL)",
+      "session": "2024 November"
+    },
+    "p1b-2025m-tz1": {
+      "label": "2025 年 5 月 · Paper 1B HL · TZ1",
+      "paper": "Paper 1B (HL)",
+      "session": "2025 May (TZ1)"
+    },
+    "p1b-2025m-tz2": {
+      "label": "2025 年 5 月 · Paper 1B HL · TZ2",
+      "paper": "Paper 1B (HL)",
+      "session": "2025 May (TZ2)"
+    },
+    "p1b-2025m-tz3": {
+      "label": "2025 年 5 月 · Paper 1B HL · TZ3",
+      "paper": "Paper 1B (HL)",
+      "session": "2025 May (TZ3)"
+    },
+    "p2-2025m-tz1": {
+      "label": "2025 年 5 月 · Paper 2 HL · TZ1",
+      "paper": "Paper 2 (HL)",
+      "session": "2025 May (TZ1)"
+    },
+    "p2-2025m-tz2": {
+      "label": "2025 年 5 月 · Paper 2 HL · TZ2",
+      "paper": "Paper 2 (HL)",
+      "session": "2025 May (TZ2)"
+    },
+    "p2-2025m-tz3": {
+      "label": "2025 年 5 月 · Paper 2 HL · TZ3",
+      "paper": "Paper 2 (HL)",
+      "session": "2025 May (TZ3)"
+    },
+    "p1b-2025n-tz1": {
+      "label": "2025 年 11 月 · Paper 1B HL · TZ1",
+      "paper": "Paper 1B (HL)",
+      "session": "2025 November (TZ1)"
+    },
+    "p1b-2025n-tz3": {
+      "label": "2025 年 11 月 · Paper 1B HL · TZ3",
+      "paper": "Paper 1B (HL)",
+      "session": "2025 November (TZ3)"
+    },
+    "p2-2025n-tz1": {
+      "label": "2025 年 11 月 · Paper 2 HL · TZ1",
+      "paper": "Paper 2 (HL)",
+      "session": "2025 November (TZ1)"
+    },
+    "p2-2025n-tz3": {
+      "label": "2025 年 11 月 · Paper 2 HL · TZ3",
+      "paper": "Paper 2 (HL)",
+      "session": "2025 November (TZ3)"
+    }
+  }
+}

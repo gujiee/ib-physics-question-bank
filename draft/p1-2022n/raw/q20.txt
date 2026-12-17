@@ -1,0 +1,63 @@
+PAGE 12
+
+20.
+The centre of the Earth and the Moon are a distance D apart. There is a point X between them
+where their gravitational fields cancel out. The distance from the centre of the Earth to X is d. The
+mass of the Earth is ME and the mass of the Moon is MM.
+Earth
+X
+Moon
+d
+D
+What is correct at X?
+M
+M
+A.
+=
+E
+M
+−
+d
+D
+d
+M
+M
+B.
+=
+E
+M
+−
+D
+d
+d
+M
+M
+=
+E
+M
+C.
+(
+)
+2
+2
+d
+−
+D
+d
+M
+M
+D.
+=
+E
+M
+2
+2
+2
+−
+d
+D
+d
+21.
+The unified atomic mass unit, u, is a non-SI unit usually used by scientists to state atomic masses.
+
+FIGURES: []

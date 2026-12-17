@@ -1,0 +1,479 @@
+{
+ "source_pdf": "HL202405(2)-TZ2.pdf",
+ "ms_pdf": "2024m-TZ2-p2.pdf",
+ "session": "p2-2024m-tz2",
+ "label": "2024 年 5 月 · Paper 2 HL · TZ2",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 4,
+   "end_page": 7,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q01-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q01-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q01-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q01-ms-p1.png",
+     "w": 1721,
+     "h": 985
+    }
+   ],
+   "total_marks": 14,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    },
+    {
+     "label": "(c)",
+     "marks": 7
+    },
+    {
+     "label": "(d)",
+     "marks": 2
+    }
+   ],
+   "stem": "1. A ball of mass 2.7 g is released from rest from a height of 28 m above horizontal ground. 28 m ball ground",
+   "raw_text": "1.\nA ball of mass 2.7 g is released from rest from a height of 28 m above horizontal ground.\n28 m\nball\nground\n(a)\nShow that in the absence of air resistance the ball impacts the ground with a speed of\nabout 23 m s-1.\n[1]\n(b)\nAn air resistance force F acts on the ball. F can be modeled by F = kv 2 where v is the\nspeed and k is a constant.\n(i)\nDetermine the unit of k in terms of fundamental units.\n[2]\n(ii)\nDescribe how the ball reaches terminal speed.\n[2]\n(This question continues on the following page)\n4\n2224   6708\n(Question 1 continued)\n(c)\nThe graph shows the variation with time t of the speed v of the ball from the instant it is\nreleased until it impacts the ground.\n0\n1\n2\n3\n4\n0\n2\n4\n6\n8\n10\nt / s\nv / m s−1\n(i)\nState the value of the area under the curve.\n[1]\n(ii)\nDetermine k.\n[2]\n(This question continues on the following page)\n5\n2224   6708\n(Question 1 continued)\n(iii)\nOn the axes below, draw a graph to show the variation of the magnitude of the\nresultant force, F, on the ball with time t. No numbers are required on the axes.\n[1]\nF\n0\n0\nt\n(iv)\nCalculate the average power dissipated by the air resistance force.\n[3]\n(d)\nThe ball rebounds from the ground with speed 7.8 m s-1. The ball is in contact with the\nground for a time T. The average resultant force on the ball during this time is 1.1 N.\nDetermine T.\n[2]\n6\n2224   6708"
+  },
+  {
+   "number": 2,
+   "page": 7,
+   "end_page": 9,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q02-p1.png",
+     "w": 1178,
+     "h": 1589
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q02-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q02-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 4
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "2. Crushed ice of mass 35 g at temperature -10 °C is placed in a warm room. The graph shows the variation of the temperature T of the ice with time t. 10 0 5 −5 −10 20 30 40 50 60 70 t / min T / °C The specific heat capacity of ice is 2100 J kg-1 K-1.",
+   "raw_text": "2.\nCrushed ice of mass 35 g at temperature -10 °C is placed in a warm room. The graph shows\nthe variation of the temperature T of the ice with time t.\n10\n0\n5\n−5\n−10\n20\n30\n40\n50\n60\n70 t / min\nT / °C\nThe specific heat capacity of ice is 2100 J kg-1 K-1.\n(a)\n(i)\nShow that the average rate at which thermal energy is being transferred into the\nice is about 3 W.\n[2]\n(ii)\nEstimate the specific latent heat of fusion of ice.\n[2]\n(This question continues on the following page)\n7\n2224   6708\n(Question 2 continued)\n(b)\nBetween 4 minutes and 64 minutes solid ice and liquid water coexist at 0 °C. Compare\nand contrast, during this time, the internal energy of solid ice to that of an equal mass\nof liquid water.\n[2]\n8\n2224   6708"
+  },
+  {
+   "number": 3,
+   "page": 9,
+   "end_page": 13,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q03-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q03-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q03-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q03-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q03-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 15,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 0
+    },
+    {
+     "label": "(b)",
+     "marks": 0
+    },
+    {
+     "label": "(c)",
+     "marks": 6
+    }
+   ],
+   "stem": "3.",
+   "raw_text": "3.\n(a)\nOutline what is meant by a travelling wave.\n[2]\n(b)\nA loudspeaker emits sound of frequency 210 Hz into a pipe with one open and one\nclosed end. The diagram shows a representation of the standing wave established in\nthe pipe.\nThe length of the pipe is 1.20 m.\n(i)\nOutline how the standing wave is formed in the pipe.\n[2]\n(ii)\nDetermine the wavelength of the wave.\n[1]\n(This question continues on the following page)\n9\n2224   6708\n(Question 3 continued)\n(iii)\nCalculate the speed of sound in the pipe stating the answer to an appropriate\nnumber of significant figures.\n[2]\n(c)\nThe solid line represents the standing wave at time t and the dotted line represents\nthe standing wave at an instant later. The dot is the equilibrium position of a particle\nP in the pipe. The up arrow indicates displacements to the right and the down arrow\ndisplacements to the left.\nP\nOn the diagram, draw\n(i)\na dot to indicate the approximate position of P at time t,\n[1]\n(ii)\nan arrow to indicate the velocity of P at time t.\n[1]\n(This question continues on page 11)\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n10\n2224   6708\n11\n2224   6708\n(Question 3 continued)\n(d)\nThe amplitude of oscillations of the standing wave in (b) is 4.2 mm. The mass of particle\nP in (c) is 1.8  10-6 kg.\nCalculate\n(i)\nthe total energy of P,\n[2]\n(ii)\nthe displacement of P, when its kinetic energy is equal to its potential energy.\n[2]\n(e)\nThe frequency of sound is reduced to 140 Hz. Explain why a standing wave will not be\nformed in the pipe.\n[2]\n12\n2224   6708"
+  },
+  {
+   "number": 4,
+   "page": 13,
+   "end_page": 17,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q04-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q04-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q04-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q04-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q04-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 10,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    },
+    {
+     "label": "(c)",
+     "marks": 5
+    }
+   ],
+   "stem": "4.",
+   "raw_text": "4.\n(a)\nThe diagram shows a junction in a circuit.\nI2\nI1\nI3\nThe currents in the three wires are related by I1 = I2 + I3.\nState the fundamental law of Physics from which this relation is derived.\n[1]\n(b)\nA cell of emf 1.50 V and internal resistance r is connected to a resistor of resistance\n5.00  and an ideal voltmeter V.\nV\n1.50 V\n5.00 Ω\nr\nThe reading of the voltmeter is 1.20 V.\n(i)\nDetermine the internal resistance r of the cell.\n[2]\n(This question continues on the following page)\n13\n2224   6708\n(Question 4 continued)\n(ii)\nA second 5.00  resistor is connected in parallel to the first resistor.\nV\n5.00 Ω\n5.00 Ω\n1.50 V\nr\nState and explain the change, if any, in the voltmeter reading without further\ncalculation.\n[2]\n(This question continues on page 15)\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n14\n2224   6708\n15\n2224   6708\n(Question 4 continued)\n(c)\nA proton moves on a circular path in a region of uniform magnetic field of magnetic flux\ndensity B that is directed into the plane of the page.\nproton\n(i)\nOn the diagram, draw an arrow to indicate the velocity of the proton at the\nposition shown.\n[1]\n(ii)\nShow that the frequency of revolution of the proton is given by f O\neB\nm\n2°\np\n.\n[3]\n(iii)\nThe magnitude of B is 2.5 T. Calculate the frequency of revolution of the proton.\n[1]\n16\n2224   6708"
+  },
+  {
+   "number": 5,
+   "page": 17,
+   "end_page": 19,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q05-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q05-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q05-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 4
+    }
+   ],
+   "stem": "5. A probe of mass m has landed on the equator of a rotating asteroid of mass M and radius R. diagram not to scale probe m M R The asteroid rotates with angular speed .",
+   "raw_text": "5.\nA probe of mass m has landed on the equator of a rotating asteroid of mass M and radius R.\ndiagram not to scale\nprobe\nm\nM\nR\nThe asteroid rotates with angular speed .\n(a)\nBy drawing a free-body diagram for the probe, show that the normal force, N, on the\nprobe from the asteroid is given by N\nm GM\nR\nR\nO\n3\n(\n)\n2\n2\nÆ\n.\n[2]\nm\nprobe\n(This question continues on the following page)\n17\n2224   6708\n(Question 5 continued)\n(b)\nDeduce that the probe will remain on the asteroid surface only if Æ č\nGM\nR3 .\n[1]\n(c)\nAnother probe orbits the Sun.\n(i)\nThe distance between the probe and the Sun is 4 times the distance between the\nEarth and the Sun. Show that the intensity of the solar radiation at the surface of\nthe probe is 85 W m-2.\n[2]\n(ii)\nEstimate the equilibrium temperature of the probe assuming it behaves as a\nblack body.\n[2]\n18\n2224   6708"
+  },
+  {
+   "number": 6,
+   "page": 19,
+   "end_page": 21,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q06-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q06-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q06-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 10,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 4
+    },
+    {
+     "label": "(b)",
+     "marks": 6
+    }
+   ],
+   "stem": "6.",
+   "raw_text": "6.\n(a)\nQuarks are elementary particles.\n(i)\nState what is meant by an elementary particle.\n[1]\n(ii)\nList the fundamental forces that act on quarks.\n[1]\n(iii)\nThe lambda baryon (L0) has quark content uds. It decays according to the\nreaction L0  p + p- . The quark content of the pion is u̅d.\nState and explain which fundamental interaction is responsible for this decay.\n[2]\n(This question continues on the following page)\n19\n2224   6708\n(Question 6 continued)\n(b)\n(i)\nBy reference to the concept of binding energy, explain why the combined mass of\nthe nucleons of a nucleus is greater than the mass of the nucleus.\n[2]\n(ii)\nThe following binding energies per nucleon are available:\nTh: 7.645074 MeV\nRa: 7.679917 MeV\nHe: 7.073915 MeV\nDetermine the energy released in the decay\n90\n228\n88\n224\n2\n4\nTh\nRa\nHe\n1\n.\n[2]\n(iii)\nIt is observed that, sometimes, the alpha decay of thorium is accompanied by\ngamma ray emission. Suggest an explanation for this observation.\n[2]\n20\n2224   6708"
+  },
+  {
+   "number": 7,
+   "page": 21,
+   "end_page": 24,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q07-p1.png",
+     "w": 1178,
+     "h": 1589
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q07-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q07-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q07-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "7. Light of wavelength l diffracts at a single rectangular slit of opening b. The diagram shows two rays of light leaving the top and middle of the slit. The rays come from the same wavefront. The angle of diffraction is q . For small angles the approximation sin q ≈ q may be used. diagram not to scale P b θ The rays meet at point P on a screen a very large distance from the slit.",
+   "raw_text": "7.\nLight of wavelength l diffracts at a single rectangular slit of opening b. The diagram shows\ntwo rays of light leaving the top and middle of the slit. The rays come from the same\nwavefront. The angle of diffraction is q . For small angles the approximation sin q ≈ q may be used.\ndiagram not to scale\nP\nb\nθ\nThe rays meet at point P on a screen a very large distance from the slit.\n(a)\n(i)\nShow that the phase difference between the two rays at P is °b¢\nó\n.\n[2]\n(ii)\nThe two rays interfere destructively at P to form the first minimum of the single slit\ndiffraction pattern. Explain why ¢\nó\nO b .\n[1]\n(This question continues on the following page)\n21\n2224   6708\n(Question 7 continued)\n(b)\nThe James Webb Space Telescope (JWST) has an effective diameter of 6.5 m.\n(i)\nCalculate the smallest linear size at a distance of 13.6 billion light years\n(1.3  1026 m) that can be resolved by the JWST when it operates at a wavelength\nof 1200 nm.\n[2]\n(ii)\nThe JWST can also operate at wavelengths longer than 1200 nm. Suggest\nwhether the resolution of the telescope is improved at the longer wavelengths.\n[1]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n22\n2224   6708\n23\n2224   6708"
+  },
+  {
+   "number": 8,
+   "page": 24,
+   "end_page": 28,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q08-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q08-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q08-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q08-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q08-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    }
+   ],
+   "stem": "8. A uniform, spherical planet P has mass M and radius R.",
+   "raw_text": "8.\nA uniform, spherical planet P has mass M and radius R.\n(a)\nA projectile of mass m is launched with kinetic energy 2\n3\nGMm\nR\nfrom the surface of P.\ndiagram not to scale\nP\nDetermine whether the projectile will escape the gravitational field of P.\n[2]\n(This question continues on the following page)\n24\n2224   6708\n(Question 8 continued)\n(b)\nThe surface of P is an equipotential surface E0.The dotted circle labeled E1 is an\nequipotential line at a distance 3\n2\nR from the centre of P. The potential difference\nbetween E1 and E0 is 2.2  106 J kg-1.\nE0\nP\nE1\n(i)\nThe radius R of P is 8.5  106 m.\nEstimate the magnitude of the gravitational field strength between E1 and E0.\n[2]\n(This question continues on the following page)\n25\n2224   6708\n(Question 8 continued)\n(ii)\nE2 is an equipotential line such that the potential difference between E2 and E1 is\nalso 2.2  106 J kg-1.\nDraw the equipotential line E2 on the diagram.\n[2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n26\n2224   6708\n27\n2224   6708"
+  },
+  {
+   "number": 9,
+   "page": 28,
+   "end_page": 31,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q09-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q09-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q09-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q09-ms-p1.png",
+     "w": 1721,
+     "h": 985
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 4
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "9.",
+   "raw_text": "9.\n(a)\nA conducting rod of length L is moved with speed v at right angles to a uniform\nmagnetic field of flux density B. The field is directed into the plane of the page.\nL\nB\nv\n(i)\nShow, using Faraday’s law or otherwise, that the potential difference, V,\nestablished between the ends of the rod is V = vBL.\n[3]\n(ii)\nIdentify the end of the rod that becomes negatively charged.\n[1]\n(This question continues on the following page)\n28\n2224   6708\n(Question 9 continued)\n(b)\nA coil is rotating in a region of magnetic field with angular speed 12.56 rad s-1. At t = 0,\nthe field is parallel to the surface of the coil.\nB\n(i)\nState the magnetic flux linkage through the coil at t = 0.\n[1]\n(This question continues on the following page)\n29\n2224   6708\n(Question 9 continued)\n(ii)\nDraw, on the axes, a graph to show the variation with time of the induced emf in\nthe loop. (No numbers are required on the vertical axis.)\n[2]\nemf\ntime / s\n0\n0.25\n0.75\n1\n0.5\n(c)\nA capacitor is connected to a cell. The switch S is closed and the capacitor becomes\nfully charged.\nS\nA dielectric is then inserted in between the plates of the capacitor. Suggest what,\nif anything, will happen to the charge on one plate of the capacitor.\n[2]\n30\n2224   6708"
+  },
+  {
+   "number": 10,
+   "page": 31,
+   "end_page": 33,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q10-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q10-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz2-q10-p3.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz2-q10-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "10.",
+   "raw_text": "10.\n(a)\n(i)\nIn the Bohr model for the hydrogen atom orbital angular momentum is quantized\n(\n)\nmvr\nn h\nO\n2° . Outline the effect this has on the electron energy.\n[1]\n(ii)\nFor the hydrogen atom, the orbit radius of the electron in the n = 2 state is\nfour times larger than the orbit radius in the n = 1 state. Determine the ratio v\nv\n2\n1\nof\nthe electron speed in the n = 2 state to the speed in the n = 1.\n[2]\n(b)\nCompare and contrast the Bohr prediction for the radius of an electron orbit in\nhydrogen to that of the description of the electron in terms of a wave function.\n[2]\n(c)\nDetermine, using the uncertainty principle, the minimum kinetic energy of a neutron\ninside a nucleus of radius 3  10-15 m.\n[2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked."
+  }
+ ]
+}

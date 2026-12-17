@@ -1,0 +1,1033 @@
+{
+  "questions": [
+    {
+      "id": "p1a-2025m-tz2-q01",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "竖直上抛全过程的位移与初速度",
+      "syllabus": "2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A ball is initially $50\\ \\mathrm{m}$ above the ground. The ball is thrown vertically upwards and takes $5.0\\ \\mathrm{s}$ to reach the ground. Air resistance is negligible.\n\nWhat is the initial speed of the ball?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$10\\ \\mathrm{m\\,s^{-1}}$",
+        "B": "$15\\ \\mathrm{m\\,s^{-1}}$",
+        "C": "$25\\ \\mathrm{m\\,s^{-1}}$",
+        "D": "$35\\ \\mathrm{m\\,s^{-1}}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "取向上为正，球从 $50\\ \\mathrm{m}$ 高处落到地面，全程位移 $s=-50\\ \\mathrm{m}$，加速度 $a=-g$。由 $s=ut+\\frac{1}{2}at^2$ 得 $-50=5.0u-\\frac{1}{2}\\times9.81\\times5.0^2$，解得 $u\\approx14.5\\ \\mathrm{m\\,s^{-1}}$（取 $g=10\\ \\mathrm{m\\,s^{-2}}$ 时恰为 $15\\ \\mathrm{m\\,s^{-1}}$），最接近 $15\\ \\mathrm{m\\,s^{-1}}$，选 B。A 把 $50\\ \\mathrm{m}$ 除以 $5.0\\ \\mathrm{s}$ 当成初速度；C 漏掉初始高度、按全程位移为零列式；D 把向下的位移取成了正值。",
+      "tags": [
+        "kinematics",
+        "vertical-motion",
+        "sign-convention"
+      ],
+      "covers": [
+        "kin-equations"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kin-equations",
+          "why": "直接用 $50\\ \\mathrm{m}\\div5.0\\ \\mathrm{s}=10\\ \\mathrm{m\\,s^{-1}}$ 当作初速度，把全过程当成匀速运动，忽略了重力加速度。"
+        },
+        "C": {
+          "gap": "kin-equations",
+          "why": "漏掉初始高度 $50\\ \\mathrm{m}$，按“回到抛出点同一高度”（全程位移为零）列式 $0=5.0u-\\frac{1}{2}g\\times5.0^2$，得 $u\\approx25\\ \\mathrm{m\\,s^{-1}}$。"
+        },
+        "D": {
+          "gap": "kin-equations",
+          "why": "取向上为正却把位移写成 $+50\\ \\mathrm{m}$（符号取错），由 $50=5.0u-\\frac{1}{2}g\\times5.0^2$ 得 $u\\approx35\\ \\mathrm{m\\,s^{-1}}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q02",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 2,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "斜面上匀加速的竖直位移比",
+      "syllabus": "2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An object is sliding from rest down a frictionless inclined plane. The vertical displacement of the object is $1.5\\ \\mathrm{m}$ during the first second.\n\nWhat is the vertical displacement during the next second?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz2-q02-fig1.png",
+        "alt": "固定斜面（直角三角形），顶端放有一个实线物块，沿斜面向下不远处画有同一物块的虚线轮廓，表示物块由静止开始下滑；图中无角度或长度标注",
+        "caption": "物块沿无摩擦斜面下滑"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$1.5\\ \\mathrm{m}$",
+        "B": "$3.0\\ \\mathrm{m}$",
+        "C": "$4.5\\ \\mathrm{m}$",
+        "D": "$5.0\\ \\mathrm{m}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "物块沿斜面做初速为零的匀加速运动，其竖直分运动也是初速为零、加速度 $a_v$ 恒定的匀加速运动。第 1 s 内 $1.5=\\frac{1}{2}a_v\\times1^2$，得 $a_v=3.0\\ \\mathrm{m\\,s^{-2}}$；前 2 s 内竖直位移为 $\\frac{1}{2}\\times3.0\\times2^2=6.0\\ \\mathrm{m}$，故第 2 s 内（next second）为 $6.0-1.5=4.5\\ \\mathrm{m}$，选 C。也可用初速为零的匀加速在连续相等时间内的位移比 $1:3:5:\\cdots$，直接得 $3\\times1.5=4.5\\ \\mathrm{m}$。A 把竖直运动当成匀速；B 误以为位移与时间成正比；D 把竖直运动当成自由落体。",
+      "tags": [
+        "kinematics",
+        "inclined-plane",
+        "uniform-acceleration"
+      ],
+      "covers": [
+        "kin-equations"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kin-equations",
+          "why": "认为竖直方向是匀速运动、每秒位移相同，直接把第 1 s 的 $1.5\\ \\mathrm{m}$ 当作第 2 s 的位移。"
+        },
+        "B": {
+          "gap": "kin-equations",
+          "why": "误以为位移与时间成正比，按平均速度加倍算成 $2\\times1.5=3.0\\ \\mathrm{m}$；没有使用 $s\\propto t^2$（连续相等时间内位移比为 $1:3$）。"
+        },
+        "D": {
+          "gap": "kin-equations",
+          "why": "把斜面下滑误当成自由落体，用 $\\frac{1}{2}gt^2$ 且取 $g=10\\ \\mathrm{m\\,s^{-2}}$ 得 $5.0\\ \\mathrm{m}$，忽略了加速度只是 $g$ 沿斜面的分量 $g\\sin\\theta$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q03",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 3,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "空气阻力下的抛体运动分析",
+      "syllabus": "2.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The diagram shows the path of a ball in the absence of air resistance. Q is the highest point of the ball’s trajectory and $a$ is the vertical acceleration at Q. At impact the velocity makes an angle $\\theta$ to the horizontal.\n\nThree statements about the actual motion of the ball when there is air resistance are:\n\nI. Q is lower.\nII. $a$ remains the same.\nIII. $\\theta$ increases.\n\nWhich statements are correct?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz2-q03-full.png",
+        "alt": "原卷整题截图：小球从地面上的 launch point 斜向上抛出，沿抛物线到达最高点 Q（Q 处画有竖直向下的加速度箭头 a），落到地面 impact point 时速度方向与水平方向成夹角 θ；图下为三条陈述 I、II、III 与选项 A–D（自动裁图顶部把 Q 标注截断，改用整题截图）",
+        "caption": "抛体轨迹、最高点 Q 与落地角 θ"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "有空气阻力时机械能不断转化为内能，球上升的最大高度降低，故 I 正确。在最高点 Q 速度只剩水平分量，阻力与速度反向即沿水平方向，竖直方向仍只受重力，所以竖直加速度仍为 $g$（大小、方向不变），II 正确。整个飞行过程中水平分速度不断被阻力削减，而轨迹下降段比无阻力时更陡，落地时速度方向与水平方向的夹角 $\\theta$ 增大，III 正确（数值模拟可验证：如 $45^\\circ$ 抛射，有阻力时落地角明显大于 $45^\\circ$）。故选 D。",
+      "tags": [
+        "projectile-motion",
+        "air-resistance",
+        "qualitative-reasoning"
+      ],
+      "covers": [
+        "projectile",
+        "energy-work"
+      ],
+      "review_note": "自动裁图 q03-fig1 顶部把最高点标注 Q 截断（只余部分笔画），图不完整，暂用整题截图作为 figure；题干与轨迹图一致，不影响作答。",
+      "diagnostics": {
+        "A": {
+          "gap": "projectile",
+          "why": "只承认 I、II，认为空气阻力只减小速度大小而不改变落地方向，忽略了水平分速度被削弱后轨迹变陡、$\\theta$ 增大。"
+        },
+        "B": {
+          "gap": "projectile",
+          "why": "认为 Q 点有空气阻力所以加速度不再是 $g$（$a$ 改变），忽略了 Q 点速度沿水平方向、阻力也水平，竖直方向仍只受重力。"
+        },
+        "C": {
+          "gap": "energy-work",
+          "why": "认为阻力只改变轨迹形状而不损失机械能，最高点 Q 的高度不变（判 I 错），遗漏了阻力做负功使机械能减少。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q04",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 4,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "弯道最大速度时的受力图",
+      "syllabus": "6.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A car of weight $W$ is travelling at maximum speed in a circular path along a horizontal banked road. The surface exerts a normal force $N$ and a friction force $F_{\\mathrm{f}}$.\n\nWhat is the correct free-body diagram for the car?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz2-q04-fig1.png",
+        "alt": "向右下方倾斜的坡面（banked road），一辆小汽车位于斜面上，车身与路面平行；图中未画出圆心、半径或其他标注",
+        "caption": "倾斜路面上的汽车"
+      },
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1a-2025m-tz2-q04-options.png",
+        "alt": "选项图（A–D，均为画在方格纸上的受力图）：A 中 N 斜向右上（较接近竖直）、Ff 水平向左、W 竖直向下；B 中 N 斜向右下、Ff 水平向左、W 竖直向下；C 中 N 斜向右上、Ff 斜向左上、W 竖直向下；D 中 N 斜向右上（较陡）、Ff 斜向右下、W 竖直向下"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "受力分析：重力 $W$ 竖直向下；支持力 $N$ 由路面施加，必须垂直于坡面并指向坡外（斜向右上，其水平分量指向圆心）；汽车以最大速度过弯时有沿坡面向上滑的趋势，故静摩擦力 $F_{\\mathrm{f}}$ 沿坡面向下（斜向右下），其水平分量也指向圆心，与 $N$ 的水平分量共同提供向心力。只有 D 同时满足这三点，选 D。A 把 $F_{\\mathrm{f}}$ 画成水平向左（照搬水平路面的画法）；B 把 $N$ 画成斜向右下、指向路面内部；C 把 $F_{\\mathrm{f}}$ 画成斜向左上，那是速度过小、有下滑趋势时的方向。",
+      "tags": [
+        "circular-motion",
+        "banked-road",
+        "free-body-diagram"
+      ],
+      "covers": [
+        "newton-laws",
+        "circular"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "friction",
+          "why": "把静摩擦力照搬成水平向左（水平路面的画法），且 $N$ 近似竖直；没有认识到最大速度时摩擦力沿坡面向下、$N$ 垂直于坡面。"
+        },
+        "B": {
+          "gap": "newton-laws",
+          "why": "把支持力 $N$ 画成斜向右下、指向路面内部，违背支持力垂直接触面并指向外侧的方向；同时 $F_{\\mathrm{f}}$ 仍水平向左。"
+        },
+        "C": {
+          "gap": "circular",
+          "why": "把 $F_{\\mathrm{f}}$ 画成沿坡面斜向左上（指向弯道外侧）；那是速度偏小、有下滑趋势时的方向，最大速度时车有上滑趋势，摩擦力应沿坡面向下。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q05",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 5,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "收尾速度与球半径的标度关系",
+      "syllabus": "2.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Sphere X falls through a fluid with terminal velocity $v$. Sphere Y is made of the same material and falls through the same fluid. The radius of sphere Y is double that of sphere X.\n\nWhat is the terminal velocity of sphere Y?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{v}{2}$",
+        "B": "$v$",
+        "C": "$2v$",
+        "D": "$4v$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "收尾速度时合力为零：重力（减浮力）与黏滞阻力平衡。球的质量与体积 $\\propto r^3$，故重力（减浮力）$\\propto r^3$；在 IB 的黏滞阻力模型下 $F_{\\mathrm{d}}=6\\pi\\eta rv\\propto rv$。平衡时 $6\\pi\\eta rv\\propto r^3$，即 $v\\propto r^2$。半径加倍则收尾速度变为 $2^2=4$ 倍，即 $4v$，选 D。A 把标度关系倒成 $v\\propto\\frac{1}{r}$；B 认为收尾速度与半径无关；C 只按 $v\\propto r$ 处理，没有把重力 $\\propto r^3$ 与阻力 $\\propto rv$ 联立。",
+      "tags": [
+        "terminal-velocity",
+        "drag",
+        "scaling"
+      ],
+      "covers": [
+        "newton-laws"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "newton-laws",
+          "why": "把平衡关系弄反，以为阻力随半径成正比增大而重力不变，得 $v\\propto\\frac{1}{r}$，半径加倍时速度减半。"
+        },
+        "B": {
+          "gap": "newton-laws",
+          "why": "认为同种材料、同种流体中收尾速度是定值、与球的半径无关，没有列出重力 $\\propto r^3$ 与阻力 $\\propto rv$ 的平衡关系。"
+        },
+        "C": {
+          "gap": "newton-laws",
+          "why": "只看到阻力 $F\\propto rv$ 中半径的一次方，忽略重力 $\\propto r^3$，误得 $v\\propto r$，于是半径加倍时速度为 $2v$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q06",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 6,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "转动运动学：角位移与转数",
+      "syllabus": "2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A wheel, initially at rest, rolls without slipping down an incline for $4.0\\ \\mathrm{s}$. The final angular velocity of the wheel is $5\\pi\\ \\mathrm{rad\\,s^{-1}}$.\n\nHow many revolutions did the wheel complete?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$5$",
+        "B": "$10$",
+        "C": "$15$",
+        "D": "$30$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "轮子由静止开始匀角加速，平均角速度为 $\\bar{\\omega}=\\frac{0+5\\pi}{2}=2.5\\pi\\ \\mathrm{rad\\,s^{-1}}$。$4.0\\ \\mathrm{s}$ 内角位移 $\\theta=\\bar{\\omega}t=2.5\\pi\\times4.0=10\\pi\\ \\mathrm{rad}$，每转 $2\\pi\\ \\mathrm{rad}$，故转数 $n=\\frac{10\\pi}{2\\pi}=5$，选 A。B 直接用 $\\theta=\\omega t=20\\pi\\ \\mathrm{rad}$ 得 10 转（忘了由静止起步、应取平均角速度）；C 把末角速度当作初角速度代入 $\\theta=\\omega t+\\frac{1}{2}\\alpha t^2$，重复计入；D 把 $\\alpha$ 误取为 $\\omega$。",
+      "tags": [
+        "rotational-kinematics",
+        "angular-displacement",
+        "revolutions"
+      ],
+      "covers": [
+        "kin-equations"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "kin-equations",
+          "why": "直接用 $\\theta=\\omega t=5\\pi\\times4.0=20\\pi\\ \\mathrm{rad}$ 得 10 转，忘了轮子由静止起步、应取平均角速度 $\\frac{\\omega}{2}$。"
+        },
+        "C": {
+          "gap": "kin-equations",
+          "why": "把末角速度 $5\\pi\\ \\mathrm{rad\\,s^{-1}}$ 当作初角速度代入 $\\theta=\\omega t+\\frac{1}{2}\\alpha t^2$（取 $\\alpha=\\frac{5\\pi}{4}$），得 $20\\pi+10\\pi=30\\pi\\ \\mathrm{rad}=15$ 转，重复计入。"
+        },
+        "D": {
+          "gap": "kin-equations",
+          "why": "在 $\\theta=\\omega t+\\frac{1}{2}\\alpha t^2$ 中把 $\\alpha$ 误取为 $\\omega=5\\pi$（漏除以时间），得 $20\\pi+40\\pi=60\\pi\\ \\mathrm{rad}=30$ 转。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q07",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 7,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "角冲量的单位与量纲",
+      "syllabus": "2.4",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "What is the unit of angular impulse?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\mathrm{N\\,s}$",
+        "B": "$\\mathrm{N\\,m}$",
+        "C": "$\\mathrm{N\\,m\\,s^{-1}}$",
+        "D": "$\\mathrm{N\\,m\\,s}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "角冲量是力矩对时间的积累，即 $\\tau\\Delta t$；力矩 $\\tau$ 的单位为 $\\mathrm{N\\,m}$，再乘时间得 $\\mathrm{N\\,m\\,s}$，选 D。它等于角动量的变化 $\\Delta L$，而角动量 $I\\omega$ 的单位为 $\\mathrm{kg\\,m^2\\,s^{-1}}=\\mathrm{N\\,m\\,s}$，两种算法一致。A 是线冲量 $\\mathrm{N\\,s}$ 的单位；B 是力矩或能量 $\\mathrm{N\\,m}=\\mathrm{J}$ 的单位（漏乘时间）；C 是功率 $\\mathrm{N\\,m\\,s^{-1}}=\\mathrm{W}$ 的单位（把时间除而不是乘）。",
+      "tags": [
+        "units",
+        "angular-impulse",
+        "dimensions"
+      ],
+      "covers": [
+        "units-si",
+        "momentum"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "momentum",
+          "why": "把角冲量当成线冲量 $F\\Delta t$，单位为 $\\mathrm{N\\,s}$；角冲量是力矩乘时间，还要多出长度单位 $\\mathrm{m}$。"
+        },
+        "B": {
+          "gap": "units-si",
+          "why": "把角冲量当成力矩（$\\mathrm{N\\,m}$，也是能量的单位 $\\mathrm{J}$），忘记再乘作用时间。"
+        },
+        "C": {
+          "gap": "units-si",
+          "why": "把力矩除以时间（$\\mathrm{N\\,m\\,s^{-1}}$，即功率的单位 $\\mathrm{W}$），而不是力矩乘时间。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q08",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 8,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "四轮转动动能与平动动能之比",
+      "syllabus": "2.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A car of total mass $M$ is travelling with a constant speed $v$. Each of the four wheels of the car has a mass $m$ and a radius $R$ and rolls without slipping.\n\nThe moment of inertia of each wheel is $I=\\frac{1}{2}mR^2$.\n\nWhat is $\\dfrac{\\text{sum of the rotational kinetic energy of all four wheels}}{\\text{translational kinetic energy of the car}}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{m}{2M}$",
+        "B": "$\\dfrac{m}{M}$",
+        "C": "$\\dfrac{2m}{M}$",
+        "D": "$\\dfrac{4m}{M}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "车轮无滑动滚动，$\\omega=\\frac{v}{R}$。每个轮的转动动能 $\\frac{1}{2}I\\omega^2=\\frac{1}{2}\\cdot\\frac{1}{2}mR^2\\cdot\\frac{v^2}{R^2}=\\frac{1}{4}mv^2$，四个轮合计 $4\\times\\frac{1}{4}mv^2=mv^2$；整车平动动能为 $\\frac{1}{2}Mv^2$。所求比值 $\\frac{mv^2}{\\frac{1}{2}Mv^2}=\\frac{2m}{M}$，选 C。A 只算了一个轮的转动动能（忘了乘 4）；B 分子算对但分母漏掉 $\\frac{1}{2}$；D 把转动惯量当成 $I=mR^2$（或漏掉转动动能中的 $\\frac{1}{2}$）。",
+      "tags": [
+        "rotational-kinetic-energy",
+        "rolling",
+        "energy-ratio"
+      ],
+      "covers": [
+        "energy-work"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-work",
+          "why": "只算了一个车轮的转动动能 $\\frac{1}{2}I\\omega^2=\\frac{1}{4}mv^2$，忘了乘 4 个车轮，得 $\\frac{m}{2M}$。"
+        },
+        "B": {
+          "gap": "energy-work",
+          "why": "分子 $4\\times\\frac{1}{2}I\\omega^2=mv^2$ 算对，但分母漏掉平动动能中的 $\\frac{1}{2}$，写成 $Mv^2$，得 $\\frac{m}{M}$。"
+        },
+        "D": {
+          "gap": "energy-work",
+          "why": "把车轮的转动惯量当成 $I=mR^2$（或漏掉 $\\frac{1}{2}I\\omega^2$ 中的 $\\frac{1}{2}$），得总转动动能 $2mv^2$，比值为 $\\frac{4m}{M}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q09",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 9,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "黑体辐射的半径–温度标度",
+      "syllabus": "8.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "X and Y are two spherical black-body radiators. X has a radius $R$ and emits half the total power of Y. The absolute temperature of X is double that of Y.\n\nWhat is the radius of Y?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$2\\sqrt{2}R$",
+        "B": "$4R$",
+        "C": "$4\\sqrt{2}R$",
+        "D": "$16R$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "由斯特藩–玻尔兹曼定律，黑体辐射总功率 $P=\\sigma AT^4=4\\pi\\sigma r^2T^4$。对 X：$P_X=4\\pi\\sigma R^2(2T_Y)^4=16\\times4\\pi\\sigma R^2T_Y^4$；对 Y：$P_Y=4\\pi\\sigma r_Y^2T_Y^4$。由 $P_Y=2P_X$ 得 $r_Y^2=32R^2$，故 $r_Y=\\sqrt{32}R=4\\sqrt{2}R$，选 C。A 把温度翻倍对功率的影响误算成 $2^2=4$ 倍（应为 $T^4$ 的 16 倍）；B 漏掉“X 的功率是 Y 的一半”这一因子 2；D 把半径直接按 $T^4$ 放大 16 倍，漏掉面积 $\\propto r^2$ 的开方。",
+      "tags": [
+        "black-body",
+        "stefan-boltzmann",
+        "scaling"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "thermal-transfer",
+          "why": "把绝对温度翻倍对辐射功率的影响误算为 $2^2=4$ 倍（应为 $T^4$ 的 16 倍），得 $r_Y^2=8R^2$，即 $2\\sqrt{2}R$。"
+        },
+        "B": {
+          "gap": "thermal-transfer",
+          "why": "漏掉“X 只发出 Y 一半功率”这一条件（按 $P_X=P_Y$ 处理），由 $r_Y^2=16R^2$ 得 $4R$。"
+        },
+        "D": {
+          "gap": "thermal-transfer",
+          "why": "把半径直接按温度四次方放大（$2^4=16$），忽略了 $P\\propto r^2T^4$ 中面积与 $r^2$ 成正比、还需结合功率比开方。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q10",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 10,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "大气反照率与地面太阳辐射强度",
+      "syllabus": "8.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The albedo of the atmosphere above a small region on the Earth’s surface is $0.25$. The solar constant is $S$.\n\nWhat is the incoming intensity of solar radiation incident on this region when the Sun is directly overhead?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{3S}{16}$",
+        "B": "$\\dfrac{S}{4}$",
+        "C": "$\\dfrac{3S}{4}$",
+        "D": "$S$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "太阳常数 $S$ 是大气层顶垂直于太阳光线的单位面积上接收到的太阳辐射功率；太阳直射时它就是入射到该区域上方的强度。大气反照率为 $0.25$，表示入射辐射的 $25\\%$ 被大气反射回太空，其余 $75\\%$ 透过大气到达该区域，故到达地面的强度为 $(1-0.25)S=\\frac{3}{4}S$，选 C。A 把透射比例 $0.75$ 又乘了一次反照率 $0.25$；B 把反照率误当作透射比例；D 忽略了大气的反射。",
+      "tags": [
+        "albedo",
+        "solar-constant",
+        "energy-balance"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "thermal-transfer",
+          "why": "把透射比例 $0.75$ 再乘以反照率 $0.25$（$0.75\\times0.25=\\frac{3}{16}$），错误地把反射率又乘了一次。"
+        },
+        "B": {
+          "gap": "thermal-transfer",
+          "why": "把反照率 $0.25$ 当成透过大气到达地面的比例，直接取 $\\frac{S}{4}$；反照率是反射出去的比例。"
+        },
+        "D": {
+          "gap": "thermal-transfer",
+          "why": "忽略大气对太阳辐射的反射，认为太阳直射时到达地面的强度就等于太阳常数 $S$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q11",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 11,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "同温同体积气体的密度与压强",
+      "syllabus": "3.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A gas is held in a container. An identical container holds the same number of more massive molecules of another gas at the same temperature.\n\nWhat is true about the density and pressure in both containers?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Density: same; pressure: same",
+        "B": "Density: same; pressure: different",
+        "C": "Density: different; pressure: same",
+        "D": "Density: different; pressure: different"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "两容器体积 $V$ 相同、分子数 $N$ 相同、温度 $T$ 相同。由理想气体状态方程 $pV=NkT$（或 $pV=nRT$）可知压强只由 $N$、$V$、$T$ 决定，与分子质量无关，故压强相同；密度 $\\rho=\\frac{Nm}{V}$，第二种气体的分子质量 $m$ 更大，故密度更大，即密度不同。选 C。用气体动理论 $p=\\frac{1}{3}\\rho\\langle c^2\\rangle$ 也可理解：同温下更重的分子平均速率更小，$\\rho\\langle c^2\\rangle$ 不变，压强相同。",
+      "tags": [
+        "ideal-gas",
+        "density",
+        "pressure",
+        "kinetic-theory"
+      ],
+      "covers": [
+        "ideal-gas-law",
+        "kinetic-theory"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kinetic-theory",
+          "why": "只比较了分子数和体积，忽略分子质量不同，误认为质量相同、密度相同（压强碰巧判对）。"
+        },
+        "B": {
+          "gap": "kinetic-theory",
+          "why": "认为同体积同分子数则密度相同（忽略分子质量），又由“重分子碰撞更剧烈”误判压强不同；未用 $pV=NkT$。"
+        },
+        "D": {
+          "gap": "kinetic-theory",
+          "why": "密度判断正确，但认为更重的分子对器壁碰撞更猛烈使压强更大；忽略了同温下重分子平均速率更小，$p$ 只由 $N$、$V$、$T$ 决定。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q12",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 12,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "p–V 图等温过程与循环方向",
+      "syllabus": "3.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A cyclic process for an ideal gas is shown. The cycle has three stages: isovolumetric, adiabatic, and isothermal. Work is done on the gas during the isothermal stage.\n\nWhich stage is isothermal and what is the direction of the cyclic process?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz2-q12-fig1.png",
+        "alt": "p–V 图（纵轴 Pressure、横轴 Volume，均无刻度）：三条过程线构成闭合循环。左侧为一条竖直线（等体过程），连接左上高压点与左下低压点；右侧有一个体积最大的共同端点。从左上高压点到右侧端点是一条较陡的下降曲线，标注为 Stage Y；从左下低压点到右侧端点是一条较平缓的下降曲线，标注为 Stage Z",
+        "caption": "p–V 图中的三个阶段"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Stage Y; anti-clockwise",
+        "B": "Stage Z; anti-clockwise",
+        "C": "Stage Y; clockwise",
+        "D": "Stage Z; clockwise"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "等温线 $p\\propto V^{-1}$ 与绝热线 $p\\propto V^{-\\gamma}$ 都向下弯曲，但绝热线更陡。图中 Y 较陡、Z 较平缓，两线在右端（大体积）相交，向左 Y 到达较高压的端点，故 Y 是绝热线、Z 是等温线。等温阶段“对气体做功”意味着气体被压缩、体积减小，所以沿 Z 应从右端（大体积）到左下端（小体积）；随后沿竖直的等容线从下到上（压强升高），再沿 Y 从左上端膨胀回到右端。循环按右端、左下端、左上端、再回到右端的顺序进行，在 $p$–$V$ 图上为顺时针，选 D。",
+      "tags": [
+        "p-V-diagram",
+        "isothermal",
+        "adiabatic",
+        "cyclic-process"
+      ],
+      "covers": [
+        "ideal-gas-law"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "ideal-gas-law",
+          "why": "记反了斜率：以为绝热线比等温线平缓，把较陡的 Y 当成等温线；再由“对气体做功”判成逆时针，整体选 A。"
+        },
+        "B": {
+          "gap": "ideal-gas-law",
+          "why": "认对了 Z 是等温线，但把“对气体做功”误当成等温膨胀，于是把 Z 上的方向判成从低压端到右端、整体逆时针。"
+        },
+        "C": {
+          "gap": "ideal-gas-law",
+          "why": "把较陡的 Y 误当成等温线，且把循环方向判成顺时针（与“等温阶段对气体做功”矛盾）。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q13",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 13,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "电热功率与电阻、导线长度",
+      "syllabus": "5.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A wire of length $L$ is used in an electric heater. When the potential difference across the wire is $200\\ \\mathrm{V}$, the power transferred in the wire is $500\\ \\mathrm{W}$. A second wire is made from the same metal and has the same cross-sectional area. When a potential difference of $400\\ \\mathrm{V}$ is applied across the second wire, the power transferred is $2000\\ \\mathrm{W}$.\n\nWhat is the length of the second wire?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{L}{4}$",
+        "B": "$\\dfrac{L}{2}$",
+        "C": "$L$",
+        "D": "$2L$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "由 $P=\\frac{V^2}{R}$ 得 $R=\\frac{V^2}{P}$。第一根导线：$R_1=\\frac{200^2}{500}=80\\ \\Omega$；第二根：$R_2=\\frac{400^2}{2000}=80\\ \\Omega$。两根导线同材料、同横截面积，由 $R=\\rho\\frac{l}{A}$ 知 $R\\propto l$；因 $R_2=R_1$，故第二根长度仍为 $L$，选 C。A 只看到功率变为 4 倍就把电阻当成变为 $\\frac{1}{4}$（忽略电压也加倍）；B、D 分别是误用 $R=\\frac{V}{P}$、$R=\\frac{P}{V}$ 得到电阻减半、加倍。",
+      "tags": [
+        "electrical-power",
+        "resistance",
+        "resistivity"
+      ],
+      "covers": [
+        "resistance-resistivity"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "resistance-resistivity",
+          "why": "只看到功率由 $500\\ \\mathrm{W}$ 变为 $2000\\ \\mathrm{W}$（4 倍），按 $P=\\frac{V^2}{R}$ 就认为电阻变为 $\\frac{1}{4}$，忽略了电压也由 $200\\ \\mathrm{V}$ 变为 $400\\ \\mathrm{V}$。"
+        },
+        "B": {
+          "gap": "resistance-resistivity",
+          "why": "用错误公式 $R=\\frac{V}{P}$ 得 $R_1=0.4$、$R_2=0.2$（电阻减半），再由 $R\\propto l$ 得 $\\frac{L}{2}$。"
+        },
+        "D": {
+          "gap": "resistance-resistivity",
+          "why": "用错误公式 $R=\\frac{P}{V}$ 得 $R_1=2.5$、$R_2=5$（电阻加倍），再由 $R\\propto l$ 得 $2L$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q14",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 14,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "混联电路中支路电流与分流比",
+      "syllabus": "5.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Four identical resistors are connected as shown.\n\nWhat is $\\dfrac{\\text{current in X}}{\\text{current in Y}}$?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz2-q14-full.png",
+        "alt": "原卷整题截图：四个相同电阻的连接图——左右两端之间上支路为一个电阻 X；下支路从左端先串联一个电阻，再分成两个并联电阻（下方一个标为 Y），汇合后接回右端；下方为电流比问题与选项 A–D（自动裁图上下边缘把 X、Y 标注截断，改用整题截图）",
+        "caption": "四个相同电阻的混联电路"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{2}{3}$",
+        "C": "$\\dfrac{3}{2}$",
+        "D": "$3$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "设每个电阻为 $R$、左右两端电压为 $V$。上支路只有 X，$I_X=\\frac{V}{R}$。下支路为一个 $R$ 串联两个并联的 $R$（并联部分为 $\\frac{R}{2}$），总电阻 $R_{\\text{下}}=R+\\frac{R}{2}=\\frac{3R}{2}$，故下支路电流 $I_{\\text{下}}=\\frac{V}{3R/2}=\\frac{2V}{3R}$。两个并联电阻各分一半，所以 $I_Y=\\frac{1}{2}I_{\\text{下}}=\\frac{V}{3R}$。于是 $\\frac{I_X}{I_Y}=\\frac{V/R}{V/(3R)}=3$，选 D。C 把 Y 当成整个下支路的电流（忘记另一个并联电阻的分流）；A 漏掉下支路的串联电阻；B 把比值颠倒。",
+      "tags": [
+        "circuit-analysis",
+        "parallel-circuits",
+        "current-divider"
+      ],
+      "covers": [
+        "circuit-analysis"
+      ],
+      "review_note": "自动裁图 q14-fig1 上下边缘把电阻标注 X、Y 截断（仅余部分笔画），图不完整，暂用整题截图作为 figure；电路连线完整，不影响作答。",
+      "diagnostics": {
+        "A": {
+          "gap": "circuit-analysis",
+          "why": "漏掉下支路左端的串联电阻，把下支路当成 $\\frac{R}{2}$，得 $I_{\\text{下}}=\\frac{2V}{R}$ 并当作 $I_Y$，于是 $\\frac{I_X}{I_Y}=\\frac{1}{2}$。"
+        },
+        "B": {
+          "gap": "circuit-analysis",
+          "why": "把比值颠倒成 $\\frac{I_Y}{I_X}$，且把下支路总电流 $\\frac{2V}{3R}$ 直接当成 Y 的电流（漏掉并联分流），得 $\\frac{2}{3}$。"
+        },
+        "C": {
+          "gap": "circuit-analysis",
+          "why": "把 Y 的电流当成整个下支路的电流 $\\frac{2V}{3R}$，忘记另有一个电阻与 Y 并联、各分一半电流，得 $\\frac{3}{2}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q15",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 15,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "简谐运动的加速度–位移图像",
+      "syllabus": "4.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "A mass–spring system is oscillating with simple harmonic motion.\n\nWhich graph represents the variation of acceleration with displacement?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1a-2025m-tz2-q15-options.png",
+        "alt": "选项图（A–D，均为加速度–位移图像，纵轴 acceleration、横轴 displacement）：A 为开口向下的抛物线（顶点在纵轴正半轴，两端落在横轴上）；B 为过原点、斜率为负的平滑曲线（左高右低，远离原点处渐陡）；C 为开口向上的抛物线（顶点在原点，始终非负）；D 为过原点、斜率为负的直线"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "简谐运动的回复力 $F=-kx$，由牛顿第二定律 $a=-\\frac{k}{m}x=-\\omega^2x$：加速度与位移成正比、方向相反，$a$–$x$ 图是过原点且斜率为负的直线，选 D。A 的图线表示 $a$ 随 $x$ 先增后减且恒为正（开口向下的抛物线）；C 表示 $a\\propto x^2$ 且恒为正，两者都没有体现加速度与位移反向；B 虽过原点且斜率为负，但图线弯曲（非线性），不符合 $a\\propto-x$。",
+      "tags": [
+        "shm",
+        "acceleration-displacement-graph",
+        "linear-relation"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "shm",
+          "why": "把 $a$–$x$ 图与 $x$–$t$ 图混淆（或认为加速度与位移同向），画成开口向下、恒为正的抛物线。"
+        },
+        "B": {
+          "gap": "shm",
+          "why": "知道加速度与位移反向，却把关系当成非线性（如 $a\\propto-\\frac{1}{x}$ 或 $-x^3$），画成弯曲曲线；由 $a=-\\omega^2x$ 应为过原点的直线。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "认为加速度大小随位移增大而增大（$a\\propto x^2$）且始终为正，忽略回复力方向与位移相反、$a$ 可取负值。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q16",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 16,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "振幅与质量对弹性势能的影响",
+      "syllabus": "4.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A mass–spring system oscillates in simple harmonic motion with maximum elastic potential energy $E$. The mass is tripled and the amplitude is doubled.\n\nWhat is the new maximum elastic potential energy of the system?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{4}{3}E$",
+        "B": "$4E$",
+        "C": "$6E$",
+        "D": "$12E$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "最大弹性势能 $E=\\frac{1}{2}kA^2$，其中 $k$ 由弹簧本身决定、与物块质量无关；质量只影响周期 $T=2\\pi\\sqrt{\\frac{m}{k}}$ 和最大速度，并不进入弹性势能表达式。振幅加倍而 $k$ 不变，故 $E'=\\frac{1}{2}k(2A)^2=4\\times\\frac{1}{2}kA^2=4E$，选 B。A 误认为 $E\\propto\\frac{A^2}{m}$（质量三倍使能量除以 3）；C 把 $E\\propto mA$；D 把 $E\\propto mA^2$，都把质量错误地乘了进去。",
+      "tags": [
+        "shm",
+        "elastic-potential-energy",
+        "amplitude",
+        "mass-spring"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "shm",
+          "why": "误以为 $E\\propto\\frac{A^2}{m}$，质量变为 3 倍使能量除以 3，得 $\\frac{4}{3}E$；弹性势能只由 $k$ 与 $A$ 决定。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "误以为最大弹性势能 $\\propto mA$，把 $3\\times2=6$ 倍乘进去，得 $6E$。"
+        },
+        "D": {
+          "gap": "shm",
+          "why": "误以为 $E\\propto mA^2$，把质量 3 倍与振幅平方 4 倍相乘得 12 倍，即 $12E$；质量不改变同一弹簧的 $k$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q17",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 17,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "横波质点平均速率与振动方向",
+      "syllabus": "4.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A transverse wave of period $20\\ \\mathrm{ms}$ travels through a medium. The graph shows the variation of particle displacement with distance for the wave.\n\nWhat is the average speed of the particle motion and the direction of particle motion relative to the direction of the wave travel during one cycle?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz2-q17-fig1.png",
+        "alt": "横波的位移–距离图：纵轴 displacement / cm（-5.0 到 5.0），横轴 distance / cm（0 到 25.0，每 5.0 一格）。图线在 distance = 0 处为波峰 4.0 cm，5.0 cm 处过零向下，10.0 cm 处为波谷 -4.0 cm，15.0 cm 处过零向上，20.0 cm 处又到波峰 4.0 cm",
+        "caption": "质点位移随距离变化的波形图"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Average speed: $8\\ \\mathrm{m\\,s^{-1}}$; direction: parallel",
+        "B": "Average speed: $8\\ \\mathrm{m\\,s^{-1}}$; direction: perpendicular",
+        "C": "Average speed: $10\\ \\mathrm{m\\,s^{-1}}$; direction: parallel",
+        "D": "Average speed: $10\\ \\mathrm{m\\,s^{-1}}$; direction: perpendicular"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "由位移–距离图读出振幅 $A=4.0\\ \\mathrm{cm}$、波长 $\\lambda=20\\ \\mathrm{cm}$（0 到 20.0 cm 完成一个完整波形）。一个周期内质点从平衡位置出发、经正负振幅再回到平衡位置，路程为 $4A=16\\ \\mathrm{cm}=0.16\\ \\mathrm{m}$；周期 $T=20\\ \\mathrm{ms}=0.020\\ \\mathrm{s}$，故质点平均速率 $=\\frac{0.16}{0.020}=8\\ \\mathrm{m\\,s^{-1}}$。横波的质点振动方向与波传播方向垂直，选 B。C、D 用波速 $\\frac{\\lambda}{T}=\\frac{0.20}{0.020}=10\\ \\mathrm{m\\,s^{-1}}$ 代替了质点速率；A 把横波当成纵波、方向判成平行。",
+      "tags": [
+        "waves",
+        "transverse-wave",
+        "average-speed",
+        "graph-reading"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "质点平均速率算对，但把横波质点的振动方向当作与波传播方向平行（与纵波混淆）。"
+        },
+        "C": {
+          "gap": "wave-basics",
+          "why": "用波速 $v=\\frac{\\lambda}{T}=\\frac{0.20}{0.020}=10\\ \\mathrm{m\\,s^{-1}}$ 当作质点平均速率，并把横波振动方向也判成平行。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "方向判断正确，但同样把波速 $\\frac{\\lambda}{T}=10\\ \\mathrm{m\\,s^{-1}}$ 当成质点平均速率；质点一个周期只走 $4A=0.16\\ \\mathrm{m}$，平均速率为 $8\\ \\mathrm{m\\,s^{-1}}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q18",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 18,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "紫外线的频率数量级与横波性质",
+      "syllabus": "4.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An ultraviolet wave is travelling in a vacuum.\n\nWhat is the frequency and the nature of the wave?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Frequency: $10^{15}\\ \\mathrm{Hz}$; transverse",
+        "B": "Frequency: $10^{15}\\ \\mathrm{Hz}$; longitudinal",
+        "C": "Frequency: $10^{-7}\\ \\mathrm{Hz}$; transverse",
+        "D": "Frequency: $10^{-7}\\ \\mathrm{Hz}$; longitudinal"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "紫外线是电磁波，在真空中以 $c=3.0\\times10^8\\ \\mathrm{m\\,s^{-1}}$ 传播；其波长约 $10^{-7}\\ \\mathrm{m}$ 量级（可见光波长约 $4\\times10^{-7}\\ \\mathrm{m}$ 至 $7\\times10^{-7}\\ \\mathrm{m}$，紫外线更短），由 $c=f\\lambda$ 得 $f\\approx\\frac{3.0\\times10^8}{10^{-7}}\\approx10^{15}\\ \\mathrm{Hz}$。电磁波是横波，电场与磁场振动方向都垂直于传播方向，选 A。$10^{-7}$ 是波长（单位 m）的数量级，不是频率；B 把电磁波误当成纵波，C、D 把波长当频率。",
+      "tags": [
+        "electromagnetic-spectrum",
+        "ultraviolet",
+        "transverse-wave",
+        "orders-of-magnitude"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "wave-basics",
+          "why": "频率数量级判断正确，但把紫外线（电磁波）当成纵波，与声波等机械纵波混淆；电磁波是横波。"
+        },
+        "C": {
+          "gap": "wave-basics",
+          "why": "把紫外线的波长数量级 $10^{-7}\\ \\mathrm{m}$ 直接当成频率（$10^{-7}\\ \\mathrm{Hz}$），少了 $c=f\\lambda$ 的换算；横波判断正确。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "把波长的数量级 $10^{-7}\\ \\mathrm{m}$ 当作频率，且把电磁波误判为纵波，两处都错。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q19",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 19,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "封闭管五次谐波的波节与反相点",
+      "syllabus": "4.5",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A fifth-harmonic standing wave is formed in a pipe of length $25\\ \\mathrm{cm}$ that is closed at both ends.\n\nWhat two points along the pipe have a phase difference of $\\pi$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$2\\ \\mathrm{cm}$ and $7\\ \\mathrm{cm}$",
+        "B": "$4\\ \\mathrm{cm}$ and $21\\ \\mathrm{cm}$",
+        "C": "$7\\ \\mathrm{cm}$ and $9\\ \\mathrm{cm}$",
+        "D": "$11\\ \\mathrm{cm}$ and $14\\ \\mathrm{cm}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "两端封闭的管中，两端都是波节；第 5 谐波对应管内恰有 5 个半波长：$L=5\\cdot\\frac{\\lambda}{2}$，故 $\\lambda=\\frac{2L}{5}=\\frac{2\\times25}{5}=10\\ \\mathrm{cm}$，波节位于 $0,5,10,15,20,25\\ \\mathrm{cm}$。驻波中同一波节两侧的任意两点振动始终反相（位移符号相反），特别地相距 $\\frac{\\lambda}{2}=5\\ \\mathrm{cm}$ 的两点相位差为 $\\pi$。A 中 $2\\ \\mathrm{cm}$ 与 $7\\ \\mathrm{cm}$ 分居 $5\\ \\mathrm{cm}$ 波节两侧（且相距 $5\\ \\mathrm{cm}=\\frac{\\lambda}{2}$），相位差为 $\\pi$，选 A。B 中 $4\\ \\mathrm{cm}$ 与 $21\\ \\mathrm{cm}$ 关于管中点对称、同在正位移区，同相；C 中 $7\\ \\mathrm{cm}$ 与 $9\\ \\mathrm{cm}$ 同在 $5$–$10\\ \\mathrm{cm}$ 的一个波腹内，同相；D 中 $11\\ \\mathrm{cm}$ 与 $14\\ \\mathrm{cm}$ 同在 $10$–$15\\ \\mathrm{cm}$ 的一个波腹内，同相。",
+      "tags": [
+        "standing-waves",
+        "pipe",
+        "nodes",
+        "phase-difference"
+      ],
+      "covers": [
+        "standing-waves"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "standing-waves",
+          "why": "误以为关于管中点对称的两点相位相反；$4\\ \\mathrm{cm}$ 与 $21\\ \\mathrm{cm}$ 虽关于 $12.5\\ \\mathrm{cm}$ 对称，但两者都处于正位移区（位移符号相同），同相。"
+        },
+        "C": {
+          "gap": "standing-waves",
+          "why": "误把相邻波节间距 $5\\ \\mathrm{cm}$ 当作波长（$\\lambda=5\\ \\mathrm{cm}$），以为相距约半个波长即反相；实际 $7\\ \\mathrm{cm}$ 与 $9\\ \\mathrm{cm}$ 同在 $5$–$10\\ \\mathrm{cm}$ 的同一波腹内，同相。"
+        },
+        "D": {
+          "gap": "standing-waves",
+          "why": "以为关于波腹（各段中点）对称的两点反相；$11\\ \\mathrm{cm}$ 与 $14\\ \\mathrm{cm}$ 同在 $10$–$15\\ \\mathrm{cm}$ 的一个波腹内，振动同相。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q20",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 20,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "轻阻尼振动的频率与能量特征",
+      "syllabus": "4.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "For a lightly damped oscillation…",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "the amplitude goes to zero within one period of oscillation.",
+        "B": "the oscillation frequency does not change with time.",
+        "C": "energy is transferred from the oscillation as quickly as possible.",
+        "D": "the oscillation frequency equals the undamped oscillation frequency."
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "轻阻尼时振幅按指数规律缓慢衰减，要经过很多个周期才趋近于零，A 错；能量也是缓慢耗散，并非“尽快”传走（临界阻尼或过阻尼才最快回到平衡），C 错。阻尼使振动频率变为 $f'=\\frac{1}{2\\pi}\\sqrt{\\omega_0^2-\\gamma^2}$，略小于无阻尼频率 $f_0=\\frac{\\omega_0}{2\\pi}$，故 D 错；但对给定的轻阻尼系统，$\\omega'$ 是常数，不随时间改变，故 B 正确，选 B。",
+      "tags": [
+        "shm",
+        "damping",
+        "frequency"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "shm",
+          "why": "把“轻阻尼”与过阻尼或临界阻尼混淆，以为振幅在一个周期内就衰减到零；轻阻尼振幅要经很多个周期才趋于零。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "把阻尼的作用理解成“尽快把能量传走”；轻阻尼能量缓慢耗散，最快回到平衡的是临界阻尼或过阻尼。"
+        },
+        "D": {
+          "gap": "shm",
+          "why": "忽略阻尼会使频率略微降低（$\\omega'=\\sqrt{\\omega_0^2-\\gamma^2}<\\omega_0$），误以为轻阻尼的振动频率等于无阻尼固有频率。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [
+    4,
+    15
+  ],
+  "note": "2025 May Paper 1A (HL) TZ2，q01–q20（Section A 核心部分）。答案以官方 mark scheme 为准（_tmp/ms/_keys.json：q01→q20 = BCDDDADCCCCDCDDBBAAB），answer_source 均为 official；全部 20 题独立推导结果与官方 key 一致。q03、q14 自动裁图不完整（分别截断 Q 标注、X/Y 标注），改用整题截图作为 figure 并在 review_note 说明；q04（四个受力图）、q15（四个 a–x 图像）为图片选项。"
+}

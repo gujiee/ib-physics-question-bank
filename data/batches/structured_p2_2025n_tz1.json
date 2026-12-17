@@ -1,0 +1,531 @@
+{
+  "questions": [
+    {
+      "id": "p2-2025n-tz1-q01",
+      "source": {
+        "session": "p2-2025n-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 10
+      },
+      "topic": "mechanics",
+      "subtopic": "黏滞阻力与终极速度",
+      "syllabus": "2.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A spherical oil droplet is released from rest at the bottom of a column of water. The graph shows the variation with time t of the vertical ",
+      "summary": "油滴在水中上浮：求体积与初始加速度，解释加速度变化，并由受力平衡推证终极速度。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q01-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q01-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q01-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q01-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 4
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 4
+        }
+      ],
+      "tags": [
+        "黏滞阻力",
+        "终极速度",
+        "v-t图像",
+        "牛顿第二定律",
+        "浮力"
+      ],
+      "covers": [
+        "newton-laws",
+        "kin-graph"
+      ],
+      "diagnostics": {},
+      "raw_text": "1. A spherical oil droplet is released from rest at the bottom of a column of water. The graph shows the variation with time t of the vertical velocity of the oil droplet. 0 1 2 3 4 5 vertical velocity t / s (a) The following data are available: radius of the oil droplet = 3.5 mm weight of the oil droplet = 1.6 × 10-3 N density of the water = 1000 kg m-3 viscosity of the water = 1.1 × 10-3 Pa s (i) Show that the volume of the oil droplet is about 2 × 10-7 m3. [1] (ii) Calculate the initial acceleration of the oil droplet. [3] (This question continues on the following page) 3 8825 6709 (Question 1 continued) (b) Describe why the acceleration of the oil droplet changes. [2] (c) (i) Explain why the velocity of the oil droplet is constant for t > 3 s. [2] (ii) Deduce the velocity of the oil droplet for t > 3 s. [2] 4 8825 6709"
+    },
+    {
+      "id": "p2-2025n-tz1-q02",
+      "source": {
+        "session": "p2-2025n-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 2,
+        "page": 5,
+        "marks": 9
+      },
+      "topic": "electricity",
+      "subtopic": "电动势内阻与汽化熵变",
+      "syllabus": "5.3",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "A student is investigating the emf and internal resistance of a cell, using the circuit shown. The ammeter and the voltmeter are ideal. V A ",
+      "summary": "电池与变阻器电路：由V-I图求内阻和电动势，并由水的汽化潜热求熵变、说明其为正。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q02-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q02-p2.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q02-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q02-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q02-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "电动势",
+        "内阻",
+        "V-I图像",
+        "熵变",
+        "汽化潜热"
+      ],
+      "covers": [
+        "emf-internal-resistance",
+        "circuit-analysis",
+        "eng-thermo"
+      ],
+      "diagnostics": {},
+      "raw_text": "2. A student is investigating the emf and internal resistance of a cell, using the circuit shown. The ammeter and the voltmeter are ideal. V A The graph shows the variation of the voltmeter reading V with the ammeter reading I. 2 4 6 8 10 24 22 20 18 V / V I / A (a) Explain why V changes when the resistance of the variable resistor is changed. [2] (b) Show that the internal resistance of the cell is about 0.8 Ω. [2] (This question continues on the following page) 5 8825 6709 (Question 2 continued) (c) Determine the emf of the cell. [2] (d) The student then replaces the variable resistor with an electric heating element in order to investigate the thermal output of the system. The heating element is used to raise the temperature of the water to the boiling point. heating element water After the boiling point is reached, 12 g of the water are vaporized. The specific latent heat of vaporization of water is 2.3 × 106 J kg-1. (i) Calculate the change in entropy of the vaporized water. [2] (ii) Explain why this entropy change is positive. [1] Please do not write on this page. Answers written on this page will not be marked. 6 8825 6709 7 8825 6709"
+    },
+    {
+      "id": "p2-2025n-tz1-q03",
+      "source": {
+        "session": "p2-2025n-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 3,
+        "page": 8,
+        "marks": 5
+      },
+      "topic": "waves",
+      "subtopic": "简谐运动能量与最大速度比",
+      "syllabus": "4.1",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "A mass–spring system oscillates on a frictionless horizontal surface with simple harmonic motion. The mass m oscillates with angular frequen",
+      "summary": "弹簧振子简谐运动：证总能量公式、求最大弹性势能，并比较质量加倍后最大速度之比。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q03-p1.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q03-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "简谐运动",
+        "弹性势能",
+        "最大速度",
+        "能量守恒"
+      ],
+      "covers": [
+        "shm",
+        "energy-work"
+      ],
+      "diagnostics": {},
+      "raw_text": "3. A mass–spring system oscillates on a frictionless horizontal surface with simple harmonic motion. The mass m oscillates with angular frequency ω. The total energy is E m T O 1 2 2 0 2 Æ x , where x0 is the maximum displacement. (a) Show that ET can be written as E k T = 1 2 0 2 x , where k is the spring constant. [2] In a first trial, the spring is compressed by 0.15 m, and the mass is released from rest. (b) Calculate the maximum elastic potential energy of this system. k = 24.5 N m-1 [1] (c) In a second trial, the mass is doubled, and the spring is compressed by the same amount as before. Determine maximum speed of the mass in the first trial maximum speed of the mass in the second trial . [2] 8 8825 6709"
+    },
+    {
+      "id": "p2-2025n-tz1-q04",
+      "source": {
+        "session": "p2-2025n-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 4,
+        "page": 9,
+        "marks": 10
+      },
+      "topic": "fields",
+      "subtopic": "动生电流、安培力与楞次定律",
+      "syllabus": "11.1",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A metal rod is pulled along two horizontal conducting rails X and Y so that it rolls to the right at a constant speed. The two rails are con",
+      "summary": "金属棒沿导轨右移：求电流与电子受力，解释磁场叠加、楞次定律及两轨间单位长度受力。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q04-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q04-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q04-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q04-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 7
+        },
+        {
+          "label": "(b)",
+          "marks": 0
+        },
+        {
+          "label": "(a)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "电磁感应",
+        "安培力",
+        "楞次定律",
+        "磁场叠加",
+        "国际单位制"
+      ],
+      "covers": [
+        "emf-internal-resistance",
+        "units-si"
+      ],
+      "diagnostics": {},
+      "raw_text": "4. A metal rod is pulled along two horizontal conducting rails X and Y so that it rolls to the right at a constant speed. The two rails are connected by a straight conducting wire of Length L = 0.60 m. The system is in a region of uniform magnetic field of magnitude B = 1.2 T directed into the page. L X Y metal rod (a) As a result of the motion, the metal rod experiences a magnetic force of 0.084 N. (i) Show that the current in the metal rod is about 0.1 A. [1] (ii) State the direction of the magnetic force on an electron in the metal rod. [1] (iii) The magnitude of the magnetic field on the right-hand side of the rod is different from that on the left-hand side. Explain why. [3] (This question continues on the following page) 9 8825 6709 (Question 4 continued) (iv) Outline how Lenz’s law applies to this system. [2] (b) Determine, using your answer from (a)(i), the force per unit length between rails X and Y. State the fundamental SI units for your answer. [3] 10 8825 6709"
+    },
+    {
+      "id": "p2-2025n-tz1-q05",
+      "source": {
+        "session": "p2-2025n-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 5,
+        "page": 11,
+        "marks": 5
+      },
+      "topic": "fields",
+      "subtopic": "引力势图、场强与飞船质量",
+      "syllabus": "6.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A moon M orbits a planet P. The graph shows the variation of the gravitational potential Vg with distance r. The graph is drawn between the ",
+      "summary": "引力势-距离图：由斜率求r=15 Mm处场强及行星半径，由引力做功求飞船质量。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q05-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q05-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q05-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "引力势",
+        "引力场强",
+        "引力做功",
+        "图像斜率"
+      ],
+      "covers": [
+        "gravitational-field",
+        "graph-analysis",
+        "energy-work"
+      ],
+      "diagnostics": {},
+      "raw_text": "5. A moon M orbits a planet P. The graph shows the variation of the gravitational potential Vg with distance r. The graph is drawn between the surface of M and the surface of P. 2 0 4 6 8 10 12 14 16 18 20 −25 0 −50 −75 −100 potential / MJ kg−1 r / Mm (a) Determine the gravitational field strength at r = 15 Mm. [2] (This question continues on the following page) 11 8825 6709 (Question 5 continued) (b) The distance between the centres of M and P is 19.6 Mm. (i) Determine the radius of P. [1] (ii) A spacecraft travels from the surface of P to the surface of M. The work done by the gravitational force on the spacecraft to reach M is -8.1 × 1010 J. Calculate the mass of the spacecraft. [2] 12 8825 6709"
+    },
+    {
+      "id": "p2-2025n-tz1-q06",
+      "source": {
+        "session": "p2-2025n-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 6,
+        "page": 13,
+        "marks": 11
+      },
+      "topic": "modern",
+      "subtopic": "核力、β衰变与放射性活度",
+      "syllabus": "7.1/7.3",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A short-range attractive force operates between nucleons.",
+      "summary": "核力证据与β衰变：写K-40衰变方程、求β粒子波长及半衰期、衰变常数与活度。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q06-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q06-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q06-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q06-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 5
+        }
+      ],
+      "tags": [
+        "强核力",
+        "β衰变",
+        "半衰期",
+        "衰变常数",
+        "放射性活度"
+      ],
+      "covers": [
+        "radioactive-decay",
+        "particles"
+      ],
+      "diagnostics": {},
+      "raw_text": "6. A short-range attractive force operates between nucleons. (a) (i) State the name of this force. [1] (ii) State and explain one piece of evidence that suggests the presence of this force. [2] (b) Radioactive potassium-40 ( 19 40K) undergoes β - decay to form a nuclide of calcium (Ca). (i) Write down the complete equation for this radioactive decay. [2] 19 40K → (ii) In one decay, a negative beta particle is emitted at a speed of 580 m s-1. Calculate the de Broglie wavelength of the beta particle. [1] (This question continues on the following page) 13 8825 6709 (Question 6 continued) (c) A sample of potassium has a mass of 5.00 g. The sample contains 0.012 % of potassium-40 by mass. The remainder of the sample is a stable nuclide of potassium. The half-life of potassium-40 is 1.28 × 109 years. (i) Show that the decay constant of potassium-40 is about 1.7 × 10-17 s-1. [1] (ii) The mass of one mole of potassium is 39.1 g mol-1. Determine the initial activity of the sample. [2] (iii) Estimate the time taken for the potassium-40 to decrease to 98 % of the initial amount. [2] 14 8825 6709"
+    },
+    {
+      "id": "p2-2025n-tz1-q07",
+      "source": {
+        "session": "p2-2025n-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 7,
+        "page": 15,
+        "marks": 20
+      },
+      "topic": "astrophysics",
+      "subtopic": "主序星性质、光谱与视向速度",
+      "syllabus": "D.1/D.2",
+      "difficulty": 5,
+      "type": "structured",
+      "option": null,
+      "stem": "Star A is a main sequence star. The data for Star A and the Sun are given in a table. Value Surface temperature of Star A 5200 K Surface tem",
+      "summary": "主序星A：解释稳定与对流，求距离、光度、视亮度，维恩定律与蓝移求能量和视向速度。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q07-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q07-p2.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q07-p3.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q07-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q07-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q07-ms-p2.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q07-ms-p3.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 5
+        },
+        {
+          "label": "(b)",
+          "marks": 5
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 4
+        },
+        {
+          "label": "(d)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "主序星",
+        "视差",
+        "光度",
+        "维恩定律",
+        "多普勒蓝移"
+      ],
+      "covers": [
+        "astro-stars",
+        "thermal-transfer",
+        "doppler"
+      ],
+      "diagnostics": {},
+      "raw_text": "7. Star A is a main sequence star. The data for Star A and the Sun are given in a table. Value Surface temperature of Star A 5200 K Surface temperature of the Sun 5800 K Parallax angle 0.74 arcsec Radius of Star A 0.9 R Radius of the Sun R Luminosity of the Sun L (a) (i) State how physical stability is maintained in main sequence stars. [1] (ii) Explain why nuclear fusion in the core of the star occurs when the temperature and density exceed threshold values. [2] (iii) Outline why regions of convection form in Star A. [2] (This question continues on the following page) 15 8825 6709 (Question 7 continued) (b) (i) Calculate, in m, the distance to Star A from Earth. [1] (ii) Show that the luminosity of Star A is about half that of the Sun. [1] (iii) Deduce the apparent brightness of Star A compared to the apparent brightness of the Sun. [3] (This question continues on the following page) 16 8825 6709 (Question 7 continued) (c) (i) Show that the peak wavelength emitted from Star A is about 560 nm. [1] (ii) Calculate the energy of a photon of light emitted at this peak wavelength. [2] (iii) The peak wavelength of the radiation from Star A is measured by an observer on Earth. The observed wavelength is 0.007 % less than the value in (c)(i). Outline how this difference arises. [2] (iv) Determine the speed, in km s-1, of Star A relative to Earth. [2] (This question continues on the following page) 17 8825 6709 (Question 7 continued) (d) Describe how the light from stars is studied"
+    },
+    {
+      "id": "p2-2025n-tz1-q08",
+      "source": {
+        "session": "p2-2025n-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 8,
+        "page": 19,
+        "marks": 20
+      },
+      "topic": "engineering",
+      "subtopic": "气囊承重、绝热膨胀与滚动杆",
+      "syllabus": "B.1/B.2",
+      "difficulty": 5,
+      "type": "structured",
+      "option": null,
+      "stem": "A boat is moved from land to water by rolling it across a set of cylindrical airbags. 4° boat side view top view airbag",
+      "summary": "运船气囊：求压强与最大载重、绝热内能变化、斜面阻力，及滚动杆角位移和P点速度。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q08-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q08-p2.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q08-p3.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q08-p4.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q08-p5.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q08-p6.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q08-p7.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz1-q08-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q08-ms-p2.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz1-q08-ms-p3.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(a)",
+          "marks": 6
+        },
+        {
+          "label": "(b)",
+          "marks": 5
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        },
+        {
+          "label": "(d)",
+          "marks": 4
+        }
+      ],
+      "tags": [
+        "理想气体",
+        "绝热膨胀",
+        "滚动",
+        "转动运动学",
+        "简谐运动"
+      ],
+      "covers": [
+        "eng-thermo",
+        "eng-rotation",
+        "newton-laws"
+      ],
+      "diagnostics": {},
+      "raw_text": "8. A boat is moved from land to water by rolling it across a set of cylindrical airbags. 4° boat side view top view airbag (a) When fully inflated, an unloaded airbag has a diameter of 1.80 m and a length of 24.0 m. At a temperature of 15 °C, an airbag can hold 4200 mol of gas. (i) Show that the pressure in an airbag is about 0.2 MPa. [2] When the boat is placed on the airbags, the airbags are compressed so that the effective contact area is as shown in the diagram. 24 m 1.8 m contact area In this arrangement, the maximum safe pressure before an airbag bursts is four times the value calculated in (a)(i). The boat is supported by airbags on a slope that is at an angle of 4.0° to the horizontal. There are fifteen airbags supporting the boat at all times. (This question continues on the following page) 19 8825 6709 (Question 8 continued) (ii) Estimate the maximum safe mass that this arrangement can hold. [3] (iii) Identify an assumption used in this estimation. [1] The boat is then released to roll down across the airbags. When the boat loses contact with an airbag at the top of the slope, the airbag expands adiabatically. (iv) Outline the change in internal energy of the gas in the airbag. [2] (This question continues on the following page) 20 8825 6709 (Question 8 continued) (b) A boat is released from rest down the slope, and it travels 14 m in 8.0 s. The mass of the boat is 4.5 × 106 kg. (i) Calculate the average acceleration of the boat. [1] (ii) Show that the net resistive"
+    }
+  ]
+}

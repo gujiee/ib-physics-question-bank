@@ -1,0 +1,25 @@
+PAGE 13
+
+A particle is executing simple harmonic oscillations with total energy E and amplitude x0.
+23.
+What is the kinetic energy of the particle when the displacement from the equilibrium
+position is x0
+2 ?
+E
+A.
+4
+E
+B.
+2
+3
+E
+C.
+4
+3
+E
+D.
+2
+24.
+An interference intensity pattern is obtained in an experiment with 4 slits. What change occurs
+
+FIGURES: []

@@ -1,0 +1,369 @@
+{
+  "items": [
+    {
+      "session": "p3-2024m-tz1",
+      "number": 1,
+      "topic": "measurement",
+      "subtopic": "声速测量与图像不确定度",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "summary": "测声脉冲往返时间随管长变化，画误差棒与最佳拟合线求声速，并比较麦克风偏移影响。",
+      "tags": [
+        "声速测量",
+        "误差棒",
+        "最佳拟合线",
+        "图像斜率",
+        "不确定度"
+      ],
+      "covers": [
+        "uncertainty",
+        "graph-analysis"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 2,
+      "topic": "measurement",
+      "subtopic": "比热容测量与误差分析",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "summary": "由电加热水数据求比热容及绝对不确定度，取合适有效数字并分析系统误差来源与影响。",
+      "tags": [
+        "比热容",
+        "不确定度传递",
+        "有效数字",
+        "系统误差"
+      ],
+      "covers": [
+        "uncertainty",
+        "sig-figs",
+        "specific-heat-latent"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 3,
+      "topic": "relativity",
+      "subtopic": "长度收缩与固有长度",
+      "syllabus": "A.2",
+      "difficulty": 3,
+      "summary": "空间站长100 m，辨析伽利略与相对论长度，定义固有长度并说明对牛顿时空的挑战。",
+      "tags": [
+        "长度收缩",
+        "固有长度",
+        "伽利略相对性",
+        "光速不变"
+      ],
+      "covers": [
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 4,
+      "topic": "relativity",
+      "subtopic": "相对论速度合成与同时性",
+      "syllabus": "A.2",
+      "difficulty": 3,
+      "summary": "两粒子反向运动，求B相对A的速度，并用洛伦兹变换证明地面同时发射在Y系不同时。",
+      "tags": [
+        "速度合成",
+        "洛伦兹变换",
+        "同时性的相对性"
+      ],
+      "covers": [
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 5,
+      "topic": "relativity",
+      "subtopic": "时空间图与时空变换",
+      "syllabus": "A.3",
+      "difficulty": 5,
+      "summary": "由时空间图求B的速度，标出事件E，判读B系同时性、求其坐标并验证时空间隔不变。",
+      "tags": [
+        "时空间图",
+        "洛伦兹变换",
+        "时空间隔",
+        "同时性"
+      ],
+      "covers": [
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 6,
+      "topic": "relativity",
+      "subtopic": "相对论能量动量与变换",
+      "syllabus": "A.4",
+      "difficulty": 4,
+      "summary": "电子经电势差加速至γ=2，求所需电压；再由重子能量求其在电子参考系中的动量。",
+      "tags": [
+        "相对论动能",
+        "电势差",
+        "能量-动量关系",
+        "参考系变换"
+      ],
+      "covers": [
+        "relativity-energy",
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 7,
+      "topic": "relativity",
+      "subtopic": "引力红移与光线弯曲",
+      "syllabus": "A.5",
+      "difficulty": 3,
+      "summary": "解释大质量天体附近光线弯曲，并计算14 keV光子上升10 m的引力红移量。",
+      "tags": [
+        "广义相对论",
+        "引力红移",
+        "光子能量",
+        "光线弯曲"
+      ],
+      "covers": [
+        "relativity-frames",
+        "relativity-energy"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 8,
+      "topic": "engineering",
+      "subtopic": "斜面纯滚动与转动惯量",
+      "syllabus": "B.1",
+      "difficulty": 4,
+      "summary": "圆盘沿斜面纯滚动，求角加速度并比较同质量同半径的圆环与圆盘谁先到达底端。",
+      "tags": [
+        "纯滚动",
+        "角加速度",
+        "转动惯量",
+        "机械能守恒"
+      ],
+      "covers": [
+        "eng-rotation"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 9,
+      "topic": "engineering",
+      "subtopic": "角动量守恒与轨道运动",
+      "syllabus": "B.1",
+      "difficulty": 3,
+      "summary": "说明r的含义，用角动量守恒证明行星在近日点速度更大，并解释线动量与角动量的差异。",
+      "tags": [
+        "角动量守恒",
+        "椭圆轨道",
+        "近日点",
+        "线动量"
+      ],
+      "covers": [
+        "eng-rotation"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 10,
+      "topic": "engineering",
+      "subtopic": "卡诺循环与热力学效率",
+      "syllabus": "B.2",
+      "difficulty": 4,
+      "summary": "单原子气体卡诺循环：用热力学第一定律说明A→B吸热，求V_D并计算循环效率。",
+      "tags": [
+        "卡诺循环",
+        "热力学第一定律",
+        "绝热过程",
+        "循环效率"
+      ],
+      "covers": [
+        "eng-thermo"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 11,
+      "topic": "engineering",
+      "subtopic": "连续性方程与质量流量",
+      "syllabus": "B.3",
+      "difficulty": 3,
+      "summary": "理想流体流经变径管，说明B处流速更大的原因，并由质量流量、半径与密度求B处流速。",
+      "tags": [
+        "连续性方程",
+        "质量流量",
+        "流体流速"
+      ],
+      "covers": [
+        "eng-fluids"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 12,
+      "topic": "engineering",
+      "subtopic": "阻尼振动与共振Q因子",
+      "syllabus": "B.4",
+      "difficulty": 3,
+      "summary": "由Q因子证明一次全振动后振幅比约0.98，并画出更大Q值的共振曲线并说明理由。",
+      "tags": [
+        "阻尼振动",
+        "品质因数",
+        "共振曲线",
+        "受迫振动"
+      ],
+      "covers": [
+        "shm"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 13,
+      "topic": "imaging",
+      "subtopic": "凹透镜成像与球面像差",
+      "syllabus": "C.1",
+      "difficulty": 4,
+      "summary": "凹透镜成像：解释过光心光线不偏折，作光路图求放大率，并说明球面像差及减小方法。",
+      "tags": [
+        "凹透镜",
+        "光路图",
+        "线放大率",
+        "球面像差"
+      ],
+      "covers": [
+        "imaging-optics"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 14,
+      "topic": "imaging",
+      "subtopic": "复式显微镜角放大率",
+      "syllabus": "C.2",
+      "difficulty": 3,
+      "summary": "复式显微镜正常调节，由焦距和物距求总角放大率，并说明最终像的两个其他特征。",
+      "tags": [
+        "复式显微镜",
+        "角放大率",
+        "近点",
+        "透镜成像"
+      ],
+      "covers": [
+        "imaging-instruments"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 15,
+      "topic": "imaging",
+      "subtopic": "光纤导光、色散与衰减",
+      "syllabus": "C.3",
+      "difficulty": 4,
+      "summary": "光纤包层折射率为何略小于纤芯、渐变折射率如何减小色散，并由衰减系数求最大长度。",
+      "tags": [
+        "光纤",
+        "全反射",
+        "渐变折射率",
+        "衰减"
+      ],
+      "covers": [
+        "imaging-optics"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 16,
+      "topic": "imaging",
+      "subtopic": "X射线衰减与医学成像",
+      "syllabus": "C.4",
+      "difficulty": 4,
+      "summary": "求X射线透射强度比与超声反射率，比较二者优劣，并解释NMR如何区分骨与软组织。",
+      "tags": [
+        "X射线衰减",
+        "声阻抗",
+        "超声反射",
+        "核磁共振"
+      ],
+      "covers": [
+        "imaging-techniques"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 17,
+      "topic": "astrophysics",
+      "subtopic": "恒星视差、光谱与演化",
+      "syllabus": "D.1/D.2",
+      "difficulty": 5,
+      "summary": "由视差求恒星距离与日地距离比，说明星座、光谱测温、恒星终局及造父变星亮度变化。",
+      "tags": [
+        "恒星视差",
+        "恒星光谱",
+        "恒星演化",
+        "造父变星"
+      ],
+      "covers": [
+        "astro-stars"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 18,
+      "topic": "astrophysics",
+      "subtopic": "宇宙学证据与哈勃定律",
+      "syllabus": "D.3",
+      "difficulty": 4,
+      "summary": "说明CMB佐证大爆炸，用红移与哈勃常数求星系距离和宇宙年龄，并解释超新星证据。",
+      "tags": [
+        "宇宙微波背景",
+        "哈勃定律",
+        "宇宙年龄",
+        "Ia型超新星"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 19,
+      "topic": "astrophysics",
+      "subtopic": "红巨星氦聚变与r过程",
+      "syllabus": "D.4",
+      "difficulty": 3,
+      "summary": "比较红巨星与超红巨星氦聚变时长差异，并描述超新星中r过程的快中子俘获及其条件。",
+      "tags": [
+        "氦聚变",
+        "红巨星",
+        "r过程",
+        "超新星"
+      ],
+      "covers": [
+        "astro-stars"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz1",
+      "number": 20,
+      "topic": "astrophysics",
+      "subtopic": "星系自转曲线与暗物质",
+      "syllabus": "D.3",
+      "difficulty": 4,
+      "summary": "证明星系中心恒星转速与距离成正比，画出观测自转曲线并给出暗物质假设。",
+      "tags": [
+        "星系自转曲线",
+        "暗物质",
+        "万有引力",
+        "牛顿定律"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ]
+    }
+  ],
+  "review_note": "Q12 为 Option B 的 B.4 阻尼振动/受迫共振与 Q 因子；taxonomy.json 的 engineering gaps 仅有 eng-thermo/eng-fluids/eng-rotation，无振动/共振类 eng-* gap。经 lead 确认允许跨 topic 选语义贴合 gap，故 topic=engineering、syllabus=B.4、covers=['shm']。Q7（A.5 广义相对论：光线弯曲与引力红移）在 taxonomy 中无专属 gap，按语义映射到 relativity-frames + relativity-energy。Q20（星系自转曲线/暗物质）按旧大纲归 D.3，covers 用 astro-cosmology。Q17 横跨 D.1（视差/星座）与 D.2（光谱测温/演化终局/造父变星），syllabus 记作 D.1/D.2。"
+}

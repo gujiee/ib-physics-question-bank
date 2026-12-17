@@ -1,0 +1,15 @@
+PAGE 19
+
+33.
+Which of the following parallel plate capacitors has the greatest capacitance?
+(All plates are drawn to the same scale)
+A.
+B.
+2 mm separation
+10 mm separation
+C.
+D.
+2 mm separation
+10 mm separation
+
+FIGURES: [q33-fig1.png, q33-fig2.png, q33-fig3.png]

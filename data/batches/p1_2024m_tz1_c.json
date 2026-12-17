@@ -1,0 +1,527 @@
+{
+  "questions": [
+    {
+      "id": "p1-2024m-tz1-q21",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 21,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "O-17 核结合能与质量亏损",
+      "syllabus": "7.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The rest mass of an O-17 nucleus is $m_{\\mathrm{O}}$.\n\nWhat is the binding energy of a ${}^{17}_{8}\\mathrm{O}$ nucleus?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$(8m_{\\mathrm{p}}+9m_{\\mathrm{n}}-m_{\\mathrm{O}})\\times c^{2}$",
+        "B": "$(8m_{\\mathrm{p}}+9m_{\\mathrm{n}}+m_{\\mathrm{O}})\\times c^{2}$",
+        "C": "$(9m_{\\mathrm{p}}+8m_{\\mathrm{n}}+m_{\\mathrm{O}})\\times c^{2}$",
+        "D": "$(9m_{\\mathrm{p}}+8m_{\\mathrm{n}}-m_{\\mathrm{O}})\\times c^{2}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "氧-17 核含 8 个质子（$Z=8$）和 $17-8=9$ 个中子；结合能等于自由核子（8 个质子与 9 个中子）的总质量与原子核质量之差乘 $c^{2}$，即 $E_{\\mathrm{b}}=(8m_{\\mathrm{p}}+9m_{\\mathrm{n}}-m_{\\mathrm{O}})c^{2}$，故选 A。B 把质量亏损公式中的减号写成加号，误把“核子质量之和与核质量之和”当作质量亏损；C、D 把质子数与中子数对调（写成 9 个质子、8 个中子），与氧的核电荷数 $Z=8$ 矛盾。",
+      "tags": [
+        "binding-energy",
+        "mass-defect",
+        "nuclear-physics"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "把质量亏损公式里的减号写成加号，误以为结合能是核子总质量与核质量之和乘 $c^2$；质量亏损应为“核子总质量 − 核质量”。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "把质子数与中子数对调（9 个质子、8 个中子），忽略了氧的核电荷数 $Z=8$；同时符号也误用加号。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "把质子数与中子数对调（9 个质子、8 个中子），虽用对了“−”，但核子组成错误；${}^{17}_{8}\\mathrm{O}$ 应为 8 个质子、9 个中子。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q22",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 22,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "energy",
+      "subtopic": "增强温室效应的减排措施",
+      "syllabus": "8.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Three changes that may affect the climate are:\n\nI. Increasing the capture of carbon dioxide and then storing it\nII. Changing the fuel of power stations from natural gas to Uranium-235\nIII. Changing the fuel of power stations from natural gas to oil\n\nWhich changes are likely to reduce the enhanced greenhouse effect?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "I：捕集并封存 $\\mathrm{CO_2}$ 直接减少排入大气的温室气体，能减缓增强温室效应，正确。II：铀-235 核电站发电过程不燃烧化石燃料、不排放 $\\mathrm{CO_2}$，以核能替代天然气可减少温室气体排放，正确。III：石油燃烧时单位能量释放的 $\\mathrm{CO_2}$ 比天然气更多，把天然气改成石油反而增加排放，不能减缓，错误。因此只有 I 和 II，选 A。",
+      "tags": [
+        "greenhouse-effect",
+        "energy-sources",
+        "carbon-capture",
+        "nuclear-power",
+        "fossil-fuels"
+      ],
+      "covers": [
+        "energy-sources"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "energy-sources",
+          "why": "误以为把天然气换成石油也能减排（或把“油”当成比天然气更清洁的燃料）；相同能量下石油的 $\\mathrm{CO_2}$ 排放高于天然气，会加剧增强温室效应。"
+        },
+        "C": {
+          "gap": "energy-sources",
+          "why": "漏掉了碳捕集与封存（I）的减排作用，却把“天然气改油”（III）也当成减排措施；实际上 III 会增加排放。"
+        },
+        "D": {
+          "gap": "energy-sources",
+          "why": "把三项都当成减排：既高估了“天然气改油”，也忽略了石油燃烧的 $\\mathrm{CO_2}$ 排放高于天然气。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q23",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 23,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "黑体辐射功率与半径温度标度",
+      "syllabus": "8.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The power emitted by a spherical black body at absolute temperature $T$ is $P$.\n\nThe absolute temperature of the black body is halved and its radius is doubled so that the power emitted becomes $P'$.\n\nWhat is $\\frac{P'}{P}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{1}{16}$",
+        "B": "$\\frac{1}{8}$",
+        "C": "$\\frac{1}{4}$",
+        "D": "$\\frac{1}{2}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "由斯特藩-玻尔兹曼定律 $P=\\sigma AT^{4}=\\sigma\\cdot 4\\pi r^{2}T^{4}$，功率与半径的平方、绝对温度的四次方成正比。温度减半使 $T^{4}$ 变为 $\\frac{1}{16}$，半径加倍使 $r^{2}$ 变为 4 倍，故 $\\frac{P'}{P}=4\\times\\frac{1}{16}=\\frac{1}{4}$，选 C。A 只把温度减半代入 $T^{4}$ 得 $\\frac{1}{16}$，漏掉半径加倍带来的 4 倍；B 把半径只按一次方计入（$2\\times\\frac{1}{16}=\\frac{1}{8}$），面积应与 $r^{2}$ 成正比；D 把温度依赖误记成 $T^{2}$ 且半径只按一次方算：$2\\times\\frac{1}{4}=\\frac{1}{2}$。",
+      "tags": [
+        "black-body",
+        "stefan-boltzmann",
+        "thermal-radiation",
+        "scaling"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "thermal-transfer",
+          "why": "只把温度减半代入 $T^4$ 得 $\\frac{1}{16}$，忘了半径加倍使表面积变为 4 倍（功率与 $r^2$ 成正比）。"
+        },
+        "B": {
+          "gap": "thermal-transfer",
+          "why": "半径只按一次方计入：$2\\times\\frac{1}{16}=\\frac{1}{8}$；斯特藩定律中面积 $\\propto r^2$，半径加倍应乘 4。"
+        },
+        "D": {
+          "gap": "thermal-transfer",
+          "why": "把温度依赖误记成 $T^2$ 且半径只按一次方算：$2\\times\\frac{1}{4}=\\frac{1}{2}$；正确关系是 $P\\propto r^2T^4$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q24",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 24,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "反应堆控制棒对裂变速率的控制",
+      "syllabus": "7.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Control rods are lowered into a thermal nuclear fission reactor to",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "decrease the overall rate of fission occurring in the reactor.",
+        "B": "increase the overall rate of fission occurring in the reactor.",
+        "C": "reduce the energies of fission neutrons to thermal values.",
+        "D": "increase the energies of fission neutrons to thermal values."
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "控制棒由能强烈吸收中子的材料（如硼、镉）制成。把它们插入堆芯后，被吸收的中子增多，能继续引发裂变的中子数减少，链式反应的规模与裂变总速率随之下降，故 A 正确、B 错误。把裂变产生的高能（快）中子减速为热中子的是慢化剂（如石墨、水），不是控制棒，所以 C 错；D 的说法本身矛盾：降低中子能量才是“热化”，而不是“升高到热值”。",
+      "tags": [
+        "nuclear-reactor",
+        "control-rods",
+        "fission",
+        "moderator"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "把控制棒当成促进裂变的手段（如误当成燃料棒或中子反射层）；控制棒吸收中子，使可引发裂变的中子数减少，反应速率应下降。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "把控制棒与慢化剂（减速剂）混淆：把裂变快中子降为热中子的是慢化剂（石墨/水），控制棒的主要作用是吸收中子。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "既混淆了慢化剂的功能，又把“热化”的方向说反：中子与慢化剂碰撞后能量降低，不是升高；控制棒以吸收中子为主。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q25",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 25,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "energy",
+      "subtopic": "风力机最大功率的物理原因",
+      "syllabus": "8.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The equation $P=\\frac{1}{2}A\\rho v^{3}$ gives the maximum power output $P$ of a wind turbine when the wind speed is $v$.\n\nThis is a maximum power output because",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "the wind leaves the wind turbine with non-zero speed.",
+        "B": "a nearby wind turbine causes a shadow effect.",
+        "C": "the air is compressed by the wind turbine blades.",
+        "D": "the wind turbine blades require a constant wind supply."
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "风力机把穿过扫风面积 $A$ 的空气动能转化为电能，每秒流过 $A$ 的空气动能为 $\\frac{1}{2}\\rho Av^{3}$。若想把这份动能全部取出，空气离开叶轮时速度必须降为零，但这样空气会在叶轮后方堆积、无法继续穿过叶轮。因此空气离开叶轮时必须保留一定的动能（Betz 极限给出最大只能提取约 $\\frac{16}{27}$），所以 $\\frac{1}{2}A\\rho v^{3}$ 只是功率的上限，选 A。B 的“阴影效应”只影响下游风力机的来流，不决定单台风力机的功率上限；C 中空气在叶片处并未被压缩（风力机按不可压缩流体处理，密度 $\\rho$ 基本不变）；D 的“需要恒定风源”是运行条件，与理论上限的成因无关。",
+      "tags": [
+        "wind-power",
+        "betz-limit",
+        "energy-sources",
+        "kinetic-energy"
+      ],
+      "covers": [
+        "energy-sources"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "energy-sources",
+          "why": "把风电场中相邻风力机的尾流/阴影效应当成单台风机功率上限的原因；阴影效应只降低下游风机的来流风速，与 $\\frac{1}{2}\\rho Av^3$ 为何是上限无关。"
+        },
+        "C": {
+          "gap": "energy-sources",
+          "why": "认为叶片压缩空气、使密度增大而限制功率；风力机按不可压缩流体处理，密度基本不变，限制来自空气离开叶轮时不能静止。"
+        },
+        "D": {
+          "gap": "energy-sources",
+          "why": "把“需要持续稳定的风”这一运行条件当成功率上限的物理原因；上限来自能量与动量守恒（空气不能以零速度离开叶轮）。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q26",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 26,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "简谐运动动能与总能量比例",
+      "syllabus": "4.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "An object performs simple harmonic motion. When the displacement of the object is $\\frac{x_0}{2}$ the kinetic energy of the object is $E$.\n\nWhat is the total energy of the motion?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{3E}{4}$",
+        "B": "$\\frac{4E}{3}$",
+        "C": "$2E$",
+        "D": "$4E$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "简谐运动总能量 $E_{\\mathrm{tot}}=\\frac{1}{2}kx_0^{2}$。位移 $x=\\frac{x_0}{2}$ 时，势能 $E_{\\mathrm{p}}=\\frac{1}{2}k\\left(\\frac{x_0}{2}\\right)^{2}=\\frac{1}{4}\\cdot\\frac{1}{2}kx_0^{2}=\\frac{E_{\\mathrm{tot}}}{4}$，故动能 $E=E_{\\mathrm{tot}}-\\frac{E_{\\mathrm{tot}}}{4}=\\frac{3}{4}E_{\\mathrm{tot}}$，解得 $E_{\\mathrm{tot}}=\\frac{4E}{3}$，选 B。A 把 $E$ 当成了总能量、把 $\\frac{3}{4}$ 这个比例直接当成总能量（$3E/4<E$，总能量应大于动能 $E$）；C 误以为在 $\\frac{x_0}{2}$ 处动能与势能各占一半——动能等于势能实际发生在 $x=\\frac{x_0}{\\sqrt{2}}$ 处；D 把势能 $\\propto x^{2}$ 的 $\\frac{1}{4}$ 因子错用到动能上，误得 $E=\\frac{E_{\\mathrm{tot}}}{4}$。",
+      "tags": [
+        "shm",
+        "kinetic-energy",
+        "potential-energy",
+        "energy-conservation"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "shm",
+          "why": "把 $x_0/2$ 处的动能 $E$ 当成总能量，再把 $\\frac34$ 这个比例当成总能量本身；$3E/4<E$，而总能量必须大于动能 $E$。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "以为在 $x=x_0/2$ 处动能与势能各占一半（$E_{\\mathrm{k}}=E_{\\mathrm{p}}=E$），于是总能量 $=2E$；动能等于势能实际发生在 $x=x_0/\\sqrt{2}$ 处。"
+        },
+        "D": {
+          "gap": "shm",
+          "why": "把势能 $\\propto x^2$ 的 $\\frac14$ 因子错用到动能上，误以为 $E=\\frac{E_{\\mathrm{tot}}}{4}$，从而得 $E_{\\mathrm{tot}}=4E$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q27",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 27,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "光栅主极大最大级数与可观测数目",
+      "syllabus": "9.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Light of wavelength $400\\,\\mathrm{nm}$ is incident normally on a diffraction grating. The slit separation of the diffraction grating is $1.0\\,\\mu\\mathrm{m}$.\n\nWhat is the greatest number of maxima that can be observed?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "7"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "光栅主极大条件为 $d\\sin\\theta=n\\lambda$，故 $\\sin\\theta=\\frac{n\\lambda}{d}=\\frac{n\\times 400\\,\\mathrm{nm}}{1000\\,\\mathrm{nm}}=0.4n$。由 $|\\sin\\theta|\\le 1$ 得 $|n|\\le 2.5$，即 $n=0,\\pm1,\\pm2$，共 $1+2+2=5$ 个极大，选 C（$n=\\pm2$ 时 $\\sin\\theta=0.8$，对应 $\\theta\\approx 53^{\\circ}$，仍可观测）。A 只数了正级次 $n=1,2$ 两个（或把 $\\frac{d}{\\lambda}=2.5$ 的整数部分 2 直接当成极大数目），漏掉 0 级与负级次；B 只数了 $n=0,1,2$ 三个（或 $n=0,\\pm1$），漏掉另一侧的二级极大；D 把 2.5 四舍五入成 3，多算了 $n=\\pm3$——此时 $\\sin\\theta=1.2>1$，相应的极大不存在。",
+      "tags": [
+        "diffraction-grating",
+        "interference",
+        "maxima",
+        "orders"
+      ],
+      "covers": [
+        "diffraction-grating"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "diffraction-grating",
+          "why": "只数了正级次 $n=1,2$ 两个极大（或把 $d/\\lambda=2.5$ 的整数部分 2 直接当成极大数目），漏掉中央 0 级与两侧负级次。"
+        },
+        "B": {
+          "gap": "diffraction-grating",
+          "why": "只数了 $n=0,1,2$ 三个（或 $n=0,\\pm1$），漏掉另一侧的二级极大 $n=-2$；光栅主极大关于 0 级对称分布。"
+        },
+        "D": {
+          "gap": "diffraction-grating",
+          "why": "把 $d/\\lambda=2.5$ 四舍五入成 3 级，多算了 $n=\\pm3$；此时 $\\sin\\theta=3\\times0.4=1.2>1$，对应的极大不存在。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q28",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 28,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "薄膜干涉条件与半波损失",
+      "syllabus": "9.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A reflecting surface is covered with a thin film of refractive index $n$ and thickness $t$. The refractive index of the reflecting surface is greater than the refractive index of the thin film.\n\nLight of wavelength $\\lambda$ is incident normally from air on the thin film.\n\nWhat is the minimum thickness of the film for which no light is reflected back into the air?",
+      "figure": {
+        "src": "figures/p1-2024m-tz1-q28-full.png",
+        "alt": "薄膜结构示意图：上方为空气，中间为折射率 n、厚度 t 的薄膜，下方为反射面，反射面的折射率大于薄膜；光从空气垂直入射到薄膜上表面，厚度 t 用双向箭头标注。",
+        "caption": "空气 / 薄膜（折射率 n）/ 反射面 的层状结构"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{\\lambda}{4n}$",
+        "B": "$\\frac{\\lambda}{4}$",
+        "C": "$\\frac{\\lambda}{2n}$",
+        "D": "$\\frac{\\lambda}{2}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "光在空气—薄膜上表面反射时由光疏介质射向光密介质（$n>1$），有 $\\pi$ 的相位突变；在薄膜—反射面下表面反射时，因反射面的折射率大于薄膜，同样是光疏到光密，也有 $\\pi$ 的相位突变。两次反射的相位突变相互抵消，两束反射光的光程差就是薄膜中的往返光程 $2nt$。要使反射光相消（无光反射回空气），需 $2nt=\\left(m+\\frac{1}{2}\\right)\\lambda$，取 $m=0$ 得最小厚度 $t=\\frac{\\lambda}{4n}$，选 A。B 忘了薄膜中光的波长变为 $\\frac{\\lambda}{n}$，直接把空气中的 $\\lambda$ 代入 $2t=\\frac{\\lambda}{2}$；C 只计入一次 $\\pi$ 突变（得 $2nt=m\\lambda$，取 $m=1$）才得到 $\\frac{\\lambda}{2n}$；D 既漏掉膜中波长变短、又按单次 $\\pi$ 突变的条件 $2t=\\lambda$ 取 $t=\\frac{\\lambda}{2}$。",
+      "tags": [
+        "thin-film",
+        "interference",
+        "phase-change",
+        "reflection"
+      ],
+      "covers": [
+        "superposition-interference"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "superposition-interference",
+          "why": "忽略了薄膜中光的波长变为 $\\lambda/n$，把空气中的 $\\lambda$ 直接代入 $2t=\\lambda/2$，得 $\\lambda/4$。"
+        },
+        "C": {
+          "gap": "superposition-interference",
+          "why": "误以为只有一次反射有 $\\pi$ 相位突变，用 $2nt=m\\lambda$ 取 $m=1$ 得 $\\lambda/(2n)$；实际上两次反射都有 $\\pi$ 突变，相互抵消。"
+        },
+        "D": {
+          "gap": "superposition-interference",
+          "why": "既忽略薄膜中波长变短，又按单次 $\\pi$ 突变条件 $2t=\\lambda$ 取 $t=\\lambda/2$；两次反射的 $\\pi$ 突变实际抵消，条件应为 $2nt=\\lambda/2$。"
+        }
+      },
+      "review_note": "薄膜结构示意图未被自动裁出（draft 无 q28-fig*.png），figure 暂用整题截图 q28.png（p1-2024m-tz1-q28-full.png）；截图与题干一致，不影响作答。"
+    },
+    {
+      "id": "p1-2024m-tz1-q29",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 29,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "多普勒效应中频率连续下降",
+      "syllabus": "9.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A microphone M on a moving train detects the sound from a stationary loudspeaker L placed on the track. The track is straight.\n\nL emits a sound of constant frequency. The frequency detected by M is continuously decreasing.\n\nThe train is moving",
+      "figure": {
+        "src": "figures/p1-2024m-tz1-q29-full.png",
+        "alt": "示意图：两条平行直线表示笔直轨道；轨道上有一节车厢，麦克风 M 位于车厢右端；在 M 前方（右侧）的轨道上放着静止的扬声器 L（用小方框表示）。",
+        "caption": "轨道上的静止扬声器 L 与火车上的麦克风 M"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "away from L at an increasing speed.",
+        "B": "away from L at a constant speed.",
+        "C": "towards L at a constant speed.",
+        "D": "towards L at an increasing speed."
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "多普勒效应中，接收频率由声源与观察者的相对速度决定：相互远离时接收频率低于发射频率，且相对速率越大接收频率越低。若火车以恒定速率远离 L，接收频率虽然降低但保持恒定，不会“持续下降”，故 B 错；若火车以恒定速率靠近 L，接收频率高于发射频率且保持恒定，C 错；若火车以增大的速率靠近 L，相对速率不断增大，接收频率应持续升高，D 错。只有以增大的速率远离 L 时，相对速率不断增大，接收频率才会持续下降，选 A。",
+      "tags": [
+        "doppler-effect",
+        "sound",
+        "frequency",
+        "relative-motion"
+      ],
+      "covers": [
+        "doppler"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "doppler",
+          "why": "只想到“远离使频率降低”，忽略了速度恒定时多普勒频移也是恒定的，接收频率不会持续下降。"
+        },
+        "C": {
+          "gap": "doppler",
+          "why": "把“频率降低”与“靠近”弄反：靠近静止声源时接收频率高于发射频率，且匀速时保持不变。"
+        },
+        "D": {
+          "gap": "doppler",
+          "why": "靠近时接收频率应高于发射频率，且速率增大时接收频率会持续升高而不是持续下降；频率降低对应远离。"
+        }
+      },
+      "review_note": "火车与扬声器示意图未被自动裁出（draft 无 q29-fig*.png），figure 暂用整题截图 q29.png（p1-2024m-tz1-q29-full.png）；截图与题干一致，不影响作答。"
+    },
+    {
+      "id": "p1-2024m-tz1-q30",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 30,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "双球引力场强随距离的变化图像",
+      "syllabus": "6.2",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "Two spheres M and N are far from any other mass. The mass of sphere M is greater than the mass of sphere N.\n\nA distance $x$ is measured from the surface of M along the line between the centres of M and N. The variation with $x$ of the gravitational field strength $g$ is determined.\n\nWhat is the variation of $g$ with $x$?",
+      "figure": {
+        "src": "figures/p1-2024m-tz1-q30-full.png",
+        "alt": "题干示意图：较大的球 M 在左、较小的球 N 在右，两球中心在同一直线上；从 M 的表面向右（朝 N 的方向）画出标注 x 的箭头，表示 x 从 M 表面起量；下方为 A–D 四个 g–x 图象选项。",
+        "caption": "M、N 两球与距离 x 的起算点（四个选项图象见选项图）"
+      },
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "两球之间的连线上，M 的引力场指向 M（向左）、N 的引力场指向 N（向右），两者方向相反；靠近 M 表面时 M 的场占优，靠近 N 表面时 N 的场占优，因此 g 必定经过零点变号，B、D 始终为正、没有零点，可排除。零场点满足 $\\frac{GM}{(R_M+x)^{2}}=\\frac{Gm}{(L+R_N-x)^{2}}$：由于 $M>m$，零场点到 M 的距离更大，即更靠近 N 一侧（按图中两球半径比例约在 70% 处），A 的零点位于靠 N 一侧，而 C 的零点位于靠 M 一侧，故 C 错、A 对。A 的纵轴取指向 M 一侧为正（靠近 M 为正、靠近 N 为负），过零后在 N 一侧变为负值，与物理情形一致。",
+      "tags": [
+        "gravitational-field",
+        "superposition",
+        "neutral-point",
+        "graph"
+      ],
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "gravitational-field",
+          "why": "把 g 当成大小恒为正的场强，忽略了场在零场点处改变方向；B 曲线全程为正、没有过零点，不可能是沿 M→N 的 g–x 图。"
+        },
+        "C": {
+          "gap": "gravitational-field",
+          "why": "虽然画出了变号，但把零场点画在靠近 M 一侧；$M>m$ 时零场点应更靠近质量较小的 N（到 M 的距离更大），且其正负号与 A 相反。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "把 g 当作始终为正的量（只画大小），既没有零场点也没有方向反转；两个方向相反的场叠加必在零场点变号。"
+        }
+      },
+      "options_image": {
+        "src": "figures/p1-2024m-tz1-q30-options.png",
+        "alt": "四个 g–x 图象选项：A 从正大值下降，在靠近 N 一侧过零后急剧变为负大值；B 全程为正，先降后升；C 从负大值上升，在靠近 M 一侧过零后变为正大值；D 全程为正，先降后升且极小值较浅。"
+      },
+      "review_note": "本题选项为图象且题干含 M、N 示意图：自动裁图把选项图 A、C 误当成题干插图（draft q30-fig1/2），题干 M、N 示意图漏裁，故 figure 暂用整题截图（p1-2024m-tz1-q30-full.png），选项图另用 tools/crop_options.py 裁出（p1-2024m-tz1-q30-options.png）。另：选项图纵轴未标正方向，按“g 必变号且零场点靠 N”可唯一确定 A；若规定 g 正方向沿 +x，则纵轴正负号会整体反号，A 仍是唯一符合零场点位置的选项。"
+    }
+  ],
+  "image_option_questions": [
+    "p1-2024m-tz1-q30"
+  ],
+  "note": "2024 May Paper 1 (HL) TZ1，q21–q30（part C）；无 markscheme，答案均由推导得出并逐项复核。q28、q29 的配图与 q30 的题干示意图未被自动裁出，均以整题截图作 figure 并在 review_note 中说明；q30 选项为图象，另用 tools/crop_options.py 裁出选项图。"
+}

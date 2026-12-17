@@ -1,0 +1,572 @@
+{
+  "questions": [
+    {
+      "id": "p2-2025m-tz3-q01",
+      "source": {
+        "session": "p2-2025m-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 9
+      },
+      "topic": "mechanics",
+      "subtopic": "静摩擦、做功与箱体翻倒",
+      "syllabus": "2.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A box of mass 1.2 kg is lying at rest on a surface. The coefficient of static friction between the box and the surface is 0.36 and the coeff",
+      "summary": "由静摩擦求最小推力，用功-能关系求距离d，再由翻倒临界力矩求F并解释不滑动。",
+      "pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q01-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q01-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q01-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q01-ms-p2.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q01-ms-p3.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        },
+        {
+          "label": "(d)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "静摩擦",
+        "动摩擦",
+        "动能定理",
+        "力矩平衡",
+        "翻倒"
+      ],
+      "covers": [
+        "friction",
+        "energy-work",
+        "newton-laws"
+      ],
+      "diagnostics": {},
+      "raw_text": "1. A box of mass 1.2 kg is lying at rest on a surface. The coefficient of static friction between the box and the surface is 0.36 and the coefficient of dynamic friction between the box and the surface is 0.28. (a) Outline why the coefficients of friction have no units. [1] (b) Show that the minimum force needed to accelerate the box is about 4 N. [2] A force of 14.0 N acts on the box for 0.35 m as shown. The force is then removed and the box continues to move. The box comes to rest after a further displacement d. diagram not to scale 14.0 N 0.35 m d (c) Determine d. [3] (This question continues on the following page) 3 2225 6721 (Question 1 continued) The box is now standing up. The height of the box is 15.0 cm and its base is 6.0 cm. A person pushes the box with an increasing force F at the top until the box tips about the corner V without sliding, as shown. diagram not to scale F V 6.0 cm 15.0 cm (d) (i) Determine F. [2] (ii) Outline why the box does not slide. [1] 4 2225 6721"
+    },
+    {
+      "id": "p2-2025m-tz3-q02",
+      "source": {
+        "session": "p2-2025m-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 2,
+        "page": 5,
+        "marks": 5
+      },
+      "topic": "relativity",
+      "subtopic": "时空图、同时性与列车长度",
+      "syllabus": "A.3",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "The spacetime diagram shows the x, ct axes for an observer on the ground. The ct ′ axis for a passenger on a train moving relative to the ob",
+      "summary": "画x′轴与光到前后镜的路径，据TB、TF判断谁认为同时，并读出地面系列车长度。",
+      "pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q02-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q02-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q02-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q02-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 1
+        }
+      ],
+      "tags": [
+        "时空图",
+        "同时性的相对性",
+        "世界线",
+        "长度收缩"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {},
+      "raw_text": "2. The spacetime diagram shows the x, ct axes for an observer on the ground. The ct ′ axis for a passenger on a train moving relative to the observer and world lines for the back (B) and front (F) of the moving train are also shown. The observer on the ground and the passenger are opposite each other at the origin of the spacetime diagram. The train is travelling at 0.5c. 5 0 5 10 x / m ct / m ct′ / m 10 F E B Event E is the lighting of a match by the passenger in the train, with coordinates x = 2 m and ct = 4 m. The light from the match reaches two mirrors at the back and front of the train. (a) Draw, on the graph, the x ′ axis for the passenger on the train. [1] (b) Draw, on the graph, the path of the light emitted from the match to show the events where the light strikes both mirrors. Label the events TB and TF. [1] (This question continues on the following page) 5 2225 6721 (Question 2 continued) (c) Explain, with reference to TB and TF, which person concludes that the light reached both mirrors simultaneously. [2] (d) State the length of the train for the observer on the ground. [1] 6 2225 6721"
+    },
+    {
+      "id": "p2-2025m-tz3-q03",
+      "source": {
+        "session": "p2-2025m-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 3,
+        "page": 7,
+        "marks": 5
+      },
+      "topic": "engineering",
+      "subtopic": "理想气体循环、绝热过程与功",
+      "syllabus": "B.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "The pressure–volume diagram shows a 3-stage cyclic process of 0.20 moles of an ideal gas in a closed container. A–B is an isothermal process",
+      "summary": "由p-V图与等温、绝热条件求C点温度，用第一定律求C–A做功并说明其可作热机。",
+      "pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q03-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q03-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q03-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q03-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 1
+        }
+      ],
+      "tags": [
+        "p-V图",
+        "等温过程",
+        "绝热过程",
+        "热力学第一定律",
+        "热机"
+      ],
+      "covers": [
+        "eng-thermo",
+        "ideal-gas-law"
+      ],
+      "diagnostics": {},
+      "raw_text": "3. The pressure–volume diagram shows a 3-stage cyclic process of 0.20 moles of an ideal gas in a closed container. A–B is an isothermal process. C–A is an adiabatic process. 5 0 10 15 20 0.005 0.01 volume / m3 pressure / 105 Pa A B C The following data are available: Pressure at A = 2.0 × 106 Pa Volume at A = 1.0 × 10-3 m3 Pressure at B = 2.0 × 105 Pa Volume at B = 1.0 × 10-2 m3 (a) Show that the temperature at C is about 260 K. [2] (This question continues on the following page) 7 2225 6721 (Question 3 continued) (b) Determine the work done by the gas in C–A. [2] (c) Outline why this cycle can be used for a heat engine. [1] 8 2225 6721"
+    },
+    {
+      "id": "p2-2025m-tz3-q04",
+      "source": {
+        "session": "p2-2025m-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 4,
+        "page": 9,
+        "marks": 11
+      },
+      "topic": "waves",
+      "subtopic": "声波图像、多普勒效应与红移",
+      "syllabus": "9.5",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "",
+      "summary": "比较声波与光波差异，由位移图求波长、周期与波速，用多普勒求车速及星系退行速度。",
+      "pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q04-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q04-p2.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q04-p3.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q04-p4.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q04-p5.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q04-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q04-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 6
+        }
+      ],
+      "tags": [
+        "机械波与光波",
+        "波长与周期",
+        "多普勒效应",
+        "红移",
+        "声源"
+      ],
+      "covers": [
+        "wave-basics",
+        "doppler",
+        "astro-cosmology"
+      ],
+      "diagnostics": {},
+      "raw_text": "4. (a) Identify two differences between sound waves in air and light waves. [2] Graph 1 shows the variation of particle displacement d with position x for a travelling sound wave. Graph 1 d / mm x / m 0.001 −0.001 0 0.5 1 1.5 2 2.5 3 3.5 4 Graph 2 shows the variation of particle displacement d with time t for the same travelling sound wave. Graph 2 d / mm t / s 0.001 −0.001 0 0.001 0.002 0.003 0.004 0.005 0.006 (This question continues on the following page) 9 2225 6721 (Question 4 continued) (b) (i) State the wavelength and the period of the sound wave. [2] (ii) Calculate the speed of the sound wave. [1] (This question continues on the following page) 10 2225 6721 (Question 4 continued) The Doppler effect applies to both sound and light waves. (c) (i) Explain the Doppler effect. [2] (ii) A car is moving at constant velocity v between two sources of sound as shown in the diagram. The sources emit sound at 440 Hz and at 540 Hz. The driver hears both sounds at the same frequency. The speed of sound is 340 m s-1. diagram not to scale v source A source B Determine v. [2] (This question continues on the following page) 11 2225 6721 (Question 4 continued) (iii) The spectrum of light received from a galaxy shows a peak at a wavelength of 659.0 nm. The peak corresponds to an atomic transition in the hydrogen atom that emits a wavelength of 656.1 nm when observed in a laboratory on Earth. Calculate the velocity of the galaxy with respect to Earth. [2] Please do not write on this page."
+    },
+    {
+      "id": "p2-2025m-tz3-q05",
+      "source": {
+        "session": "p2-2025m-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 5,
+        "page": 14,
+        "marks": 14
+      },
+      "topic": "modern",
+      "subtopic": "α衰变能、动量分配与核半径",
+      "syllabus": "7.3",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "",
+      "summary": "镭-226 α衰变求放能与α粒子能量份额，说明卢瑟福散射并算最近距离与核半径比。",
+      "pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q05-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q05-p2.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q05-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q05-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q05-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 5
+        },
+        {
+          "label": "(b)",
+          "marks": 9
+        }
+      ],
+      "tags": [
+        "α衰变",
+        "质能方程",
+        "动量守恒",
+        "卢瑟福散射",
+        "核半径"
+      ],
+      "covers": [
+        "radioactive-decay",
+        "nuclear-energy",
+        "momentum"
+      ],
+      "diagnostics": {},
+      "raw_text": "5. (a) A stationary isotope of 88Ra (Radium) decays into Rn (Radon) and an alpha particle. (i) Identify the proton number of Rn. [1] The following data are available: Atomic mass of Ra = 226.02540 u Atomic mass of Rn = 222.01757 u Mass of α = 4.00260 u (ii) Show that the energy released in this decay is about 5 MeV. [2] (iii) Show that about 98 % of the energy released is carried by the alpha particle. [2] (This question continues on the following page) 14 2225 6721 (Question 5 continued) (b) In an experiment performed by Geiger, Marsden and Rutherford to investigate the atomic structure, alpha particles were directed into a thin metal foil. (i) Describe two observations of this experiment. [2] (ii) Outline how the experiment was interpreted. [2] (iii) In this experiment, 79 197Au (gold) foil was used. Calculate the distance of closest approach for alpha particles of 4.8 MeV in head-on scattering. [3] (This question continues on the following page) 15 2225 6721 (Question 5 continued) (iv) Calculate radius of Au nucleus radius of Al aluminium nu 79 197 13 27 cleus . [2] 16 2225 6721"
+    },
+    {
+      "id": "p2-2025m-tz3-q06",
+      "source": {
+        "session": "p2-2025m-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 6,
+        "page": 17,
+        "marks": 6
+      },
+      "topic": "modern",
+      "subtopic": "光电效应遏止电压与逸出功",
+      "syllabus": "12.1",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "An electric circuit is used to investigate the photoelectric effect. A beam of light from a laser of variable wavelength λ and constant inte",
+      "summary": "由遏止电压-波长图求逸出功与4.0×10⁻⁷ m光的遏止电压，并解释红光无电流。",
+      "pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q06-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q06-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q06-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q06-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "光电效应",
+        "遏止电压",
+        "逸出功",
+        "光子模型",
+        "截止频率"
+      ],
+      "covers": [
+        "photoelectric-effect",
+        "graph-analysis"
+      ],
+      "diagnostics": {},
+      "raw_text": "6. An electric circuit is used to investigate the photoelectric effect. A beam of light from a laser of variable wavelength λ and constant intensity I is used to illuminate a curved metallic electrode E. Another electrode, C, is near E. Both electrodes are in vacuum. For each λ tuned in the laser, the voltage across CE is raised. The minimum voltage Vs that shows no current in the ammeter is recorded. diagram not to scale A C E beam of light The graph shows the variation of Vs with λ. Vs wavelength / 10−7 m 0 1 2 3 4 5 (This question continues on the following page) 17 2225 6721 (Question 6 continued) (a) Show that the work function of the metal used in C is about 2.5 eV. [2] (b) Calculate Vs when λ is 4.0 × 10-7 m. [2] The laser is now replaced by a monochromatic laser of red light and variable intensity. Although the intensity of the laser is increased significantly, no current is read in the ammeter. (c) Explain how this observation is consistent with the particle nature of light. [2] 18 2225 6721"
+    },
+    {
+      "id": "p2-2025m-tz3-q07",
+      "source": {
+        "session": "p2-2025m-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 7,
+        "page": 19,
+        "marks": 20
+      },
+      "topic": "thermal",
+      "subtopic": "浮体振荡、密度异常与结冰",
+      "syllabus": "3.1",
+      "difficulty": 5,
+      "type": "structured",
+      "option": null,
+      "stem": "A cylindrical cork of height H and cross-sectional area A is floating stationary in water. Its depth below the water surface is D. diagram n",
+      "summary": "分析浮体受力与简谐运动，解释密度异常，求冰山质量、碰后速度及冰层导热与结冰放热。",
+      "pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q07-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q07-p2.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q07-p3.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q07-p4.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q07-p5.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q07-p6.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q07-p7.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q07-p8.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q07-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q07-ms-p2.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q07-ms-p3.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q07-ms-p4.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 1
+        },
+        {
+          "label": "(d)",
+          "marks": 12
+        }
+      ],
+      "tags": [
+        "浮力",
+        "简谐运动",
+        "水的密度异常",
+        "热传导",
+        "比热与潜热"
+      ],
+      "covers": [
+        "thermal-transfer",
+        "specific-heat-latent",
+        "shm"
+      ],
+      "diagnostics": {},
+      "raw_text": "7. A cylindrical cork of height H and cross-sectional area A is floating stationary in water. Its depth below the water surface is D. diagram not to scale A D H (a) (i) Draw and label the forces acting on the cork. [1] (ii) Show that D H c w where ρc is the density of the cork and ρw is the density of water. [2] (This question continues on the following page) 19 2225 6721 (Question 7 continued) The cork is displaced downward by a force. It is then released and it oscillates. (b) Outline why the cork undergoes simple harmonic motion. [2] (This question continues on the following page) 20 2225 6721 (Question 7 continued) (c) (i) Explain why the density of most substances in a solid state is larger than its density in a liquid state. [2] Water shows an anomaly with respect to what is stated in (c)(i). Graph 1 shows the variation with temperature of the density of water between -100 °C and 100 °C. Graph 2 shows the same graph enlarged for the range 0 to 10 °C. (ii) Identify the temperature at which water has its maximum density. [1] Graph 1 920 100 50 0 −50 −100 940 960 980 1000 density / kg m−3 temperature / °C (This question continues on the following page) 21 2225 6721 (Question 7 continued) Graph 2 temperature / °C density / kg m−3 999.7 999.8 999.9 1000 0 2 4 6 8 10 (This question continues on page 23) Please do not write on this page. Answers written on this page will not be marked. 22 2225 6721 23 2225 6721 (Question 7 continued) (d) An icebreaking ship is designed to with"
+    },
+    {
+      "id": "p2-2025m-tz3-q08",
+      "source": {
+        "session": "p2-2025m-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 8,
+        "page": 27,
+        "marks": 20
+      },
+      "topic": "electricity",
+      "subtopic": "电磁感应、磁场力与电子轨道",
+      "syllabus": "11.1",
+      "difficulty": 5,
+      "type": "structured",
+      "option": null,
+      "stem": "A rod, R, lies perpendicular to a uniform magnetic field B of strength 0.50 T directed into the plane of the page. R is connected to a circu",
+      "summary": "求载流杆受力与磁场，分析电流变化时线圈的感应电动势，求电子在磁场中的轨道半径。",
+      "pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q08-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q08-p2.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q08-p3.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q08-p4.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q08-p5.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q08-p6.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q08-p7.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025m-tz3-q08-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q08-ms-p2.png"
+        },
+        {
+          "src": "figures/p2-2025m-tz3-q08-ms-p3.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 5
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 7
+        }
+      ],
+      "tags": [
+        "安培力",
+        "电流的磁场",
+        "法拉第定律",
+        "楞次定律",
+        "洛伦兹力"
+      ],
+      "covers": [
+        "emf-internal-resistance",
+        "circular",
+        "units-si"
+      ],
+      "diagnostics": {},
+      "raw_text": "8. A rod, R, lies perpendicular to a uniform magnetic field B of strength 0.50 T directed into the plane of the page. R is connected to a circuit and the electric current IR is 2.0 A. (a) (i) Calculate the magnitude of the force per unit length on R. [2] (ii) Identify on the diagram the direction of the force on R. [1] IR R (This question continues on the following page) 27 2225 6721 (Question 8 continued) (b) B is removed and a wire Z, carrying a current IZ, is placed parallel to R. IR R IZ Z (i) Show that the magnetic field strength BR due to R at a point on Z is B I r R R O û0 2° where r is the distance between R and Z. [2] (ii) Derive the units of μ0 in SI fundamental units. [1] (This question continues on the following page) 28 2225 6721 (Question 8 continued) (c) A small coil of wire of radius 2.0 cm and 20 turns is now located with its centre 10.0 cm from R. The current in R is kept constant at 2.0 A. diagram not to scale IR R coil (i) Explain why there is no current induced in the coil. [2] (ii) The current in R increases at a constant rate from 2.0 A to 10.0 A in 0.5 seconds. Calculate the emf induced in the coil. [3] (This question continues on the following page) 29 2225 6721 (Question 8 continued) (iii) Deduce the direction of the current induced in (c)(ii). [2] (This question continues on the following page) 30 2225 6721 (Question 8 continued) (d) The coil is made to rotate such that an emf is induced. The graph shows the variation with time of the emf induced in"
+    }
+  ]
+}

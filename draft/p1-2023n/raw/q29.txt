@@ -1,0 +1,36 @@
+PAGE 17
+
+R from the
+29.
+A hollow metallic sphere of radius R has a positive charge Q. P is a point a distance 2
+centre of the sphere.
+P
+R
+2
+What are the electric potential and the electric field at point P?
+Electric potential
+Electric field
+2kQ
+4kQ
+A.
+2
+R
+R
+2kQ
+B.
+zero
+R
+4kQ
+kQ
+C.
+2
+R
+R
+kQ
+zero
+D.
+R
+30.
+A satellite of mass m is in orbit around a planet of radius R and mass M. The total energy of the
+
+FIGURES: [q29-fig1.png]

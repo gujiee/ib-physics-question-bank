@@ -1,0 +1,138 @@
+{
+  "questions": [
+    {
+      "id": "p1b-2025n-tz3-q01",
+      "source": {
+        "session": "p1b-2025n-tz3",
+        "paper": "Paper 1B (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 12
+      },
+      "topic": "mechanics",
+      "subtopic": "浮力测密度与落球法测黏度",
+      "syllabus": "2.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A group of students is trying to determine the density and the viscosity of a liquid. To determine the density, they use a balance to read t",
+      "summary": "测密度与黏度：浮力求密度，位移–时间图求终端速度，算黏度及不确定度并与文献比较。",
+      "pages": [
+        {
+          "src": "figures/p1b-2025n-tz3-q01-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz3-q01-p2.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz3-q01-p3.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz3-q01-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p1b-2025n-tz3-q01-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 8
+        }
+      ],
+      "tags": [
+        "浮力",
+        "密度",
+        "终端速度",
+        "黏度",
+        "不确定度"
+      ],
+      "covers": [
+        "newton-laws",
+        "uncertainty",
+        "graph-analysis"
+      ],
+      "diagnostics": {},
+      "raw_text": "1. A group of students is trying to determine the density and the viscosity of a liquid. To determine the density, they use a balance to read the mass m of a sphere in air and immersed in the liquid. They use a sphere of volume V = 1.827 × 10−7 m3. The readings are mair = 1.427 g in air and mlmmersed = 1.208 g in the liquid. The readings are different due to buoyancy. The buoyancy force Fb is given by Fb = ρ V g, where V is the volume of the sphere and ρ is the density of the liquid. (a) State the level of precision in the measurement of m. [1] (b) Show that Fb is about 2 mN. [1] (c) Calculate the density of the liquid. [2] (This question continues on the following page) 3 8825 6720 (Question 1 continued) To determine the viscosity, they immerse the sphere in the liquid and drop it from rest. They collect values and plot a graph of the position d of the sphere from the moment they drop it. They verify that the sphere reaches terminal velocity vt after 0.5 s. 0 0 0.2 0.4 0.6 0.8 0.2 0.4 0.6 0.8 1.0 time / s position / m (d) Draw the line of best fit on the graph. [2] (e) Outline how the students may verify that the sphere reaches terminal velocity. [1] (This question continues on page 5) Please do not write on this page. Answers written on this page will not be marked. 4 8825 6720 5 8825 6720 (Question 1 continued) They repeat the experiment several times and estimate an average for vt = (0.71 ± 0.05) m s−1. They use the equation η = m g V g rv air t 6 , where r = radius of th"
+    },
+    {
+      "id": "p1b-2025n-tz3-q02",
+      "source": {
+        "session": "p1b-2025n-tz3",
+        "paper": "Paper 1B (HL)",
+        "question": 2,
+        "page": 7,
+        "marks": 8
+      },
+      "topic": "astrophysics",
+      "subtopic": "恒星数据验证斯特藩定律",
+      "syllabus": "D.1",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A student investigates whether the Stefan–Boltzmann law, L = 4π σ R 2T 4, applies to stars. L = luminosity of the star, in W σ = Stefan–Bolt",
+      "summary": "用恒星L、R、T数据检验L=4πσR²T⁴：补数据，解释斜率求σ，评结论与改进。",
+      "pages": [
+        {
+          "src": "figures/p1b-2025n-tz3-q02-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz3-q02-p2.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz3-q02-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p1b-2025n-tz3-q02-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "斯特藩-玻尔兹曼定律",
+        "恒星光度",
+        "对数图像",
+        "斜率",
+        "有效数字"
+      ],
+      "covers": [
+        "astro-stars",
+        "graph-analysis"
+      ],
+      "diagnostics": {},
+      "raw_text": "2. A student investigates whether the Stefan–Boltzmann law, L = 4π σ R 2T 4, applies to stars. L = luminosity of the star, in W σ = Stefan–Boltzmann constant R = radius of the star, in m T = surface temperature of the star, in K To verify the law, they obtain values from databases and manipulate the data as shown. Star L R T L R2 log( L R2 ) log(T ) 10 Lacertae 3.92 × 1031 5.75 × 109 3.62 × 104 1.19 × 1012 12.1 4.56 σ-Orionis A 1.60 × 1031 3.90 × 109 3.49 × 104 1.05 × 1012 12.0 4.54 σ-Orionis B 6.08 × 1030 3.48 × 109 2.91 × 104 5.02 × 1011 11.7 4.46 Polaris B 1.50 × 1027 9.60 × 108 6.90 × 103 9.21 α-Centauri A 5.77 × 1026 8.49 × 108 5.79 × 103 8.00 × 108 8.90 3.76 α-Centauri B 1.92 × 1026 5.97 × 108 5.26 × 103 5.39 × 108 8.73 3.72 ε-Indi 8.08 × 1025 4.95 × 108 4.65 × 103 3.30 × 108 8.52 3.67 Sun 3.85 × 1026 6.96 × 108 5.78 × 103 7.95 × 108 8.90 3.76 (a) Complete the table with the missing values for Polaris B. [2] (This question continues on the following page) 7 8825 6720 (Question 2 continued) The student plots the variation with log T of log ( L R2 ) and draws the line of best fit. 0 −10 10 20 2 4 6 log T log (L/R 2) The student uses a GDC (graphical display calculator) to determine the equation of the line of best fit as y = 3.99 x − 6.15. (b) Explain how the gradient of the line of best fit relates to the Stefan–Boltzmann law. [2] (This question continues on the following page) 8 8825 6720 (Question 2 continued) (c) Calculate the Stefan–Boltzmann constant obtained in thi"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "questions": [
+    {
+      "id": "p1b-2025m-tz2-q01",
+      "source": {
+        "session": "p1b-2025m-tz2",
+        "paper": "Paper 1B (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 11
+      },
+      "topic": "electricity",
+      "subtopic": "金属丝电阻率与不确定度",
+      "syllabus": "5.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A student determines the resistivity r of a metal that is in the form of a cylindrical wire. The student makes the following measurements: L",
+      "summary": "测金属丝长、直径与电阻，求均值与百分不确定度，再算电阻率及绝对不确定度并定精度。",
+      "pages": [
+        {
+          "src": "figures/p1b-2025m-tz2-q01-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz2-q01-p2.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz2-q01-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p1b-2025m-tz2-q01-ms-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz2-q01-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 5
+        },
+        {
+          "label": "(d)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "电阻率",
+        "金属丝",
+        "不确定度",
+        "有效数字",
+        "仪器选择"
+      ],
+      "covers": [
+        "resistance-resistivity",
+        "uncertainty",
+        "sig-figs"
+      ],
+      "diagnostics": {},
+      "raw_text": "1. A student determines the resistivity r of a metal that is in the form of a cylindrical wire. The student makes the following measurements: Length L of the wire = (462 ± 2) mm Readings for the diameter d of the wire: Reading 1 2 3 4 5 6 d / mm 0.18 0.20 0.21 0.22 0.26 0.18 Resistance R of the wire = 13.7 W ± 1.5 % (a) Outline why the measurements of d were made at different places along the wire. [1] (b) Suggest suitable instruments for the measurement of (i) L [1] (ii) d [1] (This question continues on the following page) 3 2225 6714 (Question 1 continued) (c) (i) Show that the mean diameter of the wire is about 0.2 mm. [2] (ii) Calculate the fractional uncertainty in the diameter of the wire. [2] (iii) Calculate the fractional uncertainty in the length of the wire. [1] (d) The resistivity of the wire is given by £ O RA L where A is the cross-sectional area of the wire. Calculate the value of r and its absolute uncertainty. State your answers to an appropriate number of significant figures. [3] 4 2225 6714"
+    },
+    {
+      "id": "p1b-2025m-tz2-q02",
+      "source": {
+        "session": "p1b-2025m-tz2",
+        "paper": "Paper 1B (HL)",
+        "question": 2,
+        "page": 5,
+        "marks": 9
+      },
+      "topic": "thermal",
+      "subtopic": "理想气体定律的图像验证",
+      "syllabus": "3.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "The equation PV Nk T = B describes the behaviour of an ideal gas. A student tests a fixed mass of gas to confirm that, for a constant temper",
+      "summary": "等温探究PV=K：补点作拟合线，由图验证关系，求K、单位及291 K时分子数。",
+      "pages": [
+        {
+          "src": "figures/p1b-2025m-tz2-q02-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz2-q02-p2.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz2-q02-p3.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz2-q02-p4.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz2-q02-p5.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p1b-2025m-tz2-q02-ms-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz2-q02-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 5
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 1
+        }
+      ],
+      "tags": [
+        "理想气体",
+        "PV=K",
+        "图像验证",
+        "斜率",
+        "分子数"
+      ],
+      "covers": [
+        "ideal-gas-law",
+        "graph-analysis"
+      ],
+      "diagnostics": {},
+      "raw_text": "2. The equation PV Nk T = B describes the behaviour of an ideal gas. A student tests a fixed mass of gas to confirm that, for a constant temperature, PV K = where K is a constant. The student does this by making measurements of P and V. Five sets of data for this experiment are shown in the table. Four processed values of 1 V are also shown. P / kPa V / 10-5 m3 1 V / 104 m-3 117 1.37 7.30 110 1.42 7.04 103 1.54 94 1.70 5.88 90 1.77 5.65 (This question continues on the following page) 5 2225 6714 (Question 2 continued) The variation of P with 1 V is shown for four data points. 12.0 11.5 11.0 10.5 10.0 9.5 9.0 8.5 5.6 5.8 6.0 6.2 6.4 6.6 6.8 7.0 7.2 7.4 P /  104 Pa 1 104 3 V / m (a) (i) Plot the missing data point on the graph. [1] (ii) Draw the best-fit line on the graph. [1] (iii) Explain how the student can use the graph to decide whether the data support the relationship PV K = . [3] (This question continues on page 7) Please do not write on this page. Answers written on this page will not be marked. 6 2225 6714 7 2225 6714 (Question 2 continued) (b) (i) Determine K. [2] (ii) State an appropriate SI unit for K. [1] (c) The laboratory is at a constant temperature of 291 K. Determine the number of molecules in the fixed mass of gas. [1] Please do not write on this page. Answers written on this page will not be marked."
+    }
+  ]
+}

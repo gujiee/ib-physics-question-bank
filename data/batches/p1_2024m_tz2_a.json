@@ -1,0 +1,536 @@
+{
+  "questions": [
+    {
+      "id": "p1-2024m-tz2-q01",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "measurement",
+      "subtopic": "速度变化量的百分不确定度",
+      "syllabus": "1.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A cart accelerates from $(20\\pm 1)\\ \\mathrm{m\\,s^{-1}}$ to $(30\\pm 1)\\ \\mathrm{m\\,s^{-1}}$.\n\nWhat is the percentage uncertainty in the change of speed of the cart?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "2 %",
+        "B": "4 %",
+        "C": "8 %",
+        "D": "20 %"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "速度变化量 $\\Delta v=30-20=10\\ \\mathrm{m\\,s^{-1}}$。两量相减时绝对不确定度相加：$\\Delta(\\Delta v)=1+1=2\\ \\mathrm{m\\,s^{-1}}$，故百分不确定度为 $\\frac{2}{10}\\times100\\%=20\\%$，选 D。A 把绝对不确定度 2 直接当成 2 %（忘了除以变化量 10）；B 用 $2/50$ 除以了两速度之和；C 把 $1/20+1/30\\approx8\\%$ 直接相加，误用了只有乘除运算才适用的相对不确定度相加规则。",
+      "tags": [
+        "uncertainty",
+        "percentage-uncertainty",
+        "subtraction"
+      ],
+      "covers": [
+        "uncertainty"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "uncertainty",
+          "why": "把绝对不确定度 $2\\ \\mathrm{m\\,s^{-1}}$ 的数值直接当作百分数（2 %），忘记除以速度变化量 $10\\ \\mathrm{m\\,s^{-1}}$ 再乘 100%。"
+        },
+        "B": {
+          "gap": "uncertainty",
+          "why": "把 2 除以两个速度之和 50（$2/50=4\\%$），而不是除以速度变化量 10；相减后百分比应相对于变化量来算。"
+        },
+        "C": {
+          "gap": "uncertainty",
+          "why": "分别算 $1/20=5\\%$ 与 $1/30\\approx3\\%$ 后直接相加得约 8 %，误用了乘除法的相对不确定度相加规则；减法应先合成绝对不确定度再求百分比。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q02",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 2,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "匀速追匀加速的追及时间",
+      "syllabus": "2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Jim runs with a constant velocity $v$ past Sally who is at rest. At this instant, Sally begins to chase Jim with constant acceleration $a$.\n\nWhich expression gives the time Sally will catch Jim?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{v}{2a}$",
+        "B": "$\\dfrac{v}{a}$",
+        "C": "$\\dfrac{2v}{a}$",
+        "D": "$\\dfrac{4v}{a}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "设经过时间 $t$ 追上。Jim 做匀速运动，位移 $s_J=vt$；Sally 从静止匀加速，位移 $s_S=\\frac12at^2$。追上时两者位移相等：$\\frac12at^2=vt$，解得 $t=\\frac{2v}{a}$（$t\\neq0$），选 C。也可用相对运动：相对初速度 $v$、相对加速度 $a$，相对位移为零，同样得 $t=\\frac{2v}{a}$。B 漏掉 $\\frac12$（写成 $vt=at^2$）得 $t=\\frac{v}{a}$；A 由 $\\frac12at=v$ 解 $t$ 时把“乘 2”误写成“除以 2”；D 把 Jim 的位移多算一倍（$\\frac12at^2=2vt$）得 $t=\\frac{4v}{a}$。",
+      "tags": [
+        "kinematics",
+        "constant-acceleration",
+        "chase-problem"
+      ],
+      "covers": [
+        "kin-equations"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kin-equations",
+          "why": "由 $\\frac12at=v$ 解 $t$ 时把两边乘 2 误写成除以 2，得到 $t=\\frac{v}{2a}$；没有把 $\\frac12$ 移到等号右边。"
+        },
+        "B": {
+          "gap": "kin-equations",
+          "why": "漏掉 $s=\\frac12at^2$ 中的 $\\frac12$（写成 $vt=at^2$），或误以为追上时 Sally 的速度恰好等于 $v$ 而用 $t=\\frac{v}{a}$。"
+        },
+        "D": {
+          "gap": "kin-equations",
+          "why": "把 Jim 的位移多算了一倍（如误把相对速度当作 $2v$），列成 $\\frac12at^2=2vt$，解得 $t=\\frac{4v}{a}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q03",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 3,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "叠放物块的双面摩擦与绳张力",
+      "syllabus": "2.2",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "A block X of weight $10\\ \\mathrm{N}$ is stacked on a block Y of weight $20\\ \\mathrm{N}$. Block X is fixed to a wall with a light string. The coefficients of static friction between the blocks and between block Y and the ground are both 0.2.\n\nWhat is the value of the minimum force $F$ required to move block Y and what is the tension $T$ in the string immediately before block Y begins to move?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q03-full.png",
+        "alt": "物块 X（重 10 N）叠放在物块 Y（重 20 N）上，Y 放在水平地面上；X 右侧用一根水平轻绳固定在右边的墙上，水平拉力 F 向左作用在 Y 上；原卷整题截图（配图未自动裁出）",
+        "caption": "叠放物块与拉力 F"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$F = 8\\ \\mathrm{N}$, $T = 2\\ \\mathrm{N}$",
+        "B": "$F = 8\\ \\mathrm{N}$, $T = 6\\ \\mathrm{N}$",
+        "C": "$F = 6\\ \\mathrm{N}$, $T = 2\\ \\mathrm{N}$",
+        "D": "$F = 6\\ \\mathrm{N}$, $T = 6\\ \\mathrm{N}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "Y 向左被拉时，X 相对 Y 有向右滑动的趋势（X 被绳拉住不动），Y 对 X 的摩擦力向左，大小 $f_{XY}=\\mu N_X=0.2\\times10=2\\ \\mathrm{N}$；绳水平拉住 X，故 $T=f_{XY}=2\\ \\mathrm{N}$。再隔离 Y：地面支持力 $N=(10+20)=30\\ \\mathrm{N}$，地面最大静摩擦 $f_g=0.2\\times30=6\\ \\mathrm{N}$（向右）；由牛顿第三定律，X 对 Y 的摩擦力为 $2\\ \\mathrm{N}$ 向右。故最小拉力 $F=6+2=8\\ \\mathrm{N}$，选 A。B 把绳张力按总重 30 N 算成 6 N；C 求 F 时漏掉 X 对 Y 的 2 N 摩擦；D 两处错误同时出现。",
+      "tags": [
+        "friction",
+        "stacked-blocks",
+        "tension",
+        "newton-third-law"
+      ],
+      "covers": [
+        "friction",
+        "newton-laws"
+      ],
+      "review_note": "配图（叠放物块与力 F 示意图）未被自动裁出，暂用整题截图作为 figure；题干与图一致，不影响作答。",
+      "diagnostics": {
+        "B": {
+          "gap": "friction",
+          "why": "求 T 时用了总重 $30\\ \\mathrm{N}$（$T=0.2\\times30=6\\ \\mathrm{N}$），忘记绳只拉 X，接触面正压力应为 X 的 $10\\ \\mathrm{N}$。"
+        },
+        "C": {
+          "gap": "friction",
+          "why": "求 F 时只算了 Y 与地面之间的摩擦 $0.2\\times30=6\\ \\mathrm{N}$，漏掉 X 通过摩擦对 Y 施加的 $2\\ \\mathrm{N}$ 阻力（X、Y 之间也有摩擦面）。"
+        },
+        "D": {
+          "gap": "newton-laws",
+          "why": "既没有隔离 X、Y 分别列式（漏掉 X 对 Y 的 $2\\ \\mathrm{N}$ 摩擦），又把绳张力按总重 30 N 算成 6 N；对 X 受力分析时也没用牛顿第三定律区分作用在不同物体上的摩擦力。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q04",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 4,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "正交双斜面连接体的受力辨析",
+      "syllabus": "2.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two blocks of equal mass are connected by a light string that passes over a frictionless pulley. The blocks slide at a constant velocity on inclined planes that are at right angles to each other. One of the inclined planes makes an angle $\\theta$ to the horizontal such that $\\theta < 45^{\\circ}$.\n\nWhich of the following statements is correct?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q04-fig1.png",
+        "alt": "两个互相垂直的斜面构成屋脊形，顶点处装有无摩擦定滑轮；左、右斜面上各放一个质量相等的物块，用一根轻绳跨过滑轮相连；左侧斜面与水平面夹角为 θ（θ < 45°），两斜面在顶点处成 90°",
+        "caption": "正交双斜面上的连接体"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "The net force acting on each block is the same.",
+        "B": "The weight force acting on each block is different.",
+        "C": "The magnitude of the normal force acting on each block is the same.",
+        "D": "The magnitude of the force exerted by the string on each block is different."
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "两物块都做匀速运动，加速度为零，各自所受合力都为零，所以“作用在每个物块上的合力相同”正确，选 A。B：两物块质量相等，重力 $mg$ 大小相同，错。C：两斜面倾角分别为 $\\theta$ 与 $90^{\\circ}-\\theta$，支持力 $N_1=mg\\cos\\theta$、$N_2=mg\\sin\\theta$；因 $\\theta<45^{\\circ}$，$\\cos\\theta>\\sin\\theta$，两者不等，错。D：同一根轻绳跨过无摩擦滑轮，两端张力相同，即绳对两物块的力大小相同，错。",
+      "tags": [
+        "mechanics",
+        "incline",
+        "equilibrium",
+        "newton-laws",
+        "tension"
+      ],
+      "covers": [
+        "newton-laws",
+        "friction"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "newton-laws",
+          "why": "把斜面上的重力误当成沿斜面的分量 $mg\\sin\\theta$ 与 $mg\\cos\\theta$ 来比较，以为两斜面倾角不同所以重力不同；重力只由质量决定，两物块质量相等。"
+        },
+        "C": {
+          "gap": "friction",
+          "why": "以为两物块质量相等支持力就相同，没有用 $N=mg\\cos\\theta$ 与 $N=mg\\sin\\theta$ 分别计算；只有 $\\theta=45^{\\circ}$ 时两支持力才相等。"
+        },
+        "D": {
+          "gap": "newton-laws",
+          "why": "忘记同一根轻绳跨过无摩擦滑轮时各处张力相等，误以为两斜面方向不同会使绳对两物块的力大小不同。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q05",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 5,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "终端速度下的受力图判断",
+      "syllabus": "2.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A ball is thrown from an aircraft in flight.\n\nWhich of the following shows the correct free-body diagram for the forces acting on the ball when terminal velocity is reached?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q05-fig1.png",
+        "alt": "飞机水平飞行，机上的人把一个小球抛出；小球沿一条向右下方弯曲的轨迹落向飞机后下方（球在图中画为带点的圆）",
+        "caption": "飞机上抛出的小球"
+      },
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024m-tz2-q05-options.png",
+        "alt": "四个选项均为小球的受力图：A 球受竖直向上、竖直向下两个等长箭头以及一个水平向右箭头；B 球受竖直向上与竖直向下两个箭头，其中向下箭头明显更长；C 球受上、下、左、右四个箭头；D 球受竖直向上与竖直向下两个等长箭头"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "达到终端速度后，球做匀速运动，合力为零：空气阻力与重力等大反向，即阻力竖直向上、重力竖直向下，长度相等；此时速度竖直向下、阻力竖直向上，不存在水平方向的外力，所以受力图应只有一上一下两个等长的竖直箭头，选 D。A 多画了一个水平向右的力，误以为球保留的水平速度需要水平力维持；B 中向上箭头短于向下箭头（阻力小于重力），对应球仍在向下加速，不是终端速度；C 在水平方向多画了一对力，把阻力误当成有水平分量。",
+      "tags": [
+        "terminal-velocity",
+        "free-body-diagram",
+        "drag-force"
+      ],
+      "covers": [
+        "newton-laws"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "newton-laws",
+          "why": "以为球还保留飞机给它的水平速度、必须有一个水平方向的力（如空气的“推力”或阻力分量）来维持，忽略了终端速度时球已竖直下落、阻力竖直向上。"
+        },
+        "B": {
+          "gap": "newton-laws",
+          "why": "把向上箭头画得比向下短（阻力小于重力），相当于球还在加速下落，没有抓住“终端速度”意味着阻力与重力等大反向。"
+        },
+        "C": {
+          "gap": "newton-laws",
+          "why": "在水平方向多画了一对力，误以为空气阻力有水平分量（或水平速度需要水平力维持），忽略了终端速度时合力为零且水平方向不受力。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q06",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 6,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "斜面恒力做功与动能定理",
+      "syllabus": "2.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A stationary mass of $1\\ \\mathrm{kg}$ is pulled along a frictionless $3\\ \\mathrm{m}$ inclined plane by a constant force of $6\\ \\mathrm{N}$. At the top of the plane the mass has been displaced $1\\ \\mathrm{m}$ vertically.\n\nWhat is the speed of the mass at the top of the incline?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q06-fig1.png",
+        "alt": "斜面：斜边长 3 m，顶端竖直高度 1 m；质量 1 kg 的物块在斜面上，受一个沿斜面向上的 6 N 恒力（自动裁图右侧略被截去，未含 1 m 高度标注）",
+        "caption": "斜面、3 m 位移与 6 N 拉力"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$3\\ \\mathrm{m\\,s^{-1}}$",
+        "B": "$4\\ \\mathrm{m\\,s^{-1}}$",
+        "C": "$6\\ \\mathrm{m\\,s^{-1}}$",
+        "D": "$18\\ \\mathrm{m\\,s^{-1}}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "沿斜面位移 $s=3\\ \\mathrm{m}$，拉力做功 $W_F=Fs=6\\times3=18\\ \\mathrm{J}$；重力做负功 $W_g=-mgh=-1\\times9.81\\times1\\approx-9.8\\ \\mathrm{J}$（若取 $g=10\\ \\mathrm{m\\,s^{-2}}$ 则为 $-10\\ \\mathrm{J}$）。由动能定理 $\\frac12mv^2=W_F+W_g\\approx8.2\\ \\mathrm{J}$，得 $v=\\sqrt{2\\times8.2/1}\\approx4.0\\ \\mathrm{m\\,s^{-1}}$，选 B。C 只算拉力做功、忘记重力做负功（$\\frac12v^2=18\\Rightarrow v=6$）；A 算对净功后忘了 $v^2=2\\Delta E_k/m$ 中的因子 2（$\\sqrt{8.2}\\approx2.9$）；D 把 $18\\ \\mathrm{J}$ 的数值直接当成了速度。",
+      "tags": [
+        "work-energy-theorem",
+        "incline",
+        "gravitational-potential-energy"
+      ],
+      "covers": [
+        "energy-work"
+      ],
+      "review_note": "自动裁图右侧略被截去，图中未含 1 m 高度标注（题干已明确竖直位移 1 m），不影响作答。",
+      "diagnostics": {
+        "A": {
+          "gap": "energy-work",
+          "why": "算出净功 $8.2\\ \\mathrm{J}$ 后漏掉 $\\frac12mv^2$ 中的因子 2，误用 $v=\\sqrt{\\Delta E_k}$，得 $v\\approx2.9\\ \\mathrm{m\\,s^{-1}}$（选 3）。"
+        },
+        "C": {
+          "gap": "energy-work",
+          "why": "只算拉力做功 $Fs=18\\ \\mathrm{J}$ 并令 $\\frac12mv^2=18$，忘记重力沿斜面做负功 $mgh\\approx9.8\\ \\mathrm{J}$，得 $v=6\\ \\mathrm{m\\,s^{-1}}$。"
+        },
+        "D": {
+          "gap": "energy-work",
+          "why": "把 $Fs=18\\ \\mathrm{J}$ 的数值直接当作速度（或写成 $v=Fs/m$ 而未用动能定理、未开方），得 $18\\ \\mathrm{m\\,s^{-1}}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q07",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 7,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "爆炸中的动量守恒与动能比较",
+      "syllabus": "2.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A firework rocket launched vertically explodes into two pieces X and Y when it reaches its maximum height. The mass of X is greater than that of Y.\n\nThree statements are made about the pieces immediately after the explosion:\n\nI. The kinetic energy of X is less than that of Y.\nII. The magnitude of the momentum of X is equal to that of Y.\nIII. The total momentum after the explosion has increased.\n\nWhich of these statements are correct?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "火箭到达最高点时速度为零，爆炸前总动量为零；爆炸的内力远大于外力，动量守恒，故爆炸后 $p_X+p_Y=0$，两者动量大小相等、方向相反，II 正确；总动量仍为零，并没有增加，III 错误。由 $E_k=\\frac{p^2}{2m}$，$p$ 大小相同而 $m_X>m_Y$，故 $E_{kX}<E_{kY}$，I 正确。故选 A。B、C、D 都误以为爆炸（释放的化学能）会使总动量增加；C 还没有比较质量与动能的关系，漏掉“质量大的 X 动能更小”。",
+      "tags": [
+        "momentum-conservation",
+        "explosion",
+        "kinetic-energy"
+      ],
+      "covers": [
+        "momentum"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "momentum",
+          "why": "认为爆炸释放能量会把总动量“加上去”（把化学能误当作动量来源），同时没看出两碎片动量大小相等（II）。"
+        },
+        "C": {
+          "gap": "momentum",
+          "why": "与 B 一样误判 III 正确，且没有用 $E_k=\\frac{p^2}{2m}$ 比较动能，漏掉“质量大的 X 动能反而更小”（I）这一结论。"
+        },
+        "D": {
+          "gap": "momentum",
+          "why": "把 I、II、III 全判为正确，核心错误仍是以为爆炸使总动量增加；爆炸前后总动量都是零，动量守恒而不是增大。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q08",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 8,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "水银柱封闭气体的等压膨胀",
+      "syllabus": "3.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A layer of mercury traps a volume of gas in a tube. The tube is placed in a water bath and slowly heated. When the temperature of the water is $300\\ \\mathrm{K}$ the height of gas $h$ in the tube is $150\\ \\mathrm{mm}$.\n\nWhat is $h$ when the temperature of the water is $360\\ \\mathrm{K}$?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q08-fig1.png",
+        "alt": "水浴中竖直放着一支底部封闭、顶部开口的试管；管内底部封闭着一段气体（点状区域），气体上方是一层水银封住；图中标出气体柱高度 h；水浴下方用火焰加热",
+        "caption": "水银封住的气体柱与水浴加热"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$120\\ \\mathrm{mm}$",
+        "B": "$180\\ \\mathrm{mm}$",
+        "C": "$300\\ \\mathrm{mm}$",
+        "D": "$360\\ \\mathrm{mm}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "水银层厚度不变，气体压强 $p=p_{\\mathrm{atm}}+\\rho_{\\mathrm{Hg}}gL$ 保持恒定，故为等压过程；由 $pV=nRT$ 得 $V\\propto T$。试管横截面积不变，$V\\propto h$，所以 $h_2=h_1\\frac{T_2}{T_1}=150\\times\\frac{360}{300}=180\\ \\mathrm{mm}$，选 B。A 算出温度升高带来的增量 $150\\times\\frac{60}{300}=30\\ \\mathrm{mm}$ 后反向相减成 $120\\ \\mathrm{mm}$；C 把 360 K 与 300 K 的比值误当成 2；D 把 $h$ 与温度混为一谈（$150\\times\\frac{360}{150}=360$）。",
+      "tags": [
+        "ideal-gas-law",
+        "isobaric-process",
+        "gas-volume-temperature"
+      ],
+      "covers": [
+        "ideal-gas-law"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "ideal-gas-law",
+          "why": "算出增量 $150\\times\\frac{60}{300}=30\\ \\mathrm{mm}$ 后误用 $150-30=120$，把膨胀做成了收缩；温度升高、等压膨胀时 $h$ 应变大。"
+        },
+        "C": {
+          "gap": "ideal-gas-law",
+          "why": "把 $T_2/T_1=360/300=1.2$ 误算成 2（或以为体积随温度翻倍），得 $150\\times2=300\\ \\mathrm{mm}$。"
+        },
+        "D": {
+          "gap": "ideal-gas-law",
+          "why": "把 $h$ 与温度直接等同，或把 150 mm 当初始温度代入 $h_2=150\\times\\frac{360}{150}=360\\ \\mathrm{mm}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q09",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 9,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "同温等质量氦氖气体的动理论",
+      "syllabus": "3.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A container is filled with equal mass of helium ${}^{4}_{2}\\mathrm{He}$ gas and neon ${}^{20}_{10}\\mathrm{Ne}$ gas at the same temperature.\n\nWhich statement is correct?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "The average kinetic energy of the helium particles is equal to the average kinetic energy of the neon particles.",
+        "B": "Helium particles collide less frequently with the container walls compared to neon.",
+        "C": "The container has equal numbers of helium and neon particles.",
+        "D": "The internal energy of helium gas is equal to the internal energy of neon gas."
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "温度相同，气体分子的平均平动动能 $\\bar{E}_k=\\frac32kT$ 只由温度决定、与分子质量无关，所以氦、氖的平均动能相等，选 A。等质量时粒子数 $N=\\frac{m}{M}N_A$，氦（$M=4$）的粒子数是氖（$M=20$）的 5 倍，C 错；同温下 $\\bar{E}_k$ 相同，氦更轻故平均速率是氖的 $\\sqrt5$ 倍，加上粒子数更多，氦撞壁反而更频繁，B 错；单原子气体内能 $U=\\frac32NkT$ 还取决于粒子数，氦的内能约为氖的 5 倍，D 错。",
+      "tags": [
+        "kinetic-theory",
+        "internal-energy",
+        "ideal-gas",
+        "average-kinetic-energy"
+      ],
+      "covers": [
+        "kinetic-theory",
+        "ideal-gas-law"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "kinetic-theory",
+          "why": "以为氦原子轻、动量小所以撞击器壁次数少；忽略了同温下轻分子的平均速率更大、且等质量时氦的粒子数是氖的 5 倍，撞壁频率应更高。"
+        },
+        "C": {
+          "gap": "ideal-gas-law",
+          "why": "由“质量相等”直接推出“粒子数相等”，忽略摩尔质量 4 与 20 的差别；等质量时 $N=\\frac{m}{M}N_A$，氦的粒子数是氖的 5 倍。"
+        },
+        "D": {
+          "gap": "kinetic-theory",
+          "why": "用“同温、同质量”判断内能相同，忘记单原子气体内能 $U=\\frac32NkT$ 还取决于粒子数，而两者的粒子数相差 5 倍。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q10",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 10,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "三偏振片组合的消光位置",
+      "syllabus": "4.3",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "Unpolarized light is incident on two polarizers X and Y. The transmission axis of X is vertical and that of Y is horizontal.\n\nPolarizer Z can be placed\n\nI. before polarizer X.\nII. between polarizer X and Y.\nIII. after polarizer Y.\n\nThe transmission axis of Z makes an angle of $45^{\\circ}$ with those of X and Y.\n\nAt which positions for Z will no light be transmitted?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q10-full.png",
+        "alt": "自然光（图中标有 unpolarized light 的箭头）从左侧入射，依次经过偏振片 X（竖直条纹，表示透振方向竖直）和偏振片 Y（水平条纹，表示透振方向水平）；原卷整题截图（自动裁图不完整，缺 Y 偏振片）",
+        "caption": "偏振片 X、Y 与入射自然光"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "自然光过偏振片强度减半，之后每过一块偏振片按 Malus 定律 $I=I_0\\cos^2\\theta$ 衰减。I：自然光过 Z 得 $I_0/2$（45° 偏振），再过 X（竖直）得 $\\frac{I_0}{2}\\cos^2 45^{\\circ}=\\frac{I_0}{4}$，最后过 Y（水平）乘 $\\cos^2 90^{\\circ}=0$，无光透射。II：自然光过 X 得 $I_0/2$（竖直），过 Z（45°）得 $\\frac{I_0}{2}\\cos^2 45^{\\circ}=\\frac{I_0}{4}$，再过 Y（水平）得 $\\frac{I_0}{4}\\cos^2 45^{\\circ}=\\frac{I_0}{8}$，有光透射。III：X、Y 正交，自然光过 Y 后已为 0，Z 放在其后当然无光。故无光透射的是 I 和 III，选 B。A 误以为 Z 放在 Y 后不会额外消光；C 误把 I 判成有光；D 忘了只有偏振轴垂直才完全消光，把 II 也判成不透光。",
+      "tags": [
+        "polarization",
+        "malus-law",
+        "polarizer"
+      ],
+      "covers": [
+        "polarization"
+      ],
+      "review_note": "自动裁图不完整（仅含入射光与 X 偏振片，缺 Y 偏振片），暂用整题截图作为 figure；题干已说明 Y 的透振方向水平，不影响作答。",
+      "diagnostics": {
+        "A": {
+          "gap": "polarization",
+          "why": "误以为 Z 放在 Y 之后只是“最后一个元件”、不会再额外消光（忽略 X、Y 正交已把光完全挡住），同时忘了 $\\cos^2 45^{\\circ}=\\frac12$，把 II 判成不透光。"
+        },
+        "C": {
+          "gap": "polarization",
+          "why": "误以为 Z 放在最前时其 45° 透振轴能改变 X、Y 正交消光的结果、让部分光最终穿过 Y（实际过 X 后为竖直偏振，仍被 Y 完全消光），同时把 II 误判为不透光。"
+        },
+        "D": {
+          "gap": "polarization",
+          "why": "忘记 Malus 定律，以为偏振轴不平行就完全消光，于是把 II 也判成不透光（实际上 II 透射 $I_0/8$）。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [
+    5
+  ],
+  "note": "2024 May Paper 1 (HL) TZ2，q01–q10（part A）；无 markscheme，答案均由推导得出并逐项复核。q03、q10 配图未自动裁出/不完整，暂用整题截图（见各题 review_note）；q06 自动裁图右侧略被截去，题干已给出 1 m。"
+}

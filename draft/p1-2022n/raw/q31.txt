@@ -1,0 +1,24 @@
+PAGE 18
+
+31.
+An electric field is established between two electrodes separated by distance d, held at a potential
+difference of V. A charged particle in this field experiences a force F.
+d
+V
+What is the charge on the particle?
+d
+A.
+FV
+FV
+B.
+d
+V
+C.
+Fd
+Fd
+D.
+V
+32.
+Two satellites are in circular orbits around the Earth. Both satellites have the same mass and
+
+FIGURES: []

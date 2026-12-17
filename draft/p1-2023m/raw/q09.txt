@@ -1,0 +1,15 @@
+PAGE 8
+
+The temperature of an object is changed from θ1 °C to θ2 °C. What is the change in temperature
+9.
+measured in kelvin?
+(θ2 - θ1)
+A.
+(θ2 - θ1) + 273
+B.
+(θ2 - θ1) - 273
+C.
+273 - (θ2 - θ1)
+D.
+
+FIGURES: []

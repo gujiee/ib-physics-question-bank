@@ -1,0 +1,24 @@
+PAGE 24
+
+32.
+The escape speed from the surface of earth is vesc. The radius of earth is R. A satellite of mass m
+is in orbit at a height R
+4 above the surface of the Earth. What is the energy required to move the
+satellite to infinity?
+2
+mvesc
+A.
+5
+2
+2
+mvesc
+B.
+5
+mv 2
+C.
+esc
+2mv 2
+D.
+esc
+
+FIGURES: []

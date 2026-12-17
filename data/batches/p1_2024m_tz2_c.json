@@ -1,0 +1,1082 @@
+{
+  "questions": [
+    {
+      "id": "p1-2024m-tz2-q21",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 21,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "费曼图与 W 玻色子",
+      "syllabus": "7.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The Feynman diagram shows a possible decay of a $\\mathrm{K}^{-}$ meson.\n\nWhich particle is represented by the wavy line?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q21-full.png",
+        "alt": "费曼图（整题截图）：K⁻ 介子由 s 夸克（上支，箭头向右）与 ū 反夸克（下支，箭头向左）组成；s 夸克在上顶点变为射向右上方的 u 夸克并放出一条波浪线；波浪线另一端转化为向右上方的 ū 反夸克和向右下方的 d 夸克；下支的 ū 作为旁观者射向右下方。右侧标注 u ū 组成 π⁰、d ū 组成 π⁻。",
+        "caption": "K⁻ → π⁰ + π⁻ 的费曼图"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Gluon",
+        "B": "$\\mathrm{Z}^{0}$",
+        "C": "Photon",
+        "D": "$\\mathrm{W}^{-}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "$\\mathrm{K}^{-}$ 由 s 夸克与 ū 反夸克组成。图中上顶点 $s\\to u$ 使电荷由 $-1/3$ 变为 $+2/3$，多出的 $+1$ 电荷交给波浪线，故波浪线带电荷 $-1$；该粒子随后在下顶点转化为 d 与 ū（$-1=-1/3-2/3$），其中 u 与 ū 组成 $\\pi^{0}$，d 与下支作为旁观者的 ū 组成 $\\pi^{-}$。这是改变夸克味的带电弱相互作用，传播子为 $\\mathrm{W}^{-}$ 玻色子，故选 D。胶子、光子与 $\\mathrm{Z}^{0}$ 都是电中性且不改变夸克味的玻色子，无法解释 $s\\to u$ 的味改变。",
+      "tags": [
+        "feynman-diagram",
+        "weak-interaction",
+        "w-boson",
+        "quark-flavour"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "particles",
+          "why": "把波浪线当成传递强相互作用的胶子；胶子电中性且不改变夸克味，不能把 s 夸克变成 u 夸克。"
+        },
+        "B": {
+          "gap": "particles",
+          "why": "把波浪线当成中性弱玻色子 Z⁰；Z⁰ 不带电、不改变夸克味，而图中上顶点 s→u 需要带走 $-1$ 电荷的带电玻色子。"
+        },
+        "C": {
+          "gap": "particles",
+          "why": "把波浪线当成光子（电磁相互作用）；光子电中性、不改变夸克味，无法解释 s→u 的味改变。"
+        }
+      },
+      "review_note": "自动裁图 q21-fig1 只含夸克线与波浪线、缺少 K⁻/π⁰/π⁻ 标注，暂用整题截图作为 figure（p1-2024m-tz2-q21-full.png）；图与题干一致，不影响作答。"
+    },
+    {
+      "id": "p1-2024m-tz2-q22",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 22,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "energy",
+      "subtopic": "汽车加速的比能量与效率",
+      "syllabus": "8.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A $1000\\,\\mathrm{kg}$ car accelerates from rest to a speed of $20\\,\\mathrm{m\\,s^{-1}}$. The car has an efficiency of $\\frac{1}{3}$ and uses fuel of specific energy of $50\\,\\mathrm{MJ\\,kg^{-1}}$.\n\nWhat mass of fuel is used to accelerate the car?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$4\\,\\mathrm{g}$",
+        "B": "$6\\,\\mathrm{g}$",
+        "C": "$12\\,\\mathrm{g}$",
+        "D": "$36\\,\\mathrm{g}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "汽车获得的动能 $E_{\\mathrm{k}}=\\frac{1}{2}mv^{2}=\\frac{1}{2}\\times1000\\times20^{2}=2.0\\times10^{5}\\,\\mathrm{J}=0.20\\,\\mathrm{MJ}$。效率为 $1/3$，说明燃料能量的 $1/3$ 转化为动能，故需释放的燃料能量 $E_{\\text{fuel}}=E_{\\mathrm{k}}/\\frac{1}{3}=0.60\\,\\mathrm{MJ}$。由比能量 $50\\,\\mathrm{MJ\\,kg^{-1}}$ 得 $m=E_{\\text{fuel}}/50=0.012\\,\\mathrm{kg}=12\\,\\mathrm{g}$，选 C。A 忘了除以效率（只用了 $0.20\\,\\mathrm{MJ}$），B 把效率当成了损耗比例（按 $2/3$ 有用算），D 把效率多除了一次。",
+      "tags": [
+        "specific-energy",
+        "efficiency",
+        "kinetic-energy",
+        "energy-conversion"
+      ],
+      "covers": [
+        "power-efficiency",
+        "energy-sources"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "power-efficiency",
+          "why": "直接用动能 $0.20\\,\\mathrm{MJ}$ 除以比能量得到 $4\\,\\mathrm{g}$，忘了效率只有 $1/3$，燃料需释放的能量应是动能的 3 倍。"
+        },
+        "B": {
+          "gap": "power-efficiency",
+          "why": "把效率 $1/3$ 误当成损耗比例（以为有 $2/3$ 转化为动能），算得燃料能量 $0.30\\,\\mathrm{MJ}$、质量 $6\\,\\mathrm{g}$；实际有用能量只占 $1/3$，需 $0.60\\,\\mathrm{MJ}$。"
+        },
+        "D": {
+          "gap": "power-efficiency",
+          "why": "把 $1/3$ 连续除了两次（$0.20\\div\\frac{1}{3}\\div\\frac{1}{3}=1.8\\,\\mathrm{MJ}$），把效率当换算系数重复使用，得到 $36\\,\\mathrm{g}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q23",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 23,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "energy",
+      "subtopic": "风力发电机公式的推导假设",
+      "syllabus": "8.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The wind generator equation can be used to estimate the power produced by a wind turbine from a given set of conditions.\n\nWhich assumption is not used in the derivation of this equation?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "The number of blades on the turbine is a constant.",
+        "B": "Speed of air particles after passing through the turbine is zero.",
+        "C": "Speed of air particles approaching the turbine cross-sectional area is constant.",
+        "D": "Turbulence created by the spinning turbine is negligible."
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "风轮机公式 $P=\\frac{1}{2}\\rho Av^{3}$ 的推导把通过截面积 $A$ 的空气柱视为质量流 $\\dot m=\\rho Av$，并假设来流速度 $v$ 恒定、空气经过涡轮后速度降为零（动能全部交给涡轮）、且忽略湍流等损失。推导中只出现空气密度、截面积和风速，与叶片数量无关，因此“叶片数是常数”不是该公式的假设，选 A；B、C、D 都是推导 $P=\\frac{1}{2}\\rho Av^{3}$ 时用到的理想化假设。",
+      "tags": [
+        "wind-power",
+        "energy-sources",
+        "assumptions",
+        "power"
+      ],
+      "covers": [
+        "energy-sources"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "energy-sources",
+          "why": "把“空气经过涡轮后速度减为零”当成没用到；其实 $P=\\frac{1}{2}\\rho Av^{3}$ 正是假设空气的全部动能都传给涡轮（末速为零）推出的。"
+        },
+        "C": {
+          "gap": "energy-sources",
+          "why": "怀疑“来流速度恒定”不是假设；推导中质量流 $\\dot m=\\rho Av$ 要求进入截面的空气以恒定速度 $v$ 流动。"
+        },
+        "D": {
+          "gap": "energy-sources",
+          "why": "以为忽略湍流不是假设；公式把空气动能全部视为可用，必须假设旋转产生的湍流耗散可忽略。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q24",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 24,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "行星表面温度与接收强度图像",
+      "syllabus": "8.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A planet has a known albedo and emissivity. The average intensity received at the surface is $I_{\\mathrm{s}}$.\n\nWhich graph describes the variation of surface temperature $T$ with $I_{\\mathrm{s}}$?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024m-tz2-q24-options.png",
+        "alt": "四个选项均为 T–I_s 图像：A 为过原点、斜率恒定的上升直线；B 为过原点、斜率渐增（下凸）的上升曲线；C 为过原点、斜率渐减（上凸）的上升曲线；D 为随 I_s 增大而下降的曲线。"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "行星表面吸收的辐射功率与发射的辐射功率平衡：$(1-a)I_{\\mathrm{s}}=e\\sigma T^{4}$（$a$ 为反照率、$e$ 为发射率，均为常数），所以 $T=\\left[\\frac{(1-a)I_{\\mathrm{s}}}{e\\sigma}\\right]^{1/4}\\propto I_{\\mathrm{s}}^{1/4}$。$T$ 随 $I_{\\mathrm{s}}$ 增大而增大且过原点，但增长率随 $I_{\\mathrm{s}}$ 增大而减小，图像是斜率渐减的上凸曲线，选 C。A 把关系当成线性，B 把关系倒成 $T\\propto I_{\\mathrm{s}}^{2}$（下凸），D 把“温度随强度增大而升高”误画成随强度增大而降低。",
+      "tags": [
+        "albedo",
+        "emissivity",
+        "stefan-boltzmann",
+        "blackbody-radiation",
+        "graph"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "thermal-transfer",
+          "why": "把 $T$ 与 $I_{\\mathrm{s}}$ 当成正比（$T\\propto I_{\\mathrm{s}}$）画出直线；由 $e\\sigma T^{4}=(1-a)I_{\\mathrm{s}}$ 得 $T\\propto I_{\\mathrm{s}}^{1/4}$，不是线性关系。"
+        },
+        "B": {
+          "gap": "thermal-transfer",
+          "why": "把四次方关系写反成 $T\\propto I_{\\mathrm{s}}^{2}$（误以为 $T^{4}\\propto I_{\\mathrm{s}}$ 表示 $T$ 以更高次幂增长），画成了下凸的上升曲线；正确是四次方根，斜率应渐减。"
+        },
+        "D": {
+          "gap": "thermal-transfer",
+          "why": "把接收强度与温度的关系当成反比（$T\\propto1/I_{\\mathrm{s}}$）；实际吸收的强度越大，平衡温度越高。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q25",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 25,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "氘核聚变的比能量估算",
+      "syllabus": "7.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "In the fusion reaction ${}^{2}_{1}\\mathrm{H}+{}^{2}_{1}\\mathrm{H}\\rightarrow{}^{3}_{1}\\mathrm{H}+{}^{1}_{1}\\mathrm{H}$ an energy of $4\\,\\mathrm{MeV}$ is released.\n\nWhat is the specific energy of deuterium ${}^{2}_{1}\\mathrm{H}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$10^{2}\\,\\mathrm{MJ\\,kg^{-1}}$",
+        "B": "$10^{8}\\,\\mathrm{MJ\\,kg^{-1}}$",
+        "C": "$10^{14}\\,\\mathrm{MJ\\,kg^{-1}}$",
+        "D": "$10^{27}\\,\\mathrm{MJ\\,kg^{-1}}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "一次反应消耗 2 个氘核，质量约为 $4u=4\\times1.66\\times10^{-27}=6.64\\times10^{-27}\\,\\mathrm{kg}$，放出能量 $4\\,\\mathrm{MeV}=4\\times10^{6}\\times1.6\\times10^{-19}=6.4\\times10^{-13}\\,\\mathrm{J}$。比能量 $=\\frac{6.4\\times10^{-13}}{6.64\\times10^{-27}}\\approx9.6\\times10^{13}\\,\\mathrm{J\\,kg^{-1}}\\approx10^{8}\\,\\mathrm{MJ\\,kg^{-1}}$，选 B。若漏掉 MeV 中的 $10^{6}$ 会得到 $\\sim10^{2}\\,\\mathrm{MJ\\,kg^{-1}}$（A），把 $10^{6}$ 多乘一次会得到 $\\sim10^{14}\\,\\mathrm{MJ\\,kg^{-1}}$（C），把 $4\\,\\mathrm{MeV}$ 直接当成 $4\\,\\mathrm{J}$ 则得到 $\\sim10^{27}\\,\\mathrm{MJ\\,kg^{-1}}$（D）。",
+      "tags": [
+        "nuclear-fusion",
+        "specific-energy",
+        "unit-conversion",
+        "deuterium"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "把 $\\mathrm{MeV}\\to\\mathrm{J}$ 只乘了 $1.6\\times10^{-19}$ 而漏掉 $10^{6}$（$1\\,\\mathrm{MeV}=1.6\\times10^{-13}\\,\\mathrm{J}$），能量小了 $10^{6}$ 倍，得 $\\sim10^{2}\\,\\mathrm{MJ\\,kg^{-1}}$。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "把 $\\mathrm{MeV}$ 的 $10^{6}$ 多乘了一次（或质量少换算了 $10^{6}$），能量大了 $10^{6}$ 倍，得 $\\sim10^{14}\\,\\mathrm{MJ\\,kg^{-1}}$；正确约 $10^{8}\\,\\mathrm{MJ\\,kg^{-1}}$。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "把 $4\\,\\mathrm{MeV}$ 直接当成 $4\\times10^{6}\\,\\mathrm{J}$（漏乘 $1.6\\times10^{-19}$），再除以 $4u$ 的千克质量，得 $\\sim10^{27}\\,\\mathrm{MJ\\,kg^{-1}}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q26",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 26,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "双弹簧振子的等效劲度与周期",
+      "syllabus": "4.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A mass $M$ oscillates with a period $T$ when connected to a spring with spring stiffness constant $k$. A mass of $2M$ is connected to 2 identical springs, each with spring stiffness constant $k$.\n\nWhat is the period of the system?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q26-fig1.png",
+        "alt": "物块 2M 夹在两根水平弹簧之间，左右各一根劲度系数为 k 的弹簧，外侧两端分别固定在竖直墙上。",
+        "caption": "质量 2M 连接两根相同弹簧"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$T$",
+        "B": "$\\dfrac{T}{\\sqrt{2}}$",
+        "C": "$\\dfrac{T}{2}$",
+        "D": "$\\dfrac{T}{4}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "弹簧振子周期 $T=2\\pi\\sqrt{\\frac{m}{k}}$。物块向一侧位移 $x$ 时，一侧弹簧被拉伸、另一侧被压缩，两根弹簧都提供同向的回复力 $kx$，等效劲度 $k_{\\text{eff}}=2k$；质量变为 $2M$，故 $T'=2\\pi\\sqrt{\\frac{2M}{2k}}=2\\pi\\sqrt{\\frac{M}{k}}=T$，选 A。只把劲度加倍而忘了质量也加倍会得到 $T/\\sqrt{2}$（B）；误以为周期与劲度成线性反比或把 $k_{\\text{eff}}$ 当成 $4k$ 会得到 $T/2$、$T/4$（C、D）。",
+      "tags": [
+        "shm",
+        "springs",
+        "period",
+        "effective-spring-constant"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "shm",
+          "why": "只算了两根弹簧并联使等效劲度变为 $2k$，却忘了质量由 $M$ 变为 $2M$（仍按 $M$ 算），得 $T'=2\\pi\\sqrt{M/(2k)}=T/\\sqrt{2}$。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "把 $T\\propto1/k$ 当线性反比，认为两弹簧使 $k$ 加倍则周期减半；忽略了 $T\\propto\\sqrt{m/k}$ 的平方根关系，且质量也同时加倍。"
+        },
+        "D": {
+          "gap": "shm",
+          "why": "以为每加一根弹簧周期就减半（或把 $k$ 当成 $4k$），得 $T/4$；实际 $k_{\\text{eff}}=2k$ 与 $m=2M$ 恰好抵消，$T'=T$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q27",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 27,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "光栅主极大重合与波长计算",
+      "syllabus": "9.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "White light is incident on a diffraction grating. The second order maximum of wavelength $600\\,\\mathrm{nm}$ falls directly onto the third order maximum of a wavelength $\\lambda$.\n\nWhat is $\\lambda$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$250\\,\\mathrm{nm}$",
+        "B": "$400\\,\\mathrm{nm}$",
+        "C": "$900\\,\\mathrm{nm}$",
+        "D": "$1200\\,\\mathrm{nm}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "光栅主极大满足 $d\\sin\\theta=n\\lambda$。两极大落在同一位置，说明 $d$ 与 $\\sin\\theta$ 相同，故 $n\\lambda$ 相等：$2\\times600\\,\\mathrm{nm}=3\\lambda$，解得 $\\lambda=400\\,\\mathrm{nm}$，选 B。把级数用反（写成 $2\\lambda=3\\times600$）会得 $900\\,\\mathrm{nm}$（C）；直接把 $600\\times2=1200$ 而不除以 3 得 D；A 是对 600 nm 反复乘除错误比例因子的结果。",
+      "tags": [
+        "diffraction-grating",
+        "multiple-slit",
+        "orders",
+        "wavelength"
+      ],
+      "covers": [
+        "diffraction-grating"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "diffraction-grating",
+          "why": "没有写出同角处 $n\\lambda$ 相等，而是对 $600\\,\\mathrm{nm}$ 反复乘除错误比例因子得到 $250\\,\\mathrm{nm}$；正确关系为 $2\\times600=3\\lambda$。"
+        },
+        "C": {
+          "gap": "diffraction-grating",
+          "why": "把两个级数对调，写成 $2\\lambda=3\\times600\\,\\mathrm{nm}$，得 $\\lambda=900\\,\\mathrm{nm}$；二级对应的是 $600\\,\\mathrm{nm}$、三级对应 $\\lambda$，应 $2\\times600=3\\lambda$。"
+        },
+        "D": {
+          "gap": "diffraction-grating",
+          "why": "只把 $600\\,\\mathrm{nm}$ 乘 2 得到 $1200\\,\\mathrm{nm}$，把 $n\\lambda$ 的乘积误当成波长本身；还需除以第三级的 3。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q28",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 28,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "单缝衍射中央极大宽度的影响",
+      "syllabus": "9.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Light of intensity $I$ and wavelength $\\lambda$ is incident on a single slit of width $w$. An interference pattern is formed on a screen located a distance $d$ from the slits.\n\nWhat change will increase the width of the central maximum?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q28-full.png",
+        "alt": "单缝衍射装置示意图（整题截图）：平行入射光（三支向右箭头）垂直射到宽为 w 的单缝，缝后距离 d 处放有竖直屏幕；入射光强度为 I、波长为 λ。",
+        "caption": "单缝衍射装置"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Decrease $\\lambda$",
+        "B": "Decrease $I$",
+        "C": "Decrease $d$",
+        "D": "Decrease $w$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "单缝衍射中央极大的半角宽度 $\\theta\\approx\\frac{\\lambda}{w}$，屏上中央极大宽度约为 $\\frac{2\\lambda d}{w}$。可见宽度与 $\\lambda$、$d$ 成正比，与缝宽 $w$ 成反比，与光强 $I$ 无关。因此减小缝宽 $w$ 会使中央极大变宽，选 D；减小 $\\lambda$ 或减小 $d$ 都会使它变窄，减小 $I$ 只改变图样亮度、不改变宽度。",
+      "tags": [
+        "single-slit",
+        "diffraction",
+        "central-maximum",
+        "intensity"
+      ],
+      "covers": [
+        "diffraction-grating"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "diffraction-grating",
+          "why": "误以为波长越短衍射越明显/中央极大越宽；由 $\\theta\\approx\\lambda/w$，减小 $\\lambda$ 会使中央极大变窄。"
+        },
+        "B": {
+          "gap": "wave-basics",
+          "why": "把光强 $I$ 与衍射角宽度联系起来；光强只决定图样亮度（单位时间光子数），宽度只由 $\\lambda$、$w$、$d$ 决定。"
+        },
+        "C": {
+          "gap": "diffraction-grating",
+          "why": "把屏距 $d$ 与缝宽 $w$ 的作用记反；屏上中央极大宽度 $\\approx2\\lambda d/w$，减小 $d$ 反而变窄。"
+        }
+      },
+      "review_note": "配图（单缝衍射装置示意图）未被自动裁出（draft 无 q28-fig*.png），暂用整题截图作为 figure（p1-2024m-tz2-q28-full.png）；图中 w、d、λ、I 标注与题干一致，不影响作答。"
+    },
+    {
+      "id": "p1-2024m-tz2-q29",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 29,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "雷达反射的二次多普勒频移",
+      "syllabus": "9.5",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A radar detector is used to measure the speed of a car. The car is moving with a speed $v$ towards the detector.\n\nThe detector emits microwaves of frequency $f$ and speed $c$. Which of the following is the change in frequency of the microwaves measured at the detector after reflection by the car?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q29-full.png",
+        "alt": "情境示意图（整题截图）：左侧小汽车以速度 v 向右（朝探测器）运动，右侧为雷达测速探测器，朝左发出微波。",
+        "caption": "汽车靠近雷达测速仪"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{-2vf}{c}$",
+        "B": "$\\dfrac{-vf}{c}$",
+        "C": "$\\dfrac{vf}{c}$",
+        "D": "$\\dfrac{2vf}{c}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "分两步：先由运动的“接收者”（汽车）接收，$f'=f\\left(1+\\frac{v}{c}\\right)$（$v\\ll c$）；汽车再把这一频率的波反射回静止的探测器，相当于以速度 $v$ 靠近的波源，$f''=f'\\left(1+\\frac{v}{c}\\right)^{-1}\\approx f'\\left(1+\\frac{v}{c}\\right)\\approx f\\left(1+\\frac{2v}{c}\\right)$。故接收到的频率升高，改变量 $\\Delta f=f''-f\\approx\\frac{2vf}{c}$，选 D。只算一次频移会得 $vf/c$（C）；知道要算两次但把靠近误判为频率降低会得负值（A、B）。",
+      "tags": [
+        "doppler-effect",
+        "radar",
+        "reflection",
+        "approaching-source"
+      ],
+      "covers": [
+        "doppler"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "doppler",
+          "why": "知道反射要算两次频移，但把靠近误判为频率降低（符号取负）；汽车靠近时反射波频率升高，$\\Delta f$ 应为正。"
+        },
+        "B": {
+          "gap": "doppler",
+          "why": "只算了一次频移（$\\pm vf/c$）且符号取负；反射过程包含“车接收”和“车作波源再发射”两次多普勒效应，且靠近应使频率升高，应为 $+2vf/c$。"
+        },
+        "C": {
+          "gap": "doppler",
+          "why": "只算了一次多普勒频移（$vf/c$，漏了反射后再产生一次同向频移）；反射波的频移是 $2vf/c$。"
+        }
+      },
+      "review_note": "配图（汽车与雷达测速仪示意图）未被自动裁出（draft 无 q29-fig*.png），暂用整题截图作为 figure（p1-2024m-tz2-q29-full.png）；图中汽车朝探测器运动与题干一致，不影响作答。"
+    },
+    {
+      "id": "p1-2024m-tz2-q30",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 30,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "等密度双行星的引力势比较",
+      "syllabus": "6.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two planets X and Y have equal density. Planet X has a larger radius than planet Y.\n\nAt which position is the gravitational potential most negative?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q30-full.png",
+        "alt": "示意图（整题截图）：左为半径较小的行星 Y，其表面左侧标 A、右侧标 B；右为半径较大的行星 X，其表面左侧标 C、右侧标 D；X 与 Y 两中心之间的距离用双向箭头标出（X 半径约为 Y 的两倍）。",
+        "caption": "两行星与位置 A–D"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Position A",
+        "B": "Position B",
+        "C": "Position C",
+        "D": "Position D"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "均匀球体表面的引力势 $V=-\\frac{GM}{R}=-\\frac{4}{3}\\pi G\\rho R^{2}$：密度 $\\rho$ 相同时，半径越大表面势越负。X 的半径大于 Y，故 C、D（X 表面）处由 X 产生的势比 A、B（Y 表面）处由 Y 产生的势更负。C、D 处 X 的贡献相同，但 C 更靠近 Y，Y 的负势贡献在 C 处更大，所以叠加后 C 处总势最负，选 C。",
+      "tags": [
+        "gravitational-potential",
+        "uniform-density",
+        "superposition",
+        "planets"
+      ],
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "gravitational-field",
+          "why": "以为行星越小/在 Y 表面势越负；等密度时表面势 $V\\propto-R^{2}$，Y 半径小，其自身表面势的绝对值反而比 X 小。"
+        },
+        "B": {
+          "gap": "gravitational-field",
+          "why": "只看到 B 离 X 较近，却忽略了 B 仍在半径较小的 Y 表面：Y 自身的 $V=-\\frac{4}{3}\\pi G\\rho R_Y^{2}$ 比 X 表面的势小得多，总势不如 C 负。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "只比较了 X 自身的势（C、D 相同），忽略 Y 的引力势贡献；C 比 D 更靠近 Y，Y 产生的负势在 C 处更大，故 C 更负。"
+        }
+      },
+      "review_note": "配图（两行星与 A–D 位置示意图）未被自动裁出（draft 无 q30-fig*.png），暂用整题截图作为 figure（p1-2024m-tz2-q30-full.png）；选项为图中标出的位置，已写成 Position A–D。"
+    },
+    {
+      "id": "p1-2024m-tz2-q31",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 31,
+        "page": 20,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "等势线与正电荷的初始运动方向",
+      "syllabus": "5.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A positively charged particle is positioned in an electric field. Three equipotential lines are shown. The particle is released.\n\nWhat is the initial direction of the velocity of the particle?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q31-fig1.png",
+        "alt": "等势线图：三条等势线从上到下依次标为 −10 V、−20 V、−30 V，中间的 −20 V 等势线水平；带正电的粒子位于 −20 V 线上，从粒子处引出四个方向箭头 A（左上）、B（竖直向上）、C（竖直向下）、D（左下）。",
+        "caption": "等势线与四个可能方向"
+      },
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024m-tz2-q31-options.png",
+        "alt": "整题截图；选项 A–D 是等势线图中从带电粒子引出的四个方向箭头：A 斜向左上、B 竖直向上、C 竖直向下、D 斜向左下。"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "电场线垂直于等势线，且由高电势指向低电势。粒子所在处的 −20 V 等势线是水平的，故该处电场竖直向下（由 −10 V 一侧指向 −30 V 一侧）。正电荷受力方向与电场同向，释放后初速度沿受力方向，即竖直向下，对应 C。A、B 指向高电势（−10 V）一侧，方向反了；D 不再垂直于粒子所在的水平 −20 V 等势线。",
+      "tags": [
+        "equipotential",
+        "electric-field",
+        "positive-charge",
+        "field-direction"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "把正电荷受力方向当成由低电势指向高电势（指向 −10 V 一侧），且误以为 E 沿等势线切向；电场应垂直于等势线并由高电势指向低电势。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "把电场方向当成由 −20 V 指向 −10 V（高电势），或以为正电荷向高电势运动；正电荷受力沿电场方向，即指向低电势（向下）。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "知道要指向低电势（向下），却把方向当作沿倾斜的等势线/向斜下方；在粒子所在处 −20 V 线水平，E 垂直于它，初速度应竖直向下（C）。"
+        }
+      },
+      "review_note": "本题选项为图中从粒子引出的四个方向箭头（非文字），故 option_mode=image；figure 用自动裁出的等势线图 q31-fig1（含 A–D 箭头与 −10/−20/−30 V 标注），options_image 用整题截图以便对照选项。"
+    },
+    {
+      "id": "p1-2024m-tz2-q32",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 32,
+        "page": 20,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "场的概念与超距作用",
+      "syllabus": "10.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Which new concept was required to understand action at a distance?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Wave motion",
+        "B": "Atomic theory",
+        "C": "Tunnelling",
+        "D": "Fields"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "牛顿力学中引力等作用被视为物体间的“超距作用”，难以解释力如何跨越空间传递。法拉第等人引入“场”的概念：电荷或质量在周围空间激发场，另一物体与所在处的场相互作用而间接受力，从而不需要瞬时超距传递，选 D。波是振动与能量的传播，原子论说明物质由微粒构成，隧穿是量子粒子穿过势垒的概率现象，都不是为解决超距作用而引入的概念。",
+      "tags": [
+        "fields",
+        "action-at-a-distance",
+        "concept",
+        "history"
+      ],
+      "covers": [
+        "electric-field",
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "把“力通过波动传播”当成解决超距作用的概念；波是振动/能量的传播，而场描述的是空间每一点的性质，物体与局域场相互作用。"
+        },
+        "B": {
+          "gap": "particles",
+          "why": "以为原子论能解释超距作用；原子论只说明物质由微粒组成，并未解释不接触的物体间作用如何传递。"
+        },
+        "C": {
+          "gap": "energy-levels",
+          "why": "把量子隧穿当成作用传递的机制；隧穿是微观粒子穿过势垒的概率，与宏观的超距作用无关。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q33",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 33,
+        "page": 21,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "线框穿过磁场的感应电流图像",
+      "syllabus": "11.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A square loop of wire of width $w$ is pulled at a constant velocity $v$ through a magnetic field of width $2w$.\n\nWhich of the following shows the variation of current $I$ in the loop with time $t$?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q33-full.png",
+        "alt": "题干示意图（整题截图）：边长为 w 的正方形线框以速度 v 向右运动；磁场区域用 × 表示（垂直纸面向里），宽度标为 2w；左侧实线为进入前的线框，右侧虚线为穿出磁场后的线框。",
+        "caption": "线框穿过宽 2w 的磁场"
+      },
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024m-tz2-q33-options.png",
+        "alt": "选项 A–D 为感应电流 I 随时间 t 的图像：A 为前半段正矩形、后半段负矩形，中间无零电流间隔；B 为两个同向的正矩形脉冲，中间有零电流段；C 为先正矩形、再零电流、最后负矩形；D 为从零线性上升、保持、再线性下降的梯形波。"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "设线框宽 $w$、磁场宽 $2w$，线框以 $v$ 匀速穿过，总过程分三段：①进入阶段（用时 $w/v$）只有前边在磁场中切割磁感线，磁通增大，产生恒定感应电流（方向设为正）；②线框完全在磁场内（用时 $w/v$）磁通不变，感应电流为零；③穿出阶段（用时 $w/v$）只有后边在磁场中，磁通减小，感应电流反向且大小相同。之后线框离开磁场，电流为零。故图像为“正矩形—零—负矩形”，选 C。A 漏掉了完全在磁场内的零电流段，B 把穿出时的电流方向当成与进入时相同，D 把电流画成与磁通成正比（匀速运动时磁通变化率恒定，应为矩形波）。",
+      "tags": [
+        "electromagnetic-induction",
+        "lenz-law",
+        "faraday-law",
+        "graph"
+      ],
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "emf-internal-resistance",
+          "why": "以为线框一进磁场就产生正向电流、一出磁场立刻反向，中间没有零电流间隔；忽略了磁场宽 $2w>w$，线框完全在磁场内时磁通不变、无感应电流。"
+        },
+        "B": {
+          "gap": "emf-internal-resistance",
+          "why": "只画了两次同向的正电流脉冲，以为进入与穿出磁场产生的感应电流方向相同；进入时磁通增大、穿出时磁通减小，由楞次定律两者电流反向。"
+        },
+        "D": {
+          "gap": "emf-internal-resistance",
+          "why": "把感应电流当成与磁通量（或位置）成正比而画成梯形/三角波；匀速运动时磁通变化率 $\\Delta\\Phi/\\Delta t$ 恒定，感应电动势与电流应为恒定矩形波。"
+        }
+      },
+      "review_note": "自动裁图把选项 A 的图像误当作题干插图（draft q33-fig1 实为选项 A），题干示意图未单独裁出，figure 暂用整题截图（p1-2024m-tz2-q33-full.png）；options_image（p1-2024m-tz2-q33-options.png）为仅含 A–D 四个 I–t 图像的裁剪图（由整题截图裁出）。"
+    },
+    {
+      "id": "p1-2024m-tz2-q34",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 34,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "理想升压变压器的有效值电压",
+      "syllabus": "11.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An ideal step-up transformer has 500 turns on the primary coil and 2000 turns on the secondary coil. An alternating voltage with peak value of $250\\,\\mathrm{V}$ is supplied to the primary coil.\n\nWhat is the rms voltage on the secondary coil?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$500\\,\\mathrm{V}$",
+        "B": "$500\\sqrt{2}\\,\\mathrm{V}$",
+        "C": "$1000\\,\\mathrm{V}$",
+        "D": "$1000\\sqrt{2}\\,\\mathrm{V}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "理想变压器 $\\frac{V_{\\mathrm{s}}}{V_{\\mathrm{p}}}=\\frac{N_{\\mathrm{s}}}{N_{\\mathrm{p}}}=\\frac{2000}{500}=4$，两侧峰值之比也为 4，故二次侧峰值 $V_{\\mathrm{s,peak}}=4\\times250=1000\\,\\mathrm{V}$。有效值 $V_{\\mathrm{rms}}=\\frac{V_{\\mathrm{peak}}}{\\sqrt{2}}=\\frac{1000}{\\sqrt{2}}=500\\sqrt{2}\\,\\mathrm{V}\\approx707\\,\\mathrm{V}$，选 B。C 把二次侧峰值直接当成有效值；A 把 1000 V 除以 2；D 则把有效值到峰值的换算方向弄反（乘了 $\\sqrt{2}$）。",
+      "tags": [
+        "transformer",
+        "turns-ratio",
+        "rms",
+        "peak-voltage"
+      ],
+      "covers": [
+        "power-efficiency",
+        "circuit-analysis"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "circuit-analysis",
+          "why": "得到二次侧峰值 1000 V 后除以 2（误以为有效值是峰值的一半），得 500 V；正弦交流有效值应为峰值除以 $\\sqrt{2}$。"
+        },
+        "C": {
+          "gap": "circuit-analysis",
+          "why": "只做了匝数比 $4\\times250=1000\\,\\mathrm{V}$，把二次侧峰值直接当成有效值，忘了峰值→有效值要除以 $\\sqrt{2}$。"
+        },
+        "D": {
+          "gap": "circuit-analysis",
+          "why": "把匝数比得到的 1000 V 当成有效值又乘 $\\sqrt{2}$ 当作峰值（换算方向反了）；应由峰值 1000 V 除以 $\\sqrt{2}$ 得有效值。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q35",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 35,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "半波整流与电容滤波的电压图像",
+      "syllabus": "11.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "An ac generator rotating with period $T$ is placed into a circuit with a resistor, a diode, and a capacitor.\n\nWhich graph shows the variation of potential difference $V$ across terminals X and Y with time $t$?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q35-full.png",
+        "alt": "电路图（整题截图）：交流发电机上端经一个二极管（阳极在左、阴极在右）接到上节点，上节点与下端之间并联一个电容器和一个电阻；输出端 X 接上节点、Y 接下节点（与发电机下端相连）。",
+        "caption": "二极管整流与电容滤波电路"
+      },
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024m-tz2-q35-options.png",
+        "alt": "选项 A–D 为 X、Y 间电压 V 随时间 t 的图像：A 每 T/2 出现一个充电峰（纹波周期 T/2）；B 每 T 出现一个充电峰，其后电压缓慢下降、二极管截止期间不降到零；C 虚线电源每 T 出现一个宽正峰，实线随之缓慢起伏；D 每 T 只有一个半波脉冲，脉冲之间电压降到零。"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "二极管只允许电流单向通过，发电机负半周时二极管截止，故只有每个周期正半周（峰值附近）电源才给电容充电，充电峰每隔 $T$ 出现一次；其余时间电容通过电阻 $R$ 缓慢放电，输出电压按指数规律下降但不为零，下一个正半周峰值附近再充电。输出是周期为 $T$、带锯齿状纹波的平滑直流，符合 B。A 是每 $T/2$ 充一次（全波整流）的纹波；C 把负半周也画成能充电/输出紧跟电源，不符合单向导电；D 没有电容平滑，是半波整流后的脉动电压。",
+      "tags": [
+        "rectification",
+        "diode",
+        "capacitor",
+        "smoothing",
+        "graph"
+      ],
+      "covers": [
+        "circuit-analysis",
+        "capacitance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "circuit-analysis",
+          "why": "把电路当成全波整流，以为每 $T/2$ 就充电一次（纹波周期 $T/2$）；单个二极管只允许一个方向导通，负半周被阻断，充电峰应每 $T$ 一次。"
+        },
+        "C": {
+          "gap": "capacitance",
+          "why": "把电容的充放电时机画错：让输出在负半周仍随电源上升/把电源画成每 T 一个宽正峰；实际二极管截止期间电容只通过 R 缓慢放电，只有电源正峰附近才充电。"
+        },
+        "D": {
+          "gap": "capacitance",
+          "why": "忽略了电容的平滑（储能）作用，把输出画成每 T 一个半波脉冲且降到零；并联电容会在电源电压下降后经 R 缓慢放电，维持电压不归零。"
+        }
+      },
+      "review_note": "自动裁图未单独裁出电路图（draft 仅有 q35-fig1～4 即四个选项图像），figure 暂用整题截图（p1-2024m-tz2-q35-full.png）；options_image（p1-2024m-tz2-q35-options.png）为仅含 A–D 四个 V–t 图像的裁剪图（由整题截图裁出）。"
+    },
+    {
+      "id": "p1-2024m-tz2-q36",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 36,
+        "page": 23,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "RC 放电电路功率的时间衰减",
+      "syllabus": "11.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A charged capacitor is placed into a circuit with a resistor and an open switch. The time constant of the circuit is $\\tau$.\n\nWhen the switch is closed at time $t=0$ the initial power dissipated by the resistor is $P_0$.\n\nWhat is $\\dfrac{\\text{power dissipated by the resistor at }t=\\tau}{P_0}$?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q36-full.png",
+        "alt": "电路图（整题截图）：充电后的电容器、电阻与一个打开的开关串联成单回路（电容器在上方支路，电阻在下方支路，开关在左侧支路）。",
+        "caption": "电容器经电阻放电电路"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{1}{\\sqrt{e}}$",
+        "B": "$\\dfrac{1}{e}$",
+        "C": "$\\dfrac{1}{e^{2}}$",
+        "D": "$0$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "放电时电容器电压 $V=V_0e^{-t/\\tau}$，电阻两端电压同样按 $e^{-t/\\tau}$ 衰减。电阻功率 $P=\\frac{V^{2}}{R}=P_0e^{-2t/\\tau}$，故 $t=\\tau$ 时 $\\frac{P}{P_0}=e^{-2\\cdot1}=\\frac{1}{e^{2}}$，选 C。B 误把功率当成与电压的一次方成正比；A 是 $e^{-1/2}$ 的错误指数；D 误以为经过一个时间常数电容已放完电（实际只降到约 37%）。",
+      "tags": [
+        "capacitor-discharge",
+        "time-constant",
+        "power",
+        "exponential-decay"
+      ],
+      "covers": [
+        "capacitance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "capacitance",
+          "why": "把功率衰减当成 $e^{-t/(2\\tau)}$ 或对 $P\\propto e^{-t/\\tau}$ 再开方，得 $e^{-1/2}=1/\\sqrt{e}$；正确 $P=\\frac{V^{2}}{R}\\propto e^{-2t/\\tau}$。"
+        },
+        "B": {
+          "gap": "capacitance",
+          "why": "把功率当成与电压成正比（$P=P_0e^{-t/\\tau}$），忘了 $P=\\frac{V^{2}}{R}$ 中电压要平方；应得 $e^{-2t/\\tau}$。"
+        },
+        "D": {
+          "gap": "capacitance",
+          "why": "以为经过一个时间常数 $\\tau$ 电容就完全放完电；$\\tau$ 只是电压降到 $1/e$ 所需时间，$t=\\tau$ 时功率为 $P_0/e^{2}$ 而非 0。"
+        }
+      },
+      "review_note": "自动裁图 q36-fig1 只含电路右上部分（缺开关与左侧导线），不完整，暂用整题截图作为 figure（p1-2024m-tz2-q36-full.png）；电路与题干一致，不影响作答。"
+    },
+    {
+      "id": "p1-2024m-tz2-q37",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 37,
+        "page": 24,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "光电效应的瞬时性、光强与动能",
+      "syllabus": "12.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Light of intensity $I$ and frequency $f$, which is above the threshold frequency, is directed at a polished metal surface. The following three claims are made about electrons ejected from the surface.\n\nI. The ejection is almost instantaneous.\nII. The number ejected is proportional to $I$.\nIII. Their kinetic energy is equal to Planck's constant multiplied by $f$.\n\nWhich statements are correct?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "光电效应中，只要 $f$ 高于截止频率，电子吸收一个光子后几乎立即逸出（I 正确）；入射光强 $I$ 越大，单位时间到达表面的光子数越多，逸出的光电子数成正比增加（II 正确）；但电子最大初动能 $E_{\\mathrm{k,max}}=hf-\\Phi$，需扣除逸出功 $\\Phi$，并不等于 $hf$（III 错误）。故 I、II 正确，选 A。",
+      "tags": [
+        "photoelectric-effect",
+        "threshold-frequency",
+        "work-function",
+        "intensity"
+      ],
+      "covers": [
+        "photoelectric-effect"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "photoelectric-effect",
+          "why": "把 III 当成正确——以为光子能量 $hf$ 全部变成光电子动能，忘了扣除金属的逸出功 $\\Phi$（应为 $hf-\\Phi$）；同时漏掉了“光电子数与光强成正比”这一正确结论（II）。"
+        },
+        "C": {
+          "gap": "photoelectric-effect",
+          "why": "认为 I 不成立（以为弱光要累积一段时间能量才有电子逸出），又把最大初动能误当成 $hf$；实际光电效应几乎瞬时，动能应为 $hf-\\Phi$。"
+        },
+        "D": {
+          "gap": "photoelectric-effect",
+          "why": "把 III 也判为正确，忽略了电子逸出需克服逸出功 $\\Phi$，$E_{\\mathrm{k,max}}=hf-\\Phi<hf$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q38",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 38,
+        "page": 24,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "位置不确定度与能量不确定度",
+      "syllabus": "12.1",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "The uncertainty in an electron's position is $x$.\n\nWhat is the uncertainty in the electron's energy?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{h}{16\\pi x m_{\\mathrm{e}}}$",
+        "B": "$\\dfrac{h}{16\\pi x^{2}m_{\\mathrm{e}}}$",
+        "C": "$\\dfrac{h^{2}}{32\\pi^{2}x m_{\\mathrm{e}}^{2}}$",
+        "D": "$\\dfrac{h^{2}}{32\\pi^{2}x^{2}m_{\\mathrm{e}}}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "海森堡不确定关系 $\\Delta x\\,\\Delta p\\ge\\frac{h}{4\\pi}$，取最小值 $\\Delta p=\\frac{h}{4\\pi x}$。电子非相对论动能 $E=\\frac{p^{2}}{2m_{\\mathrm{e}}}$，故能量不确定度 $\\Delta E\\approx\\frac{(\\Delta p)^{2}}{2m_{\\mathrm{e}}}=\\frac{h^{2}}{16\\pi^{2}x^{2}}\\cdot\\frac{1}{2m_{\\mathrm{e}}}=\\frac{h^{2}}{32\\pi^{2}x^{2}m_{\\mathrm{e}}}$，选 D。A、B 都没有把 $\\Delta p$ 平方；C 虽把 $h$ 平方，却漏了 $x$ 的平方并把 $m_{\\mathrm{e}}$ 也平方，量纲不对。",
+      "tags": [
+        "uncertainty-principle",
+        "heisenberg",
+        "kinetic-energy",
+        "dimensional-analysis"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "units-si",
+          "why": "只把 $\\Delta p=\\frac{h}{4\\pi x}$ 除以 $m$（当成 $\\Delta E=\\Delta p/m$ 或没有平方动量），未用 $E=\\frac{p^{2}}{2m}$；量纲也不是能量。"
+        },
+        "B": {
+          "gap": "particles",
+          "why": "把 $x$ 平方了却漏了把 $h$ 平方：由 $\\Delta p=\\frac{h}{4\\pi x}$ 得 $\\Delta p\\propto h/x$，平方后应出现 $h^{2}/(16\\pi^{2}x^{2})$ 再除以 $2m_{\\mathrm{e}}$。"
+        },
+        "C": {
+          "gap": "units-si",
+          "why": "$h$ 平方正确，但 $x$ 没平方、还把 $m_{\\mathrm{e}}$ 平方并留在分母，相当于把 $E=\\frac{p^{2}}{2m}$ 误写成含 $m^{2}$ 的形式；正确应为 $\\frac{h^{2}}{32\\pi^{2}x^{2}m_{\\mathrm{e}}}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q39",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 39,
+        "page": 25,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "半衰期倒推核数与衰变活度",
+      "syllabus": "7.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A radioactive substance has a half-life of $5$ hours and a decay constant $\\lambda$. At time $t=20$ hours $N$ nuclei are present in the sample.\n\nWhat was the activity of the sample at time $t=5$ hours?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$4N\\lambda$",
+        "B": "$8N\\lambda$",
+        "C": "$\\dfrac{4N}{\\lambda}$",
+        "D": "$\\dfrac{8N}{\\lambda}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "半衰期 $T_{1/2}=5\\,\\mathrm{h}$，从 $t=5\\,\\mathrm{h}$ 到 $t=20\\,\\mathrm{h}$ 经过 $15\\,\\mathrm{h}=3T_{1/2}$，故 $N(5\\,\\mathrm{h})=2^{3}N(20\\,\\mathrm{h})=8N$。活度 $A=\\lambda N$，所以 $t=5\\,\\mathrm{h}$ 时 $A=\\lambda\\cdot8N=8N\\lambda$，选 B。A、C 把 15 h 误当成 2 个半衰期（$2^{2}=4$）；C、D 把 $A=\\lambda N$ 误记成 $A=N/\\lambda$。",
+      "tags": [
+        "radioactive-decay",
+        "half-life",
+        "activity",
+        "decay-constant"
+      ],
+      "covers": [
+        "radioactive-decay"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "radioactive-decay",
+          "why": "把 5 h 到 20 h 的 15 h 当成 2 个半衰期（$2^{2}=4$），而实际 $15/5=3$ 个半衰期，应乘 $2^{3}=8$。"
+        },
+        "C": {
+          "gap": "radioactive-decay",
+          "why": "把活度公式记反成 $A=N/\\lambda$，且半衰期个数也错算成 2 个（得 $4N/\\lambda$）；应为 $A=\\lambda N$ 且 $N_{5\\mathrm{h}}=8N$。"
+        },
+        "D": {
+          "gap": "radioactive-decay",
+          "why": "核数倒推对了（$8N$），但把 $A=\\lambda N$ 误记成 $A=N/\\lambda$；活度与衰变常数是相乘关系。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q40",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 40,
+        "page": 25,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "电子衍射测核半径与核密度",
+      "syllabus": "7.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "High speed electrons are directed at nuclei X. A graph of the variation of electron intensity with diffraction angle $\\theta$ is shown for nuclei X. The minimum intensity occurs at $\\theta=\\theta_{\\min}$.\n\nElectrons of the same speed are directed at nuclei Y which have double the diameter of nuclei X.\n\nWhat is correct about the nuclear density of Y and $\\theta_{\\min}$ for Y?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q40-full.png",
+        "alt": "电子衍射强度随衍射角 θ 变化的曲线图（整题截图）：电子强度先下降后上升，在 θ=θ_min 处出现极小值，该处以虚线对应横轴上的 θ_min；下方为“Nuclear density of Y / θ_min for Y”两列选项表（A–D）。",
+        "caption": "电子衍射强度极小与选项表"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Nuclear density of Y: same as X; $\\theta_{\\min}$ for Y: decrease",
+        "B": "Nuclear density of Y: same as X; $\\theta_{\\min}$ for Y: increase",
+        "C": "Nuclear density of Y: more than X; $\\theta_{\\min}$ for Y: decrease",
+        "D": "Nuclear density of Y: more than X; $\\theta_{\\min}$ for Y: increase"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "电子衍射的极小角满足 $\\theta_{\\min}\\propto\\frac{\\lambda}{D}$（$D$ 为核直径，$\\lambda$ 为电子的德布罗意波长；电子速度相同则 $\\lambda$ 相同）。Y 的直径是 X 的 2 倍，故 $\\theta_{\\min}$ 减小（约减半）。另一方面，核半径 $R=r_0A^{1/3}$、质量 $M\\approx Am_{\\mathrm{u}}$，核密度 $\\rho=\\frac{M}{\\frac{4}{3}\\pi R^{3}}=\\frac{3m_{\\mathrm{u}}}{4\\pi r_0^{3}}$ 与质量数 $A$ 无关，各种原子核的密度近似相同，故 Y 的核密度与 X 相同。选 A。B 把 $\\theta_{\\min}$ 与直径的关系搞反；C、D 误以为核越大密度越大。",
+      "tags": [
+        "electron-diffraction",
+        "nuclear-radius",
+        "nuclear-density",
+        "de-broglie"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "核密度判断对（与 X 相同），但把 $\\theta_{\\min}$ 与核直径的关系搞反；$\\theta_{\\min}\\propto\\lambda/D$，Y 的直径加倍会使 $\\theta_{\\min}$ 减小。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "知道 $\\theta_{\\min}$ 减小，却以为核越大（核子越多）密度越大；由 $R=r_0A^{1/3}$、$M\\propto A$ 得核密度与 $A$ 无关，Y 与 X 相同。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "两方面都错：以为大核密度更大（忽略 $R\\propto A^{1/3}$ 使密度近似恒定），又把 $\\theta_{\\min}\\propto1/D$ 记反成随直径增大而增大。"
+        }
+      },
+      "review_note": "自动裁图 q40-fig1 底部把横轴标注 θ_min 的下标截掉，不完整，暂用整题截图作为 figure（p1-2024m-tz2-q40-full.png）；曲线与选项表均与题干一致，不影响作答。"
+    }
+  ],
+  "image_option_questions": [
+    24,
+    31,
+    33,
+    35
+  ],
+  "note": "2024 May Paper 1 (HL) TZ2，q21–q40（part C）。答案以官方 mark scheme key 为准（answer_source=official），逐题与官方答案串核对一致，推导亦与官方答案相符。配图说明：q21、q28、q29、q30、q36、q40 自动裁图不完整或缺失，暂用整题截图作 figure；q24、q31、q33、q35 的选项为图像，记入 image_option_questions（q24/q33/q35 的选项图为仅含选项图像的裁剪图，q31 的选项为图中方向箭头、options_image 用整题截图）。"
+}

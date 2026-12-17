@@ -1,0 +1,933 @@
+{
+  "questions": [
+    {
+      "id": "p1a-2025n-tz1-q21",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 21,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "两端开口管双波节驻波波长",
+      "syllabus": "4.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A standing sound wave is formed in a pipe of length $L$ that is open at both ends. The standing wave has two nodes. What is the wavelength of the standing wave?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{L}{2}$",
+        "B": "$\\frac{2L}{3}$",
+        "C": "$L$",
+        "D": "$2L$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "两端开口的管内，空气柱两端都是位移波腹。驻波有两个波节时，波形为“波腹–波节–波腹–波节–波腹”，共 3 个波腹、2 个波节，即两个半波长：$L=2\\times\\frac{\\lambda}{2}=\\lambda$，故 $\\lambda=L$，选 C。若波长为 $L/2$ 对应 $L=2\\lambda$（4 个波节）；$2L/3$ 对应 $L=3\\lambda/2$（3 个波节）；$2L$ 只是基频（1 个波节）的结果。",
+      "covers": [
+        "standing-waves"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "standing-waves",
+          "why": "把“两个波节”误当成两倍波长的结构（$L=2\\lambda$，实际会有 4 个波节），或把两端开口误按两端固定处理，写出 $\\lambda=L/2$。"
+        },
+        "B": {
+          "gap": "standing-waves",
+          "why": "把两个波节数成第 3 谐波（$L=3\\lambda/2$，实际对应 3 个波节），忽略两端开口管两端应为波腹，得 $\\lambda=2L/3$。"
+        },
+        "D": {
+          "gap": "standing-waves",
+          "why": "只记得两端开口管基频 $L=\\lambda/2$（仅 1 个波节），没有按题目“两个波节”取二次谐波，得 $\\lambda=2L$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q22",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 22,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "重阻尼受迫振动的共振曲线",
+      "syllabus": "4.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A heavily damped oscillator of natural frequency $f_0$ is driven by a periodic force of frequency $f$. Which graph shows how the amplitude of the oscillations varies with $f$?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "p1a-2025n-tz1-q22-options.png",
+        "alt": "选项图（A–D）：四幅振幅 amplitude 随驱动力频率 f 变化的曲线，横轴均标出 0 与 f0；A 在 f=0 处振幅约为峰值的六成、峰较宽且位于 f0 左侧；B 在 f=0 处振幅较低、峰位于 f0 附近且较高；C 在 f=0 处振幅约为峰值的一半、宽峰恰好位于 f0；D 在 f=0 处振幅接近 0，f0 处为极尖锐的高峰"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "受迫振动的振幅–频率曲线由阻尼大小决定：阻尼越大，共振峰越宽、越低，峰位向 $f_0$ 以下偏移（重阻尼时甚至没有明显尖峰）；同时 $f\\to0$ 时振幅趋于静位移 $\\frac{F_0}{k}$，并不为零。图 A 在 $f=0$ 有较大振幅、宽峰位于 $f_0$ 左侧，正是重阻尼特征；D 是轻阻尼的尖锐共振峰，B、C 的峰都在 $f_0$ 且零频振幅被压低。故选 A。",
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "shm",
+          "why": "把重阻尼与轻阻尼特征混淆：认为共振峰仍在 $f_0$、且 $f=0$ 处振幅应很小，选了峰在 $f_0$ 的曲线。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "知道重阻尼使峰变宽变矮，却仍把峰画在 $f_0$、并把零频振幅压低，忽略了阻尼使共振频率低于 $f_0$、且静态位移 $\\frac{F_0}{k}$ 不为零。"
+        },
+        "D": {
+          "gap": "shm",
+          "why": "把“heavily damped”误读为“强共振”，选了只有轻阻尼才出现的、在 $f_0$ 处极高极尖的共振峰。"
+        }
+      },
+      "review_note": "选项 A–D 均为振幅–频率曲线图，options_image 采用整题截图。重阻尼：共振峰宽而低、峰位低于 $f_0$、$f=0$ 时振幅 $\\frac{F_0}{k}$ 明显不为零，只有图 A 同时满足；与官方 key A 一致。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q23",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 23,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "运动声源的多普勒频移与波前",
+      "syllabus": "9.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A source S of a sound wave is moving at a constant velocity along a line joining stationary observers X and Y. The diagram shows consecutive wavefronts of the sound.\n\nConsider the following statements:\n\nI. More wavefronts pass X in a unit time than Y.\nII. The speed of the wavefronts is greater at X than at Y.\nIII. The wavelength of the sound at X is less than the wavelength at Y.\n\nWhich statements are correct?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q23-fig1.png",
+        "alt": "题干配图（原卷）：声源 S 沿水平连线向左运动（黑色箭头指向 X 一侧）；X 位于 S 左侧、Y 位于 S 右侧；波前为一组偏心圆，X 一侧波前密集，Y 一侧波前稀疏"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "声源 S 朝 X 运动、远离 Y：X 处波前被压缩，波长变短（III 正确），单位时间到达 X 的波前数（即频率）增多，故 I 正确。声波的波速由介质决定，与声源运动无关，X、Y 两处波速相同，故 II 错误。因此 I、III 正确，选 B。",
+      "covers": [
+        "doppler"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "doppler",
+          "why": "正确判断 I，但误以为 X 处波前被“挤快”所以波速更大，把频率升高当成波速增大，错选了 II。"
+        },
+        "C": {
+          "gap": "doppler",
+          "why": "看出 X 处波前密、波长变短，却把“波前更密”误推成波速更大，并且漏掉了“单位时间波前数更多”的判断，只凑出 II、III。"
+        },
+        "D": {
+          "gap": "doppler",
+          "why": "把 I、II、III 全判为正确，尤其误认为波速随声源运动改变；实际上 $v=f\\lambda$ 中 $v$ 只由介质决定，是 $f$ 升高、$\\lambda$ 减小。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q24",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 24,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "引力场中探测器的加速度方向",
+      "syllabus": "6.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "A space probe moves in a gravitational field. No other forces than the gravitational force act on the probe. At one instant, the probe is at point P. The diagram shows the path of the probe and the gravitational field line through P.\n\nWhat is the direction of the acceleration of the probe at P?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q24-fig1.png",
+        "alt": "题干配图（原卷）：探测器的曲线轨迹（虚线，带运动方向箭头）与过 P 点的引力场线（实线曲线，带箭头）相交于 P，两者在 P 点并不相切"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Tangent to the path of the probe",
+        "B": "Perpendicular to the path of the probe",
+        "C": "Tangent to the gravitational field line through P",
+        "D": "Perpendicular to the gravitational field line through P"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "探测器只受引力作用，由牛顿第二定律 $F=ma$，加速度方向与引力（即该处引力场方向）相同。引力场线的切线方向就是该点的引力场方向，因此过 P 点的加速度沿引力场线的切线方向，选 C。轨迹的切线方向只是速度方向；加速度也不垂直于场线。",
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "gravitational-field",
+          "why": "把加速度方向当成运动方向（速度沿轨迹切线），忽略合力沿引力场线，混淆了 $v$ 与 $a$ 的方向。"
+        },
+        "B": {
+          "gap": "orbital-motion",
+          "why": "把曲线运动误当成匀速圆周运动，认为加速度必垂直于轨迹；实际上加速度方向由合力（沿场线）决定，并非由轨迹切线决定。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "把“沿场线”记反，误以为引力（加速度）总垂直于场线或等势面；场线方向本身就是场强与引力的方向。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q25",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 25,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "网格图读数与卫星动能比",
+      "syllabus": "6.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two satellites X and Y with the same mass orbit a planet. The scaled diagram shows the orbits of the satellites.\n\nWhat is $\\frac{\\text{kinetic energy of X}}{\\text{kinetic energy of Y}}$?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q25-fig1.png",
+        "alt": "题干配图（原卷）：10×10 方格图，行星位于中心；内侧圆为 orbit of X，半径约 2 格；外侧圆为 orbit of Y，半径约 4 格"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "9"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "由缩放方格图读得 $r_X=2$ 格、$r_Y=4$ 格，即 $r_Y=2r_X$。圆轨道上引力提供向心力：$\\frac{GMm}{r^2}=\\frac{mv^2}{r}\\Rightarrow v^2=\\frac{GM}{r}$，故动能 $E_k=\\frac12mv^2=\\frac{GMm}{2r}\\propto\\frac1r$。两卫星质量相同，所以 $\\frac{E_{kX}}{E_{kY}}=\\frac{r_Y}{r_X}=2$，选 A。",
+      "covers": [
+        "orbital-motion",
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "orbital-motion",
+          "why": "把轨道半径误读为 X 约 2 格、Y 约 6 格（比 3），或用了 $E_k\\propto1/r$ 却把 $r_Y/r_X$ 当成 3，得到 3；正确读数比是 4:2=2。"
+        },
+        "C": {
+          "gap": "orbital-motion",
+          "why": "混淆动能与引力/势能的标度，误以为 $E_k\\propto1/r^2$（或由 $v\\propto1/r$ 得 $E_k\\propto v^2\\propto1/r^2$），代入 $r_Y/r_X=2$ 得 4。"
+        },
+        "D": {
+          "gap": "orbital-motion",
+          "why": "把半径比误读成 3，又用平方反比 $E_k\\propto1/r^2$（或把动能当 $E_k\\propto r^2$）得 $3^2=9$；正确应为一次反比、半径比 2。"
+        }
+      },
+      "review_note": "由方格图读数：行星中心位于网格中央，X 轨道半径约 2 格、Y 轨道半径约 4 格，$r_Y/r_X=2$；$E_k=\\frac{GMm}{2r}\\propto1/r$，故比值 2，与官方 key A 一致。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q26",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 26,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "等量异号点电荷中点场强叠加",
+      "syllabus": "5.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Two point charges, $+Q$ and $-Q$, are at a distance $d$ from each other.\n\nWhat is the magnitude of the electric field strength midway between the charges?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Zero",
+        "B": "$\\frac{2kQ}{d^2}$",
+        "C": "$\\frac{4kQ}{d^2}$",
+        "D": "$\\frac{8kQ}{d^2}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "中点到两电荷的距离均为 $d/2$。$+Q$ 在中点产生的场背离它、指向 $-Q$；$-Q$ 产生的场也指向 $-Q$。两者方向相同，大小各为 $E_1=\\frac{kQ}{(d/2)^2}=\\frac{4kQ}{d^2}$，故合场强 $E=2E_1=\\frac{8kQ}{d^2}$，选 D。",
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "以为等量异号电荷在中点“对称抵消”，把电场当标量直接相减，或误套等量同号电荷中点为零的结论，得零。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "把两电荷间距 $d$ 直接当代入公式的距离，且只算一个电荷的场 $\\frac{kQ}{d^2}$ 再乘 2，没有用 $r=d/2$ 的平方反比，得 $\\frac{2kQ}{d^2}$。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "正确用 $r=d/2$ 算出一个电荷的场 $\\frac{4kQ}{d^2}$，却忘了两电荷的场同向要相加，只取了一个电荷的贡献。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q27",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 27,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "匀强电场中两点间的电势差",
+      "syllabus": "5.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Two points R and S are in a uniform electric field of strength $E$, directed vertically downwards. The horizontal distance from R to S is $\\Delta x$, and the vertical distance from R to S is $\\Delta y$.\n\nThe electric potential at R is zero. What is the electric potential at S?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q27-full.png",
+        "alt": "题干与配图（原卷）：四条竖直向下的电场线（标 E）；点 R 与点 S，S 位于 R 的右上方，水平间距标为 Δx、竖直间距标为 Δy；R 点电势为零"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$E\\sqrt{\\Delta x^2+\\Delta y^2}$",
+        "B": "$E\\Delta y$",
+        "C": "$-E\\sqrt{\\Delta x^2+\\Delta y^2}$",
+        "D": "$-E\\Delta y$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "匀强电场中两点电势差只由沿场线方向的位移决定：$V_S-V_R=-E\\,\\Delta s_\\parallel$。场强竖直向下，S 在 R 上方 $\\Delta y$，是逆着场线移动，电势升高，故 $V_S-V_R=+E\\Delta y$；水平位移 $\\Delta x$ 与场线垂直，不贡献电势差。由 $V_R=0$ 得 $V_S=E\\Delta y$，选 B。",
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "用两点间直线距离 $\\sqrt{\\Delta x^2+\\Delta y^2}$ 代替沿场线方向的位移，把 E 乘上斜边并取正，多算了与场垂直的水平位移 $\\Delta x$。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "既错误地用斜边距离代替有效位移，又把“逆场线移动电势升高”的符号弄反，得 $-E\\sqrt{\\Delta x^2+\\Delta y^2}$。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "知道只用 $\\Delta y$ 但符号错：误认为沿场线向下电势升高或机械套用 $V=-Ed$；S 在 R 上方（逆场线），电势应为正 $+E\\Delta y$。"
+        }
+      },
+      "review_note": "图未自动裁出（draft 无 q27-fig1.png），暂用整题截图作为 figure。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q28",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 28,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "洛伦兹力圆周运动的 R–v 图斜率",
+      "syllabus": "5.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An electron moves with speed $v$ in a region of a uniform magnetic field of strength $B$. The path of the electron is a circle of radius $R$. The graph shows how $R$ varies with $v$.\n\nWhat is the gradient of the graph?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q28-full.png",
+        "alt": "题干与配图（原卷）：R–v 直角坐标图，纵轴为半径 R、横轴为速率 v，图线是过原点的一条倾斜直线"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{m_eB}{e}$",
+        "B": "$\\frac{eB}{m_e}$",
+        "C": "$\\frac{m_e}{eB}$",
+        "D": "$\\frac{e}{m_eB}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "电子在匀强磁场中做圆周运动，洛伦兹力提供向心力：$evB=\\frac{m_ev^2}{R}\\Rightarrow R=\\frac{m_e}{eB}v$。$R$–$v$ 图线是过原点的直线，斜率（gradient）即 $\\frac{m_e}{eB}$，选 C。",
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "变形时把 B 放到了分子（如把洛伦兹力写成 $ev/B$ 或错解 $R=\\frac{m_eB}{e}v$），得斜率 $\\frac{m_eB}{e}$。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "已解出 $R=\\frac{m_ev}{eB}$，却把斜率当成它的倒数 $\\frac{eB}{m_e}$（这其实是回旋角频率 $\\omega$，不是 $R$–$v$ 图斜率）。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "把 $e$ 与 $m_e$ 位置颠倒且把 B 放在分母，得 $\\frac{e}{m_eB}$，相当于把斜率当成了比荷一类的量。"
+        }
+      },
+      "review_note": "图未自动裁出（draft 无 q28-fig1.png），暂用整题截图作为 figure；图中 R–v 图线为过原点的直线，斜率即 $\\frac{m_e}{eB}$，与官方 key C 一致。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q29",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 29,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "正交电磁场速度选择器的速度",
+      "syllabus": "5.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A proton enters a region where electric and magnetic fields are perpendicular to each other. The initial velocity $v$ of the proton is perpendicular to both fields. The path of the proton is not deflected in the fields.\n\nThe proton is replaced by an alpha particle that is also not deflected by the fields. What is the velocity of the alpha particle?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q29-full.png",
+        "alt": "题干与配图（原卷）：垂直纸面向里的匀强磁场（× 阵列）与竖直向下的电场线正交；质子沿水平虚线向右以速度 v 入射，路径不偏转"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{v}{2}$",
+        "B": "$v$",
+        "C": "$2v$",
+        "D": "$4v$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "粒子不偏转时电场力与洛伦兹力平衡：$qE=qvB\\Rightarrow v=\\frac{E}{B}$，该速度只由场强决定，与粒子的电荷量和质量无关。α 粒子电荷为 $2e$、质量约 $4u$，但平衡式两边电荷 $q$ 约去，仍要求 $v=\\frac{E}{B}$，故其速度仍为 $v$，选 B。",
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "认为 α 粒子质量是质子 4 倍、电荷 2 倍，速度要按 $m/q$ 或 $1/2$ 调整，误得 $v/2$；没有意识到平衡条件 $qE=qvB$ 中电荷会约去。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "看到 α 粒子电荷加倍、电场力加倍，便认为速度要加倍以增大洛伦兹力（$qvB$），忽略了电场力也同时加倍，误得 $2v$。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "把 α 粒子电荷当成 $4e$（或把质量数 4 当成电荷数）代入，认为速度与电荷成正比，得 $4v$。"
+        }
+      },
+      "review_note": "图未自动裁出（draft 无 q29-fig1.png），暂用整题截图作为 figure。速度选择器 $v=E/B$ 与电荷、质量无关，α 粒子与质子速度相同，与官方 key B 一致。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q30",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 30,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "增磁时圆环的感应电流与合力",
+      "syllabus": "11.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A conducting ring is perpendicular to a uniform magnetic field directed out of the page.\n\nThe magnitude of the magnetic field strength increases. What are the direction of the conventional current induced in the ring and the net magnetic force on the ring?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q30-full.png",
+        "alt": "题干与配图（原卷）：垂直纸面向外的匀强磁场（圆点 ⊙ 阵列）中放置一个垂直于纸面的导电圆环；环内及环外均分布有表示磁场出纸面的圆点"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Current induced in the ring: clockwise; magnetic force on the ring: zero",
+        "B": "Current induced in the ring: counter-clockwise; magnetic force on the ring: zero",
+        "C": "Current induced in the ring: clockwise; magnetic force on the ring: non-zero",
+        "D": "Current induced in the ring: counter-clockwise; magnetic force on the ring: non-zero"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "穿过圆环向外的磁通量增大，由楞次定律，感应电流的磁场方向向里以反抗磁通增加；由右手螺旋定则，感应电流为顺时针方向。圆环处于匀强磁场中，各小段电流所受安培力 $I\\,\\mathrm{d}\\mathbf{l}\\times\\mathbf{B}$ 沿半径方向向里（使圆环收缩），大小对称、相互抵消，合力为零。故选 A。",
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "emf-internal-resistance",
+          "why": "楞次定律方向判反：以为感应电流要维持向外的原磁通（或右手螺旋用错手），得逆时针；受力部分即使判对为零也不符。"
+        },
+        "C": {
+          "gap": "emf-internal-resistance",
+          "why": "电流方向判对，但以为磁场在增大就会产生净磁力（把“磁通变化”误当“净力”），忽略了匀强磁场中闭合电流环各段安培力对称抵消。"
+        },
+        "D": {
+          "gap": "emf-internal-resistance",
+          "why": "楞次定律方向判反得逆时针，同时又认为变化磁场会产生净磁力，两处都错。"
+        }
+      },
+      "review_note": "自动裁图 q30-fig1.png 只保留了圆环及环内 4 个磁场圆点、丢失环外的磁场圆点，故改用整题截图作为 figure。选项在原卷中是文字表格，已按文本选项写入（不计入 image_option_questions）。环内磁场向外且增大 → 感应电流顺时针；匀强磁场中圆环所受安培力沿半径向里、合力为零，与官方 key A 一致。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q31",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 31,
+        "page": 20,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "磁通图斜率与最大感应电动势",
+      "syllabus": "11.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The graph shows how the magnetic flux linked through a conducting coil varies with time. The coil has only one turn.\n\nWhat is the maximum emf induced in the coil?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q31-full.png",
+        "alt": "题干与配图（原卷）：磁通 magnetic flux/Wb 随时间 time/s 变化的折线图；0–4 s 由 0 线性升至 4 Wb，4–8 s 保持 4 Wb，8–10 s 线性降至 0"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$0.40\\,\\mathrm{V}$",
+        "B": "$1.0\\,\\mathrm{V}$",
+        "C": "$2.0\\,\\mathrm{V}$",
+        "D": "$4.0\\,\\mathrm{V}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "由法拉第电磁感应定律 $\\varepsilon=-N\\frac{\\Delta\\Phi}{\\Delta t}$，$N=1$，感应电动势大小等于 $\\Phi$–$t$ 图线斜率的绝对值。0–4 s 斜率 $=\\frac{4}{4}=1\\ \\mathrm{Wb\\,s^{-1}}$，对应 1.0 V；4–8 s 斜率为 0；8–10 s 斜率大小 $=\\frac{4}{2}=2\\ \\mathrm{Wb\\,s^{-1}}$，对应 2.0 V。最大值为 2.0 V，选 C。",
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "emf-internal-resistance",
+          "why": "用全程平均代替最陡段：$\\frac{4\\ \\mathrm{Wb}}{10\\ \\mathrm{s}}=0.40\\ \\mathrm{V}$，把磁通总量除以总时间当作最大电动势。"
+        },
+        "B": {
+          "gap": "emf-internal-resistance",
+          "why": "只算了 0–4 s 上升段的斜率 $\\frac{4}{4}=1.0\\ \\mathrm{V}$，没有比较 8–10 s 下降段更陡的斜率（$\\frac{4}{2}=2.0\\ \\mathrm{V}$）。"
+        },
+        "D": {
+          "gap": "emf-internal-resistance",
+          "why": "把最大磁通量 4 Wb 直接当作电动势（漏除以时间），或误把 $4\\ \\mathrm{Wb}/1\\ \\mathrm{s}$ 当斜率。"
+        }
+      },
+      "review_note": "自动裁图 q31-fig1.png 切掉了纵轴标题 magnetic flux / Wb 与横轴标题 time / s，故改用整题截图作为 figure。最大斜率在 8–10 s 段，大小 2.0 Wb/s，对应 2.0 V，与官方 key C 一致。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q32",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 32,
+        "page": 20,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "α粒子散射对原子模型的否定",
+      "syllabus": "7.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Which claim about the structure of the atom is falsified by the results of the Geiger–Marsden–Rutherford experiment?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "The nucleus is only made up of positively charged particles.",
+        "B": "The electrons in the atom move in orbits of fixed radius.",
+        "C": "The positive charge occupies all of the atom's volume.",
+        "D": "The electrons in the atom have continuous energy."
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "盖革–马斯登–卢瑟福 α 粒子散射实验中，绝大多数 α 粒子几乎不偏转，少数发生大角度偏转甚至被弹回，说明原子的正电荷和绝大部分质量集中在极小的原子核内，而不是均匀分布在整个原子体积中。因此“正电荷占据原子全部体积”的枣糕模型被否定，选 C。该实验只探测正电荷的分布，不能判定核内是否有中子（A）、电子轨道是否量子化（B）或电子能量是否连续（D），这些分别由后续核物理与原子光谱/能级实验检验。",
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "particles",
+          "why": "误以为散射实验证明了原子核只由带正电的粒子组成；实验只表明正电荷集中在很小的核内，并未否定核内存在中子（中子后来才被发现）。"
+        },
+        "B": {
+          "gap": "energy-levels",
+          "why": "把玻尔模型的“电子在固定半径轨道上运动”当成卢瑟福实验能检验的内容；α 散射只反映正电荷分布，不能判断电子轨道是否量子化。"
+        },
+        "D": {
+          "gap": "energy-levels",
+          "why": "把“电子能量连续”与 α 散射结果混为一谈；电子能量是否连续要由原子光谱、能级实验检验，不是盖革–马斯登–卢瑟福实验的结论。"
+        }
+      },
+      "review_note": "官方 key C；与推导一致。注意 A、B、D 三项均不是该实验所否定的命题（A 关于核内中子、B/D 关于电子轨道与能量量子化，均非 α 散射的检验范围）。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q33",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 33,
+        "page": 21,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "氢原子能级跃迁吸收能量之比",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Some energy levels for a hydrogen atom are shown.\n\nWhat is $\\frac{\\text{energy absorbed in transition X}}{\\text{energy absorbed in transition Y}}$?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q33-full.png",
+        "alt": "题干与配图（原卷）：氢原子 n=1、n=2、n=3 三个能级（diagram not to scale）；跃迁 X 为从 n=1 到 n=3 的吸收，跃迁 Y 为从 n=1 到 n=2 的吸收"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{32}{27}$",
+        "B": "$\\frac{3}{2}$",
+        "C": "2",
+        "D": "$\\frac{9}{4}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "氢原子能级 $E_n=-\\frac{13.6}{n^2}\\,\\mathrm{eV}$，吸收能量等于两能级之差。跃迁 X（$1\\to3$）：$\\Delta E_X=13.6\\left(1-\\frac19\\right)=13.6\\times\\frac89$；跃迁 Y（$1\\to2$）：$\\Delta E_Y=13.6\\left(1-\\frac14\\right)=13.6\\times\\frac34$。故比值 $\\frac{\\Delta E_X}{\\Delta E_Y}=\\frac{8/9}{3/4}=\\frac{32}{27}$，选 A。",
+      "covers": [
+        "energy-levels"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "energy-levels",
+          "why": "把能量差当成与 $n$ 成反比或直接取终态 $n$ 之比 $3/2$，没有用 $E_n\\propto-1/n^2$ 作差求吸收能量。"
+        },
+        "C": {
+          "gap": "energy-levels",
+          "why": "虽然知道 $E_n\\propto-1/n^2$，但把比值误当成 $n$ 的比例或只比较 $1/n^2$ 的倒数，凑出 2；未正确计算两段能量差之比。"
+        },
+        "D": {
+          "gap": "energy-levels",
+          "why": "把吸收能量误当成与 $n^2$ 成正比，取比值 $\\frac{3^2}{2^2}=\\frac94$，忽略能级是负值、吸收能量应取 $E_{n_f}-E_{n_i}=13.6\\left(\\frac{1}{n_i^2}-\\frac{1}{n_f^2}\\right)$。"
+        }
+      },
+      "review_note": "图未自动裁出（draft 无 q33-fig1.png），暂用整题截图作为 figure。X 为 $n=1\\to3$、Y 为 $n=1\\to2$，比值 $(8/9)/(3/4)=32/27$，与官方 key A 一致。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q34",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 34,
+        "page": 21,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "光电效应现象与波动模型的矛盾",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Monochromatic electromagnetic radiation is incident on a metal surface. Three observations about the electrons emitted from the surface are:\n\nI. The maximum energy of the electrons does not depend on radiation intensity.\nII. The number of electrons emitted in a unit time increases with radiation intensity.\nIII. No electrons are emitted when the frequency of radiation is less than a threshold value.\n\nWhich observations are inconsistent with the wave model of electromagnetic radiation?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "按波动模型，光的能量由强度决定、且可在金属表面连续累积，因此会预期：强度越大电子最大动能越大（与 I 矛盾）；只要强度足够大或照射时间足够长，任何频率都能打出电子（与 III 矛盾）。而强度越大，入射能量越多、打出电子数越多，II 与波动模型一致。故不一致的是 I 和 III，选 B。",
+      "covers": [
+        "photoelectric-effect"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "photoelectric-effect",
+          "why": "误认为 II 也违背波动模型（把“电子数随强度增大”当成量子图像）；实际上强度越大波的能量越多、打出电子越多，正是波动模型的预期，而 I 才是与之矛盾的。"
+        },
+        "C": {
+          "gap": "photoelectric-effect",
+          "why": "把 I 当作与波动模型相符（以为波模型也给出最大动能与强度无关），却把 II、III 判为矛盾；混淆了波动模型“能量随强度增大”的预期。"
+        },
+        "D": {
+          "gap": "photoelectric-effect",
+          "why": "把 I、II、III 全判为与波动模型矛盾；尤其 II 并不矛盾，漏判了波动模型对“强度增大→发射电子数增多”的正确预期。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q35",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 35,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "康普顿散射中反冲电子的动能",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A photon of wavelength $\\lambda_0$ scatters off an electron at rest. The shift in photon wavelength is $\\Delta\\lambda$. What is the kinetic energy of the scattered electron?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{hc}{\\Delta\\lambda}$",
+        "B": "$\\frac{hc}{\\lambda_0+\\Delta\\lambda}$",
+        "C": "$\\frac{hc}{\\lambda_0}-\\frac{hc}{\\Delta\\lambda}$",
+        "D": "$\\frac{hc}{\\lambda_0}-\\frac{hc}{\\lambda_0+\\Delta\\lambda}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "散射后光子波长 $\\lambda'=\\lambda_0+\\Delta\\lambda$，能量 $E'=\\frac{hc}{\\lambda_0+\\Delta\\lambda}$；入射光子能量 $E=\\frac{hc}{\\lambda_0}$。电子原静止，由能量守恒，反冲电子动能 $E_k=E-E'=\\frac{hc}{\\lambda_0}-\\frac{hc}{\\lambda_0+\\Delta\\lambda}$，选 D。",
+      "covers": [
+        "photoelectric-effect"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "photoelectric-effect",
+          "why": "把波长改变量 $\\Delta\\lambda$ 当成散射后光子的波长，写出 $\\frac{hc}{\\Delta\\lambda}$，没有用 $\\lambda'=\\lambda_0+\\Delta\\lambda$。"
+        },
+        "B": {
+          "gap": "photoelectric-effect",
+          "why": "只写出散射后光子的能量 $\\frac{hc}{\\lambda_0+\\Delta\\lambda}$，把它当成电子动能，忘了由能量守恒取光子能量之差。"
+        },
+        "C": {
+          "gap": "photoelectric-effect",
+          "why": "知道要作差，但把散射后光子的能量误写成 $\\frac{hc}{\\Delta\\lambda}$，得到 $\\frac{hc}{\\lambda_0}-\\frac{hc}{\\Delta\\lambda}$；正确分母应为 $\\lambda_0+\\Delta\\lambda$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q36",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 36,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "同电势差加速的动能与波长",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Two particles are accelerated from rest through the same electric potential difference. The particles have the same charge and different masses. Which row correctly compares the kinetic energy and the de Broglie wavelength of the particles after the acceleration?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Kinetic energy: same; de Broglie wavelength: same",
+        "B": "Kinetic energy: different; de Broglie wavelength: same",
+        "C": "Kinetic energy: same; de Broglie wavelength: different",
+        "D": "Kinetic energy: different; de Broglie wavelength: different"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "加速过程由动能定理 $qV=E_k$；两粒子电荷相同、电势差相同，故获得相同的动能（与质量无关）。德布罗意波长 $\\lambda=\\frac{h}{p}=\\frac{h}{\\sqrt{2mE_k}}$，动能相同而质量不同，则动量 $p=\\sqrt{2mE_k}$ 不同，波长不同。故选 C。",
+      "covers": [
+        "photoelectric-effect"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "photoelectric-effect",
+          "why": "认为动能相同则动量相同、波长也相同，忽略 $p=\\sqrt{2mE_k}$ 中质量不同；或把德布罗意波长只与动能挂钩。"
+        },
+        "B": {
+          "gap": "photoelectric-effect",
+          "why": "把“同电荷、同电势差”误当成动能不同（如把质量差异带入 $E_k=qV$），且忽略波长随质量变化，误以为波长相同。"
+        },
+        "D": {
+          "gap": "photoelectric-effect",
+          "why": "认为动能随质量不同（误用 $E_k=\\frac12mv^2$ 且以为同电压下速度相同），并顺推波长不同；实际上 $E_k=qV$ 与质量无关。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q37",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 37,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "本底计数扣除与半衰期推算",
+      "syllabus": "7.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The table shows how the count rate from a sample of a radioactive nuclide varies with time $t$. The nuclide has a half-life of $50\\,\\mathrm{s}$. The average background count rate is constant.\n\n$\\begin{array}{c|c} t/\\mathrm{s} & \\text{Count rate}/\\mathrm{s}^{-1} \\\\ \\hline 0 & 72 \\\\ 50 & 40 \\end{array}$\n\nWhat count rate will the detector measure when $t=150\\,\\mathrm{s}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$8\\,\\mathrm{s}^{-1}$",
+        "B": "$16\\,\\mathrm{s}^{-1}$",
+        "C": "$24\\,\\mathrm{s}^{-1}$",
+        "D": "$32\\,\\mathrm{s}^{-1}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "探测器读数 = 样品净计数率 + 本底 $B$。设 $t=0$ 时净计数率为 $R_0$，则 $R_0+B=72$；经过一个半衰期（50 s）净计数率减半：$\\frac{R_0}{2}+B=40$。两式相减得 $\\frac{R_0}{2}=32\\Rightarrow R_0=64\\ \\mathrm{s^{-1}}$，进而 $B=72-64=8\\ \\mathrm{s^{-1}}$。$t=150\\,\\mathrm{s}$ 为 3 个半衰期，净计数率 $=\\frac{64}{2^3}=8\\ \\mathrm{s^{-1}}$，探测器读数 $=8+8=16\\ \\mathrm{s^{-1}}$，选 B。",
+      "covers": [
+        "radioactive-decay"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "radioactive-decay",
+          "why": "算出 150 s 时净计数率为 8 后忘了加回本底 8，把净计数率直接当成探测器读数。"
+        },
+        "C": {
+          "gap": "radioactive-decay",
+          "why": "把 150 s 当成距 50 s 只过了 1 个半衰期：净计数率取 $32/2=16$，再加本底 8 得 24；实际上 150 s 距 50 s 还有 2 个半衰期（共 3 个）。"
+        },
+        "D": {
+          "gap": "radioactive-decay",
+          "why": "扣本底后得 $R_0=64$，却把 150 s 当成只经过 1 个半衰期，取 $64/2=32$，且漏加本底 8；正确应为 3 个半衰期后 $8+8=16$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q38",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 38,
+        "page": 23,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "裂变反应的中子数守恒",
+      "syllabus": "7.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "A nucleus of uranium-235 ($^{235}_{92}\\mathrm{U}$) absorbs a neutron and decays into two nuclides, xenon-140 ($^{140}_{54}\\mathrm{Xe}$) and strontium-94 ($^{94}_{38}\\mathrm{Sr}$).\n\nHow many neutrons are released in this reaction?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "核反应满足质量数守恒与电荷数守恒：$^{235}_{92}\\mathrm{U}+^{1}_{0}\\mathrm{n}\\to^{140}_{54}\\mathrm{Xe}+^{94}_{38}\\mathrm{Sr}+x\\,^{1}_{0}\\mathrm{n}$。质量数：$235+1=140+94+x\\Rightarrow236=234+x\\Rightarrow x=2$；电荷数 $92=54+38$，已守恒。故释放 2 个中子，选 B。",
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "只算产物质量数 $140+94=234$ 与 235 差 1，忘了入射中子也贡献 1 个核子（$235+1=236$），得 1。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "质量数守恒列式或计算有误，或把电荷数 $92-(54+38)$ 的差也当中子数加上去；实际电荷数已守恒，质量数差 $236-234=2$。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "把入射中子与释放中子混淆，或把质量亏损、电荷数差重复计入，凑出 4；正确为 $x=(235+1)-(140+94)=2$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q39",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 39,
+        "page": 23,
+        "marks": 1
+      },
+      "topic": "astrophysics",
+      "subtopic": "赫罗图判读与恒星演化顺序",
+      "syllabus": "D.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The Hertzsprung–Russell diagram shows three stars X, Y and Z.\n\nWhich of the following lists the stars in the order of their evolutionary stage?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q39-full.png",
+        "alt": "题干与配图（原卷）：赫罗图（纵轴 luminosity 对数刻度，从 1/10000 L⊙ 到 1 000 000 L⊙；横轴 temperature/K 自左向右降低）；Y 位于主序带（约 6000 K、1 L⊙ 附近），Z 位于巨星分支（约 4000 K、100 L⊙ 附近），X 位于左下方白矮星区（约 10 000 K、1/100 L⊙ 附近）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "X, Y, Z",
+        "B": "Z, Y, X",
+        "C": "Y, X, Z",
+        "D": "Y, Z, X"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "读图定位：Y 在约 $6000\\,\\mathrm{K}$、$1\\,L_\\odot$ 的主序带上，是主序星；Z 在约 $4000\\,\\mathrm{K}$、$100\\,L_\\odot$ 的巨星支，是红巨星；X 在约 $10\\,000\\,\\mathrm{K}$、$10^{-2}\\,L_\\odot$ 的左下方白矮星区。类太阳恒星演化顺序为：主序星（Y）→ 红巨星（Z）→ 白矮星（X），故演化先后为 Y、Z、X，选 D。",
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "astro-stars",
+          "why": "按图上从左到右（温度由高到低）或位置顺序读成 X→Y→Z，把图上的位置当成演化先后；实际 X 是演化末期的白矮星。"
+        },
+        "B": {
+          "gap": "astro-stars",
+          "why": "把演化顺序倒过来（认为白矮星先、主序星后），或按温度从低到高排列；恒星应由主序走向巨星、再成为白矮星。"
+        },
+        "C": {
+          "gap": "astro-stars",
+          "why": "识别出 Y 为主序星、X 为白矮星，却把 Z 当成比 X 更晚的阶段（或按温度高低排成 Y→X→Z）；红巨星应出现在白矮星之前。"
+        }
+      },
+      "review_note": "图未自动裁出（draft 无 q39-fig1.png），暂用整题截图作为 figure。读数：X 为白矮星（约 10 000 K、1/100 L⊙），Y 为主序星（约 6000 K、L⊙），Z 为红巨星（约 4000 K、100 L⊙）；演化顺序 Y→Z→X，与官方 key D 一致。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q40",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 40,
+        "page": 24,
+        "marks": 1
+      },
+      "topic": "astrophysics",
+      "subtopic": "恒星周年视差的测量内容",
+      "syllabus": "D.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "The stellar parallax method involves a measurement of...",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "the peak wavelength of radiation from a star.",
+        "B": "the frequency shift of the lines in a stellar spectrum.",
+        "C": "the position of a star in the sky at different times of year.",
+        "D": "the intensity of radiation from a star at different wavelengths."
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "周年视差法利用地球绕太阳公转：在一年中相隔约半年（不同季节）两次观测同一恒星，测出它相对遥远背景恒星的位置摆动，摆动幅度的一半即周年视差角 $p$，再由 $d=\\frac{1}{p(\\text{arcsec})}\\,\\mathrm{pc}$ 求距离。故测量的是恒星在一年不同时间于天球上的位置，选 C。A 为维恩定律测温度，B 为多普勒红移测视向速度，D 为测光谱分布/光度，均非视差法。",
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "astro-stars",
+          "why": "把视差与黑体辐射峰值波长（Wien 定律）混淆，那是测恒星表面温度的方法，与距离无关。"
+        },
+        "B": {
+          "gap": "astro-stars",
+          "why": "把视差与光谱线频移（多普勒红移）混淆，后者用于测视向速度或宇宙学红移，不是周年视差。"
+        },
+        "D": {
+          "gap": "astro-stars",
+          "why": "把视差与测辐射强度随波长的分布（光谱/光度测量）混淆，后者用于求温度、光度或视星等。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [
+    22
+  ],
+  "note": "Paper 1A (HL) 2025 November TZ1, q21–q40 (Option sections: astrophysics q39–q40). Answers taken from official IB mark scheme (answer_source=official); independently derived answers agree with the official key for all 20 questions, no conflicts. Figures: q27/q28/q29/q33/q39 use full question screenshots because auto-crops are missing; q30/q31 use full question screenshots because the auto-crops are incomplete; q22 is an image-option question using the full screenshot as options_image; q23/q24/q25 use the auto-cropped figures; see each review_note. q30 and q36 use text options for tables; q37's table is written as a LaTeX array in the stem."
+}

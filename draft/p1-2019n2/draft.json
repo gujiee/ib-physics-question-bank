@@ -1,0 +1,634 @@
+{
+  "source_pdf": "D:\\Education\\IB Studio\\Physic\\Test paper\\All\\Physics_paper_1__HL2019N.pdf",
+  "page_count": 20,
+  "zoom": 2.6,
+  "questions": [
+    {
+      "number": 1,
+      "page": 3,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        211.5
+      ],
+      "crop": "q01.png",
+      "figures": [],
+      "raw_text": "1.\t\nWhich quantity has the fundamental SI units of kg m–1 s–2?\nA.\t\nEnergy\nB.\t\nForce\nC.\t\nMomentum\nD.\t\nPressure\n"
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "bbox": [
+        30.0,
+        206.5,
+        565.3,
+        450.2
+      ],
+      "crop": "q02.png",
+      "figures": [],
+      "raw_text": "2.\t\nTwo forces act along a straight line on an object that is initially at rest. One force is constant; \nthe second force is in the opposite direction and proportional to the velocity of the object.\nvarying force\nconstant force\nobject\nWhat is correct about the motion of the object?\nA.\t\nThe acceleration increases from zero to a maximum.\nB.\t\nThe acceleration increases from zero to a maximum and then decreases.\nC.\t\nThe velocity increases from zero to a maximum.\nD.\t\nThe velocity increases from zero to a maximum and then decreases.\n"
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "bbox": [
+        30.0,
+        445.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q03.png",
+      "figures": [],
+      "raw_text": "3.\t\nA ball falls from rest in the absence of air resistance. The position of the centre of the ball \nis determined at one-second intervals from the instant at which it is released. What are the \ndistances, in metres, travelled by the centre of the ball during each second for the first 4.0 s \nof the motion?\nA.\t\n5, 10, 15, 20\nB.\t\n5, 15, 25, 35\nC.\t\n5, 20, 45, 80\nD.\t\n5, 25, 70, 150\n"
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        343.2
+      ],
+      "crop": "q04.png",
+      "figures": [],
+      "raw_text": "4.\t\nAn object is thrown from a cliff at an angle to the horizontal. The ground below the cliff is \nhorizontal.\n\nThree quantities are known about this motion.\nI.\t\nThe horizontal component of the initial velocity of the object\nII.\t\nThe initial angle between the velocity of the object and the horizontal\nIII.\t\nThe height of the cliff\nWhat are the quantities that must be known in order to determine the horizontal distance \nfrom the point of projection to the point at which the object hits the ground?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "bbox": [
+        30.0,
+        338.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q05.png",
+      "figures": [
+        {
+          "file": "q05-fig1.png",
+          "bbox": [
+            310.5,
+            376.3,
+            394.6,
+            454.2
+          ]
+        }
+      ],
+      "raw_text": "5.\t\nThe variation with time t of the acceleration a of an object is shown.\n3.0\n2.0\n1.0\n0\n0\n2\n4\n6\na / m s–2\nt / s\nWhat is the change in velocity of the object from t = 0 to t = 6 s?\nA.\t\n6 m s–1\nB.\t\n8 m s–1\nC.\t\n10 m s–1\nD.\t\n14 m s–1\n"
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        224.7
+      ],
+      "crop": "q06.png",
+      "figures": [],
+      "raw_text": "6.\t\nA nuclear particle has an energy of 108 eV. A grain of sand has a mass of 32 mg. What speed \nmust the grain of sand have for its kinetic energy to equal the energy of the nuclear particle?\nA.\t\n1 mm s–1\nB.\t\n3 mm s–1\nC.\t\n10 mm s–1\nD.\t\n16 mm s–1\n"
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "bbox": [
+        30.0,
+        219.7,
+        565.3,
+        440.8
+      ],
+      "crop": "q07.png",
+      "figures": [],
+      "raw_text": "7.\t\nThe tension in a horizontal spring is directly proportional to the extension of the spring. The \nenergy stored in the spring at extension  x  is E. What is the work done by the spring when its \nextension changes from  x  to x\n4 ?\nA.\t\nE\n16\nB.\t\nE\n4\nC.\t\n3\n4\nE\nD.\t\n15\n16\nE\n"
+    },
+    {
+      "number": 8,
+      "page": 5,
+      "bbox": [
+        30.0,
+        435.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q08.png",
+      "figures": [],
+      "raw_text": "8.\t\nA mass m of water is at a temperature of 290 K. The specific heat capacity of water is c . Ice, \nat its melting point, is added to the water to reduce the water temperature to the freezing \npoint. The specific latent heat of fusion for ice is L . What is the minimum mass of ice that is \nrequired?\nA.\t\n17mc\nL\nB.\t\n290mc\nL\nC.\t\n17mL\nc\nD.\t\n290mL\nc\n"
+    },
+    {
+      "number": 9,
+      "page": 6,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        249.5
+      ],
+      "crop": "q09.png",
+      "figures": [],
+      "raw_text": "9.\t\nUnder which conditions of pressure and density will a real gas approximate to an ideal gas?\nPressure\nDensity\nA.\nhigh\nhigh\nB.\nhigh\nlow\nC.\nlow\nhigh\nD.\nlow\nlow\n"
+    },
+    {
+      "number": 10,
+      "page": 6,
+      "bbox": [
+        30.0,
+        244.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q10.png",
+      "figures": [
+        {
+          "file": "q10-fig1.png",
+          "bbox": [
+            223.3,
+            290.9,
+            368.9,
+            350.9
+          ]
+        }
+      ],
+      "raw_text": "10.\t\nTwo flasks P and Q contain an ideal gas and are connected with a tube of negligible volume \ncompared to that of the flasks. The volume of P is twice the volume of Q.\nP\nQ\nP is held at a temperature of 200 K and Q is held at a temperature of 400 K. \nWhat is mass of gas in P\nmass of gas in Q ?\nA.\t\n1\n8\nB.\t\n1\n4\nC.\t\n4\nD.\t\n8\n"
+    },
+    {
+      "number": 11,
+      "page": 7,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q11.png",
+      "figures": [
+        {
+          "file": "q11-fig1.png",
+          "bbox": [
+            216.7,
+            119.3,
+            464.6,
+            176.0
+          ]
+        }
+      ],
+      "raw_text": "11.\t\nA transverse travelling wave is moving through a medium. The graph shows, for one instant, \nthe variation with distance of the displacement of particles in the medium.\n0\n0\ndisplacement\ndistance\nup\ndown\nX\nY\nZ\nThe frequency of the wave is 25 Hz and the speed of the wave is 100 m s–1. What is correct \nfor this wave?\nA.\t\nThe particles at X and Y are in phase.\nB.\t\nThe velocity of the particle at X is a maximum.\nC.\t\nThe horizontal distance between X and Z is 3.0 m.\nD.\t\nThe velocity of the particle at Y is 100 m s–1.\n"
+    },
+    {
+      "number": 12,
+      "page": 8,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q12.png",
+      "figures": [
+        {
+          "file": "q12-fig1.png",
+          "bbox": [
+            176.7,
+            90.9,
+            494.1,
+            334.0
+          ]
+        }
+      ],
+      "raw_text": "12.\t\nThe graph shows the variation with time for the displacement of a particle in a travelling wave.\ndisplacement /\n10–6 m\n2.0\n1.0\n1.5\n0.5\n0.0\n0\n5\n10\n15\n20\n25\n30\n35\n40\n– 1.0\n– 0.5\n– 1.5\n– 2.0\ntime / 10–6 s\nWhat are the frequency and amplitude for the oscillation of the particle?\nFrequency / kHz\nAmplitude / µm\nA.\n20\n2\nB.\n20\n4\nC.\n50\n2\nD.\n50\n4\n"
+    },
+    {
+      "number": 13,
+      "page": 9,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        371.4
+      ],
+      "crop": "q13.png",
+      "figures": [
+        {
+          "file": "q13-fig1.png",
+          "bbox": [
+            284.4,
+            121.8,
+            377.4,
+            198.1
+          ]
+        }
+      ],
+      "raw_text": "13.\t\nUnpolarized light is incident on two polarizing filters X and Y. They are arranged so that light \nemerging from Y has a maximum intensity. X is fixed and Y is rotated through θ about the \ndirection of the incident beam in its own plane.\nX\nY\nθ\nWhat are the first three successive values of θ for which the final transmitted intensity is a \nmaximum?\nA.\t\n90°, 180°, 270°\nB.\t\n90°, 270°, 450°\nC.\t\n180°, 360°, 540°\nD.\t\n180°, 540°, 720°\n"
+    },
+    {
+      "number": 14,
+      "page": 9,
+      "bbox": [
+        30.0,
+        366.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q14.png",
+      "figures": [],
+      "raw_text": "14.\t\nA pipe of length 0.6 m is filled with a gas and closed at one end. The speed of sound in the \ngas is 300 m s–1. What are the frequencies of the first two harmonics in the tube?\nA.\t\n125 Hz and 250 Hz\nB.\t\n125 Hz and 375 Hz\nC.\t\n250 Hz and 500 Hz\nD.\t\n250 Hz and 750 Hz\n"
+    },
+    {
+      "number": 15,
+      "page": 10,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        412.8
+      ],
+      "crop": "q15.png",
+      "figures": [],
+      "raw_text": "15.\t\nA negatively charged particle in a uniform gravitational field is positioned mid-way between \ntwo charged conducting plates.\ng\n+\nThe potential difference between the plates is adjusted until the particle is held at rest relative \nto the plates.\nWhat change will cause the particle to accelerate downwards relative to the plates?\nA.\t\nDecreasing the charge on the particle\nB.\t\nDecreasing the separation of the plates\nC.\t\nIncreasing the length of the plates\nD.\t\nIncreasing the potential difference between the plates\n"
+    },
+    {
+      "number": 16,
+      "page": 10,
+      "bbox": [
+        30.0,
+        407.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q16.png",
+      "figures": [],
+      "raw_text": "16.\t\nTwo power supplies, one of constant emf 24 V and the other of variable emf P, are connected \nto two resistors as shown. Both power supplies have negligible internal resistances.\n24 V\n9 Ω\n3 Ω\nP\nA\nWhat is the magnitude of P for the reading on the ammeter to be zero?\nA.\t\nZero\nB.\t\n6 V\nC.\t\n8 V\nD.\t\n18 V\n"
+    },
+    {
+      "number": 17,
+      "page": 11,
+      "bbox": [
+        30.0,
+        62.6,
+        565.3,
+        225.0
+      ],
+      "crop": "q17.png",
+      "figures": [],
+      "raw_text": "17.\t\nWhen a wire with an electric current I is placed in a magnetic field of strength B it \nexperiences a magnetic force F. What is the direction of F?\nA.\t\nIn a direction determined by I only\nB.\t\nIn a direction determined by B only\nC.\t\nIn the plane containing I and B\nD.\t\nAt 90° to the plane containing I and B\n"
+    },
+    {
+      "number": 18,
+      "page": 11,
+      "bbox": [
+        30.0,
+        220.0,
+        565.3,
+        774.0
+      ],
+      "crop": "q18.png",
+      "figures": [
+        {
+          "file": "q18-fig1.png",
+          "bbox": [
+            238.5,
+            253.2,
+            356.8,
+            400.8
+          ]
+        }
+      ],
+      "raw_text": "18.\t\nAn object hangs from a light string and moves in a horizontal circle of radius r.\nθ\nr\nThe string makes an angle θ with the vertical. The angular speed of the object is ω . What is tan θ?\nA.\t\nω2 r\ng\nB.\t\ng\nr\nω2\nC.\t\nω r\ng\n2\nD.\t\ng\nr\nω\n2\n"
+    },
+    {
+      "number": 19,
+      "page": 12,
+      "bbox": [
+        30.0,
+        62.6,
+        565.3,
+        340.9
+      ],
+      "crop": "q19.png",
+      "figures": [],
+      "raw_text": "19.\t\nNuclide X can decay by two routes. In Route 1 alpha (α) decay is followed by beta-minus (β –) \ndecay. In Route 2 β – decay is followed by α decay. P and R are the intermediate products and \nQ and S are the final products.\nRoute 1\nRoute 2\nX\nP\nQ\nX\nR\nS\nα\nβ\nβ\nα\n\n→\n\n\n→\n\n\n→\n\n\n→\n\n−\n−\nWhich statement is correct?\nA.\t\nQ and S are different isotopes of the same element.\nB.\t\nThe mass numbers of X and R are the same.\nC.\t\nThe atomic numbers of P and R are the same.\nD.\t\nX and R are different isotopes of the same element.\n"
+    },
+    {
+      "number": 20,
+      "page": 12,
+      "bbox": [
+        30.0,
+        335.9,
+        565.3,
+        563.9
+      ],
+      "crop": "q20.png",
+      "figures": [],
+      "raw_text": "20.\t\nA proton, an electron and an alpha particle are at rest. Which particle has the smallest \nmagnitude of ratio of charge to mass and which particle has the largest magnitude of ratio of \ncharge to mass?\nSmallest charge to \nmass ratio\nLargest charge to \nmass ratio\nA.\nalpha\nelectron\nB.\nelectron\nalpha\nC.\nelectron\nproton\nD.\nproton\nelectron\n"
+    },
+    {
+      "number": 21,
+      "page": 12,
+      "bbox": [
+        30.0,
+        558.9,
+        565.3,
+        774.0
+      ],
+      "crop": "q21.png",
+      "figures": [],
+      "raw_text": "21.\t\nGamma (γ) radiation\nA.\t\nis deflected by a magnetic field.\nB.\t\naffects a photographic plate.\nC.\t\noriginates in the electron cloud outside a nucleus.\nD.\t\nis deflected by an electric field.\n"
+    },
+    {
+      "number": 22,
+      "page": 13,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        211.5
+      ],
+      "crop": "q22.png",
+      "figures": [],
+      "raw_text": "22.\t\nThe equations of motion for uniform acceleration\nA.\t\napply to all accelerations.\nB.\t\ncannot be proved mathematically.\nC.\t\nrelate force to other quantities in mechanics.\nD.\t\nwere developed through observing the natural world.\n"
+    },
+    {
+      "number": 23,
+      "page": 13,
+      "bbox": [
+        30.0,
+        206.5,
+        565.3,
+        393.7
+      ],
+      "crop": "q23.png",
+      "figures": [],
+      "raw_text": "23.\t\nWhat are the units of specific energy and energy density?\nSpecific energy\nEnergy density\nA.\nJ m–1\nJ m–2\nB.\nJ kg–1\nJ m–3\nC.\nJ kg–1\nJ m–2\nD.\nJ m–1\nJ m–3\n"
+    },
+    {
+      "number": 24,
+      "page": 13,
+      "bbox": [
+        30.0,
+        388.7,
+        565.3,
+        537.9
+      ],
+      "crop": "q24.png",
+      "figures": [],
+      "raw_text": "24.\t\nWhat is the function of the moderator in a thermal nuclear fission reactor?\nA.\t\nTo decrease the kinetic energy of neutrons emitted from fission reactions\nB.\t\nTo increase the kinetic energy of neutrons emitted from fission reactions\nC.\t\nTo decrease the overall number of neutrons available for fission\nD.\t\nTo increase the overall number of neutrons available for fission\n"
+    },
+    {
+      "number": 25,
+      "page": 13,
+      "bbox": [
+        30.0,
+        532.9,
+        565.3,
+        774.0
+      ],
+      "crop": "q25.png",
+      "figures": [],
+      "raw_text": "25.\t\nWhat is meant by the statement that the average albedo of the Moon is 0.1?\nA.\t\n10% of the radiation incident on the Moon is absorbed by its surface\nB.\t\n10% of the radiation emitted by the Moon is absorbed by its atmosphere\nC.\t\n10% of the radiation incident on the Moon is reflected by its surface\nD.\t\n10% of the radiation emitted by the Moon is at infrared wavelengths\n"
+    },
+    {
+      "number": 26,
+      "page": 14,
+      "bbox": [
+        30.0,
+        62.6,
+        565.3,
+        250.7
+      ],
+      "crop": "q26.png",
+      "figures": [],
+      "raw_text": "26.\t\nAn object undergoes simple harmonic motion (shm) of amplitude x0 . When the displacement \nof the object is x\n0\n3 , the speed of the object is v . What is the speed when the displacement is x0 ?\nA.\t\n0\nB.\t\nv\n3\nC.\t\n2\n3 v\nD.\t\n3v\n"
+    },
+    {
+      "number": 27,
+      "page": 14,
+      "bbox": [
+        30.0,
+        245.7,
+        565.3,
+        440.5
+      ],
+      "crop": "q27.png",
+      "figures": [],
+      "raw_text": "27.\t\nLight of frequency 500 THz is incident on a single slit and forms a diffraction pattern. The \nfirst diffraction minimum forms at an angle of 2.4 x 10–3 rad to the central maximum. The \nfrequency of the light is now changed to 750 THz. What is the angle between the first \ndiffraction minimum and the central maximum?\nA.\t\n1.6 × 10–3 rad\nB.\t\n1.8 × 10–3 rad\nC.\t\n2.4 × 10–3 rad\nD.\t\n3.6 × 10–3 rad\n"
+    },
+    {
+      "number": 28,
+      "page": 14,
+      "bbox": [
+        30.0,
+        435.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q28.png",
+      "figures": [],
+      "raw_text": "28.\t\nLight of wavelength λ is normally incident on a diffraction grating of spacing 3λ. What is the \nangle between the two second-order maxima?\nA.\t\nsin−1 2\n3\nB.\t\nsin−1 4\n3\nC.\t\n2\n2\n3\n1\nsin−\nD.\t\n>90° so no second orders appear\n"
+    },
+    {
+      "number": 29,
+      "page": 15,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        459.5
+      ],
+      "crop": "q29.png",
+      "figures": [],
+      "raw_text": "29.\t\nSea waves move towards a beach at a constant speed of 2.0 m s–1. They arrive at the beach \nwith a frequency of 0.10 Hz. A girl on a surfboard is moving in the sea at right angles to the \nwave fronts. She observes that the surfboard crosses the wave fronts with a frequency of 0.40 Hz.\nbeach\nwave direction\ngirl on \nsurfboard\nWhat is the speed of the surfboard and what is the direction of motion of the surfboard \nrelative to the beach?\nSpeed of surfboard\nrelative to the beach / m s–1\nDirection of motion of \nsurfboard relative to the beach\nA.\n6.0\ntowards beach\nB.\n6.0\naway from beach\nC.\n1.5\ntowards beach\nD.\n1.5\naway from beach\n"
+    },
+    {
+      "number": 30,
+      "page": 15,
+      "bbox": [
+        30.0,
+        454.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q30.png",
+      "figures": [],
+      "raw_text": "30.\t\nThe gravitational potential is V at a distance R above the surface of a spherical planet of \nradius R and uniform density. What is the gravitational potential a distance 2R above the \nsurface of the planet?\nA.\t\nV\n4\nB.\t\n4\n9\nV\nC.\t\nV\n2\nD.\t\n2\n3\nV\n"
+    },
+    {
+      "number": 31,
+      "page": 16,
+      "bbox": [
+        30.0,
+        62.6,
+        565.3,
+        266.4
+      ],
+      "crop": "q31.png",
+      "figures": [],
+      "raw_text": "31.\t\nThe force acting between two point charges is F when the separation of the charges is x . \nWhat is the force between the charges when the separation is increased to 3x?\nA.\t\nF\n3\nB.\t\nF\n3\n2\nx\nC.\t\nF\n9\nD.\t\nF\n9x2\n"
+    },
+    {
+      "number": 32,
+      "page": 16,
+      "bbox": [
+        30.0,
+        261.4,
+        565.3,
+        423.9
+      ],
+      "crop": "q32.png",
+      "figures": [],
+      "raw_text": "32.\t\nAn electron enters a uniform electric field of strength E with a velocity v . The direction of v is \nnot parallel to E. What is the path of the electron after entering the field?\nA.\t\nCircular\nB.\t\nParabolic\nC.\t\nParallel to E\nD.\t\nParallel to v\n"
+    },
+    {
+      "number": 33,
+      "page": 16,
+      "bbox": [
+        30.0,
+        418.9,
+        565.3,
+        774.0
+      ],
+      "crop": "q33.png",
+      "figures": [],
+      "raw_text": "33.\t\nX and Y are two plane coils parallel to each other that have a common axis. There is a \nconstant direct current in Y.\nX\nY\nX is first moved towards Y and later is moved away from Y. What, as X moves, is the \ndirection of the current in X relative to that in Y?\nCurrent direction in X \nas X moves towards Y\nCurrent direction in X\nas X moves away from Y\nA.\nsame direction as in Y\nsame direction as in Y\nB.\nsame direction as in Y\nopposite direction to Y\nC.\nopposite direction to Y\nsame direction as in Y\nD.\nopposite direction to Y\nopposite direction to Y\n"
+    },
+    {
+      "number": 34,
+      "page": 17,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q34.png",
+      "figures": [
+        {
+          "file": "q34-fig1.png",
+          "bbox": [
+            102.7,
+            136.6,
+            404.7,
+            263.0
+          ]
+        },
+        {
+          "file": "q34-fig2.png",
+          "bbox": [
+            102.7,
+            293.5,
+            404.7,
+            418.7
+          ]
+        },
+        {
+          "file": "q34-fig3.png",
+          "bbox": [
+            102.7,
+            460.2,
+            404.3,
+            586.4
+          ]
+        },
+        {
+          "file": "q34-fig4.png",
+          "bbox": [
+            102.5,
+            628.6,
+            405.9,
+            754.3
+          ]
+        }
+      ],
+      "raw_text": "34.\t\nA coil is rotated in a uniform magnetic field. An alternating emf is induced in the coil. What is \na possible phase relationship between the magnetic flux through the coil and the induced emf \nin the coil when the variations of both quantities are plotted with time?\nA.\t\nmagnetic flux\nemf\ntime\nB.\t\nmagnetic flux\nemf\ntime\nC.\t\nmagnetic flux\nemf\ntime\nD.\t\nmagnetic flux\nemf\ntime\n"
+    },
+    {
+      "number": 35,
+      "page": 18,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        224.7
+      ],
+      "crop": "q35.png",
+      "figures": [],
+      "raw_text": "35.\t\nA capacitor of capacitance 1.0 µF stores a charge of 15 µC. The capacitor is discharged \nthrough a 25 Ω resistor. What is the maximum current in the resistor?\nA.\t\n0.60 mA\nB.\t\n1.7 mA\nC.\t\n0.60 A\nD.\t\n1.7 A\n"
+    },
+    {
+      "number": 36,
+      "page": 18,
+      "bbox": [
+        30.0,
+        219.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q36.png",
+      "figures": [
+        {
+          "file": "q36-fig1.png",
+          "bbox": [
+            281.1,
+            279.7,
+            377.5,
+            375.1
+          ]
+        }
+      ],
+      "raw_text": "36.\t\nA diode bridge rectification circuit is constructed as shown. An alternating potential difference \nis applied between M and N.\nN\nP\nM\nQ\nR\nS\nThree statements about circuits are\nI.\t\nwhen diode P conducts, Q does not conduct\nII.\t\nwhen diode S conducts, neither P nor R conducts\nIII.\t\nthe direction of conventional current in the resistor is from left to right.\nWhich statements are correct for this circuit?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 37,
+      "page": 19,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        224.7
+      ],
+      "crop": "q37.png",
+      "figures": [],
+      "raw_text": "37.\t\nAn electron of low energy is enclosed within a high potential barrier. What is the process by \nwhich the electron can escape?\nA.\t\nQuantum tunneling\nB.\t\nEnergy–mass conversion\nC.\t\nDiffraction\nD.\t\nBarrier climbing\n"
+    },
+    {
+      "number": 38,
+      "page": 19,
+      "bbox": [
+        30.0,
+        219.7,
+        565.3,
+        403.8
+      ],
+      "crop": "q38.png",
+      "figures": [],
+      "raw_text": "38.\t\nA beam of monochromatic radiation is made up of photons each of momentum p . The \nintensity of the beam is doubled without changing frequency. What is the momentum of each \nphoton after the change?\nA.\t\np\n2\nB.\t\np\nC.\t\n2p\nD.\t\n4p\n"
+    },
+    {
+      "number": 39,
+      "page": 19,
+      "bbox": [
+        30.0,
+        398.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q39.png",
+      "figures": [],
+      "raw_text": "39.\t\nThree observations of the behaviour of electrons are\nI.\t\nelectron emission as a result of the photoelectric effect\nII.\t\nelectron diffraction as an electron interacts with an atom\nIII.\t\nemission of radio waves as a result of electrons oscillating in a conductor.\nWhich observations are evidence that the electron behaves as a particle?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 40,
+      "page": 20,
+      "bbox": [
+        30.0,
+        62.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q40.png",
+      "figures": [],
+      "raw_text": "40.\t\nA pure sample of a radioactive nuclide contains N0 atoms at time t = 0. At time t, there are N \natoms of the nuclide remaining in the sample. The half-life of the nuclide is t 1\n2\n.\nWhat is the decay rate of this sample proportional to?\nA.\t\nN\nB.\t\nN0 – N\nC.\t\nt\nD.\t\nt 1\n2\n\b\n"
+    }
+  ]
+}

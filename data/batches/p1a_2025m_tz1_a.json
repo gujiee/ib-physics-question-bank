@@ -1,0 +1,1057 @@
+{
+  "questions": [
+    {
+      "id": "p1a-2025m-tz1-q01",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "瞬时速度的定义",
+      "syllabus": "2.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Instantaneous velocity is defined as...",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{\\text{displacement}}{\\text{time taken}}$",
+        "B": "rate of change of position.",
+        "C": "$\\dfrac{\\text{distance moved}}{\\text{time taken}}$",
+        "D": "rate of change of distance."
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "瞬时速度是位置对时间的变化率（位置–时间图线在该时刻的斜率，取 $\\Delta t\\to0$ 的极限），故 B 正确。A 的 $\\frac{\\text{displacement}}{\\text{time taken}}$ 是某段时间内的平均速度；C 的 $\\frac{\\text{distance moved}}{\\text{time taken}}$ 是平均速率；D 的“distance 对时间的变化率”是瞬时速率（speed），丢掉了方向，都不是瞬时速度。",
+      "tags": [
+        "kinematics",
+        "instantaneous-velocity",
+        "definition"
+      ],
+      "covers": [
+        "kin-graph"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kin-equations",
+          "why": "用“位移÷时间”来定义，这是平均速度 $\\bar v=\\frac{\\Delta s}{\\Delta t}$；瞬时速度必须让 $\\Delta t\\to0$，对应位置–时间图线的切线斜率。"
+        },
+        "C": {
+          "gap": "kin-equations",
+          "why": "把位移换成路程再除以时间，得到的是平均速率（average speed），既没有取极限也没有方向。"
+        },
+        "D": {
+          "gap": "kin-graph",
+          "why": "把“位置对时间的变化率”写成“路程对时间的变化率”，得到的是速率（speed）而非速度（velocity），丢失了方向信息。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q02",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 2,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "a–t 图像面积求速度",
+      "syllabus": "2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The variation with time $t$ of the acceleration $a$ of an object is shown. At $t=0$ the object is at rest.\n\nWhat is the speed of the object when $t=8.0\\,\\mathrm{s}$?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz1-q02-full.png",
+        "alt": "加速度–时间图像：直线过原点，t=0 时 a=0，t=10 s 时 a=10 m s⁻²（故 t=8.0 s 时 a=8.0 m s⁻²）；横轴 t/s 标 0–10，纵轴 a/m s⁻² 标 0–10，网格每小格为 0.5 s 与 0.5 m s⁻²。",
+        "caption": "加速度 a 随时间 t 的变化（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$1.0\\,\\mathrm{m\\,s^{-1}}$",
+        "B": "$32\\,\\mathrm{m\\,s^{-1}}$",
+        "C": "$50\\,\\mathrm{m\\,s^{-1}}$",
+        "D": "$64\\,\\mathrm{m\\,s^{-1}}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "速度变化量等于 $a$–$t$ 图线下的面积。图线过原点与 $(10\\,\\mathrm{s},10\\,\\mathrm{m\\,s^{-2}})$，故 $t=8.0\\,\\mathrm{s}$ 时 $a=8.0\\,\\mathrm{m\\,s^{-2}}$；0–8.0 s 内三角形面积 $\\Delta v=\\frac12\\times8.0\\,\\mathrm{s}\\times8.0\\,\\mathrm{m\\,s^{-2}}=32\\,\\mathrm{m\\,s^{-1}}$。初速度为零，所以 8.0 s 时速度大小为 $32\\,\\mathrm{m\\,s^{-1}}$，选 B。D 把 $a=8.0\\,\\mathrm{m\\,s^{-2}}$ 当作恒定加速度用 $v=at=64\\,\\mathrm{m\\,s^{-1}}$，漏掉面积因子 $\\frac12$；C 取了 t=10 s 的整块三角形（$\\frac12\\times10\\times10=50$）；A 误用 $v=a/t=8.0/8.0=1.0$。",
+      "tags": [
+        "kinematics",
+        "acceleration-time-graph",
+        "area",
+        "velocity"
+      ],
+      "covers": [
+        "kin-graph"
+      ],
+      "review_note": "自动裁图 q02-fig1 截断了坐标轴标签（纵轴 a/m s⁻² 只剩“−2”，横轴刻度与 t/s 不全），属裁图不完整，暂用整题截图作为 figure（p1a-2025m-tz1-q02-full.png）。",
+      "diagnostics": {
+        "A": {
+          "gap": "kin-equations",
+          "why": "把纵坐标除以时间：$8.0/8.0=1.0$，误用 $v=a/t$ 一类关系；速度变化应由 a–t 图线下的面积给出。"
+        },
+        "C": {
+          "gap": "kin-graph",
+          "why": "求面积时取到 t=10 s 的整块三角形（$\\frac12\\times10\\times10=50$），没有在题目要求的 t=8.0 s 处截断。"
+        },
+        "D": {
+          "gap": "kin-graph",
+          "why": "把 t=8.0 s 时的 a=8.0 m s⁻² 当作全程恒定加速度用 $v=at=8\\times8=64$，忽略加速度随时间线性增大、图下面积是三角形（须乘 $\\frac12$）。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q03",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 3,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "斜向上推力的正交分解与牛顿第二定律",
+      "syllabus": "2.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A force acts on a cube of mass $m$ that accelerates upwards along a vertical frictionless surface. The magnitude of the force is $F$ and it acts at $\\theta$ to the vertical.\n\nWhat is the magnitude of the acceleration of the cube?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz1-q03-fig1.png",
+        "alt": "方块贴在竖直墙面上，力 F 从右下方沿斜线推方块（箭头指向方块），力的作用线与过作用点的竖直虚线成 θ 角；方块沿墙面向上加速，墙面光滑。",
+        "caption": "贴墙方块与斜向上推力 F"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{F\\cos\\theta-mg}{m}$",
+        "B": "$\\dfrac{F\\sin\\theta-mg}{m}$",
+        "C": "$\\dfrac{F\\cos\\theta-g}{m}$",
+        "D": "$\\dfrac{F\\sin\\theta-g}{m}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "力 $F$ 与竖直方向成 $\\theta$ 角，其竖直向上的分量为 $F\\cos\\theta$；水平分量 $F\\sin\\theta$ 被墙面的支持力平衡，不贡献竖直运动。竖直方向由牛顿第二定律 $F\\cos\\theta-mg=ma$，得 $a=\\dfrac{F\\cos\\theta-mg}{m}$，选 A。B、D 把竖直分力误写成 $F\\sin\\theta$（把与竖直方向的夹角当成了与水平方向的夹角），其中 D 还漏了质量；C 在减重力时把 $mg$ 写成 $g$，漏乘质量 $m$。",
+      "tags": [
+        "newton-laws",
+        "force-resolution",
+        "frictionless-wall"
+      ],
+      "covers": [
+        "newton-laws"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "newton-laws",
+          "why": "把 $F$ 的竖直分量误写成 $F\\sin\\theta$；$\\theta$ 是与竖直方向的夹角，竖直分量应取 $F\\cos\\theta$，而 $F\\sin\\theta$ 只被墙面支持力平衡。"
+        },
+        "C": {
+          "gap": "newton-laws",
+          "why": "竖直方程中把重力写成 $g$ 而不是 $mg$，漏乘质量 $m$；量纲上 $(F\\cos\\theta-g)/m$ 也不是加速度。"
+        },
+        "D": {
+          "gap": "newton-laws",
+          "why": "既把竖直分量误取为 $F\\sin\\theta$，又把重力写成 $g$ 而非 $mg$，两处受力分析错误叠加。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q04",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 4,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "浮力（阿基米德原理）与体积标度",
+      "syllabus": "2.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A sphere of density $\\rho$ and radius $R$ rests on the bottom of a tank of water. The buoyancy force on the sphere is $F_1$.\n\nA sphere of density $2\\rho$ and radius $\\frac{R}{2}$ is at the bottom of the same tank. The buoyancy force on the second sphere is $F_2$.\n\nWhat is $\\frac{F_1}{F_2}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$2$",
+        "B": "$4$",
+        "C": "$8$",
+        "D": "$16$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "浮力等于排开水的重力 $F=\\rho_{\\text{water}}gV$，完全浸没时 $V=\\frac43\\pi R^3$，与球自身密度无关。$F_1=\\rho_w g\\frac43\\pi R^3$，$F_2=\\rho_w g\\frac43\\pi\\left(\\frac{R}{2}\\right)^3=\\frac{F_1}{8}$，所以 $\\frac{F_1}{F_2}=8$，选 C。密度由 $\\rho$ 变为 $2\\rho$ 不影响浮力：D 把体积比 8 再乘密度比 2 得 16；B 把半径比 2 与密度比 2 相乘得 4；A 只用了密度比 2。",
+      "tags": [
+        "buoyancy",
+        "archimedes-principle",
+        "scaling"
+      ],
+      "covers": [
+        "newton-laws"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "newton-laws",
+          "why": "把浮力误当成与物体自身密度成正比，只用密度比 $2\\rho/\\rho=2$ 得 $F_1/F_2=2$；浮力只取决于排开水的体积（阿基米德原理）。"
+        },
+        "B": {
+          "gap": "newton-laws",
+          "why": "只按半径比 $R/(R/2)=2$（或把半径比 2 与密度比 2 直接相乘）得 4，没有把体积按半径的立方标度。"
+        },
+        "D": {
+          "gap": "newton-laws",
+          "why": "把体积比 8 与密度比 2 相乘得 16，误以为浮力随物体自身密度增大而增大；浮力由排开液体的重力决定。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q05",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 5,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "圆轨道周期与角速度",
+      "syllabus": "6.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A satellite undergoes one circular orbit of the Earth every 24 hours.\n\nWhat is the angular velocity of the satellite?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$4.4\\times10^{-3}\\,\\mathrm{rad\\,s^{-1}}$",
+        "B": "$1.7\\times10^{-3}\\,\\mathrm{rad\\,s^{-1}}$",
+        "C": "$7.3\\times10^{-5}\\,\\mathrm{rad\\,s^{-1}}$",
+        "D": "$1.2\\times10^{-5}\\,\\mathrm{rad\\,s^{-1}}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "卫星每 24 h 绕行一周，$\\omega=\\frac{2\\pi}{T}$，其中 $T=24\\times3600\\,\\mathrm{s}=86400\\,\\mathrm{s}$，故 $\\omega=\\frac{2\\pi}{86400}=7.3\\times10^{-5}\\,\\mathrm{rad\\,s^{-1}}$，选 C。D 只算了 $1/T=1.2\\times10^{-5}\\,\\mathrm{s^{-1}}$（频率）而漏乘 $2\\pi$；A 把 24 h 当成 24 min（$2\\pi/1440=4.4\\times10^{-3}$）；B 把 24 h 当成 1 h（$2\\pi/3600=1.7\\times10^{-3}$）。",
+      "tags": [
+        "orbital-motion",
+        "angular-velocity",
+        "period"
+      ],
+      "covers": [
+        "orbital-motion"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "orbital-motion",
+          "why": "把周期 24 h 误当成 24 min（T=1440 s），算得 $2\\pi/1440=4.4\\times10^{-3}\\,\\mathrm{rad\\,s^{-1}}$；时间单位换算错误。"
+        },
+        "B": {
+          "gap": "orbital-motion",
+          "why": "把 24 h 当成 1 h（T=3600 s），得 $2\\pi/3600=1.7\\times10^{-3}\\,\\mathrm{rad\\,s^{-1}}$。"
+        },
+        "D": {
+          "gap": "orbital-motion",
+          "why": "漏乘 $2\\pi$，把频率 $f=1/T=1.2\\times10^{-5}\\,\\mathrm{s^{-1}}$ 当作角速度。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q06",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 6,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "冲量–动量定理与动能",
+      "syllabus": "2.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An object of mass $5.0\\,\\mathrm{kg}$ is initially at rest. An impulse of $2.0\\,\\mathrm{N\\,s}$ acts on the object.\n\nWhat is the final kinetic energy of the object?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$0.40\\,\\mathrm{J}$",
+        "B": "$10\\,\\mathrm{J}$",
+        "C": "$20\\,\\mathrm{J}$",
+        "D": "$40\\,\\mathrm{J}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "由冲量–动量定理 $J=\\Delta p=mv-0$，末速度 $v=\\frac{J}{m}=\\frac{2.0}{5.0}=0.40\\,\\mathrm{m\\,s^{-1}}$；末动能 $E_k=\\frac12mv^2=\\frac12\\times5.0\\times0.40^2=0.40\\,\\mathrm{J}$，选 A。B、C、D 都把冲量 $2.0\\,\\mathrm{N\\,s}$ 直接当成速度 $2.0\\,\\mathrm{m\\,s^{-1}}$（没有除以质量 $m$）：B 再用 $\\frac12mv^2$ 得 $10\\,\\mathrm{J}$，C 用 $mv^2$（漏 $\\frac12$）得 $20\\,\\mathrm{J}$，D 用 $2mv^2$ 得 $40\\,\\mathrm{J}$。",
+      "tags": [
+        "impulse-momentum",
+        "kinetic-energy",
+        "momentum"
+      ],
+      "covers": [
+        "momentum"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "momentum",
+          "why": "把冲量 $2.0\\,\\mathrm{N\\,s}$ 直接当作速度 $v=2.0\\,\\mathrm{m\\,s^{-1}}$，没有用 $J=mv$ 除以质量 $m=5.0\\,\\mathrm{kg}$，再算 $\\frac12mv^2$ 得 $10\\,\\mathrm{J}$。"
+        },
+        "C": {
+          "gap": "energy-work",
+          "why": "同样把冲量当成速度 $v=2.0\\,\\mathrm{m\\,s^{-1}}$，又用 $E_k=mv^2$（漏掉 $\\frac12$）得 $20\\,\\mathrm{J}$；动能应为 $\\frac12mv^2$。"
+        },
+        "D": {
+          "gap": "energy-work",
+          "why": "取 $v=2.0\\,\\mathrm{m\\,s^{-1}}$ 后又用 $E_k=2mv^2$ 得 $40\\,\\mathrm{J}$：既把冲量当成速度（漏除以 $m$），动能公式的系数也用错了。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q07",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 7,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "engineering",
+      "subtopic": "定轴转动的角动量变化（匀角加速）",
+      "syllabus": "B.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A system of moment of inertia $I$ rotates from rest about a given axis. The angular acceleration $\\alpha$ of the system is constant.\n\nWhat is the change in angular momentum when the system has made four complete rotations about the given axis?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$2I\\sqrt{2\\pi\\alpha}$",
+        "B": "$4I\\sqrt{\\pi\\alpha}$",
+        "C": "$2I\\sqrt{2\\alpha}$",
+        "D": "$4I\\sqrt{\\alpha}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "四圈对应的角位移 $\\theta=4\\times2\\pi=8\\pi\\,\\mathrm{rad}$。由 $\\omega^2=\\omega_0^2+2\\alpha\\theta$（$\\omega_0=0$）得 $\\omega^2=2\\alpha\\times8\\pi=16\\pi\\alpha$，$\\omega=4\\sqrt{\\pi\\alpha}$。角动量变化 $\\Delta L=I\\omega-0=4I\\sqrt{\\pi\\alpha}$，选 B。A 把四圈当成两圈（$\\theta=4\\pi$）得 $2I\\sqrt{2\\pi\\alpha}$；C 把 4 圈直接当作 $\\theta=4\\,\\mathrm{rad}$ 得 $2I\\sqrt{2\\alpha}$；D 把 4 圈当作 $\\theta=8\\,\\mathrm{rad}$（漏乘 $2\\pi$）得 $4I\\sqrt{\\alpha}$。",
+      "tags": [
+        "rigid-body",
+        "angular-momentum",
+        "angular-acceleration",
+        "option-b"
+      ],
+      "covers": [
+        "eng-rotation"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "eng-rotation",
+          "why": "把四圈当成两圈（$\\theta=4\\pi\\,\\mathrm{rad}$），得 $\\omega=\\sqrt{8\\pi\\alpha}=2\\sqrt{2\\pi\\alpha}$、$\\Delta L=2I\\sqrt{2\\pi\\alpha}$；四圈应为 $8\\pi\\,\\mathrm{rad}$。"
+        },
+        "C": {
+          "gap": "eng-rotation",
+          "why": "把“四圈”直接当成角位移 $\\theta=4\\,\\mathrm{rad}$ 代入 $\\omega^2=2\\alpha\\theta$，得 $\\omega=2\\sqrt{2\\alpha}$、$\\Delta L=2I\\sqrt{2\\alpha}$；没有乘 $2\\pi$ 换算成弧度。"
+        },
+        "D": {
+          "gap": "eng-rotation",
+          "why": "把四圈当作 $\\theta=8\\,\\mathrm{rad}$（漏乘 $2\\pi$），得 $\\omega=\\sqrt{16\\alpha}=4\\sqrt{\\alpha}$、$\\Delta L=4I\\sqrt{\\alpha}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q08",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 8,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "engineering",
+      "subtopic": "双质点系统的转动惯量",
+      "syllabus": "B.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Two small spheres each of mass $10\\,\\mathrm{kg}$ are $8.0\\,\\mathrm{m}$ apart and connected by a rod of negligible mass.\n\nThis system rotates about an axis halfway along the rod and at right angles to it.\n\nWhat is the moment of inertia of the system?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz1-q08-full.png",
+        "alt": "两个小球由一根水平轻杆相连，球心间距用双向箭头标注为 8.0 m；转轴过杆中点并与杆垂直（垂直纸面）。",
+        "caption": "两球与轻杆系统（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$160\\,\\mathrm{kg\\,m^{2}}$",
+        "B": "$320\\,\\mathrm{kg\\,m^{2}}$",
+        "C": "$640\\,\\mathrm{kg\\,m^{2}}$",
+        "D": "$1280\\,\\mathrm{kg\\,m^{2}}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "转轴过杆中点且垂直于杆，每个球到轴的距离 $r=\\frac{8.0}{2}=4.0\\,\\mathrm{m}$；轻杆质量不计，所以 $I=\\sum mr^2=2\\times10\\times4.0^2=320\\,\\mathrm{kg\\,m^2}$，选 B。A 只算了一个球（$10\\times4.0^2=160$），漏乘 2；C 只用了一个球且把 8.0 m 当半径（$10\\times8.0^2=640$）；D 把 8.0 m 误当成每个球到轴的距离（$2\\times10\\times8.0^2=1280$）。",
+      "tags": [
+        "moment-of-inertia",
+        "rigid-body",
+        "two-particle-system",
+        "option-b"
+      ],
+      "covers": [
+        "eng-rotation"
+      ],
+      "review_note": "配图（两球与轻杆示意图）未自动裁出（draft 无 q08-fig*.png），暂用整题截图作为 figure（p1a-2025m-tz1-q08-full.png）；题干文字已给出全部数据，不影响作答。",
+      "diagnostics": {
+        "A": {
+          "gap": "eng-rotation",
+          "why": "只算了一个球的 $mr^2=10\\times4.0^2=160$，漏乘 2（系统有两个球）。"
+        },
+        "C": {
+          "gap": "eng-rotation",
+          "why": "只算一个球且把 8.0 m 当作半径：$10\\times8.0^2=640$；转轴在杆中点，每个球到轴的距离只有 4.0 m。"
+        },
+        "D": {
+          "gap": "eng-rotation",
+          "why": "把两球间距 8.0 m 误当成每个球到轴的距离：$2\\times10\\times8.0^2=1280$；轴在杆中点，半径应为 4.0 m。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q09",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 9,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "relativity",
+      "subtopic": "相对论速度叠加（求参考系相对速度）",
+      "syllabus": "A.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Observer X sees a spacecraft moving in the positive $x$-direction at a speed of $0.50c$.\n\nObserver Y sees the same spacecraft moving in the negative $x$-direction at a speed of $0.50c$.\n\nWhat is the speed of Y in the frame of reference of X?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$0$",
+        "B": "$0.80c$",
+        "C": "$c$",
+        "D": "$1.3c$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "取 X 的参考系：飞船速度 $u=+0.50c$，设 Y 相对 X 的速度为 $v$（沿 $+x$），则 Y 系中飞船速度 $u'=\\frac{u-v}{1-uv/c^2}=-0.50c$。代入 $\\frac{0.50c-v}{1-0.50v/c}=-0.50c$ 得 $-0.50(1-0.50\\beta)=0.50-\\beta$（$\\beta=v/c$），$1.25\\beta=1.00$，$\\beta=0.80$，即 Y 相对 X 以 $0.80c$ 沿 $+x$ 运动，选 B。若用伽利略变换会得 $1.0c$（超光速）；D 是把分母写成 $1-uv/c^2$ 的符号错误：$\\frac{0.50c+0.50c}{1-0.50\\times0.50}=1.3c$；A、C 的 $0$ 与 $c$ 均无依据。",
+      "tags": [
+        "relativity",
+        "velocity-addition",
+        "reference-frames",
+        "option-a"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "relativity-frames",
+          "why": "看到飞船在 X 系为 $+0.50c$、在 Y 系为 $-0.50c$，就误以为两观察者相对静止（速度“抵消”为 0）；实际上两人都相对飞船反向运动，彼此以接近光速分离。"
+        },
+        "C": {
+          "gap": "relativity-frames",
+          "why": "误以为速度叠加结果一定被“限制”成 $c$，或把飞船当成光子；两个参考系之间的相对速度只需小于 $c$，本题为 $0.80c$。"
+        },
+        "D": {
+          "gap": "relativity-frames",
+          "why": "用速度叠加公式时把分母写成 $1-uv/c^2$（符号错误）：$\\frac{0.50c+0.50c}{1-0.50\\times0.50}=1.33c$；正确分母为 $1+uv/c^2$，且任何惯性系相对速度不能超过 $c$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q10",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 10,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "比热放热与熔化潜热的热平衡",
+      "syllabus": "3.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A block of ice of mass $M$ is at its melting point.\n\nA smaller mass $m$ of water at a temperature of $T^{\\circ}\\mathrm{C}$ is placed on the top surface of the ice and remains there.\n\nThe specific latent heat of fusion of ice is $L$ and the specific heat capacity of water is $c$.\n\nWhat mass of ice melts?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz1-q10-fig1.png",
+        "alt": "示意图：一块大冰块（标注 ice）的上表面放着一小团水（标注 water）。",
+        "caption": "冰块上的水"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{mcT}{L}$",
+        "B": "$\\dfrac{mLT}{c}$",
+        "C": "$\\dfrac{McT}{L}$",
+        "D": "$\\dfrac{MLT}{c}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "水从 $T^{\\circ}\\mathrm{C}$ 冷却到 $0^{\\circ}\\mathrm{C}$ 放出热量 $Q=mcT$（温差数值为 $T$），这些热量全部用于熔化 $0^{\\circ}\\mathrm{C}$ 的冰：$Q=m_{\\text{ice}}L$，故 $m_{\\text{ice}}=\\frac{mcT}{L}$，选 A。冰的质量 $M$ 只说明冰足够多、温度不变，不参与热量计算，C、D 误用 $M$；B 把 $Q=mc\\Delta T$ 与 $Q=mL$ 的关系倒置成 $\\frac{mLT}{c}$（量纲也不是质量）。",
+      "tags": [
+        "specific-heat",
+        "latent-heat",
+        "thermal-equilibrium"
+      ],
+      "covers": [
+        "specific-heat-latent"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "specific-heat-latent",
+          "why": "把 $Q=mc\\Delta T$ 与 $Q=mL$ 的关系倒置，写成 $\\frac{mLT}{c}$；其量纲不是质量，放热应为 $mcT$、熔化吸热为 $m_{\\text{ice}}L$。"
+        },
+        "C": {
+          "gap": "specific-heat-latent",
+          "why": "误把冰的质量 $M$ 当作放热的水的质量代入 $\\frac{mcT}{L}$；放热的是温度为 $T^{\\circ}\\mathrm{C}$ 的那部分水 $m$，冰的质量只是保证冰不会全部熔化。"
+        },
+        "D": {
+          "gap": "specific-heat-latent",
+          "why": "同时用错质量 $M$ 并把 $\\frac{mcT}{L}$ 倒置成 $\\frac{MLT}{c}$；既把放热的水质量取成 $M$，又把比热与潜热的位置互换。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q11",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 11,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "energy",
+      "subtopic": "增强温室效应的主要成因",
+      "syllabus": "8.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "What is a primary cause of the enhanced greenhouse effect?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Melting of ice at Earth’s poles",
+        "B": "Increases in volcanic activity",
+        "C": "Deforestation of rainforests",
+        "D": "Burning of fossil fuels"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "增强温室效应的主要原因是人类燃烧化石燃料（煤、石油、天然气）排放大量 CO₂ 等温室气体，选 D。A 的极地冰融化是温室效应增强的后果而非原因（因果倒置）；B 的火山活动是自然过程，排放量远小于化石燃料燃烧；C 的毁林会减少 CO₂ 吸收，是次要的人为贡献，不是 primary cause。",
+      "tags": [
+        "greenhouse-effect",
+        "fossil-fuels",
+        "energy-sources"
+      ],
+      "covers": [
+        "energy-sources"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-sources",
+          "why": "把结果当原因：极地冰融化是温室效应增强的后果（冰面反照率降低还会进一步放大升温），不是其起因。"
+        },
+        "B": {
+          "gap": "energy-sources",
+          "why": "火山活动是自然过程，单次喷发的 CO₂ 量远小于人类燃烧化石燃料的年排放量，并非增强温室效应的主因。"
+        },
+        "C": {
+          "gap": "energy-sources",
+          "why": "毁林减少光合作用吸收 CO₂，是次要贡献之一；增强温室效应最主要、增长最快的人为原因是燃烧化石燃料排放 CO₂。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q12",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 12,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "快速压缩与气体动理论（做功改变内能）",
+      "syllabus": "3.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An ideal gas is held in a cylinder by a piston. The piston compresses the gas rapidly.\n\nThe average speed of the gas molecules increases because the gas molecules...",
+      "figure": {
+        "src": "figures/p1a-2025m-tz1-q12-full.png",
+        "alt": "示意图：水平气缸内封闭气体（标注 gas），右侧活塞杆受到两个指向左的箭头作用，活塞向左快速压缩气体。",
+        "caption": "活塞快速压缩气缸中的气体（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "have a smaller volume available in which they can move.",
+        "B": "receive thermal energy transferred from outside the cylinder.",
+        "C": "receive energy from the piston as they collide with it.",
+        "D": "make more collisions every second with each other."
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "活塞快速压缩可近似为绝热过程，外界没有向气体传热（B 错）。活塞向内运动，与活塞碰撞的分子被反弹后速率增大——活塞对气体做正功，把机械能转化为分子动能，使平均速率和温度升高，C 正确。体积变小只增大分子数密度和碰撞频率，不直接改变分子速率（A 错）；分子间弹性碰撞不会改变总动能，碰撞变多只是速率增大的结果（D 错）。",
+      "tags": [
+        "kinetic-theory",
+        "adiabatic-compression",
+        "work-done-on-gas"
+      ],
+      "covers": [
+        "kinetic-theory"
+      ],
+      "review_note": "配图（气缸与活塞压缩气体示意图）未自动裁出（draft 无 q12-fig*.png），暂用整题截图作为 figure（p1a-2025m-tz1-q12-full.png）；不影响作答。",
+      "diagnostics": {
+        "A": {
+          "gap": "kinetic-theory",
+          "why": "把“体积变小、分子更密集”与“分子速率变大”混为一谈；体积缩小只增大数密度和碰撞频率，不直接增大分子平均动能。"
+        },
+        "B": {
+          "gap": "kinetic-theory",
+          "why": "误以为压缩升温需要外界供热；快速压缩近似绝热，温度升高来自活塞做功（外界对气体做正功，$\\Delta U=W$）。"
+        },
+        "D": {
+          "gap": "kinetic-theory",
+          "why": "把分子间碰撞当成能量来源；理想气体分子间弹性碰撞不改变总动能，平均速率增大是因为与运动活塞碰撞时获得能量。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q13",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 13,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "engineering",
+      "subtopic": "卡诺循环的 P–V 图特征",
+      "syllabus": "B.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Which pressure–volume ($P$–$V$) diagram represents a Carnot cycle?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1a-2025m-tz1-q13-options.png",
+        "alt": "四幅 P–V 选项图（纵轴 P、横轴 V）：A 由顶部水平线段（等压）、右侧竖直线段（等容）和两条凹向上的曲线围成闭合回路；B 由左侧竖直线段（等容）、顶部水平线段（等压）和两条凹向上的曲线围成闭合回路；C 由两条平缓下降、凹向上的曲线（等温线）与左右两条较陡的曲线（绝热线）围成闭合回路；D 的两条长曲线向右上方倾斜（P 随 V 增大而升高），由左右两条较陡曲线连接。",
+        "caption": "四个 P–V 图象选项（A–D，整题截图）"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "卡诺循环由两条等温过程（$T_1$、$T_2$，P–V 图上为较平缓、凹向上的双曲线）和两条绝热过程（比等温线更陡的曲线）组成，四个过程都是曲线并围成闭合回路。C 的左右两条较陡曲线是绝热线、上下两条平缓曲线是等温线，符合卡诺循环，选 C。A 含顶部水平段（等压）和右侧竖直段（等容）；B 含左侧竖直段（等容）和顶部水平段（等压）：有等压或等容过程就不可能全由两条等温线+两条绝热线构成。D 的两条长曲线向右上方倾斜（$P$ 随 $V$ 增大而增大），不符合等温/绝热过程 $pV^{\\gamma}=$ 常量沿 $V$ 增大而下降的特征。",
+      "tags": [
+        "carnot-cycle",
+        "pv-diagram",
+        "thermodynamics",
+        "option-b"
+      ],
+      "covers": [
+        "eng-thermo"
+      ],
+      "review_note": "选项 A–D 为四幅 P–V 图，故用整题截图作为 options_image（option_mode=image；p1a-2025m-tz1-q13-options.png）。自动裁出的 q13-fig1..4 依次对应 A–D，未单独复制。",
+      "diagnostics": {
+        "A": {
+          "gap": "eng-thermo",
+          "why": "把顶部水平段（等压）和右侧竖直段（等容）误当成卡诺循环的组成部分；卡诺循环由两条等温线和两条绝热线构成，全为曲线，没有等压或等容过程。"
+        },
+        "B": {
+          "gap": "eng-thermo",
+          "why": "把左侧竖直段（等容）和顶部水平段（等压）当成循环的一部分；卡诺循环的两条等温线与两条绝热线在 P–V 图上都应为曲线。"
+        },
+        "D": {
+          "gap": "eng-thermo",
+          "why": "只看“四条曲线围成闭合回路”就选 D，但 D 的两条长曲线向右上方倾斜（P 随 V 增大而升高），违背等温过程 $pV=$ 常量（应随 V 增大而下降），不是卡诺循环。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q14",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 14,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "混联电阻的等效电阻比较",
+      "syllabus": "5.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Three combinations of resistors are shown. The resistors are identical.\n\nWhat is the total resistance of each combination of resistors in order of increasing resistance?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz1-q14-full.png",
+        "alt": "三组相同电阻的组合图（每个电阻阻值为 R）：P 为两个电阻串联后再与一对并联电阻串联（共 4 个）；Q 为一个电阻串联三个并联的电阻（共 4 个）；R 为一个电阻串联一个并联组合，该并联组合的上支路为一个电阻、下支路为两个串联电阻（共 4 个）。",
+        "caption": "P、Q、R 三组电阻组合（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "P Q R",
+        "B": "Q P R",
+        "C": "P R Q",
+        "D": "Q R P"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "设每个电阻阻值为 $R$。P：两个串联再串一对并联，$2R+\\frac{R}{2}=2.5R$；Q：一个串联再串三个并联，$R+\\frac{R}{3}\\approx1.33R$；R：一个串联再串（$R$ 与 $2R$ 并联），$R+\\frac{R\\cdot2R}{3R}=R+\\frac{2R}{3}\\approx1.67R$。按阻值递增排列为 $Q<R<P$，即 Q R P，选 D。A 把 P 误当成最小（以为两串联电阻被并联支路“分流”降到最小）；B 把 P、R 的大小关系颠倒；C 的 P R Q 与真实顺序正好相反。",
+      "tags": [
+        "circuit-analysis",
+        "series-parallel",
+        "equivalent-resistance"
+      ],
+      "covers": [
+        "circuit-analysis"
+      ],
+      "review_note": "三组电路图（P、Q、R）未自动裁出（draft 无 q14-fig*.png），暂用整题截图作为 figure（p1a-2025m-tz1-q14-full.png）；选项为文字排列 P/Q/R。",
+      "diagnostics": {
+        "A": {
+          "gap": "circuit-analysis",
+          "why": "把 P 误当成电阻最小的组合（如误读成“两组串联电阻再并联”而得 $R$，或漏掉 P 中串联的 $2R$）；实际 P 为 $2R+\\frac R2=2.5R$，是三者中最大的。"
+        },
+        "B": {
+          "gap": "circuit-analysis",
+          "why": "把 P 与 R 的顺序颠倒：误把 P 的并联部分当成很小、把 R 中的 $R\\parallel2R$ 当成大于 $R$；实际 P=2.5R 最大、R≈1.67R 居中，正确顺序为 Q R P。"
+        },
+        "C": {
+          "gap": "circuit-analysis",
+          "why": "把 P 当成最小、Q 当成最大（与事实完全相反）：P=2.5R 最大，Q=$R+\\frac R3\\approx1.33R$ 最小；三个并联支路使 Q 的并联部分仅 $\\frac R3$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q15",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 15,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "面电荷密度、带速与电流（I=σwv）",
+      "syllabus": "5.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A continuous belt of width $0.60\\,\\mathrm{m}$ travels at a constant speed of $2.5\\,\\mathrm{m\\,s^{-1}}$. The belt has a uniform distribution of charge of $5.0\\,\\mathrm{mC\\,m^{-2}}$ on its surface.\n\nAs the belt passes a point all the charge is removed and is carried as a current in a wire.\n\nWhat is the current in the wire?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz1-q15-fig1.png",
+        "alt": "示意图：传送带（belt）水平向右以 2.5 m s⁻¹ 运动，带宽 0.60 m（沿垂直纸面方向）；带面上方一根导线（wire）的集电触点贴在带面上，把经过的电荷全部取走。",
+        "caption": "带电传送带与集电导线"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$1.2\\,\\mathrm{mA}$",
+        "B": "$7.5\\,\\mathrm{mA}$",
+        "C": "$19\\,\\mathrm{mA}$",
+        "D": "$21\\,\\mathrm{mA}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "单位时间内被取走的带面积 $\\frac{\\Delta A}{\\Delta t}=wv=0.60\\times2.5=1.5\\,\\mathrm{m^2\\,s^{-1}}$，由 $I=\\frac{\\Delta q}{\\Delta t}=\\sigma wv=5.0\\times10^{-3}\\times1.5=7.5\\times10^{-3}\\,\\mathrm{A}=7.5\\,\\mathrm{mA}$，选 B。A 把速度放进分母（$\\sigma w/v=1.2\\,\\mathrm{mA}$）；C 多乘了一次速度（$\\sigma wv^2\\approx19\\,\\mathrm{mA}$）；D 把宽度放进分母（$\\sigma v/w\\approx21\\,\\mathrm{mA}$）。",
+      "tags": [
+        "current",
+        "charge-density",
+        "rate-of-charge-flow"
+      ],
+      "covers": [
+        "circuit-analysis"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "circuit-analysis",
+          "why": "把 $I=\\sigma wv$ 中的速度放到分母：$\\sigma w/v=5.0\\times10^{-3}\\times0.60/2.5=1.2\\,\\mathrm{mA}$；单位时间内扫过的面积应与速度成正比。"
+        },
+        "C": {
+          "gap": "circuit-analysis",
+          "why": "多乘了一次速度：$\\sigma wv^2=5.0\\times10^{-3}\\times0.60\\times2.5^2\\approx19\\,\\mathrm{mA}$；电流 $\\sigma wv$ 中速度只出现一次。"
+        },
+        "D": {
+          "gap": "circuit-analysis",
+          "why": "把宽度放到分母：$\\sigma v/w=5.0\\times10^{-3}\\times2.5/0.60\\approx21\\,\\mathrm{mA}$；单位时间扫过的面积（带宽×速度）应与宽度成正比。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q16",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 16,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "电阻率与材料重塑（体积不变）的电阻计算",
+      "syllabus": "5.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A cube of side $1.0\\,\\mathrm{cm}$ has a resistance between opposite sides of $50\\,\\Omega$.\n\nThe material is reshaped into a block of length $4.0\\,\\mathrm{cm}$ and constant square cross-section.\n\nWhat is the resistance of the block between its square ends?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz1-q16-full.png",
+        "alt": "示意图：左侧为边长 1.0 cm 的正方体，经箭头指向右侧长 4.0 cm、截面为正方形的长方体（同种材料重塑，体积不变）。",
+        "caption": "正方体重塑为长方体（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$3.1\\,\\Omega$",
+        "B": "$50\\,\\Omega$",
+        "C": "$800\\,\\Omega$",
+        "D": "$3200\\,\\Omega$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "由 $R=\\rho\\frac LA$，正方体时 $L=1.0\\,\\mathrm{cm}$、$A=(1.0\\,\\mathrm{cm})^2=1.0\\,\\mathrm{cm^2}$，故 $\\rho=R\\frac AL=50\\,\\Omega\\cdot\\mathrm{cm}$。重塑后体积不变：$1.0^3=4.0\\times A'$，得 $A'=0.25\\,\\mathrm{cm^2}$。于是 $R'=\\rho\\frac{L'}{A'}=50\\times\\frac{4.0}{0.25}=800\\,\\Omega$，选 C。A 把公式记反成 $R=\\rho A/L$ 得 $50\\times\\frac14\\times\\frac14\\approx3.1\\,\\Omega$；B 误以为电阻只由材料决定、与形状无关；D 把截面积误缩成 $\\frac1{16}$（$0.0625\\,\\mathrm{cm^2}$）而仍取 $L'=4.0\\,\\mathrm{cm}$，得 $50\\times4/0.0625=3200\\,\\Omega$。",
+      "tags": [
+        "resistivity",
+        "resistance",
+        "volume-conservation"
+      ],
+      "covers": [
+        "resistance-resistivity"
+      ],
+      "review_note": "配图（正方体→长方体示意图）未自动裁出（draft 无 q16-fig*.png），暂用整题截图作为 figure（p1a-2025m-tz1-q16-full.png）；题干文字已含全部数据，不影响作答。",
+      "diagnostics": {
+        "A": {
+          "gap": "resistance-resistivity",
+          "why": "把电阻公式记反成 $R=\\rho\\frac AL$：$R'=50\\times\\frac{L}{L'}\\times\\frac{A'}{A}=50\\times\\frac14\\times\\frac14\\approx3.1\\,\\Omega$；$R$ 应与长度成正比、与截面积成反比。"
+        },
+        "B": {
+          "gap": "resistance-resistivity",
+          "why": "误以为电阻只由材料决定、与形状无关（或以为长度变 4 倍与面积变 1/4 的效果恰好抵消）；$R=\\rho L/A$ 中 $L$ 增大 4 倍、$A$ 减为 1/4，电阻应变为 16 倍。"
+        },
+        "D": {
+          "gap": "resistance-resistivity",
+          "why": "把“体积不变”用错：误以为截面积缩为原来的 $\\frac1{16}$（$0.0625\\,\\mathrm{cm^2}$）而仍取 $L'=4.0\\,\\mathrm{cm}$，得 $50\\times4/0.0625=3200\\,\\Omega$；由 $1.0^3=4.0A'$ 应得 $A'=0.25\\,\\mathrm{cm^2}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q17",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 17,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "弹簧并联对简谐运动周期的影响",
+      "syllabus": "4.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A mass–spring system oscillates with time period $T_1$.\n\nAnother identical spring is connected in parallel with the first spring as shown. The mass is unchanged.\n\nThe time period of the oscillation for the two-spring system is $T_2$.\n\nWhat is $\\frac{T_2}{T_1}$?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz1-q17-full.png",
+        "alt": "示意图：上图为一根弹簧竖直悬挂质量块（质量–弹簧系统，周期 T1）；下图为两根相同弹簧并联悬挂同一质量块（周期 T2）。",
+        "caption": "单弹簧与双弹簧并联的振子系统（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{1}{\\sqrt{2}}$",
+        "C": "$\\sqrt{2}$",
+        "D": "$2$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "弹簧振子周期 $T=2\\pi\\sqrt{\\frac{m}{k}}$。两根相同弹簧并联，等效劲度系数 $k_{\\text{eff}}=k+k=2k$，质量不变，故 $\\frac{T_2}{T_1}=\\sqrt{\\frac{k}{2k}}=\\frac{1}{\\sqrt2}$，选 B。A 误以为劲度加倍、周期就减半（漏掉开方）；C 把并联当成串联（劲度减半为 $k/2$）得 $\\sqrt2$；D 把周期与劲度当成反比、或把并联当成串联得 2。",
+      "tags": [
+        "shm",
+        "springs-in-parallel",
+        "period"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "review_note": "自动裁图 q17-fig1 只截到并联的两根弹簧，缺少第一幅单弹簧图，且质量块被截断，属裁图不完整，暂用整题截图作为 figure（p1a-2025m-tz1-q17-full.png）。",
+      "diagnostics": {
+        "A": {
+          "gap": "shm",
+          "why": "认为劲度系数变为 $2k$ 后周期就变为 $\\frac12$（直接写 $\\frac{T_2}{T_1}=\\frac{k}{2k}$），忽略了 $T\\propto\\frac{1}{\\sqrt{k}}$ 中的开方。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "把并联误当成串联，认为等效劲度系数减半为 $\\frac k2$，代入 $T=2\\pi\\sqrt{\\frac mk}$ 得 $\\frac{T_2}{T_1}=\\sqrt2$；并联弹簧的劲度系数应相加为 $2k$。"
+        },
+        "D": {
+          "gap": "shm",
+          "why": "把周期与劲度系数当成反比（或把两弹簧并联当成串联使 k 减半）得 $\\frac{T_2}{T_1}=2$；实际 $T\\propto\\frac1{\\sqrt k}$，应为 $\\frac1{\\sqrt2}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q18",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 18,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "由位移–时间图读取周期与振幅",
+      "syllabus": "4.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A wave is travelling through a medium. The variation with time $t$ of the displacement $d$ of a particle in the medium is shown.\n\nWhat is the frequency and the amplitude of the wave?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz1-q18-full.png",
+        "alt": "位移–时间图像：t=0 时 d=+5.0 nm（波峰），t=1.0 ms 过零向下，t=2.0 ms 达波谷 −5.0 nm，t=3.0 ms 过零向上，t=4.0 ms 回到波峰 +5.0 nm，t=5.0 ms 降至 0；纵轴 d/nm 标 −5.0、0、+5.0，横轴 t/ms 标 1.0–5.0。",
+        "caption": "质点位移 d 随时间 t 的变化（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Frequency $4.0\\times10^{-3}\\,\\mathrm{Hz}$, amplitude $5.0\\,\\mathrm{nm}$",
+        "B": "Frequency $250\\,\\mathrm{Hz}$, amplitude $5.0\\,\\mathrm{nm}$",
+        "C": "Frequency $4.0\\times10^{-3}\\,\\mathrm{Hz}$, amplitude $10.0\\,\\mathrm{nm}$",
+        "D": "Frequency $250\\,\\mathrm{Hz}$, amplitude $10.0\\,\\mathrm{nm}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "$d$–$t$ 图直接给出振幅 $A=5.0\\,\\mathrm{nm}$（最大位移，即平衡位置到波峰/波谷的距离）。相邻两个波峰（$t=0$ 与 $t=4.0\\,\\mathrm{ms}$）的间隔即周期 $T=4.0\\,\\mathrm{ms}=4.0\\times10^{-3}\\,\\mathrm{s}$，故 $f=\\frac1T=\\frac{1}{4.0\\times10^{-3}}=250\\,\\mathrm{Hz}$，选 B。A、C 把周期 $4.0\\,\\mathrm{ms}$ 直接当成频率（漏取倒数）；C、D 把峰–峰值 $10.0\\,\\mathrm{nm}$ 当成振幅。",
+      "tags": [
+        "waves",
+        "displacement-time-graph",
+        "frequency",
+        "amplitude"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "review_note": "自动裁图 q18-fig1 左侧把纵轴标签“d / nm”截断（只剩部分字母），属裁图不完整，暂用整题截图作为 figure（p1a-2025m-tz1-q18-full.png）。",
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "把周期 $T=4.0\\,\\mathrm{ms}=4.0\\times10^{-3}\\,\\mathrm{s}$ 直接当成频率（漏了 $f=\\frac1T$）；振幅读数正确。"
+        },
+        "C": {
+          "gap": "wave-basics",
+          "why": "把周期 4.0 ms 当成频率，同时把波峰到波谷的 $10.0\\,\\mathrm{nm}$ 当成振幅；振幅是平衡位置到波峰的距离 $5.0\\,\\mathrm{nm}$。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "频率 $250\\,\\mathrm{Hz}$ 算对，但把振幅读成峰–峰值 $10.0\\,\\mathrm{nm}$；振幅应为最大位移 $5.0\\,\\mathrm{nm}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q19",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 19,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "简谐运动在平衡位置与极端位置中点的速率",
+      "syllabus": "4.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "An object performs simple harmonic motion with frequency $f$. The distance between the extreme positions at which the object is at rest is $b$.\n\nWhat is the speed of the object when it is halfway between its equilibrium position O and its extreme position?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz1-q19-full.png",
+        "alt": "示意图：一条水平线段两端分别标 extreme position（极端位置），中点为平衡位置 O；两端之间用双向箭头标注距离 b。",
+        "caption": "简谐运动的极端位置、平衡位置 O 与距离 b（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{1}{4}\\pi fb$",
+        "B": "$\\dfrac{1}{2}\\pi fb$",
+        "C": "$\\dfrac{\\sqrt{3}}{4}\\pi fb$",
+        "D": "$\\dfrac{\\sqrt{3}}{2}\\pi fb$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "振幅 $A=\\frac b2$，角频率 $\\omega=2\\pi f$。所求位置在平衡位置与极端位置的中点，即 $x=\\frac A2$。由 $v=\\omega\\sqrt{A^2-x^2}$ 得 $v=2\\pi f\\sqrt{A^2-\\frac{A^2}{4}}=2\\pi f\\cdot\\frac{\\sqrt3}{2}A=2\\pi f\\cdot\\frac{\\sqrt3}{2}\\cdot\\frac b2=\\frac{\\sqrt3}{2}\\pi fb$，选 D。B 把速率当作随位移线性减小，取中点 $v=\\frac12v_{\\max}=\\frac12\\pi fb$；C 把振幅误取成 $\\frac b4$ 代入同一公式得 $\\frac{\\sqrt3}{4}\\pi fb$；A 把中点速率误取成 $\\frac14v_{\\max}$。",
+      "tags": [
+        "shm",
+        "speed-position-relation",
+        "amplitude"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "review_note": "示意图（两个极端位置、平衡位置 O 与距离 b）未自动裁出（draft 无 q19-fig*.png），暂用整题截图作为 figure（p1a-2025m-tz1-q19-full.png）；题干文字已说明 b 为两极端位置间距，不影响作答。",
+      "diagnostics": {
+        "A": {
+          "gap": "shm",
+          "why": "把“一半位置”的速率误当成最大速率的四分之一（先取 $\\frac12v_{\\max}$ 又误写成 $\\frac14\\pi fb$）；正确应把 $A=\\frac b2$、$x=\\frac A2$ 代入 $v=\\omega\\sqrt{A^2-x^2}$。"
+        },
+        "B": {
+          "gap": "shm",
+          "why": "把简谐运动的速率当作随位移线性减小，取中点处 $v=\\frac12v_{\\max}=\\frac12\\cdot2\\pi f\\cdot\\frac b2=\\frac12\\pi fb$；实际 $v=\\omega\\sqrt{A^2-x^2}$，中点处 $v/v_{\\max}=\\frac{\\sqrt3}{2}$。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "把振幅误取成 $\\frac b4$（把 $b$ 当成直径后又多除一次 2），代入 $v=\\omega\\sqrt{A^2-(A/2)^2}=\\frac{\\sqrt3}{2}\\omega A$ 得 $\\frac{\\sqrt3}{4}\\pi fb$；振幅应为 $A=\\frac b2$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q20",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 20,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "双平行介质层的折射（斯涅尔定律）",
+      "syllabus": "4.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Light passes through two parallel layers as shown.\n\nThe refractive indices for light travelling between air and the media are shown in the diagram as $n_1$ and $n_2$.\n\nWhat is $\\theta$?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz1-q20-fig1.png",
+        "alt": "光路图（不按比例）：光从下方空气中斜射入下层介质（阴影，n₁=5/3），入射光线与下界面的夹角标注为 50°；光线进入上层介质（n₂=4/3）后，在两层分界面处折射，在上层介质内光线与法线的夹角标为 θ，最后从顶部界面射出到空气。",
+        "caption": "两层平行介质中的光路"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$31^{\\circ}$",
+        "B": "$38^{\\circ}$",
+        "C": "$53^{\\circ}$",
+        "D": "$73^{\\circ}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "图中 50° 标在光线与下界面（水平面）之间，所以下层介质中的入射角为 $i=90^{\\circ}-50^{\\circ}=40^{\\circ}$。光由 $n_1=\\frac53$ 进入 $n_2=\\frac43$，由斯涅尔定律 $n_1\\sin i=n_2\\sin\\theta$：$\\sin\\theta=\\frac{n_1}{n_2}\\sin40^{\\circ}=\\frac{5/3}{4/3}\\times0.6428=1.25\\times0.6428=0.8035$，$\\theta=53.5^{\\circ}\\approx53^{\\circ}$，选 C。若误把 50° 当作与法线的夹角，会得 $\\sin\\theta=1.25\\sin50^{\\circ}=0.958$、$\\theta\\approx73^{\\circ}$（D）；A 来自把折射率比倒置成 $\\frac45\\sin40^{\\circ}=0.514$（$\\approx31^{\\circ}$）；B 既把折射率比倒置又把 50° 当成入射角（$\\frac45\\sin50^{\\circ}=0.613$，$\\approx38^{\\circ}$）。",
+      "tags": [
+        "refraction",
+        "snells-law",
+        "parallel-layers"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "review_note": "图中 50° 的弧线画在光线与下界面（水平线）之间，故入射角应取 90°−50°=40°；由此 n₁sin40°=n₂sinθ 得 θ≈53.5°≈53°（C，与官方 key 一致）。若误读为光线与法线的夹角则得 73°（D）。另请注意：θ≈53.5° 已超过 n₂=4/3 射向空气的临界角 48.6°，图中顶部出射光线只是示意（原卷标“diagram not to scale”），严格说会全反射；不影响按斯涅尔定律求 θ，建议人工复核图示。",
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "把折射率比用反：$\\sin\\theta=\\frac{n_2}{n_1}\\sin40^{\\circ}=0.8\\times0.643=0.514$，$\\theta\\approx31^{\\circ}$；光由光密 $n_1=\\frac53$ 进入光疏 $n_2=\\frac43$ 应偏离法线，$\\sin\\theta=\\frac{n_1}{n_2}\\sin i$。"
+        },
+        "B": {
+          "gap": "wave-basics",
+          "why": "既把折射率比颠倒（乘 $\\frac45$）又把图中 50° 当成与法线的入射角：$\\sin\\theta=\\frac45\\sin50^{\\circ}=0.613$，$\\theta\\approx38^{\\circ}$。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "把 50° 直接当作入射角（它标的是光线与下界面的夹角，入射角 $i=90^{\\circ}-50^{\\circ}=40^{\\circ}$）：$\\sin\\theta=1.25\\sin50^{\\circ}=0.958$，$\\theta\\approx73^{\\circ}$。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [
+    13
+  ],
+  "note": "2025 May Paper 1A (HL) TZ1，q01–q20（part A）。答案以官方 mark scheme 为准（answer_source=official），全部 20 题与独立推导一致。q02、q08、q12、q14、q16、q17、q18、q19 的自动裁图缺失或不完整，figure 暂用整题截图（<session>-qNN-full.png）并在各题 review_note 说明；q13 选项为四幅 P–V 图，用整题截图作 options_image（option_mode=image）。"
+}

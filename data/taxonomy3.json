@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "scheme": "IB DP Physics (2025) — 5 themes / 3 levels",
+  "note": "一级主题 → 二级 section → 三级 topic；一道题可属于多个三级 topic。",
+  "chapters": [
+    {
+      "id": "A",
+      "name": "Space, time and motion",
+      "name_zh": "空间、时间与运动",
+      "color": "#2f4fd6",
+      "sections": [
+        {
+          "id": "A.1",
+          "name": "Kinematics",
+          "name_zh": "运动学",
+          "topics": [
+            {
+              "id": "A.1.1",
+              "name": "Motion graphs",
+              "name_zh": "运动图像"
+            },
+            {
+              "id": "A.1.2",
+              "name": "Uniformly accelerated motion",
+              "name_zh": "匀变速直线运动"
+            },
+            {
+              "id": "A.1.3",
+              "name": "Projectile motion",
+              "name_zh": "抛体运动"
+            },
+            {
+              "id": "A.1.4",
+              "name": "Relative motion and frames",
+              "name_zh": "相对运动与参考系"
+            }
+          ]
+        },
+        {
+          "id": "A.2",
+          "name": "Forces and momentum",
+          "name_zh": "力与动量",
+          "topics": [
+            {
+              "id": "A.2.1",
+              "name": "Newton's laws and free-body diagrams",
+              "name_zh": "牛顿定律与受力分析"
+            },
+            {
+              "id": "A.2.2",
+              "name": "Friction and inclined planes",
+              "name_zh": "摩擦与斜面"
+            },
+            {
+              "id": "A.2.3",
+              "name": "Momentum, impulse and collisions",
+              "name_zh": "动量、冲量与碰撞"
+            },
+            {
+              "id": "A.2.4",
+              "name": "Circular motion and centripetal force",
+              "name_zh": "圆周运动与向心力"
+            }
+          ]
+        },
+        {
+          "id": "A.3",
+          "name": "Work, energy and power",
+          "name_zh": "功、能量与功率",
+          "topics": [
+            {
+              "id": "A.3.1",
+              "name": "Work, power and efficiency",
+              "name_zh": "功、功率与效率"
+            },
+            {
+              "id": "A.3.2",
+              "name": "Conservation of energy",
+              "name_zh": "能量守恒"
+            },
+            {
+              "id": "A.3.3",
+              "name": "Elastic and inelastic interactions",
+              "name_zh": "弹性与非弹性作用"
+            }
+          ]
+        },
+        {
+          "id": "A.4",
+          "name": "Rigid body mechanics (HL)",
+          "name_zh": "刚体力学（HL）",
+          "topics": [
+            {
+              "id": "A.4.1",
+              "name": "Torque and rotational equilibrium",
+              "name_zh": "力矩与转动平衡"
+            },
+            {
+              "id": "A.4.2",
+              "name": "Moment of inertia and angular momentum",
+              "name_zh": "转动惯量与角动量"
+            }
+          ]
+        },
+        {
+          "id": "A.5",
+          "name": "Galilean and special relativity",
+          "name_zh": "伽利略与狭义相对论",
+          "topics": [
+            {
+              "id": "A.5.1",
+              "name": "Time dilation and length contraction",
+              "name_zh": "时间膨胀与长度收缩"
+            },
+            {
+              "id": "A.5.2",
+              "name": "Relativistic energy and momentum",
+              "name_zh": "相对论能量与动量"
+            }
+          ]
+        },
+        {
+          "id": "A.0",
+          "name": "Measurement and data analysis",
+          "name_zh": "测量与数据分析",
+          "topics": [
+            {
+              "id": "A.0.1",
+              "name": "SI units and dimensions",
+              "name_zh": "SI 单位与量纲"
+            },
+            {
+              "id": "A.0.2",
+              "name": "Uncertainty, errors and significant figures",
+              "name_zh": "不确定度、误差与有效数字"
+            },
+            {
+              "id": "A.0.3",
+              "name": "Graphs and linearisation",
+              "name_zh": "图像与线性化"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "The particulate nature of matter",
+      "name_zh": "物质的粒子性",
+      "color": "#a76a12",
+      "sections": [
+        {
+          "id": "B.1",
+          "name": "Thermal energy transfers",
+          "name_zh": "热传递",
+          "topics": [
+            {
+              "id": "B.1.1",
+              "name": "Specific heat capacity and latent heat",
+              "name_zh": "比热容与潜热"
+            },
+            {
+              "id": "B.1.2",
+              "name": "Conduction, convection and radiation",
+              "name_zh": "传导、对流与辐射"
+            },
+            {
+              "id": "B.1.3",
+              "name": "Heating curves and phase change",
+              "name_zh": "加热曲线与相变"
+            }
+          ]
+        },
+        {
+          "id": "B.2",
+          "name": "Greenhouse effect",
+          "name_zh": "温室效应",
+          "topics": [
+            {
+              "id": "B.2.1",
+              "name": "Energy balance and albedo",
+              "name_zh": "能量收支与反照率"
+            },
+            {
+              "id": "B.2.2",
+              "name": "Emissivity and black-body radiation",
+              "name_zh": "发射率与黑体辐射"
+            }
+          ]
+        },
+        {
+          "id": "B.3",
+          "name": "Gas laws",
+          "name_zh": "气体定律",
+          "topics": [
+            {
+              "id": "B.3.1",
+              "name": "Ideal gas law",
+              "name_zh": "理想气体状态方程"
+            },
+            {
+              "id": "B.3.2",
+              "name": "Kinetic theory of gases",
+              "name_zh": "气体动理论"
+            }
+          ]
+        },
+        {
+          "id": "B.4",
+          "name": "Thermodynamics",
+          "name_zh": "热力学",
+          "topics": [
+            {
+              "id": "B.4.1",
+              "name": "First law and thermodynamic processes",
+              "name_zh": "热力学第一定律与过程"
+            },
+            {
+              "id": "B.4.2",
+              "name": "Entropy and the second law",
+              "name_zh": "熵与热力学第二定律"
+            }
+          ]
+        },
+        {
+          "id": "B.5",
+          "name": "Current and circuits",
+          "name_zh": "电流与电路",
+          "topics": [
+            {
+              "id": "B.5.1",
+              "name": "Charge, current and drift velocity",
+              "name_zh": "电荷、电流与漂移速度"
+            },
+            {
+              "id": "B.5.2",
+              "name": "Resistance and resistivity",
+              "name_zh": "电阻与电阻率"
+            },
+            {
+              "id": "B.5.3",
+              "name": "Series, parallel circuits and Kirchhoff's laws",
+              "name_zh": "串并联电路与基尔霍夫定律"
+            },
+            {
+              "id": "B.5.4",
+              "name": "EMF, internal resistance and power",
+              "name_zh": "电动势、内阻与功率"
+            },
+            {
+              "id": "B.5.5",
+              "name": "Capacitance and capacitor circuits",
+              "name_zh": "电容与电容电路"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Wave behaviour",
+      "name_zh": "波的行为",
+      "color": "#6d28d9",
+      "sections": [
+        {
+          "id": "C.1",
+          "name": "Simple harmonic motion",
+          "name_zh": "简谐运动",
+          "topics": [
+            {
+              "id": "C.1.1",
+              "name": "SHM kinematics and energy",
+              "name_zh": "简谐运动运动学与能量"
+            },
+            {
+              "id": "C.1.2",
+              "name": "Damping and resonance",
+              "name_zh": "阻尼与共振"
+            }
+          ]
+        },
+        {
+          "id": "C.2",
+          "name": "Wave model",
+          "name_zh": "波模型",
+          "topics": [
+            {
+              "id": "C.2.1",
+              "name": "Wave properties and the wave equation",
+              "name_zh": "波的性质与波方程"
+            },
+            {
+              "id": "C.2.2",
+              "name": "Wave graphs, phase and path difference",
+              "name_zh": "波形图、相位与波程差"
+            }
+          ]
+        },
+        {
+          "id": "C.3",
+          "name": "Wave phenomena",
+          "name_zh": "波的现象",
+          "topics": [
+            {
+              "id": "C.3.1",
+              "name": "Superposition and interference",
+              "name_zh": "叠加与干涉"
+            },
+            {
+              "id": "C.3.2",
+              "name": "Diffraction and gratings",
+              "name_zh": "衍射与光栅"
+            },
+            {
+              "id": "C.3.3",
+              "name": "Polarisation",
+              "name_zh": "偏振"
+            },
+            {
+              "id": "C.3.4",
+              "name": "Reflection, refraction and lenses",
+              "name_zh": "反射、折射与透镜"
+            }
+          ]
+        },
+        {
+          "id": "C.4",
+          "name": "Standing waves and resonance",
+          "name_zh": "驻波与共振",
+          "topics": [
+            {
+              "id": "C.4.1",
+              "name": "Standing waves on strings and in pipes",
+              "name_zh": "弦与管中的驻波"
+            },
+            {
+              "id": "C.4.2",
+              "name": "Harmonics and resonance conditions",
+              "name_zh": "谐波与共振条件"
+            }
+          ]
+        },
+        {
+          "id": "C.5",
+          "name": "Doppler effect",
+          "name_zh": "多普勒效应",
+          "topics": [
+            {
+              "id": "C.5.1",
+              "name": "Doppler shift for sound and light",
+              "name_zh": "声与光的多普勒频移"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Fields",
+      "name_zh": "场",
+      "color": "#0e7490",
+      "sections": [
+        {
+          "id": "D.1",
+          "name": "Gravitational fields",
+          "name_zh": "引力场",
+          "topics": [
+            {
+              "id": "D.1.1",
+              "name": "Newton's law of gravitation and field strength",
+              "name_zh": "万有引力定律与场强"
+            },
+            {
+              "id": "D.1.2",
+              "name": "Gravitational potential and potential energy",
+              "name_zh": "引力势与势能"
+            },
+            {
+              "id": "D.1.3",
+              "name": "Orbital motion and satellites",
+              "name_zh": "轨道运动与卫星"
+            }
+          ]
+        },
+        {
+          "id": "D.2",
+          "name": "Electric and magnetic fields",
+          "name_zh": "电场与磁场",
+          "topics": [
+            {
+              "id": "D.2.1",
+              "name": "Coulomb's law and electric field",
+              "name_zh": "库仑定律与电场"
+            },
+            {
+              "id": "D.2.2",
+              "name": "Electric potential and potential difference",
+              "name_zh": "电势与电势差"
+            },
+            {
+              "id": "D.2.3",
+              "name": "Magnetic fields and forces",
+              "name_zh": "磁场与磁场力"
+            }
+          ]
+        },
+        {
+          "id": "D.3",
+          "name": "Motion in electromagnetic fields",
+          "name_zh": "电磁场中的运动",
+          "topics": [
+            {
+              "id": "D.3.1",
+              "name": "Charged particles in magnetic fields",
+              "name_zh": "磁场中的带电粒子"
+            },
+            {
+              "id": "D.3.2",
+              "name": "Crossed fields and velocity selection",
+              "name_zh": "正交场与速度选择"
+            }
+          ]
+        },
+        {
+          "id": "D.4",
+          "name": "Induction",
+          "name_zh": "电磁感应",
+          "topics": [
+            {
+              "id": "D.4.1",
+              "name": "Magnetic flux and Faraday's law",
+              "name_zh": "磁通量与法拉第定律"
+            },
+            {
+              "id": "D.4.2",
+              "name": "Lenz's law and motional EMF",
+              "name_zh": "楞次定律与动生电动势"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Nuclear and quantum physics",
+      "name_zh": "核物理与量子物理",
+      "color": "#5b21b6",
+      "sections": [
+        {
+          "id": "E.1",
+          "name": "Structure of the atom",
+          "name_zh": "原子结构",
+          "topics": [
+            {
+              "id": "E.1.1",
+              "name": "Atomic models and spectra",
+              "name_zh": "原子模型与光谱"
+            },
+            {
+              "id": "E.1.2",
+              "name": "Nuclear notation and nuclide charts",
+              "name_zh": "核素表示与核素图"
+            }
+          ]
+        },
+        {
+          "id": "E.2",
+          "name": "Quantum physics",
+          "name_zh": "量子物理",
+          "topics": [
+            {
+              "id": "E.2.1",
+              "name": "Photoelectric effect and the photon model",
+              "name_zh": "光电效应与光子模型"
+            },
+            {
+              "id": "E.2.2",
+              "name": "Energy levels and line spectra",
+              "name_zh": "能级与线状光谱"
+            },
+            {
+              "id": "E.2.3",
+              "name": "de Broglie wavelength and wave-particle duality",
+              "name_zh": "德布罗意波长与波粒二象性"
+            }
+          ]
+        },
+        {
+          "id": "E.3",
+          "name": "Radioactive decay",
+          "name_zh": "放射性衰变",
+          "topics": [
+            {
+              "id": "E.3.1",
+              "name": "Decay law and half-life",
+              "name_zh": "衰变定律与半衰期"
+            },
+            {
+              "id": "E.3.2",
+              "name": "Decay modes and nuclear equations",
+              "name_zh": "衰变方式与核反应方程"
+            }
+          ]
+        },
+        {
+          "id": "E.4",
+          "name": "Fission",
+          "name_zh": "裂变",
+          "topics": [
+            {
+              "id": "E.4.1",
+              "name": "Fission and chain reactions",
+              "name_zh": "裂变与链式反应"
+            },
+            {
+              "id": "E.4.2",
+              "name": "Binding energy and mass defect",
+              "name_zh": "结合能与质量亏损"
+            }
+          ]
+        },
+        {
+          "id": "E.5",
+          "name": "Fusion and stars",
+          "name_zh": "聚变与恒星",
+          "topics": [
+            {
+              "id": "E.5.1",
+              "name": "Stellar fusion and stellar evolution",
+              "name_zh": "恒星聚变与演化"
+            },
+            {
+              "id": "E.5.2",
+              "name": "Cosmology and redshift",
+              "name_zh": "宇宙学与红移"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "gap_map": {
+    "kin-graph": "A.1.1",
+    "kin-equations": "A.1.2",
+    "projectile": "A.1.3",
+    "newton-laws": "A.2.1",
+    "friction": "A.2.2",
+    "momentum": "A.2.3",
+    "energy-work": "A.3.1",
+    "circular": "A.2.4",
+    "units-si": "A.0.1",
+    "uncertainty": "A.0.2",
+    "sig-figs": "A.0.2",
+    "graph-analysis": "A.0.3",
+    "ideal-gas-law": "B.3.1",
+    "kinetic-theory": "B.3.2",
+    "specific-heat-latent": "B.1.1",
+    "thermal-transfer": "B.1.2",
+    "wave-basics": "C.2.1",
+    "shm": "C.1.1",
+    "superposition-interference": "C.3.1",
+    "standing-waves": "C.4.1",
+    "doppler": "C.5.1",
+    "polarization": "C.3.3",
+    "diffraction-grating": "C.3.2",
+    "circuit-analysis": "B.5.3",
+    "resistance-resistivity": "B.5.2",
+    "emf-internal-resistance": "B.5.4",
+    "capacitance": "B.5.5",
+    "electric-field": "D.2.1",
+    "gravitational-field": "D.1.1",
+    "orbital-motion": "D.1.3",
+    "photoelectric-effect": "E.2.1",
+    "energy-levels": "E.2.2",
+    "radioactive-decay": "E.3.1",
+    "nuclear-energy": "E.4.2",
+    "particles": "E.1.2",
+    "energy-sources": "B.2.1",
+    "power-efficiency": "A.3.1",
+    "relativity-frames": "A.5.1",
+    "relativity-energy": "A.5.2",
+    "eng-thermo": "B.4.1",
+    "eng-fluids": "A.3.2",
+    "eng-rotation": "A.4.2",
+    "imaging-optics": "C.3.4",
+    "imaging-instruments": "C.3.4",
+    "imaging-techniques": "C.3.4",
+    "astro-stars": "E.5.1",
+    "astro-cosmology": "E.5.2"
+  },
+  "topic_default": {
+    "measurement": "A.0.2",
+    "mechanics": "A.1.2",
+    "thermal": "B.1.1",
+    "waves": "C.2.1",
+    "electricity": "B.5.3",
+    "fields": "D.1.1",
+    "modern": "E.1.1",
+    "energy": "B.1.2",
+    "relativity": "A.5.1",
+    "engineering": "A.4.1",
+    "imaging": "C.3.4",
+    "astrophysics": "E.5.1"
+  }
+}

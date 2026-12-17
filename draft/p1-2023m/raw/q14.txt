@@ -1,0 +1,40 @@
+PAGE 11
+
+14.
+A standing wave is formed in a pipe open at one end and closed at the other. The length of the
+pipe is L and the speed of sound in the pipe is V.
+L
+n is a positive integer.
+What expression is correct about the frequencies of the harmonics in the pipe?
+.
+/
+2
+1
+3
+n
+V
+A.
+2
+L
+.
+/
+2
+1
+3
+n
+V
+B.
+4
+L
+nV
+C.
+2
+L
+nV
+D.
+4
+L
+15.
+Two positive charges of magnitude q and 2q are fixed as shown. At which position is the electric
+
+FIGURES: [q14-fig1.png, q14-fig2.png]

@@ -1,0 +1,919 @@
+{
+  "questions": [
+    {
+      "id": "p1-2019n2-q21",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 21,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "γ射线的性质与来源",
+      "syllabus": "7.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Gamma ($\\gamma$) radiation",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "is deflected by a magnetic field.",
+        "B": "affects a photographic plate.",
+        "C": "originates in the electron cloud outside a nucleus.",
+        "D": "is deflected by an electric field."
+      },
+      "answer": "B",
+      "explanation": "γ 射线是原子核能级跃迁时放出的高能光子，不带电、无静止质量，所以既不被磁场偏转也不被电场偏转（A、D 错）；它来自核内而不是核外电子云（C 错，那是 X 射线的来源）。γ 光子能量高、电离能力强，能使照相底片感光，故选 B。",
+      "tags": [
+        "gamma-radiation",
+        "electromagnetic-wave",
+        "nuclear-decay"
+      ],
+      "covers": [
+        "radioactive-decay"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "radioactive-decay",
+          "why": "把 γ 射线与带电的 α、β 粒子混淆，以为它会被磁场偏转。"
+        },
+        "C": {
+          "gap": "radioactive-decay",
+          "why": "把 γ 射线当成核外电子跃迁产生的 X 射线，来源弄反了。"
+        },
+        "D": {
+          "gap": "radioactive-decay",
+          "why": "以为 γ 射线带电、会在电场中偏转。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q23",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 23,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "energy",
+      "subtopic": "比能与能量密度的单位",
+      "syllabus": "8.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "What are the units of specific energy and energy density?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "specific energy $\\mathrm{J\\,m^{-1}}$, energy density $\\mathrm{J\\,m^{-2}}$",
+        "B": "specific energy $\\mathrm{J\\,kg^{-1}}$, energy density $\\mathrm{J\\,m^{-3}}$",
+        "C": "specific energy $\\mathrm{J\\,kg^{-1}}$, energy density $\\mathrm{J\\,m^{-2}}$",
+        "D": "specific energy $\\mathrm{J\\,m^{-1}}$, energy density $\\mathrm{J\\,m^{-3}}$"
+      },
+      "answer": "B",
+      "explanation": "比能是单位质量储存的能量，E/m 的单位是 J kg⁻¹；能量密度是单位体积储存的能量，E/V 的单位是 J m⁻³。故选 B。A、D 把比能当成“每米”的量，C 把能量密度当成“每平方米”的量，都是把质量与长度、体积混淆。",
+      "tags": [
+        "units",
+        "specific-energy",
+        "energy-density"
+      ],
+      "covers": [
+        "energy-sources"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "units-si",
+          "why": "比能应按质量算（kg），误按长度（m）算。"
+        },
+        "C": {
+          "gap": "units-si",
+          "why": "能量密度应按体积算（m³），误按面积（m²）算。"
+        },
+        "D": {
+          "gap": "units-si",
+          "why": "两个量的分母都记错，把比能当成每米、能量密度当成每立方米属偶合。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q24",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 24,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "反应堆慢化剂的作用",
+      "syllabus": "7.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "What is the function of the moderator in a thermal nuclear fission reactor?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "To decrease the kinetic energy of neutrons emitted from fission reactions",
+        "B": "To increase the kinetic energy of neutrons emitted from fission reactions",
+        "C": "To decrease the overall number of neutrons available for fission",
+        "D": "To increase the overall number of neutrons available for fission"
+      },
+      "answer": "A",
+      "explanation": "裂变放出的中子是快中子（能量约 MeV），慢化剂（石墨、重水等轻核物质）通过弹性碰撞把中子的动能减小，使其成为热中子，从而更容易被 U-235 吸收引发新的裂变，故选 A。改变中子数目的是控制棒（吸收中子）和增殖/反射层，不是慢化剂。",
+      "tags": [
+        "nuclear-reactor",
+        "moderator",
+        "fission"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "把慢化的方向弄反，慢化剂是让中子变慢而不是变快。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "把慢化剂与控制棒混淆，减少中子数靠控制棒吸收中子。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "以为慢化剂能增殖中子；它只减速，不改变中子总数（增殖靠增殖层）。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q25",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 25,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "反照率的定义",
+      "syllabus": "8.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "What is meant by the statement that the average albedo of the Moon is 0.1?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "10% of the radiation incident on the Moon is absorbed by its surface",
+        "B": "10% of the radiation emitted by the Moon is absorbed by its atmosphere",
+        "C": "10% of the radiation incident on the Moon is reflected by its surface",
+        "D": "10% of the radiation emitted by the Moon is at infrared wavelengths"
+      },
+      "answer": "C",
+      "explanation": "反照率定义为被表面反射的辐射功率与入射辐射功率之比，albedo = 0.1 即入射辐射中有 10% 被反射，故选 C。A 把反射说成吸收（0.1 反照率意味着约 90% 被吸收）；B、D 讨论的是月亮发出的辐射，与“入射—反射”的定义无关。",
+      "tags": [
+        "albedo",
+        "reflection",
+        "radiation-budget"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "thermal-transfer",
+          "why": "把反照率当成吸收率，实际它描述反射的比例。"
+        },
+        "B": {
+          "gap": "thermal-transfer",
+          "why": "用“月球发出的辐射被大气吸收”解释反照率，方向与对象都不对。"
+        },
+        "D": {
+          "gap": "thermal-transfer",
+          "why": "把反照率与辐射的波长成分混淆。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q26",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 26,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "简谐运动速度与位移",
+      "syllabus": "4.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An object undergoes simple harmonic motion (shm) of amplitude $x_{0}$. When the displacement of the object is $\\frac{x_{0}}{3}$, the speed of the object is $v$. What is the speed when the displacement is $x_{0}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "0",
+        "B": "$\\frac{v}{3}$",
+        "C": "$\\frac{\\sqrt{2}}{3}v$",
+        "D": "$3v$"
+      },
+      "answer": "A",
+      "explanation": "简谐运动的速度与位移满足 $v=\\omega\\sqrt{x_{0}^{2}-x^{2}}$。当 $x=x_{0}$（物体到达振幅端点）时根号内为零，速度为零，故选 A。$x=\\frac{x_{0}}{3}$ 时 $v=\\frac{2\\sqrt{2}}{3}\\omega x_{0}$，这只说明 $v$ 与振幅、角频率的关系，不能把端点速度当成 $v$ 的倍数——B、C、D 都是把中间量外推到端点造成的。",
+      "tags": [
+        "shm",
+        "amplitude",
+        "speed"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "shm",
+          "why": "误以为速度与位移成正比，直接按位移比 1/3 缩放。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "把 $x=\\frac{x_{0}}{3}$ 处的 $v=\\frac{2\\sqrt{2}}{3}\\omega x_{0}$ 与端点硬凑成倍数关系。"
+        },
+        "D": {
+          "gap": "shm",
+          "why": "把 $v\\propto\\sqrt{x_{0}^{2}-x^{2}}$ 的反比关系用反了，以为位移越大速度越大。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q27",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 27,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "单缝衍射极小角与波长",
+      "syllabus": "9.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Light of frequency $500\\ \\mathrm{THz}$ is incident on a single slit and forms a diffraction pattern. The first diffraction minimum forms at an angle of $2.4\\times10^{-3}\\ \\mathrm{rad}$ to the central maximum. The frequency of the light is now changed to $750\\ \\mathrm{THz}$. What is the angle between the first diffraction minimum and the central maximum?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$1.6\\times10^{-3}\\ \\mathrm{rad}$",
+        "B": "$1.8\\times10^{-3}\\ \\mathrm{rad}$",
+        "C": "$2.4\\times10^{-3}\\ \\mathrm{rad}$",
+        "D": "$3.6\\times10^{-3}\\ \\mathrm{rad}$"
+      },
+      "answer": "A",
+      "explanation": "单缝第一极小的条件是 $b\\sin\\theta=\\lambda$，角度很小时 $\\theta\\approx\\lambda/b$，即 θ 与波长成正比、与频率成反比。频率由 500 THz 变为 750 THz（×1.5），波长变为原来的 $\\frac{2}{3}$，所以 $\\theta=2.4\\times10^{-3}\\times\\frac{2}{3}=1.6\\times10^{-3}\\ \\mathrm{rad}$，选 A。B 用了 $\\frac{3}{4}$ 的错比例，D 把比例反过来（θ ∝ f），C 认为与频率无关。",
+      "tags": [
+        "single-slit",
+        "diffraction",
+        "wavelength"
+      ],
+      "covers": [
+        "superposition-interference"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "superposition-interference",
+          "why": "比例系数用错（把 2/3 算成 3/4），说明没有用 θ ∝ λ。"
+        },
+        "C": {
+          "gap": "superposition-interference",
+          "why": "以为衍射角与波长/频率无关，忽略了 b sinθ = λ。"
+        },
+        "D": {
+          "gap": "superposition-interference",
+          "why": "把 θ 与频率当成正比，比例方向弄反。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q28",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 28,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "光栅第二级主极大夹角",
+      "syllabus": "9.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Light of wavelength $\\lambda$ is normally incident on a diffraction grating of spacing $3\\lambda$. What is the angle between the two second-order maxima?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\sin^{-1}\\frac{2}{3}$",
+        "B": "$\\sin^{-1}\\frac{4}{3}$",
+        "C": "$2\\sin^{-1}\\frac{2}{3}$",
+        "D": "$>90^{\\circ}$ so no second orders appear"
+      },
+      "answer": "C",
+      "explanation": "光栅方程 $d\\sin\\theta=n\\lambda$，取 $d=3\\lambda$、$n=2$ 得 $3\\lambda\\sin\\theta=2\\lambda$，即 $\\sin\\theta=\\frac{2}{3}$，单侧第二级主极大在 $\\theta=\\sin^{-1}\\frac{2}{3}$。中央极大两侧对称各有一个第二级主极大，两者夹角是 $2\\theta=2\\sin^{-1}\\frac{2}{3}$，故选 C。B 的 $\\frac{4}{3}>1$ 无解；D 错在 $\\sin\\theta=\\frac{2}{3}<1$，第二级是存在的。",
+      "tags": [
+        "diffraction-grating",
+        "order-maximum",
+        "interference"
+      ],
+      "covers": [
+        "diffraction-grating"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "diffraction-grating",
+          "why": "只算了一侧的角度，忘了两个第二级主极大分居中央两侧要乘 2。"
+        },
+        "B": {
+          "gap": "diffraction-grating",
+          "why": "把 n 与 d 的关系搞错，得到 sinθ = 4/3 这种无解值。"
+        },
+        "D": {
+          "gap": "diffraction-grating",
+          "why": "误判 2λ > 3λ 或把 sinθ > 1 的条件用错，其实第二级仍可观察到。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q29",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 29,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "多普勒效应与波速",
+      "syllabus": "9.5",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Sea waves move towards a beach at a constant speed of $2.0\\ \\mathrm{m\\,s^{-1}}$. They arrive at the beach with a frequency of $0.10\\ \\mathrm{Hz}$. A girl on a surfboard is moving in the sea at right angles to the wave fronts. She observes that the surfboard crosses the wave fronts with a frequency of $0.40\\ \\mathrm{Hz}$. What is the speed of the surfboard and what is the direction of motion of the surfboard relative to the beach?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "speed $6.0\\ \\mathrm{m\\,s^{-1}}$, towards beach",
+        "B": "speed $6.0\\ \\mathrm{m\\,s^{-1}}$, away from beach",
+        "C": "speed $1.5\\ \\mathrm{m\\,s^{-1}}$, towards beach",
+        "D": "speed $1.5\\ \\mathrm{m\\,s^{-1}}$, away from beach"
+      },
+      "answer": "B",
+      "explanation": "波长 $\\lambda=\\frac{v}{f}=\\frac{2.0}{0.10}=20\\ \\mathrm{m}$。观察到的频率升高，说明冲浪板在接近波前，相对接近速度 $u$ 满足 $f'=f\\frac{v+u}{v}$，即 $0.40=0.10\\times\\frac{2.0+u}{2.0}$，得 $u=6.0\\ \\mathrm{m\\,s^{-1}}$（也可直接用 $u=f'\\lambda-v=0.40\\times20-2.0$）。波向海滩传播，要接近波前就必须背离海滩运动，故选 B。C、D 的 1.5 m/s 是拿 $\\frac{0.1}{0.4}$ 之类的错误比例算的。",
+      "tags": [
+        "doppler-effect",
+        "wave-speed",
+        "relative-motion"
+      ],
+      "covers": [
+        "doppler"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "doppler",
+          "why": "速度算对了但方向判断反了：接近波前对应的是背离海滩。"
+        },
+        "C": {
+          "gap": "doppler",
+          "why": "把频率变化比例用反（v × f/f'），得到 1.5 m/s 这类错误速度。"
+        },
+        "D": {
+          "gap": "doppler",
+          "why": "速度用错比例算出 1.5 m/s，方向判断也一并出错。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q30",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 30,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "引力势与距离的关系",
+      "syllabus": "6.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The gravitational potential is $V$ at a distance $R$ above the surface of a spherical planet of radius $R$ and uniform density. What is the gravitational potential a distance $2R$ above the surface of the planet?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{V}{4}$",
+        "B": "$\\frac{4V}{9}$",
+        "C": "$\\frac{V}{2}$",
+        "D": "$\\frac{2V}{3}$"
+      },
+      "answer": "D",
+      "explanation": "球外引力势 $V=-\\frac{GM}{r}$，其中 r 要从球心量起。距表面 R 时 $r=2R$，$V=-\\frac{GM}{2R}$；距表面 2R 时 $r=3R$，$V'=-\\frac{GM}{3R}=\\frac{2}{3}V$，故选 D。A、C 直接把“距表面的距离”当成 r（漏加半径 R），B 则把 2/3 错算成 4/9（相当于按 r² 反比处理）。",
+      "tags": [
+        "gravitational-potential",
+        "inverse-square",
+        "planet"
+      ],
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "gravitational-field",
+          "why": "把距离 R 与 2R 直接当 r，得到 1 : 4 的反比，忽略了星球半径。"
+        },
+        "B": {
+          "gap": "gravitational-field",
+          "why": "把引力势按 1/r² 处理（那是场强 g），得到 4/9。"
+        },
+        "C": {
+          "gap": "gravitational-field",
+          "why": "以为势按 1/r 但用错了起点，把 3R 与 2R 的比写成 1/2。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q31",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 31,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "库仑定律平方反比",
+      "syllabus": "5.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The force acting between two point charges is $F$ when the separation of the charges is $x$. What is the force between the charges when the separation is increased to $3x$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{F}{3}$",
+        "B": "$\\frac{F}{3x^{2}}$",
+        "C": "$\\frac{F}{9}$",
+        "D": "$\\frac{F}{9x^{2}}$"
+      },
+      "answer": "C",
+      "explanation": "库仑定律 $F=\\frac{kq_{1}q_{2}}{r^{2}}$，力与距离的平方成反比。距离由 x 变为 3x，力变为原来的 $\\frac{1}{3^{2}}=\\frac{1}{9}$，即 $\\frac{F}{9}$，故选 C。A 按一次方反比算；B、D 把 x² 留在分母里，等于没做比值替换（新的力不显含 x）。",
+      "tags": [
+        "coulomb-law",
+        "inverse-square",
+        "electric-force"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "把平方反比当成一次方反比，只除以 3。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "没有把 3x 代进平方项约掉，误以为答案还含 x。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "既保留了 x 又只除了一次方，量纲与比值替换都没做对。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q32",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 32,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "电场中电子的抛体轨迹",
+      "syllabus": "5.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An electron enters a uniform electric field of strength $E$ with a velocity $v$. The direction of $v$ is not parallel to $E$. What is the path of the electron after entering the field?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Circular",
+        "B": "Parabolic",
+        "C": "Parallel to $E$",
+        "D": "Parallel to $v$"
+      },
+      "answer": "B",
+      "explanation": "均匀电场对电子施加恒力 $F=eE$（方向与 E 相反），加速度恒定；初速度与 E 不平行时，运动可分解为沿场方向的匀加速与垂直场方向的匀速，合成轨迹是抛物线，故选 B。只有当 v 与 E 平行时轨迹才是直线（C、D）；圆周运动需要洛伦兹力这种始终垂直速度的力（A 是匀强磁场的情形）。",
+      "tags": [
+        "electric-field",
+        "projectile",
+        "electron"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "把电场与磁场混淆，只有磁场中垂直入射才做圆周运动。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "以为电子会一路被加速到场方向，忽略了初速度的垂直分量。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "以为电子沿原方向直线前进，忽略了电场力造成的偏转。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q33",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 33,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "楞次定律与感应电流方向",
+      "syllabus": "11.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "X and Y are two plane coils parallel to each other that have a common axis. There is a constant direct current in Y. X is first moved towards Y and later is moved away from Y. What, as X moves, is the direction of the current in X relative to that in Y?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "towards Y: same direction as in Y; away from Y: same direction as in Y",
+        "B": "towards Y: same direction as in Y; away from Y: opposite direction to Y",
+        "C": "towards Y: opposite direction to Y; away from Y: same direction as in Y",
+        "D": "towards Y: opposite direction to Y; away from Y: opposite direction to Y"
+      },
+      "answer": "C",
+      "explanation": "X 靠近 Y 时，穿过 X 的磁通量增大，由楞次定律，X 中感应电流的磁场要阻碍这一增大，故感应电流方向与 Y 中电流相反（同向电流相吸会加速靠近，违背阻碍原则）。X 远离 Y 时磁通量减小，感应电流要维持原磁场，方向与 Y 相同。故选 C。A、D 认为两次方向总相同，B 把两次的方向弄反了。",
+      "tags": [
+        "lenz-law",
+        "electromagnetic-induction",
+        "magnetic-flux"
+      ],
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "emf-internal-resistance",
+          "why": "以为只要 Y 电流不变，X 的感应电流方向就不变，忽略了磁通量的增减。"
+        },
+        "B": {
+          "gap": "emf-internal-resistance",
+          "why": "把接近与远离对应的感应电流方向完全对调。"
+        },
+        "D": {
+          "gap": "emf-internal-resistance",
+          "why": "以为 X 中电流总与 Y 反向，没有区分磁通量增大与减小。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q34",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 34,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "磁通量与感应电动势相位",
+      "syllabus": "11.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A coil is rotated in a uniform magnetic field. An alternating emf is induced in the coil. What is a possible phase relationship between the magnetic flux through the coil and the induced emf in the coil when the variations of both quantities are plotted with time?",
+      "figure": null,
+      "option_mode": "image",
+      "options": null,
+      "options_image": {
+        "src": "figures/p1-2019n2-q34-options.png",
+        "alt": "四个选项的图象：每幅图都把磁通量（虚线）与感应电动势（实线）画在同一时间轴上，相位关系各不相同"
+      },
+      "answer": "B",
+      "explanation": "线圈匀速转动时磁通量 $\\Phi=\\Phi_{0}\\cos\\omega t$，由法拉第定律 $\\varepsilon=-\\frac{\\Delta\\Phi}{\\Delta t}$，电动势与磁通量的变化率成正比，故 $\\varepsilon=\\varepsilon_{0}\\sin\\omega t$，两者相位差为 $90^{\\circ}$（四分之一周期）。B 图中虚线（磁通量）过零上行时实线（电动势）处于负的极大值，正对应 $\\varepsilon=-\\frac{d\\Phi}{dt}$，故选 B。A 中两曲线几乎同相；C 虽也错开四分之一周期，但符号相反（磁通量增大时电动势却是正极大），不满足法拉第定律的负号；D 中两曲线是 $180^{\\circ}$ 反相。",
+      "tags": [
+        "electromagnetic-induction",
+        "flux",
+        "phase-difference"
+      ],
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "emf-internal-resistance",
+          "why": "以为电动势与磁通量同相，忽略了 ε 正比于 Φ 的变化率。"
+        },
+        "C": {
+          "gap": "emf-internal-resistance",
+          "why": "只看到四分之一周期就选了，忽略了 ε = −dΦ/dt 的负号（符号反了）。"
+        },
+        "D": {
+          "gap": "emf-internal-resistance",
+          "why": "把电动势与磁通量当成 180° 反相，误以为两者同时为零就是反相。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q35",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 35,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "电容器放电最大电流",
+      "syllabus": "11.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A capacitor of capacitance $1.0\\ \\mu\\mathrm{F}$ stores a charge of $15\\ \\mu\\mathrm{C}$. The capacitor is discharged through a $25\\ \\Omega$ resistor. What is the maximum current in the resistor?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$0.60\\ \\mathrm{mA}$",
+        "B": "$1.7\\ \\mathrm{mA}$",
+        "C": "$0.60\\ \\mathrm{A}$",
+        "D": "$1.7\\ \\mathrm{A}$"
+      },
+      "answer": "C",
+      "explanation": "放电刚开始时电流最大。电容器电压 $U=\\frac{Q}{C}=\\frac{15\\ \\mu\\mathrm{C}}{1.0\\ \\mu\\mathrm{F}}=15\\ \\mathrm{V}$，故 $I_{max}=\\frac{U}{R}=\\frac{15}{25}=0.60\\ \\mathrm{A}$，选 C。A 把安培错算成毫安（μ 与 m 混淆）；B、D 的 1.7 A 是把 $\\frac{R}{Q/C}$ 之类的比例取反得到的。",
+      "tags": [
+        "capacitor",
+        "discharge",
+        "ohms-law"
+      ],
+      "covers": [
+        "capacitance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "capacitance",
+          "why": "数值算对但单位换成 mA，μF 与 μC 相除后应得 V 而不是 mV。"
+        },
+        "B": {
+          "gap": "capacitance",
+          "why": "既把比例算错又把单位换成 mA。"
+        },
+        "D": {
+          "gap": "capacitance",
+          "why": "用 U/R 时把比值取反（25/15），没有先由 Q/C 求电压。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q36",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 36,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "二极管桥式整流",
+      "syllabus": "11.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A diode bridge rectification circuit is constructed as shown. An alternating potential difference is applied between M and N.\n\nThree statements about circuits are\n\nI. when diode P conducts, Q does not conduct\nII. when diode S conducts, neither P nor R conducts\nIII. the direction of conventional current in the resistor is from left to right.\n\nWhich statements are correct for this circuit?",
+      "figure": {
+        "src": "figures/p1-2019n2-q36-fig1.png",
+        "alt": "桥式整流电路：四个二极管 P、Q、R、S 接成菱形电桥，中间水平支路为电阻，M、N 为交流输入端",
+        "caption": "P、R 一组，Q、S 一组交替导通"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "explanation": "桥式电路中处于对角位置的两个二极管成对导通：P 与 R 一组、Q 与 S 一组，两组在同一半周内不可能同时导通，所以 P 导通时 Q 截止（I 对），S 导通时 P、R 都截止（II 对）。但按图中二极管的极性，无论哪一个半周，流过电阻的常规电流都是自右向左，而不是自左向右，故 III 错。所以选 A。",
+      "tags": [
+        "rectification",
+        "diode-bridge",
+        "alternating-current"
+      ],
+      "covers": [
+        "circuit-analysis"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "circuit-analysis",
+          "why": "误判电流方向，以为电阻中电流自左向右，把 III 当成正确。"
+        },
+        "C": {
+          "gap": "circuit-analysis",
+          "why": "认为 P 与 Q 可以同时导通，把陈述 I 判成错误。"
+        },
+        "D": {
+          "gap": "circuit-analysis",
+          "why": "三条都判对，说明既没看清二极管极性也没抓住成对导通的规律。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q37",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 37,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "量子隧穿效应",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An electron of low energy is enclosed within a high potential barrier. What is the process by which the electron can escape?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Quantum tunneling",
+        "B": "Energy-mass conversion",
+        "C": "Diffraction",
+        "D": "Barrier climbing"
+      },
+      "answer": "A",
+      "explanation": "电子能量低于势垒高度时，经典物理认为它无法逃出；但按量子力学，电子的波函数在势垒内按指数衰减，仍有非零概率出现在势垒外侧，这就是量子隧穿（例如 α 衰变、扫描隧道显微镜），故选 A。能量—质量转换需要核反应级别的能量（B 错）；衍射只改变传播方向、不提供逃逸机制（C 错）；能量不足就无法“爬”过势垒（D 错）。",
+      "tags": [
+        "quantum-tunneling",
+        "potential-barrier",
+        "wave-function"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "particles",
+          "why": "把隧穿与质能转换混淆，后者需要核反应量级的能量。"
+        },
+        "C": {
+          "gap": "particles",
+          "why": "把电子衍射（波动性）误当成逃逸机制。"
+        },
+        "D": {
+          "gap": "particles",
+          "why": "沿用经典图像，认为能量低也能越过势垒，忽略了势垒高度。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q38",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 38,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "光子动量与光强",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A beam of monochromatic radiation is made up of photons each of momentum $p$. The intensity of the beam is doubled without changing frequency. What is the momentum of each photon after the change?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{p}{2}$",
+        "B": "$p$",
+        "C": "$2p$",
+        "D": "$4p$"
+      },
+      "answer": "B",
+      "explanation": "光子动量 $p=\\frac{h}{\\lambda}=\\frac{hf}{c}$ 只由频率（波长）决定，与光束中有多少光子无关。强度加倍表示单位时间通过单位面积的光子数加倍，每个光子的动量仍是 $p$，故选 B。A、C、D 都把“总动量/总能量”的变化错加到单个光子上。",
+      "tags": [
+        "photon-momentum",
+        "intensity",
+        "quantum"
+      ],
+      "covers": [
+        "photoelectric-effect"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "photoelectric-effect",
+          "why": "把强度加倍误当成每个光子动量减半，混淆了总数与单个量。"
+        },
+        "C": {
+          "gap": "photoelectric-effect",
+          "why": "以为强度加倍则每个光子动量加倍，忽略了 p 只取决于频率。"
+        },
+        "D": {
+          "gap": "photoelectric-effect",
+          "why": "把强度（∝ 光子数）与动量的平方关系混为一谈。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q39",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 39,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "波粒二象性证据",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Three observations of the behaviour of electrons are\n\nI. electron emission as a result of the photoelectric effect\nII. electron diffraction as an electron interacts with an atom\nIII. emission of radio waves as a result of electrons oscillating in a conductor.\n\nWhich observations are evidence that the electron behaves as a particle?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "B",
+      "explanation": "光电效应（I）中光与电子一份一份地交换能量，光子与电子都表现为粒子，是粒子性证据；电子衍射（II）出现干涉条纹，是波动性证据，必须排除；导体中振荡的电子向外辐射无线电波（III）说明电子是带电荷的分立粒子，属粒子性证据。含 II 的 A、C、D 都不成立，故选 B。",
+      "tags": [
+        "wave-particle-duality",
+        "photoelectric-effect",
+        "electron-diffraction"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "particles",
+          "why": "把电子衍射当成粒子性证据，其实衍射条纹是波动性证据。"
+        },
+        "C": {
+          "gap": "particles",
+          "why": "同样把衍射算作粒子性，还漏掉了光电效应这条粒子性证据。"
+        },
+        "D": {
+          "gap": "particles",
+          "why": "认为三条都是粒子性证据，说明没有区分波动性与粒子性现象。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q40",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 40,
+        "page": 20,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "放射性活度与核数",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A pure sample of a radioactive nuclide contains $N_{0}$ atoms at time $t = 0$. At time $t$, there are $N$ atoms of the nuclide remaining in the sample. The half-life of the nuclide is $t_{1/2}$. What is the decay rate of this sample proportional to?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$N$",
+        "B": "$N_{0}-N$",
+        "C": "$t$",
+        "D": "$t_{1/2}$"
+      },
+      "answer": "A",
+      "explanation": "衰变率（活度）$A=\\lambda N$，衰变常数 λ 只由核素种类决定，因此在任一时刻活度与现存的原子核数 N 成正比，故选 A。$N_{0}-N$ 是已经衰变的原子数（随时间的累积量），t 与 $t_{1/2}$ 是时间量，都不与瞬时衰变率成正比。",
+      "tags": [
+        "radioactive-decay",
+        "activity",
+        "decay-constant"
+      ],
+      "covers": [
+        "radioactive-decay"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "radioactive-decay",
+          "why": "把已衰变数当成活度，混淆了“剩余多少”与“衰变多快”。"
+        },
+        "C": {
+          "gap": "radioactive-decay",
+          "why": "以为活度随时间线性增大，忽略了指数衰减规律。"
+        },
+        "D": {
+          "gap": "radioactive-decay",
+          "why": "把半衰期这个时间常数当成活度的正比量。"
+        }
+      }
+    }
+  ]
+}

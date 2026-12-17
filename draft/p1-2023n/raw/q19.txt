@@ -1,0 +1,17 @@
+PAGE 12
+
+A sample of the artificial element Seaborgium-265 (Sg-265) is created with 4.0 × 1022 atoms.
+19.
+Sg-265 has a half-life of 15 s. How many atoms of Sg-265 remain after one minute?
+2.5 × 1021
+A.
+5.0 × 1021
+B.
+1.0 × 1022
+C.
+2.0 × 1022
+D.
+A π+ meson can decay as shown in the equation.
+20.
+
+FIGURES: []

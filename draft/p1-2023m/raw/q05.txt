@@ -1,0 +1,58 @@
+PAGE 6
+
+5.
+A car accelerates uniformly. The car passes point X at time t1 with velocity v1 and point Y at time t2
+with velocity v2 . The distance XY is s.
+X
+Y
+s
+The following expressions are proposed for the magnitude of its acceleration a:
+2
+s
+=
+I.
+a
+.
+/
+2
+3
+t
+t
+2
+1
+2
+2
+-
+v
+v
+II.
+=
+a
+2
+1
+2
+s
+-
+v
+v
+=
+III.
+a
+2
+1
+-
+t
+t
+2
+1
+Which is correct?
+A.
+I and II only
+B.
+I and III only
+C.
+II and III only
+D.
+I, II and III
+
+FIGURES: []

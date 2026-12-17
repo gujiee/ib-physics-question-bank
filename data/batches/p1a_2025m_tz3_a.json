@@ -1,0 +1,1069 @@
+{
+  "questions": [
+    {
+      "id": "p1a-2025m-tz3-q01",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "匀减速至静止的位移比例",
+      "syllabus": "2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A car decelerates uniformly to rest. From an initial velocity $v$ to a velocity $\\dfrac{v}{2}$, it covers a distance $d$.\n\nHow much further does it travel before coming to rest?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{d}{4}$",
+        "B": "$\\dfrac{d}{3}$",
+        "C": "$\\dfrac{d}{2}$",
+        "D": "$d$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "设加速度大小为 $a$。由 $v^{2}=u^{2}-2as$，从 $v$ 减到 $\\dfrac{v}{2}$ 有 $\\left(\\dfrac{v}{2}\\right)^{2}=v^{2}-2ad$，得 $a=\\dfrac{3v^{2}}{8d}$。再从 $\\dfrac{v}{2}$ 减到 $0$：$\\dfrac{v^{2}}{4}=2as'$，故 $s'=\\dfrac{v^{2}/4}{3v^{2}/(4d)}=\\dfrac{d}{3}$，选 B。也可用比例：两段加速度相同，平均速度之比为 $\\dfrac{3v/4}{v/4}=3:1$，故位移之比 $3:1$，第二段为 $d/3$。A 把 $d$ 当成从 $v$ 到静止的总距离，再按 $s\\propto v^{2}$ 取 $(1/2)^{2}=1/4$；C 误以为速度减半位移也减半；D 误以为两段用时相同则位移相同，忽略了两段平均速度不同。",
+      "tags": [
+        "kinematics",
+        "uniform-deceleration",
+        "stopping-distance",
+        "ratio"
+      ],
+      "covers": [
+        "kin-equations"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kin-equations",
+          "why": "把 $d$ 误当成从 $v$ 减速到静止的总距离，再用 $s\\propto v^{2}$ 取 $(1/2)^{2}=\\dfrac14$；实际上 $d$ 只是 $v\\to\\dfrac{v}{2}$ 这一段，总距离为 $\\dfrac{4d}{3}$，剩余为 $\\dfrac{d}{3}$。"
+        },
+        "C": {
+          "gap": "kin-equations",
+          "why": "认为速度减半、路程也按一次方减半（误用 $s\\propto v$），得 $\\dfrac{d}{2}$；匀减速下平均速度不同，位移应与平均速度成正比，两段之比为 $3:1$。"
+        },
+        "D": {
+          "gap": "kin-equations",
+          "why": "因为两段减速用时相同，就误以为两段位移相同，得 $d$；两段平均速度分别为 $\\dfrac{3v}{4}$ 与 $\\dfrac{v}{4}$，位移比为 $3:1$，第二段只有 $\\dfrac{d}{3}$。"
+        }
+      },
+      "needs_review": false
+    },
+    {
+      "id": "p1a-2025m-tz3-q02",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 2,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "平抛与竖直上抛的落地时间及落地速率",
+      "syllabus": "2.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two balls, P and Q, are projected from the edge of a cliff. P is projected horizontally at speed $v$ and Q is projected vertically upwards at the same speed. The time taken for P to reach the ground is $t_{\\mathrm{P}}$ and the speed at impact with the ground is $v_{\\mathrm{P}}$. Air resistance is negligible.\n\nWhat is the time taken to reach the ground and the speed at impact with the ground for Q?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$t_{\\mathrm{P}}$; $v_{\\mathrm{P}}$",
+        "B": "$t_{\\mathrm{P}}$; greater than $v_{\\mathrm{P}}$",
+        "C": "Greater than $t_{\\mathrm{P}}$; $v_{\\mathrm{P}}$",
+        "D": "Greater than $t_{\\mathrm{P}}$; greater than $v_{\\mathrm{P}}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "P 做平抛：竖直方向自由落体，$t_{\\mathrm{P}}=\\sqrt{\\dfrac{2h}{g}}$；由机械能守恒 $\\dfrac12 m v_{\\mathrm{P}}^{2}=\\dfrac12 m v^{2}+mgh$ 得 $v_{\\mathrm{P}}=\\sqrt{v^{2}+2gh}$。Q 竖直上抛：取向上为正，落地时位移为 $-h$，由 $-h=vt-\\dfrac12 gt^{2}$ 解得 $t=\\dfrac{v+\\sqrt{v^{2}+2gh}}{g}>t_{\\mathrm{P}}$（Q 先上升再下降，过程更长）。落地速率：Q 的初动能同样为 $\\dfrac12 mv^{2}$、下降高度同为 $h$，机械能守恒给出与 P 相同的落地速率 $v_{\\mathrm{P}}$（上升阶段动能转化为势能、下降阶段又转化回来，不影响终态），故选 C。A 忽略了 Q 要先上升再下降；B 时间判断错，且误以为 Q 路径更长所以速率更大；D 时间对，但误以为 Q 的竖直初速度带来额外动能，忽略两球初速度大小相同、初动能相同。",
+      "tags": [
+        "projectile-motion",
+        "vertical-projection",
+        "time-of-flight",
+        "impact-speed"
+      ],
+      "covers": [
+        "projectile",
+        "energy-work"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "projectile",
+          "why": "认为两球从同一高度出发、初速度大小相同，落地时间就相同；忽略 Q 的初速度竖直向上，要先上升到最高点再下落，竖直位移相同时所需时间大于 $t_{\\mathrm{P}}$。"
+        },
+        "B": {
+          "gap": "projectile",
+          "why": "时间上忽略了 Q 先上升再下降（应大于 $t_{\\mathrm{P}}$），速率上误以为 Q 路径更长或上升过程“攒了能量”所以落地更快；两球初动能相同、下降高度相同，落地速率都等于 $v_{\\mathrm{P}}$。"
+        },
+        "D": {
+          "gap": "energy-work",
+          "why": "时间判断正确，但误以为 Q 的初速度竖直向上使总能量更大、落地速率大于 $v_{\\mathrm{P}}$；两球初速度大小相同故初动能相同，机械能守恒给出相同的落地速率 $v_{\\mathrm{P}}$。"
+        }
+      },
+      "needs_review": false
+    },
+    {
+      "id": "p1a-2025m-tz3-q03",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 3,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "连接体张力与摩擦力（整体法与隔离法）",
+      "syllabus": "2.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two identical blocks, X and Y, each of mass $2.0\\,\\mathrm{kg}$ are connected by a string. They move on the same surface.\n\nA force $F$ accelerates the blocks at $0.5\\,\\mathrm{m\\,s^{-2}}$. The frictional force on block X is $4.0\\,\\mathrm{N}$.\n\nWhat is the tension in the string?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz3-q03-full.png",
+        "alt": "题干、配图与选项（原卷整题截图）：物块 X 与 Y 用细绳相连，水平面上拉力 F 向左作用在 X 上，X 在左、Y 在右，两物块一起向左加速。",
+        "caption": "物块 X、Y 相连并被力 F 拉动（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$1\\,\\mathrm{N}$",
+        "B": "$2\\,\\mathrm{N}$",
+        "C": "$5\\,\\mathrm{N}$",
+        "D": "$10\\,\\mathrm{N}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "设每个物块质量 $m=2.0\\,\\mathrm{kg}$。两物块完全相同且在同一表面运动，滑动摩擦力大小相同，故 Y 受到的摩擦力也是 $f=4.0\\,\\mathrm{N}$。整体法（拉力 $F$ 向左）：$F-2f=2ma$，得 $F=2ma+2f=2.0+8.0=10\\,\\mathrm{N}$。隔离 Y（向左受绳的拉力 $T$、向右受摩擦力 $f$）：$T-f=ma$，得 $T=ma+f=2.0\\times0.5+4.0=5\\,\\mathrm{N}$，选 C。A 只写 $T=ma=1\\,\\mathrm{N}$，漏掉 Y 受到的摩擦；B 把系统所受合力 $2ma=2\\,\\mathrm{N}$ 当成张力；D 求出的是拉力 $F=10\\,\\mathrm{N}$，不是内部张力。",
+      "tags": [
+        "newton-laws",
+        "tension",
+        "friction",
+        "connected-bodies"
+      ],
+      "covers": [
+        "newton-laws",
+        "friction"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "friction",
+          "why": "只对 Y 用 $T=ma=2.0\\times0.5=1\\,\\mathrm{N}$，漏掉 Y 受到的摩擦力；X、Y 完全相同且在同一表面，Y 的滑动摩擦力也是 $4.0\\,\\mathrm{N}$，应列 $T-f=ma$。"
+        },
+        "B": {
+          "gap": "newton-laws",
+          "why": "把整体所受的合力 $2ma=4\\times0.5=2\\,\\mathrm{N}$ 当成绳的张力；张力是内部力，需隔离 Y 并计入其摩擦力：$T=ma+f=5\\,\\mathrm{N}$。"
+        },
+        "D": {
+          "gap": "newton-laws",
+          "why": "用整体法正确求出拉力 $F=2ma+2f=10\\,\\mathrm{N}$ 后，误把拉力当成绳中张力；张力应隔离 Y 求得 $T=ma+f=5\\,\\mathrm{N}$。"
+        }
+      },
+      "needs_review": false,
+      "review_note": "配图（物块 X、Y、细绳与拉力 F 的示意图）未自动裁出（draft 无 q03-fig*.png），暂用整题截图作为 figure（p1a-2025m-tz3-q03-full.png）；图中只示意连接方式与受力方向，所有数据均在题干中。"
+    },
+    {
+      "id": "p1a-2025m-tz3-q04",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 4,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "有空气阻力时雨滴加速度随速度的变化图像",
+      "syllabus": "2.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A raindrop falls from rest through air with velocity $v$ and acceleration $a$.\n\nWhich graph best represents the variation of $a$ with $v$?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "雨滴从静止释放：$v=0$ 时空气阻力为零，只有重力，$a=g$（最大），所以图线在纵轴上有正截距。随 $v$ 增大，空气阻力 $f$ 增大，合力 $mg-f$ 减小，$a=\\dfrac{mg-f}{m}$ 随之减小；当 $f=mg$（达到收尾速度）时 $a=0$，图线与 $v$ 轴相交。若 $f\\propto v$，则 $a=g-\\dfrac{k}{m}v$，是一条斜率为负的直线，故选 D。A 画成 $a$ 不随 $v$ 变化，忽略了空气阻力；B 画成 $a$ 随 $v$ 增大而增大，把合力的变化方向弄反；C 从 $a=0$ 出发、先增后趋于恒定，相当于把速度随时间“先增大后趋于收尾速度”的 $v$–$t$ 图线直接搬到了 $a$–$v$ 图上，而 $v=0$ 时应有 $a=g$。",
+      "tags": [
+        "air-resistance",
+        "terminal-velocity",
+        "acceleration-velocity-graph",
+        "newton-laws"
+      ],
+      "covers": [
+        "newton-laws",
+        "kin-graph"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "newton-laws",
+          "why": "认为雨滴只受重力、加速度恒为 $g$，忽略空气阻力随速度增大而增大；实际上 $a$ 应从 $g$ 逐渐减小到 0。"
+        },
+        "B": {
+          "gap": "newton-laws",
+          "why": "把 $a$ 随 $v$ 的变化画成线性增大，误以为速度越大加速越快（把阻力方向或合力变化弄反）；阻力随 $v$ 增大，合力与加速度应随之减小。"
+        },
+        "C": {
+          "gap": "kin-graph",
+          "why": "把 $v$–$t$ 图中“速度从 0 先增大后趋于匀速”的形状套到了 $a$–$v$ 图上，导致 $v=0$ 时 $a=0$；雨滴刚释放时阻力为零，$a=g$ 应为最大值。"
+        }
+      },
+      "needs_review": false,
+      "options_image": {
+        "src": "figures/p1a-2025m-tz3-q04-options.png",
+        "alt": "选项图 A–D：四幅加速度 a 随速度 v 变化的图像（纵轴 a、横轴 v，原点均标 0）。A 为一条水平直线（a 不随 v 变化）；B 为一条从纵轴正截距出发、斜率为正的直线；C 为从原点出发、先线性增大后趋于水平平台的折线；D 为一条从纵轴正截距出发、斜率为负的直线，在某一 v 处降为 0。",
+        "caption": "四个 a–v 图像选项（A–D，整题截图）"
+      },
+      "review_note": "选项 A–D 为四幅 a–v 图像，故用整题截图作为 options_image（option_mode=image；p1a-2025m-tz3-q04-options.png）。"
+    },
+    {
+      "id": "p1a-2025m-tz3-q05",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 5,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "完全非弹性碰撞的动能损失百分比",
+      "syllabus": "2.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A ball of mass $m$ collides with a stationary ball of mass $3m$. After colliding, the two balls move together.\n\nWhat is the percentage loss in kinetic energy of the system?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$0\\,\\%$",
+        "B": "$25\\,\\%$",
+        "C": "$50\\,\\%$",
+        "D": "$75\\,\\%$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "两球碰后一起运动，属完全非弹性碰撞。动量守恒：$mv=(m+3m)v'$，得 $v'=\\dfrac{v}{4}$。碰前动能 $E_{\\mathrm{k}i}=\\dfrac12 mv^{2}$；碰后 $E_{\\mathrm{k}f}=\\dfrac12(4m)\\left(\\dfrac{v}{4}\\right)^{2}=\\dfrac12 mv^{2}\\times\\dfrac14=\\dfrac14 E_{\\mathrm{k}i}$。损失的动能为 $\\dfrac34 E_{\\mathrm{k}i}$，即 $75\\%$，选 D。A 误以为动量守恒则动能也守恒；B 把碰后剩余的 $25\\%$ 动能误当成损失；C 把碰后共同速度误算成 $\\dfrac{v}{2}$（如把总质量当成 $2m$），得 $E_{\\mathrm{k}f}=\\dfrac12 E_{\\mathrm{k}i}$、损失 $50\\%$。",
+      "tags": [
+        "momentum",
+        "perfectly-inelastic-collision",
+        "kinetic-energy-loss"
+      ],
+      "covers": [
+        "momentum",
+        "energy-work"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-work",
+          "why": "认为碰撞中动量守恒就等价于动能守恒，忽略完全非弹性碰撞（两球粘在一起）必有动能损失；碰后共同速度只剩 $\\dfrac{v}{4}$，动能只剩原来的 $\\dfrac14$。"
+        },
+        "B": {
+          "gap": "momentum",
+          "why": "算出碰后动能是碰前的 $\\dfrac14$ 后，把“剩余的 $25\\%$”直接当成“损失的百分比”；损失应为 $1-\\dfrac14=75\\%$。"
+        },
+        "C": {
+          "gap": "momentum",
+          "why": "把碰后共同速度误算成 $\\dfrac{v}{2}$（例如把总质量当成 $2m$），于是 $E_{\\mathrm{k}f}=\\dfrac12(2m)\\left(\\dfrac{v}{2}\\right)^{2}=\\dfrac12 E_{\\mathrm{k}i}$，得损失 $50\\%$；正确应为 $v'=\\dfrac{mv}{4m}=\\dfrac{v}{4}$。"
+        }
+      },
+      "needs_review": false
+    },
+    {
+      "id": "p1a-2025m-tz3-q06",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 6,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "竖直圆周最低点的张力与向心力",
+      "syllabus": "2.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A ball of mass $0.4\\,\\mathrm{kg}$ is attached to a string of length $0.8\\,\\mathrm{m}$. The ball is rotated in a vertical circle such that the speed at the lowest position is $6.0\\,\\mathrm{m\\,s^{-1}}$.\n\nWhat is the tension in the string when the ball is at the lowest position?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz3-q06-fig1.png",
+        "alt": "竖直圆周运动示意图：虚线圆表示小球的圆形轨迹，圆心到最低点的小球之间用双向箭头标注绳长 0.8 m，小球位于最低点。",
+        "caption": "竖直圆周与 0.8 m 绳长"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$4.0\\,\\mathrm{N}$",
+        "B": "$14\\,\\mathrm{N}$",
+        "C": "$18\\,\\mathrm{N}$",
+        "D": "$22\\,\\mathrm{N}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "小球在最低点做圆周运动，向心加速度指向圆心（向上），故向上的张力 $T$ 与向下的重力 $mg$ 的合力提供向心力：$T-mg=\\dfrac{mv^{2}}{r}$。代入 $m=0.4\\,\\mathrm{kg}$、$r=0.8\\,\\mathrm{m}$、$v=6.0\\,\\mathrm{m\\,s^{-1}}$：$\\dfrac{mv^{2}}{r}=\\dfrac{0.4\\times36}{0.8}=18\\,\\mathrm{N}$，$mg=0.4\\times9.8=3.92\\,\\mathrm{N}$，所以 $T=18+3.92\\approx22\\,\\mathrm{N}$，选 D。B 把重力方向弄反，用 $18-3.92\\approx14\\,\\mathrm{N}$；C 只算了向心力 $18\\,\\mathrm{N}$，漏掉重力；A 只算了重力 $mg\\approx4.0\\,\\mathrm{N}$。",
+      "tags": [
+        "circular-motion",
+        "vertical-circle",
+        "centripetal-force",
+        "tension"
+      ],
+      "covers": [
+        "circular",
+        "newton-laws"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "newton-laws",
+          "why": "只算出重力 $mg=0.4\\times9.8\\approx4.0\\,\\mathrm{N}$ 就当作张力（或把张力与重力混淆），漏掉最低点所需的向心力 $\\dfrac{mv^{2}}{r}=18\\,\\mathrm{N}$。"
+        },
+        "B": {
+          "gap": "circular",
+          "why": "列式时把重力方向弄反：写成 $T+mg=\\dfrac{mv^{2}}{r}$ 或 $T=\\dfrac{mv^{2}}{r}-mg=18-3.92\\approx14\\,\\mathrm{N}$；在最低点张力向上、重力向下，应为 $T-mg=\\dfrac{mv^{2}}{r}$。"
+        },
+        "C": {
+          "gap": "newton-laws",
+          "why": "只算了向心力 $\\dfrac{mv^{2}}{r}=18\\,\\mathrm{N}$，漏掉重力；最低点绳的张力既要提供向心力又要平衡重力，$T=\\dfrac{mv^{2}}{r}+mg\\approx22\\,\\mathrm{N}$。"
+        }
+      },
+      "needs_review": false
+    },
+    {
+      "id": "p1a-2025m-tz3-q07",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 7,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "滚动圆柱的机械能守恒（含转动动能）",
+      "syllabus": "2.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A solid cylinder of mass $m$ and radius $r$ is released from rest on an inclined plane. The cylinder rolls without slipping.\n\nThe moment of inertia of the cylinder is $\\dfrac{1}{2}mr^{2}$. The speed when it reaches the bottom of the inclined plane is $v$.\n\nWhat is the vertical height from which the cylinder was released?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz3-q07-fig1.png",
+        "alt": "示意图：斜面顶端放着一个实心圆柱（灰色圆），从静止沿斜面向下滚动；图中画出斜面（直角三角形）与圆柱。",
+        "caption": "实心圆柱沿斜面纯滚动"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{v^{2}}{g}$",
+        "B": "$\\dfrac{3v^{2}}{4g}$",
+        "C": "$\\dfrac{v^{2}}{2g}$",
+        "D": "$\\dfrac{v^{2}}{4g}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "圆柱无滑滚动，接触点无相对滑动，质心速度 $v$ 与角速度满足 $v=\\omega r$。机械能守恒：$mgh=\\dfrac12 mv^{2}+\\dfrac12 I\\omega^{2}$。代入 $I=\\dfrac12 mr^{2}$、$\\omega=\\dfrac{v}{r}$：$\\dfrac12 I\\omega^{2}=\\dfrac12\\cdot\\dfrac12 mr^{2}\\cdot\\dfrac{v^{2}}{r^{2}}=\\dfrac14 mv^{2}$，故 $mgh=\\dfrac12 mv^{2}+\\dfrac14 mv^{2}=\\dfrac34 mv^{2}$，解得 $h=\\dfrac{3v^{2}}{4g}$，选 B。C 只计平动动能 $\\dfrac12 mv^{2}$，得到 $\\dfrac{v^{2}}{2g}$；D 只计转动动能 $\\dfrac14 mv^{2}$，得到 $\\dfrac{v^{2}}{4g}$；A 把动能写成 $mv^{2}$（漏掉 $\\dfrac12$）且忽略转动动能，得到 $\\dfrac{v^{2}}{g}$。",
+      "tags": [
+        "rolling-without-slipping",
+        "rotational-kinetic-energy",
+        "energy-conservation",
+        "moment-of-inertia"
+      ],
+      "covers": [
+        "energy-work"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-work",
+          "why": "把动能写成 $mv^{2}$（漏掉 $\\dfrac12$）且只算平动，列 $mgh=mv^{2}$ 得 $h=\\dfrac{v^{2}}{g}$；应为 $mgh=\\dfrac12 mv^{2}+\\dfrac12 I\\omega^{2}$。"
+        },
+        "C": {
+          "gap": "energy-work",
+          "why": "忽略圆柱的转动动能，只用 $mgh=\\dfrac12 mv^{2}$ 得 $h=\\dfrac{v^{2}}{2g}$；纯滚动时转动动能 $\\dfrac12 I\\omega^{2}=\\dfrac14 mv^{2}$ 也来自重力势能的转化。"
+        },
+        "D": {
+          "gap": "energy-work",
+          "why": "只把转动动能 $\\dfrac12 I\\omega^{2}=\\dfrac14 mv^{2}$ 当作全部动能、漏掉平动动能 $\\dfrac12 mv^{2}$，由 $mgh=\\dfrac14 mv^{2}$ 得 $h=\\dfrac{v^{2}}{4g}$。"
+        }
+      },
+      "needs_review": false
+    },
+    {
+      "id": "p1a-2025m-tz3-q08",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 8,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "相同转动动能下角动量之比",
+      "syllabus": "2.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two spheres, X and Y, are spinning with the same rotational kinetic energy. The moment of inertia of X is $I_{\\mathrm{X}}$ and that of Y is $I_{\\mathrm{Y}}$.\n\nWhat is $\\dfrac{\\text{angular momentum of X}}{\\text{angular momentum of Y}}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\sqrt{\\dfrac{I_{\\mathrm{X}}}{I_{\\mathrm{Y}}}}$",
+        "B": "$\\sqrt{\\dfrac{I_{\\mathrm{Y}}}{I_{\\mathrm{X}}}}$",
+        "C": "$\\dfrac{I_{\\mathrm{X}}}{I_{\\mathrm{Y}}}$",
+        "D": "$\\dfrac{I_{\\mathrm{Y}}}{I_{\\mathrm{X}}}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "转动动能 $E_{\\mathrm{k}}=\\dfrac12 I\\omega^{2}$，角动量 $L=I\\omega$。消去 $\\omega$：由 $\\omega=\\dfrac{L}{I}$ 得 $E_{\\mathrm{k}}=\\dfrac{L^{2}}{2I}$，即 $L^{2}=2IE_{\\mathrm{k}}$，故 $L=\\sqrt{2IE_{\\mathrm{k}}}$。两球 $E_{\\mathrm{k}}$ 相同，所以 $L\\propto\\sqrt{I}$，$\\dfrac{L_{\\mathrm{X}}}{L_{\\mathrm{Y}}}=\\sqrt{\\dfrac{I_{\\mathrm{X}}}{I_{\\mathrm{Y}}}}$，选 A。B 把比值颠倒，误以为同动能下 $L\\propto I^{-1/2}$；C 误认为同动能下 $L\\propto I$（由 $L=I\\omega$ 忘了 $\\omega$ 也会随 $I$ 变化，实际上 $\\omega=\\sqrt{2E_{\\mathrm{k}}/I}\\propto I^{-1/2}$）；D 既把标度关系用错又把 $I_{\\mathrm{X}}/I_{\\mathrm{Y}}$ 颠倒。",
+      "tags": [
+        "angular-momentum",
+        "rotational-kinetic-energy",
+        "moment-of-inertia"
+      ],
+      "covers": [
+        "momentum"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "momentum",
+          "why": "把 $\\sqrt{I_{\\mathrm{X}}/I_{\\mathrm{Y}}}$ 写成其倒数 $\\sqrt{I_{\\mathrm{Y}}/I_{\\mathrm{X}}}$，误以为同转动动能下角动量与转动惯量的平方根成反比；由 $L^{2}=2IE_{\\mathrm{k}}$ 可知 $L\\propto\\sqrt{I}$。"
+        },
+        "C": {
+          "gap": "energy-work",
+          "why": "由 $L=I\\omega$ 直接认为 $L\\propto I$，忘了 $E_{\\mathrm{k}}$ 相同时 $\\omega=\\sqrt{2E_{\\mathrm{k}}/I}$ 随 $I$ 增大而减小，故 $L=I\\omega\\propto\\sqrt{I}$ 而不是 $I$。"
+        },
+        "D": {
+          "gap": "momentum",
+          "why": "认为角动量与转动惯量成反比（$L\\propto 1/I$），或把 $\\dfrac{I_{\\mathrm{X}}}{I_{\\mathrm{Y}}}$ 的比值颠倒；正确关系是 $L=\\sqrt{2IE_{\\mathrm{k}}}\\propto\\sqrt{I}$。"
+        }
+      },
+      "needs_review": false
+    },
+    {
+      "id": "p1a-2025m-tz3-q09",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 9,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "relativity",
+      "subtopic": "时间膨胀与固有时（运动观察者测周期）",
+      "syllabus": "A.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A pendulum has a period of $3.0\\,\\mathrm{s}$ as measured in its inertial frame of reference. An observer is moving with a speed of $0.80\\,c$ with respect to the pendulum's frame.\n\nWhat is the period of the pendulum measured by the observer?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$8.3\\,\\mathrm{s}$",
+        "B": "$5.0\\,\\mathrm{s}$",
+        "C": "$1.8\\,\\mathrm{s}$",
+        "D": "$1.1\\,\\mathrm{s}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "摆的周期 $3.0\\,\\mathrm{s}$ 是在摆的静止参考系中测得的固有时（同一地点两事件的时间间隔），$\\Delta t_0=3.0\\,\\mathrm{s}$。观察者相对摆以 $v=0.80c$ 运动，测得时间膨胀：$\\Delta t=\\gamma\\Delta t_0=\\dfrac{\\Delta t_0}{\\sqrt{1-v^{2}/c^{2}}}$。$\\sqrt{1-0.80^{2}}=\\sqrt{0.36}=0.60$，故 $\\Delta t=\\dfrac{3.0}{0.60}=5.0\\,\\mathrm{s}$，选 B。A 漏掉开方，直接用 $1-v^{2}/c^{2}=0.36$ 去除：$3.0/0.36=8.3\\,\\mathrm{s}$；C 把公式用反，乘了 $\\sqrt{1-v^{2}/c^{2}}$：$3.0\\times0.60=1.8\\,\\mathrm{s}$（那是长度收缩的做法）；D 既用错方向又漏掉开方：$3.0\\times0.36\\approx1.1\\,\\mathrm{s}$。",
+      "tags": [
+        "special-relativity",
+        "time-dilation",
+        "proper-time",
+        "lorentz-factor"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "relativity-frames",
+          "why": "把 $\\gamma$ 写成 $\\dfrac{1}{1-v^{2}/c^{2}}$（漏掉开方），用 $3.0/0.36=8.3\\,\\mathrm{s}$；洛伦兹因子应为 $\\gamma=\\dfrac{1}{\\sqrt{1-v^{2}/c^{2}}}=\\dfrac{1}{0.60}$。"
+        },
+        "C": {
+          "gap": "relativity-frames",
+          "why": "把时间膨胀公式用反，乘上了 $\\sqrt{1-v^{2}/c^{2}}=0.60$ 得 $1.8\\,\\mathrm{s}$（这是长度收缩的因子）；运动观察者测得的时间应比固有时长，$\\Delta t=\\gamma\\Delta t_0$。"
+        },
+        "D": {
+          "gap": "relativity-frames",
+          "why": "用 $\\Delta t_0\\times(1-v^{2}/c^{2})=3.0\\times0.36\\approx1.1\\,\\mathrm{s}$，既把时间膨胀当成“乘 $1-v^{2}/c^{2}$”、公式方向反了，又漏掉开方；应除以 $\\sqrt{1-v^{2}/c^{2}}=0.60$。"
+        }
+      },
+      "needs_review": false
+    },
+    {
+      "id": "p1a-2025m-tz3-q10",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 10,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "恒定加热速率下比热容与汽化潜热之比",
+      "syllabus": "3.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A liquid is heated at a constant rate in an open container. The temperature of the liquid rises by $0.50\\,^\\circ\\mathrm{C}$ per second until it boils. In a period of 10 minutes after reaching boiling point, half the mass of the liquid has vaporized.\n\nWhat is $\\dfrac{\\text{specific heat capacity of the liquid}}{\\text{specific latent heat of vaporization of the liquid}}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{1}{600}$",
+        "B": "$\\dfrac{1}{300}$",
+        "C": "$\\dfrac{1}{10}$",
+        "D": "$\\dfrac{1}{5}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "设液体总质量为 $m$、加热功率为 $P$（恒定）。沸腾前每秒升温 $0.50\\,^\\circ\\mathrm{C}$：$P\\times1\\,\\mathrm{s}=mc\\times0.50\\,\\mathrm{K}$，即 $P=0.50mc$。沸腾后 $10\\,\\mathrm{min}=600\\,\\mathrm{s}$ 内只汽化了 $\\dfrac{m}{2}$：$P\\times600\\,\\mathrm{s}=\\dfrac{m}{2}L$。代入 $P$ 得 $0.50mc\\times600=300mc=\\dfrac{m}{2}L$，故 $L=600c$，$\\dfrac{c}{L}=\\dfrac{1}{600}$，选 A。B 漏掉“只汽化了一半质量”，用总质量 $m$ 代替 $\\dfrac{m}{2}$，得 $L=300c$；C 把 $10\\,\\mathrm{min}$ 当成 $10\\,\\mathrm{s}$，得 $L=10c$；D 同时犯 C 与 B 两种错误（$10\\,\\mathrm{s}$ 且用总质量 $m$），得 $L=5c$。",
+      "tags": [
+        "specific-heat-capacity",
+        "specific-latent-heat",
+        "heating-rate",
+        "ratio"
+      ],
+      "covers": [
+        "specific-heat-latent"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "specific-heat-latent",
+          "why": "汽化时误用总质量 $m$（忽略只汽化了一半），列 $600\\times0.50mc=mL$ 得 $L=300c$，即 $\\dfrac{c}{L}=\\dfrac{1}{300}$；实际汽化质量为 $\\dfrac{m}{2}$，$L=600c$。"
+        },
+        "C": {
+          "gap": "specific-heat-latent",
+          "why": "时间单位换算错误，把 $10\\,\\mathrm{min}$ 当成 $10\\,\\mathrm{s}$，列 $10\\times0.50mc=\\dfrac{m}{2}L$ 得 $L=10c$，即 $\\dfrac{1}{10}$；$10\\,\\mathrm{min}=600\\,\\mathrm{s}$。"
+        },
+        "D": {
+          "gap": "specific-heat-latent",
+          "why": "同时犯了两个错误：把 $10\\,\\mathrm{min}$ 当成 $10\\,\\mathrm{s}$，又把汽化质量当成总质量 $m$，得 $10\\times0.50mc=mL$、$L=5c$、$\\dfrac{c}{L}=\\dfrac{1}{5}$；正确应 $600\\times0.50mc=\\dfrac{m}{2}L$。"
+        }
+      },
+      "needs_review": false
+    },
+    {
+      "id": "p1a-2025m-tz3-q11",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 11,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "astrophysics",
+      "subtopic": "恒星光度–温度–半径关系（L∝R²T⁴）",
+      "syllabus": "D.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Star X has a surface temperature $T$, luminosity $L$ and radius $R$.\n\nThe luminosity of star Y is $4L$ and the surface temperature is $2T$.\n\nWhat is the radius of star Y?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{R}{2}$",
+        "B": "$\\dfrac{R}{\\sqrt{2}}$",
+        "C": "$2R$",
+        "D": "$4R$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "恒星光度 $L=4\\pi R^{2}\\sigma T^{4}$，故 $R\\propto\\dfrac{\\sqrt{L}}{T^{2}}$。$\\dfrac{R_{\\mathrm{Y}}}{R_{\\mathrm{X}}}=\\dfrac{\\sqrt{L_{\\mathrm{Y}}/L_{\\mathrm{X}}}}{(T_{\\mathrm{Y}}/T_{\\mathrm{X}})^{2}}=\\dfrac{\\sqrt{4}}{2^{2}}=\\dfrac{2}{4}=\\dfrac12$，所以 $R_{\\mathrm{Y}}=\\dfrac{R}{2}$，选 A。C 忽略温度升为 $2T$ 使单位面积辐射增大 $2^{4}=16$ 倍，只用 $L\\propto R^{2}$ 得 $\\sqrt{4}\\,R=2R$；D 误以为 $R\\propto L$，直接由 $4L$ 得 $4R$；B 把 $(R_{\\mathrm{Y}}/R_{\\mathrm{X}})^{2}=4/16=1/4$ 的平方关系处理错（把 $1/4$ 开方成 $1/\\sqrt{2}$），得 $R/\\sqrt{2}$。",
+      "tags": [
+        "astrophysics",
+        "stellar-radius",
+        "luminosity",
+        "stefan-boltzmann-law"
+      ],
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "astro-stars",
+          "why": "在 $L\\propto R^{2}T^{4}$ 中对半径的平方关系处理错误：由 $\\left(\\dfrac{R_{\\mathrm{Y}}}{R_{\\mathrm{X}}}\\right)^{2}=\\dfrac{4}{16}=\\dfrac14$ 应开方得 $\\dfrac12$，却得成 $\\dfrac{1}{\\sqrt{2}}$（相当于把面积比 $\\dfrac12$ 当成了半径比）。"
+        },
+        "C": {
+          "gap": "astro-stars",
+          "why": "只比较光度 $L\\propto R^{2}$ 而忽略温度从 $T$ 升到 $2T$ 使单位面积辐射按 $T^{4}$ 增大 16 倍，得 $R_{\\mathrm{Y}}=\\sqrt{4}\\,R=2R$；实际温度因子使所需半径反而减半。"
+        },
+        "D": {
+          "gap": "astro-stars",
+          "why": "误以为半径与光度成正比（$R\\propto L$），直接由 $L_{\\mathrm{Y}}=4L$ 得 $4R$（或把温度加倍与光度 4 倍都乘到半径上）；正确 $R\\propto\\sqrt{L}/T^{2}$，比值为 $\\dfrac{2}{4}=\\dfrac12$。"
+        }
+      },
+      "needs_review": false
+    },
+    {
+      "id": "p1a-2025m-tz3-q12",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 12,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "黑体辐射曲线的峰值波长与温度（维恩定律）",
+      "syllabus": "8.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The black-body radiation curves for two objects A and B are shown.\n\nWhat is $\\dfrac{\\text{temperature of A}}{\\text{temperature of B}}$?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz3-q12-full.png",
+        "alt": "题干、黑体辐射曲线与选项（原卷整题截图）：纵轴为 intensity/arbitrary units（刻度至 70），横轴为 wavelength/nm（标 100–800，网格每 100 nm 一格）。曲线 A 的峰值在约 300 nm、强度约 60；曲线 B 的峰值在约 400 nm、强度约 20；两条曲线在长波侧均趋近于零。截图中选项为 A 1/3、B 3/4、C 4/3、D 3。",
+        "caption": "物体 A、B 的黑体辐射曲线（强度–波长，整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{1}{3}$",
+        "B": "$\\dfrac{3}{4}$",
+        "C": "$\\dfrac{4}{3}$",
+        "D": "$3$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "由图读出峰值波长：A 的峰值在约 $300\\,\\mathrm{nm}$，B 的峰值在约 $400\\,\\mathrm{nm}$。由维恩位移定律 $\\lambda_{\\max}T=\\text{常量}$，温度与峰值波长成反比：$\\dfrac{T_{\\mathrm{A}}}{T_{\\mathrm{B}}}=\\dfrac{\\lambda_{\\max,\\mathrm{B}}}{\\lambda_{\\max,\\mathrm{A}}}=\\dfrac{400}{300}=\\dfrac43$，选 C。B 误用正比 $T\\propto\\lambda_{\\max}$，得 $300/400=3/4$；A 与 D 都拿峰值强度比 $60:20=3$ 做文章：A 取其倒数 $1/3$，D 直接把强度比 $3$ 当成温度比（即便按 Stefan–Boltzmann 定律 $I\\propto T^{4}$ 也要开四次方，且峰值强度还与物体大小、发射率有关）。",
+      "tags": [
+        "black-body-radiation",
+        "wien-displacement-law",
+        "temperature",
+        "peak-wavelength"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "thermal-transfer",
+          "why": "用峰值强度 $60:20=3$ 并取倒数得 $\\dfrac13$，把辐射强度比当成温度比；确定温度应看峰值波长，由 $\\lambda_{\\max}T=\\text{常量}$ 得 $\\dfrac{T_{\\mathrm{A}}}{T_{\\mathrm{B}}}=\\dfrac{400}{300}$。"
+        },
+        "B": {
+          "gap": "thermal-transfer",
+          "why": "把维恩定律误写成 $T\\propto\\lambda_{\\max}$（正比），用 $300/400=\\dfrac34$；实际 $\\lambda_{\\max}T=\\text{常量}$，温度与峰值波长成反比，应为 $\\dfrac{400}{300}=\\dfrac43$。"
+        },
+        "D": {
+          "gap": "thermal-transfer",
+          "why": "直接用峰值强度比 $60/20=3$ 当作温度比；黑体曲线峰值强度还取决于物体大小与发射率，确定温度应由峰值波长（维恩定律）或曲线下面积（$I\\propto T^{4}$）求，不能直接取强度比。"
+        }
+      },
+      "needs_review": false,
+      "review_note": "自动裁图 q12-fig1 截掉了坐标轴标题（纵轴 intensity/arbitrary units、横轴 wavelength/nm）及底部刻度数字的下半部分，属裁图不完整，暂用整题截图作为 figure（p1a-2025m-tz3-q12-full.png）。"
+    },
+    {
+      "id": "p1a-2025m-tz3-q13",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 13,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "行星反照率与辐射平衡（吸收=向外辐射）",
+      "syllabus": "8.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The albedo of a planet with no atmosphere is $0.25$. The reflected intensity is $240\\,\\mathrm{W\\,m^{-2}}$.\n\nWhat is the outgoing radiated intensity?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$180\\,\\mathrm{W\\,m^{-2}}$",
+        "B": "$300\\,\\mathrm{W\\,m^{-2}}$",
+        "C": "$720\\,\\mathrm{W\\,m^{-2}}$",
+        "D": "$960\\,\\mathrm{W\\,m^{-2}}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "反照率 $\\text{albedo}=\\dfrac{\\text{反射强度}}{\\text{入射强度}}$，故入射强度 $I_{\\mathrm{in}}=\\dfrac{240}{0.25}=960\\,\\mathrm{W\\,m^{-2}}$。无大气行星处于辐射平衡时，向外辐射强度等于吸收强度：$I_{\\mathrm{out}}=I_{\\mathrm{in}}(1-0.25)=960\\times0.75=720\\,\\mathrm{W\\,m^{-2}}$（也等于 $960-240=720$），选 C。D 求出了入射强度 $960\\,\\mathrm{W\\,m^{-2}}$ 却忘了扣除反射的 $25\\%$；A 把反射强度 $240$ 再乘 $0.75$ 得 $180$；B 用 $240/0.8=300$，把反射强度当成入射强度且吸收比例取错。",
+      "tags": [
+        "albedo",
+        "planetary-energy-balance",
+        "radiated-intensity",
+        "blackbody-radiation"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "thermal-transfer",
+          "why": "把反射强度 $240\\,\\mathrm{W\\,m^{-2}}$ 误当成入射强度，再乘 $0.75$ 得 $180$；$240$ 只是被反射的 $25\\%$，应先由 $240/0.25=960$ 求入射强度。"
+        },
+        "B": {
+          "gap": "thermal-transfer",
+          "why": "用 $240/0.8=300$，既把反射强度误当成入射强度，又把吸收比例误取为 $0.8$；正确吸收比例是 $1-0.25=0.75$，$960\\times0.75=720$。"
+        },
+        "D": {
+          "gap": "thermal-transfer",
+          "why": "正确求出入射强度 $960\\,\\mathrm{W\\,m^{-2}}$ 后，直接把它当作向外辐射强度，忘了其中 $25\\%$ 被反射回太空、只有吸收的 $75\\%$ 才需重新辐射出去。"
+        }
+      },
+      "needs_review": false
+    },
+    {
+      "id": "p1a-2025m-tz3-q14",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 14,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "理想单原子气体内能–摄氏温度图求物质的量",
+      "syllabus": "3.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The graph shows the variation of the internal energy $U$ with temperature $T$ for a sample of an ideal monatomic gas. $R$ is the gas constant.\n\nHow many moles of the gas are in the sample?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz3-q14-full.png",
+        "alt": "题干、U–T 图像与选项（原卷整题截图）：纵轴为内能 U/J，横轴为摄氏温度 T/°C；图线为一条向右上倾斜的直线，在 T=27 °C 处用虚线标出 U=4500 J；直线在纵轴上有正截距（T=0 °C 时 U 不为零），表明绝对零度不在坐标原点。选项为 A 500/(3R)、B 15/R、C 1000/(9R)、D 10/R。",
+        "caption": "理想单原子气体内能 U 随摄氏温度 T 的变化（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{500}{3R}$",
+        "B": "$\\dfrac{15}{R}$",
+        "C": "$\\dfrac{1000}{9R}$",
+        "D": "$\\dfrac{10}{R}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "理想单原子气体内能 $U=\\dfrac32 nRT$，其中 $T$ 必须用热力学温度（K）。图中给出 $T=27\\,^\\circ\\mathrm{C}=300\\,\\mathrm{K}$ 时 $U=4500\\,\\mathrm{J}$，故 $n=\\dfrac{2U}{3RT}=\\dfrac{2\\times4500}{3\\times300R}=\\dfrac{9000}{900R}=\\dfrac{10}{R}$，选 D。C 用对 $\\dfrac32$ 但把 $27\\,^\\circ\\mathrm{C}$ 直接当 $27\\,\\mathrm{K}$：$\\dfrac{4500}{1.5\\times27R}=\\dfrac{1000}{9R}$；B 漏掉单原子气体的 $\\dfrac32$ 因子（用 $U=nRT$）：$\\dfrac{4500}{300R}=\\dfrac{15}{R}$；A 既漏 $\\dfrac32$ 又把 $27\\,^\\circ\\mathrm{C}$ 当 $27\\,\\mathrm{K}$：$\\dfrac{4500}{27R}=\\dfrac{500}{3R}$。注意图线在 $T=0\\,^\\circ\\mathrm{C}$ 处 $U\\ne0$，说明横轴原点并非绝对零度，不能把 27 直接代入。",
+      "tags": [
+        "internal-energy",
+        "ideal-gas",
+        "monatomic-gas",
+        "temperature-conversion"
+      ],
+      "covers": [
+        "kinetic-theory"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kinetic-theory",
+          "why": "既漏掉单原子气体 $\\dfrac32$ 的因子（用 $U=nRT$），又把 $27\\,^\\circ\\mathrm{C}$ 直接当 $27\\,\\mathrm{K}$，得 $\\dfrac{4500}{27R}=\\dfrac{500}{3R}$；$T$ 应换成 $300\\,\\mathrm{K}$ 且用 $U=\\dfrac32 nRT$。"
+        },
+        "B": {
+          "gap": "kinetic-theory",
+          "why": "温度换算正确（$300\\,\\mathrm{K}$），但把单原子理想气体当成 $U=nRT$，漏掉 $\\dfrac32$ 因子，得 $\\dfrac{4500}{300R}=\\dfrac{15}{R}$；单原子气体每个分子只有平动自由度，$U=\\dfrac32 nRT$。"
+        },
+        "C": {
+          "gap": "ideal-gas-law",
+          "why": "公式 $U=\\dfrac32 nRT$ 用对了，但把摄氏温度 $27\\,^\\circ\\mathrm{C}$ 直接当作 $27\\,\\mathrm{K}$ 代入，得 $\\dfrac{4500}{1.5\\times27R}=\\dfrac{1000}{9R}$；热力学温度应为 $27+273=300\\,\\mathrm{K}$。"
+        }
+      },
+      "needs_review": false,
+      "review_note": "配图（U–T 图）未自动裁出（draft 无 q14-fig*.png），暂用整题截图作为 figure（p1a-2025m-tz3-q14-full.png）；读图时需注意横轴是摄氏温度、0 °C 处 U 不为零，不能把 27 直接代入公式。"
+    },
+    {
+      "id": "p1a-2025m-tz3-q15",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 15,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "engineering",
+      "subtopic": "等压膨胀中的热力学第一定律",
+      "syllabus": "B.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "$75\\,\\mathrm{J}$ of thermal energy is transferred to an ideal monatomic gas at a constant pressure of $1.0\\times10^{5}\\,\\mathrm{Pa}$. The volume of the gas increases from $2.7\\times10^{-3}\\,\\mathrm{m^{3}}$ to $3.0\\times10^{-3}\\,\\mathrm{m^{3}}$.\n\nWhat is the change in the internal energy of the gas?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$45\\,\\mathrm{J}$",
+        "B": "$105\\,\\mathrm{J}$",
+        "C": "$-45\\,\\mathrm{J}$",
+        "D": "$-105\\,\\mathrm{J}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "气体等压膨胀，对外做功 $W=p\\Delta V=1.0\\times10^{5}\\times(3.0-2.7)\\times10^{-3}=1.0\\times10^{5}\\times3.0\\times10^{-4}=30\\,\\mathrm{J}$。由热力学第一定律（吸热 $Q=75\\,\\mathrm{J}$ 取正，气体对外做功 $W$ 取正，$\\Delta U=Q-W$）：$\\Delta U=75-30=45\\,\\mathrm{J}$，内能增加，选 A。B 把功的符号弄反，用 $\\Delta U=Q+W=105\\,\\mathrm{J}$（把气体对外做功当成外界对气体做功）；C 写成 $\\Delta U=W-Q=30-75=-45\\,\\mathrm{J}$，把吸热当成了放热；D 同时取错 $Q$ 与 $W$ 的符号，得 $-105\\,\\mathrm{J}$。",
+      "tags": [
+        "first-law-of-thermodynamics",
+        "isobaric-process",
+        "work-done-by-gas",
+        "internal-energy"
+      ],
+      "covers": [
+        "eng-thermo"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "eng-thermo",
+          "why": "把气体对外做功的符号取反，用 $\\Delta U=Q+W=75+30=105\\,\\mathrm{J}$；气体膨胀对外做功应使内能减少，$\\Delta U=Q-W=45\\,\\mathrm{J}$。"
+        },
+        "C": {
+          "gap": "eng-thermo",
+          "why": "写成 $\\Delta U=W-Q=30-75=-45\\,\\mathrm{J}$，把“吸热 $75\\,\\mathrm{J}$”当成放热；热量传入气体 $Q=+75\\,\\mathrm{J}$、气体对外做功 $W=+30\\,\\mathrm{J}$，$\\Delta U=Q-W=+45\\,\\mathrm{J}$。"
+        },
+        "D": {
+          "gap": "eng-thermo",
+          "why": "同时弄错 $Q$ 与 $W$ 的符号，得 $\\Delta U=-Q-W=-75-30=-105\\,\\mathrm{J}$；吸热为正、气体对外做功使内能减少，应 $\\Delta U=Q-W=75-30=45\\,\\mathrm{J}$。"
+        }
+      },
+      "needs_review": false
+    },
+    {
+      "id": "p1a-2025m-tz3-q16",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 16,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "engineering",
+      "subtopic": "等温压缩中气体与环境的熵变",
+      "syllabus": "B.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A gas is compressed at constant temperature.\n\nWhat are the changes in entropy of the gas and its surroundings during the compression?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Entropy of gas increases; entropy of surroundings increases",
+        "B": "Entropy of gas increases; entropy of surroundings decreases",
+        "C": "Entropy of gas decreases; entropy of surroundings increases",
+        "D": "Entropy of gas decreases; entropy of surroundings decreases"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "等温压缩：理想气体温度不变，内能不变（$\\Delta U=0$）。外界对气体做功 $W>0$，由 $\\Delta U=Q+W$ 得 $Q=-W<0$：气体向外界放热。气体体积减小，$\\Delta S_{\\mathrm{gas}}=nR\\ln\\dfrac{V_{\\mathrm{f}}}{V_{\\mathrm{i}}}<0$，气体熵减少；环境吸收气体放出的热量 $Q_{\\mathrm{surr}}=-Q>0$，故 $\\Delta S_{\\mathrm{surr}}=\\dfrac{Q_{\\mathrm{surr}}}{T}>0$，环境熵增加（总熵增加）。故选 C。A、B 认为气体被压缩熵增加，把“压缩、压强增大”误当成熵增；D 虽判断出气体熵减，却把“气体放热”误当成“环境失热”，错判环境熵减。",
+      "tags": [
+        "entropy",
+        "second-law-of-thermodynamics",
+        "isothermal-compression"
+      ],
+      "covers": [
+        "eng-thermo"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "eng-thermo",
+          "why": "认为气体被压缩（压强增大）时熵增加，又把“气体放热”误当成环境熵增；等温压缩中气体体积减小、$\\Delta S_{\\mathrm{gas}}=nR\\ln(V_{\\mathrm{f}}/V_{\\mathrm{i}})<0$，气体熵应减少。"
+        },
+        "B": {
+          "gap": "eng-thermo",
+          "why": "认为压缩使气体熵增加（把压强增大当成熵增），又以为气体放热会让环境熵减；等温压缩中 $\\Delta S_{\\mathrm{gas}}<0$，而气体放出的热量被环境吸收，$\\Delta S_{\\mathrm{surr}}=Q_{\\mathrm{surr}}/T>0$。"
+        },
+        "D": {
+          "gap": "eng-thermo",
+          "why": "气体熵减判断正确，但把“气体向环境放热”误当成“环境失去热量”，认为环境熵减；环境吸热 $Q_{\\mathrm{surr}}>0$，$\\Delta S_{\\mathrm{surr}}=Q_{\\mathrm{surr}}/T>0$，熵应增加。"
+        }
+      },
+      "needs_review": false
+    },
+    {
+      "id": "p1a-2025m-tz3-q17",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 17,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "开关通断改变串并联结构的功率计算",
+      "syllabus": "5.2",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "Three identical resistors, $R_1$, $R_2$ and $R_3$, each of resistance $2\\,\\Omega$, are connected to a cell of negligible internal resistance as shown. When switch S is open, the power dissipated by $R_1$ is $18\\,\\mathrm{W}$.\n\nWhat is the power dissipated by $R_1$ when S is closed?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz3-q17-full.png",
+        "alt": "题干、电路图与选项（原卷整题截图）：电池在上方，左端经导线接到节点，向右依次为 R1、R2 串联后回到电池右端；开关 S 与 R3 串联后跨接在 R1 两端（S 闭合时 R3 与 R1 并联）。图中标注 S、R1、R2、R3。选项为 A 8 W、B 16 W、C 18 W、D 36 W。",
+        "caption": "含开关 S 的电阻电路（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$8\\,\\mathrm{W}$",
+        "B": "$16\\,\\mathrm{W}$",
+        "C": "$18\\,\\mathrm{W}$",
+        "D": "$36\\,\\mathrm{W}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "设电池电动势为 $\\mathcal{E}$、每个电阻 $R=2\\,\\Omega$。S 断开：$R_3$ 支路断开，$R_1$ 与 $R_2$ 串联，总电阻 $4\\,\\Omega$。通过 $R_1$ 的电流 $I_0=\\sqrt{\\dfrac{P_1}{R}}=\\sqrt{\\dfrac{18}{2}}=3\\,\\mathrm{A}$，故 $\\mathcal{E}=I_0\\times4=12\\,\\mathrm{V}$。S 闭合：$R_1$ 与 $R_3$ 并联（$2\\,\\Omega\\parallel2\\,\\Omega=1\\,\\Omega$）再与 $R_2$ 串联，总电阻 $3\\,\\Omega$，干路电流 $I=\\dfrac{12}{3}=4\\,\\mathrm{A}$；$R_1$、$R_3$ 各分一半，$I_1=2\\,\\mathrm{A}$，$P_1'=I_1^{2}R_1=2^{2}\\times2=8\\,\\mathrm{W}$，选 A。C 认为 $R_1$ 功率不变（$18\\,\\mathrm{W}$），忽略闭合后总电阻减小、干路电流增大但 $R_1$ 支路电流反而减小；D 认为并入 $R_3$ 后 $R_1$ 功率翻倍（$36\\,\\mathrm{W}$），把干路电流增大误当成 $R_1$ 电流也增大；B 把并联部分的总功率 $I^{2}R_{13}=4^{2}\\times1=16\\,\\mathrm{W}$ 当成 $R_1$ 的功率。",
+      "tags": [
+        "circuit-analysis",
+        "series-parallel",
+        "electric-power",
+        "switch"
+      ],
+      "covers": [
+        "circuit-analysis"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "circuit-analysis",
+          "why": "闭合后正确求出干路电流 $I=4\\,\\mathrm{A}$，却把并联组合（$R_1\\parallel R_3=1\\,\\Omega$）的总功率 $I^{2}R_{13}=4^{2}\\times1=16\\,\\mathrm{W}$ 当成 $R_1$ 的功率；并联两支路电阻相同，$R_1$ 只分得一半电流 $2\\,\\mathrm{A}$，$P_1=I_1^{2}R_1=8\\,\\mathrm{W}$。"
+        },
+        "C": {
+          "gap": "circuit-analysis",
+          "why": "认为闭合 S 只是多接入一条 $R_3$ 支路，$R_1$ 两端电压和功率不变，仍为 $18\\,\\mathrm{W}$；实际上闭合后总电阻由 $4\\,\\Omega$ 降为 $3\\,\\Omega$，干路电流由 $3\\,\\mathrm{A}$ 变为 $4\\,\\mathrm{A}$，而 $R_1$ 中电流变为 $2\\,\\mathrm{A}$（小于原来的 $3\\,\\mathrm{A}$），功率降为 $8\\,\\mathrm{W}$。"
+        },
+        "D": {
+          "gap": "circuit-analysis",
+          "why": "认为并入 $R_3$ 后总电阻减半、$R_1$ 的功率也翻倍成 $36\\,\\mathrm{W}$；闭合后干路电流只从 $3\\,\\mathrm{A}$ 增到 $4\\,\\mathrm{A}$，且 $R_1$、$R_3$ 各分一半，$R_1$ 中电流仅 $2\\,\\mathrm{A}$，功率由 $18\\,\\mathrm{W}$ 降到 $8\\,\\mathrm{W}$。"
+        }
+      },
+      "needs_review": false,
+      "review_note": "自动裁图 q17-fig1 底部把 R3 的标注截断（只剩字母上半部），属裁图不完整，暂用整题截图作为 figure（p1a-2025m-tz3-q17-full.png）。"
+    },
+    {
+      "id": "p1a-2025m-tz3-q18",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 18,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "三电阻网络的节点化简（等势点法）",
+      "syllabus": "5.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Three identical resistors of $6\\,\\Omega$ are arranged as shown.\n\nWhat is the resistance between X and Y?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz3-q18-full.png",
+        "alt": "题干、电阻网络图与选项（原卷整题截图）：X 端经导线到一个节点，该节点一方面经第一个 6 Ω 电阻到中间节点，另一方面经上方跨接导线接到第二个与第三个 6 Ω 电阻之间的节点；中间节点经第二个 6 Ω 电阻到该节点（上方导线终点），同时经下方跨接导线接到第三个 6 Ω 电阻与 Y 端之间的节点；第三个 6 Ω 电阻连接上方导线终点与 Y 侧节点。三个电阻均标 6 Ω。选项为 A 2 Ω、B 4 Ω、C 9 Ω、D 18 Ω。",
+        "caption": "三个 6 Ω 电阻组成的网络（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$2\\,\\Omega$",
+        "B": "$4\\,\\Omega$",
+        "C": "$9\\,\\Omega$",
+        "D": "$18\\,\\Omega$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "用等势点/节点法：上方导线把 X 侧节点与 $R_2$、$R_3$ 之间的节点相连，下方导线把 $R_1$、$R_2$ 之间的节点与 Y 侧节点相连。因此 $R_1$（接在 X 侧节点与 $R_1R_2$ 中间节点间）、$R_2$（接在中间节点与上方导线终点间）、$R_3$（接在上方导线终点与 Y 侧节点间）都是一端接 X 侧、另一端接 Y 侧，即三个 $6\\,\\Omega$ 电阻并联：$\\dfrac{1}{R}=\\dfrac16+\\dfrac16+\\dfrac16=\\dfrac12$，$R=2\\,\\Omega$，选 A。D 把三个电阻当成全部串联得 $18\\,\\Omega$，忽略两条跨接导线；C 误把网络看成 $R_1$ 与 $R_2$ 并联（$3\\,\\Omega$）后再与 $R_3$ 串联，得 $9\\,\\Omega$；B 误把两个电阻串联成 $12\\,\\Omega$ 再与第三个并联，得 $12\\parallel6=4\\,\\Omega$。",
+      "tags": [
+        "circuit-analysis",
+        "equivalent-resistance",
+        "resistor-network",
+        "parallel"
+      ],
+      "covers": [
+        "circuit-analysis"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "circuit-analysis",
+          "why": "把网络误看成“…两个电阻串联（$12\\,\\Omega$）再与第三个并联”：$12\\parallel6=4\\,\\Omega$；实际上两条跨接导线使三个电阻的两端分别落在同一对节点（X 侧与 Y 侧）上，三者是并联而非混联。"
+        },
+        "C": {
+          "gap": "circuit-analysis",
+          "why": "把网络误看成 $R_1$ 与 $R_2$ 并联（$3\\,\\Omega$）后再与 $R_3$ 串联，得 $9\\,\\Omega$；应沿导线追踪节点：$R_1$、$R_2$、$R_3$ 均直接跨接在 X 侧与 Y 侧两节点之间。"
+        },
+        "D": {
+          "gap": "circuit-analysis",
+          "why": "忽略两条跨接导线，把三个电阻当作简单的串联 $6+6+6=18\\,\\Omega$；上方导线把 $R_1$ 左端与 $R_3$ 左端相连，下方导线把 $R_2$ 左端与 $R_3$ 右端（Y 侧）相连，三者为并联。"
+        }
+      },
+      "needs_review": false,
+      "review_note": "配图（三只 6 Ω 电阻的网络图）未自动裁出（draft 无 q18-fig*.png），暂用整题截图作为 figure（p1a-2025m-tz3-q18-full.png）；图中两条跨接导线是化简为三电阻并联的关键，解答时以图中连线为准。"
+    },
+    {
+      "id": "p1a-2025m-tz3-q19",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 19,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "单摆周期与重力加速度、质量无关性",
+      "syllabus": "4.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A simple pendulum oscillates with period $T$ on Earth. The mass of the pendulum is doubled and oscillates on the Moon where the acceleration due to gravity is $\\dfrac{1}{6}$ that of Earth. The length of the pendulum stays the same.\n\nWhat is the period of the pendulum on the Moon?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\sqrt{12}\\,T$",
+        "B": "$\\sqrt{6}\\,T$",
+        "C": "$\\sqrt{3}\\,T$",
+        "D": "$\\sqrt{2}\\,T$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "单摆周期 $T=2\\pi\\sqrt{\\dfrac{L}{g}}$，与摆球质量无关（质量加倍不影响周期）。月球上 $g'=\\dfrac{g}{6}$、摆长 $L$ 不变，故 $T'=2\\pi\\sqrt{\\dfrac{L}{g/6}}=2\\pi\\sqrt{\\dfrac{6L}{g}}=\\sqrt{6}\\,T$，选 B。D 只考虑了质量加倍（误以为 $T\\propto\\sqrt{m}$）而忽略 $g$ 的变化；C 误以为 $T\\propto\\dfrac{1}{\\sqrt{mg}}$，得 $\\dfrac{1}{\\sqrt{2\\times1/6}}=\\sqrt{3}$ 倍；A 把质量加倍（$\\times\\sqrt{2}$）与 $g$ 减为 $1/6$（$\\times\\sqrt{6}$）两个效应都乘上，得 $\\sqrt{12}\\,T$。",
+      "tags": [
+        "simple-pendulum",
+        "shm",
+        "period",
+        "gravitational-field-strength"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "shm",
+          "why": "把质量加倍与 $g$ 减为 $\\dfrac16$ 都当成使周期变长：误以为质量加倍使周期乘 $\\sqrt{2}$、$g$ 减为 $\\dfrac16$ 使周期乘 $\\sqrt{6}$，合起来 $\\sqrt{12}\\,T$；单摆周期与质量无关。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "误以为周期与质量有关、$T\\propto\\dfrac{1}{\\sqrt{mg}}$，代入 $m'=2m$、$g'=\\dfrac{g}{6}$ 得 $\\dfrac{1}{\\sqrt{2\\times1/6}}=\\sqrt{3}$ 倍；正确 $T=2\\pi\\sqrt{L/g}$ 只随 $g^{-1/2}$ 变化。"
+        },
+        "D": {
+          "gap": "shm",
+          "why": "只考虑了质量加倍（误以为 $T\\propto\\sqrt{m}$，得 $\\sqrt{2}\\,T$）而忽略 $g$ 变为 $\\dfrac16$；单摆周期与质量无关，真正的影响来自 $g$：$T'=2\\pi\\sqrt{6L/g}=\\sqrt{6}\\,T$。"
+        }
+      },
+      "needs_review": false
+    },
+    {
+      "id": "p1a-2025m-tz3-q20",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 20,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "简谐运动总能量（E=½mω²A²）与角频率",
+      "syllabus": "4.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A body of mass $2.0\\,\\mathrm{kg}$ undergoes simple harmonic motion with a maximum displacement of $0.5\\,\\mathrm{m}$.\n\nThe period of oscillation of the body is $\\dfrac{\\pi}{4}\\,\\mathrm{s}$.\n\nWhat is the total energy of the body?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$2\\,\\mathrm{J}$",
+        "B": "$8\\,\\mathrm{J}$",
+        "C": "$16\\,\\mathrm{J}$",
+        "D": "$32\\,\\mathrm{J}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "简谐运动总能量 $E=\\dfrac12 m\\omega^{2}A^{2}$，其中角频率 $\\omega=\\dfrac{2\\pi}{T}=\\dfrac{2\\pi}{\\pi/4}=8\\,\\mathrm{rad\\,s^{-1}}$，振幅 $A=0.5\\,\\mathrm{m}$。代入：$E=\\dfrac12\\times2.0\\times8^{2}\\times0.5^{2}=\\dfrac12\\times2.0\\times64\\times0.25=16\\,\\mathrm{J}$，选 C。A 把公式误写成 $E=\\dfrac12 m\\omega A^{2}$（$\\omega$ 未平方），得 $2\\,\\mathrm{J}$；D 把公式误写成 $E=\\dfrac12 m\\omega^{2}A$（$A$ 未平方），得 $32\\,\\mathrm{J}$；B 漏乘质量，把 $k$ 当成 $\\omega^{2}=64\\,\\mathrm{N\\,m^{-1}}$，用 $\\dfrac12 kA^{2}=\\dfrac12\\times64\\times0.25=8\\,\\mathrm{J}$。",
+      "tags": [
+        "shm",
+        "total-energy",
+        "angular-frequency",
+        "amplitude"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "shm",
+          "why": "把总能量公式误写成 $E=\\dfrac12 m\\omega A^{2}$（$\\omega$ 没有平方），得 $\\dfrac12\\times2.0\\times8\\times0.25=2\\,\\mathrm{J}$；正确为 $E=\\dfrac12 m\\omega^{2}A^{2}$。"
+        },
+        "B": {
+          "gap": "shm",
+          "why": "漏乘质量 $m=2.0\\,\\mathrm{kg}$，把 $k$ 当成 $\\omega^{2}=64\\,\\mathrm{N\\,m^{-1}}$，用 $\\dfrac12 kA^{2}=\\dfrac12\\times64\\times0.25=8\\,\\mathrm{J}$；劲度系数应为 $k=m\\omega^{2}=128\\,\\mathrm{N\\,m^{-1}}$，$E=16\\,\\mathrm{J}$。"
+        },
+        "D": {
+          "gap": "shm",
+          "why": "把总能量公式误写成 $E=\\dfrac12 m\\omega^{2}A$（振幅 $A$ 没有平方），得 $\\dfrac12\\times2.0\\times64\\times0.5=32\\,\\mathrm{J}$；正确为 $E=\\dfrac12 m\\omega^{2}A^{2}=16\\,\\mathrm{J}$。"
+        }
+      },
+      "needs_review": false
+    }
+  ],
+  "image_option_questions": [
+    4
+  ],
+  "note": "2025 May Paper 1A (HL) TZ3，q01–q20（part A）。答案以官方 mark scheme 为准（answer_source=official；_tmp/ms/_keys.json：q01→q20 = BCCDDDBABAACCDACAABC），全部 20 题与独立推导一致。q03、q14、q18 的配图未被自动裁出，q12、q17 的自动裁图不完整（q12 缺坐标轴标题、q17 截断 R3 标注），上述各题 figure 暂用整题截图（<session>-qNN-full.png）并在各题 review_note 说明；q04 选项为四幅 a–v 图像，用整题截图作 options_image（option_mode=image）。q07、q08 属 2025 HL 核心 A.4 刚体转动，沿用题库力学编号（2.3/2.4）；q15、q16 的热力学第一定律与熵变对应 taxonomy 中唯一的 thermodynamics gap“eng-thermo”，故 topic 记 engineering / B.2（见 review_note 无，属分类口径说明）。"
+}

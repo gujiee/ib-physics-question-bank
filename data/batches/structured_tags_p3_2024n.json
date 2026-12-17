@@ -1,0 +1,394 @@
+{
+  "items": [
+    {
+      "session": "p3-2024n",
+      "number": 1,
+      "topic": "measurement",
+      "subtopic": "电阻温度系数与最佳拟合线",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "summary": "铜丝电阻随温度变化，作最佳拟合线并由斜率与截距求电阻温度系数α及单位。",
+      "tags": [
+        "电阻温度系数",
+        "最佳拟合线",
+        "图像斜率",
+        "单位"
+      ],
+      "covers": [
+        "graph-analysis",
+        "units-si"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 2,
+      "topic": "measurement",
+      "subtopic": "频闪照片测g与不确定度",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "summary": "由频闪照片测g，按t的±5%不确定度估算g的绝对不确定度，并估计闪光最长时长。",
+      "tags": [
+        "频闪照片",
+        "自由落体",
+        "不确定度传递",
+        "实验设计"
+      ],
+      "covers": [
+        "uncertainty",
+        "kin-equations"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 3,
+      "topic": "relativity",
+      "subtopic": "伽利略与相对论速度合成",
+      "syllabus": "A.2",
+      "difficulty": 3,
+      "summary": "比较伽利略与相对论速度合成求信号相对Q速度，并联系麦克斯韦方程说明范式转变。",
+      "tags": [
+        "相对论速度合成",
+        "伽利略相对性",
+        "光速不变",
+        "麦克斯韦方程"
+      ],
+      "covers": [
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 4,
+      "topic": "relativity",
+      "subtopic": "时空图与同时性的相对性",
+      "syllabus": "A.3",
+      "difficulty": 5,
+      "summary": "读时空图求A的速度与固有时间、定拦截事件X时刻，并解释返航时同时性的突变。",
+      "tags": [
+        "时空图",
+        "同时性的相对性",
+        "固有时间",
+        "洛伦兹变换"
+      ],
+      "covers": [
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 5,
+      "topic": "relativity",
+      "subtopic": "μ子寿命与时间膨胀",
+      "syllabus": "A.2",
+      "difficulty": 3,
+      "summary": "计算μ子在地球参考系的平均寿命，并用飞行距离论证其到达地面是时间膨胀的证据。",
+      "tags": [
+        "时间膨胀",
+        "μ子寿命",
+        "相对论运动学",
+        "实验证据"
+      ],
+      "covers": [
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 6,
+      "topic": "relativity",
+      "subtopic": "相对论动能与加速电势差",
+      "syllabus": "A.4",
+      "difficulty": 3,
+      "summary": "由动能-γ图像斜率求μ子静能，再计算将其由静止加速到0.96c所需的电势差。",
+      "tags": [
+        "相对论动能",
+        "静能",
+        "γ因子",
+        "电势差"
+      ],
+      "covers": [
+        "relativity-energy"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 7,
+      "topic": "relativity",
+      "subtopic": "黑洞附近光路与引力时间膨胀",
+      "syllabus": "A.5",
+      "difficulty": 4,
+      "summary": "比较飞船内外观察者所见光线路径，求黑洞附近无线电信号时长及黑洞质量。",
+      "tags": [
+        "广义相对论",
+        "黑洞",
+        "引力时间膨胀",
+        "光线弯曲",
+        "史瓦西半径"
+      ],
+      "covers": [
+        "relativity-frames",
+        "relativity-energy"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 8,
+      "topic": "engineering",
+      "subtopic": "飞轮转动动能、力矩与转数",
+      "syllabus": "B.1",
+      "difficulty": 4,
+      "summary": "飞轮减速：证明平均功率约200kW，求力矩与转数，并指出提升储能的设计因素。",
+      "tags": [
+        "飞轮储能",
+        "转动动能",
+        "力矩",
+        "角位移"
+      ],
+      "covers": [
+        "eng-rotation"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 9,
+      "topic": "engineering",
+      "subtopic": "热力学循环、第一定律与效率",
+      "syllabus": "B.2",
+      "difficulty": 5,
+      "summary": "理想气体三过程循环：画pV图、补全第一定律表、求效率，并说明其不适于实际热机。",
+      "tags": [
+        "热力学循环",
+        "第一定律",
+        "pV图",
+        "循环效率",
+        "绝热过程"
+      ],
+      "covers": [
+        "eng-thermo"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 10,
+      "topic": "engineering",
+      "subtopic": "流体湍流、伯努利与浮力",
+      "syllabus": "B.3",
+      "difficulty": 4,
+      "summary": "判断管中水流是否湍流，由连续性方程与伯努利方程求水深d，并用压强解释浮力成因。",
+      "tags": [
+        "雷诺数",
+        "湍流",
+        "伯努利方程",
+        "连续性方程",
+        "浮力"
+      ],
+      "covers": [
+        "eng-fluids"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 11,
+      "topic": "engineering",
+      "subtopic": "受迫振动、共振与阻尼",
+      "syllabus": "B.4",
+      "difficulty": 3,
+      "summary": "由车速与凸起间距求驱动频率，解释3.0m/s时共振不适，并说明加阻尼后的变化。",
+      "tags": [
+        "受迫振动",
+        "共振",
+        "阻尼",
+        "固有频率"
+      ],
+      "covers": [
+        "shm"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 12,
+      "topic": "imaging",
+      "subtopic": "透镜成像公式与光路图",
+      "syllabus": "C.1",
+      "difficulty": 3,
+      "summary": "由放大率与像距求会聚透镜焦距，再作光路图判断发散透镜所成虚像的性质。",
+      "tags": [
+        "凸透镜",
+        "放大率",
+        "透镜公式",
+        "凹透镜",
+        "光路图"
+      ],
+      "covers": [
+        "imaging-optics"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 13,
+      "topic": "imaging",
+      "subtopic": "反射望远镜与卡塞格林光路",
+      "syllabus": "C.2",
+      "difficulty": 4,
+      "summary": "辨认牛顿式望远镜部件与卡塞格林式优点，求主镜成像高度、作光路图并求副镜焦距。",
+      "tags": [
+        "反射望远镜",
+        "卡塞格林",
+        "牛顿式",
+        "光路图",
+        "焦距"
+      ],
+      "covers": [
+        "imaging-instruments",
+        "imaging-optics"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 14,
+      "topic": "imaging",
+      "subtopic": "光纤全反射与衰减",
+      "syllabus": "C.3",
+      "difficulty": 4,
+      "summary": "求纤芯-包层临界角与空气中最大入射角，说明超限现象，并由衰减系数估算光纤长度。",
+      "tags": [
+        "光纤",
+        "全反射",
+        "临界角",
+        "衰减系数"
+      ],
+      "covers": [
+        "imaging-optics"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 15,
+      "topic": "imaging",
+      "subtopic": "X射线衰减系数与最佳能量",
+      "syllabus": "C.4",
+      "difficulty": 4,
+      "summary": "区分质量与线性衰减系数，由骨/肌衰减比峰值换算eV光子能量并说明最佳选择。",
+      "tags": [
+        "质量衰减系数",
+        "线性衰减系数",
+        "X射线成像",
+        "光子能量",
+        "图像对比度"
+      ],
+      "covers": [
+        "imaging-techniques"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 16,
+      "topic": "imaging",
+      "subtopic": "核磁共振梯度磁场定位",
+      "syllabus": "C.4",
+      "difficulty": 3,
+      "summary": "说明NMR中磁场的作用，并解释梯度磁场如何使不同位置信号频率不同以确定来源。",
+      "tags": [
+        "核磁共振",
+        "梯度磁场",
+        "拉莫尔频率",
+        "医学成像"
+      ],
+      "covers": [
+        "imaging-techniques"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 17,
+      "topic": "astrophysics",
+      "subtopic": "星团、造父变星与星际消光",
+      "syllabus": "D.2",
+      "difficulty": 3,
+      "summary": "比较疏散与球状星团差异，说明造父变星测距原理，并预测星际尘埃对距离估计的影响。",
+      "tags": [
+        "疏散星团",
+        "球状星团",
+        "造父变星",
+        "标准烛光",
+        "星际消光"
+      ],
+      "covers": [
+        "astro-stars"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 18,
+      "topic": "astrophysics",
+      "subtopic": "主序星半径、质量与终局",
+      "syllabus": "D.2",
+      "difficulty": 4,
+      "summary": "由温度与光度比求10 Lacertae半径比，估算其质量并推断最终归宿。",
+      "tags": [
+        "主序星",
+        "斯特藩-玻尔兹曼定律",
+        "质光关系",
+        "黑洞"
+      ],
+      "covers": [
+        "astro-stars"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 19,
+      "topic": "astrophysics",
+      "subtopic": "哈勃定律与宇宙年龄估算",
+      "syllabus": "D.3",
+      "difficulty": 3,
+      "summary": "由星系红移与距离求哈勃常数，进而估算宇宙年龄（秒），并说明匀速膨胀的假设。",
+      "tags": [
+        "哈勃常数",
+        "红移",
+        "宇宙年龄",
+        "哈勃定律"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 20,
+      "topic": "astrophysics",
+      "subtopic": "金斯质量与星云稳定性",
+      "syllabus": "D.4",
+      "difficulty": 4,
+      "summary": "说明金斯质量的物理意义，由星云半径、温度与密度求云团质量，并判断其引力稳定性。",
+      "tags": [
+        "金斯质量",
+        "引力坍缩",
+        "星云",
+        "恒星形成"
+      ],
+      "covers": [
+        "astro-stars"
+      ]
+    },
+    {
+      "session": "p3-2024n",
+      "number": 21,
+      "topic": "astrophysics",
+      "subtopic": "宇宙学原理与CMB温度涨落",
+      "syllabus": "D.3",
+      "difficulty": 3,
+      "summary": "解释宇宙学原理为何意味着宇宙无边界，并概述CMB温度涨落对宇宙结构形成的意义。",
+      "tags": [
+        "宇宙学原理",
+        "各向同性",
+        "宇宙微波背景",
+        "密度涨落"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ]
+    }
+  ],
+  "review_note": "Section A：Q1、Q2 均为实验技能题（最佳拟合线/误差与实验设计），topic 按 2024m 范例归 measurement，covers 跨到 graph-analysis、units-si、uncertainty、kin-equations。Q7 属 A.5 广义相对论（黑洞光路、引力时间膨胀、史瓦西半径），taxonomy 无 A.5 专属 gap，沿用 2024m 惯例映射 relativity-frames + relativity-energy。Q11 为 B.4 受迫振动/共振，engineering 无振动类 gap，按 lead 允许跨 topic 用 shm。Q20 金斯质量/金斯判据按旧大纲归 D.4，用 astro-stars。Q13 兼有望远镜仪器与反射镜光路，covers 用 imaging-instruments + imaging-optics。Q17 星团与造父变星按旧大纲归 D.2。"
+}

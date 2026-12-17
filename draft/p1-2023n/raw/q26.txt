@@ -1,0 +1,34 @@
+PAGE 14
+
+A siren emits sound of wavelength l  and speed c  when at rest. The siren now moves towards a
+26.
+stationary observer at speed v . What is the wavelength and the speed of the sound received by
+the observer when v is much less than c ?
+Wavelength
+Speed
+λ
+v
+A.
+c
+c
+v
+
+13
+c ó
+B.
+c
+
+λ
+v
+c + v
+C.
+c
+v
+
+c + v
+13
+c ó
+D.
+
+
+FIGURES: []

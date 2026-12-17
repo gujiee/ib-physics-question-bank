@@ -1,0 +1,927 @@
+{
+ "source_pdf": "HL202411(3).pdf",
+ "ms_pdf": "2024n-p3.pdf",
+ "session": "p3-2024n",
+ "label": "2024 年 11 月 · Paper 3 HL",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 3,
+   "end_page": 5,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q01-p1.png",
+     "w": 1178,
+     "h": 1471
+    },
+    {
+     "src": "figures/p3-2024n-q01-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q01-ms-p1.png",
+     "w": 1721,
+     "h": 985
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 7
+    }
+   ],
+   "stem": "1. Two students investigate the variation with temperature q of the resistance R of a copper wire. The plastic covered copper wire is wrapped around a mercury-in-glass thermometer and immersed in a beaker of water. thermometer beaker of water coil of wire The students allow the water to cool slowly from 95 °C. The students measure the resistance of the wire and the temperature of the water at the same instant. (This question continues on the following page) 3 8824 9592 (Question 1 continued) Their results are shown with error bars for R. Errors in q can be ignored. 0 20 40 60 80 100 120 R / Ω ",
+   "raw_text": "1.\nTwo students investigate the variation with temperature q  of the resistance R of a copper\nwire. The plastic covered copper wire is wrapped around a mercury-in-glass thermometer\nand immersed in a beaker of water.\nthermometer\nbeaker of water\ncoil of wire\nThe students allow the water to cool slowly from 95 °C.\nThe students measure the resistance of the wire and the temperature of the water at the\nsame instant.\n(This question continues on the following page)\n3\n8824   9592\n(Question 1 continued)\nTheir results are shown with error bars for R. Errors in q  can be ignored.\n0\n20\n40\n60\n80\n100\n120\nR / Ω\nθ /C\n5\n5.5\n6\n6.5\n7\n7.5\n8\n8.5\n(a)\nThe students suggest that R is given by R  R0 1 + q .\n(i)\nDraw a line of best fit for these data that is consistent with this equation.\n[1]\n(ii)\nCalculate the gradient of your best-fit line.\n[2]\n(iii)\nDeduce . State an appropriate unit for .\n[4]\n4\n8824   9592"
+  },
+  {
+   "number": 2,
+   "page": 5,
+   "end_page": 8,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q02-p1.png",
+     "w": 1178,
+     "h": 1589
+    },
+    {
+     "src": "figures/p3-2024n-q02-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q02-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q02-p4.png",
+     "w": 1178,
+     "h": 241
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q02-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 8,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "2. A small ball is released from rest at time t = 0 in front of a vertical ruler. A multi-flash photograph is taken of the ball at t = 0 and every 0.050 s from then on. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 release position at t = 0 (This question continues on the following page) 5 8824 9592 (Question 2 continued) The distance s fallen by the ball is related to the acceleration g of the ball and t by s gt = 1 2 2 .",
+   "raw_text": "2.\nA small ball is released from rest at time t = 0 in front of a vertical ruler. A multi-flash\nphotograph is taken of the ball at t = 0 and every 0.050 s from then on.\n1\n2\n3\n4\n5\n6\n7\n8\n9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30\nrelease position\nat t = 0\n(This question continues on the following page)\n5\n8824   9592\n(Question 2 continued)\nThe distance s  fallen by the ball is related to the acceleration g  of the ball and t  by s\ngt\n= 1\n2\n2 .\n(a)\nDetermine g  using the photograph.\n[3]\n(b)\nThe percentage uncertainty in t  is ± 5 %.\nEstimate the absolute uncertainty in your value of g.\n[3]\n(c)\nSuggest a suitable value for the maximum duration of the flash.\n[2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n6\n8824   9592\n7\n8824   9592\nSection B\nAnswer all of the questions from one of the options. Answers must be written within the answer boxes\nprovided.\nOption A — Relativity"
+  },
+  {
+   "number": 3,
+   "page": 8,
+   "end_page": 9,
+   "option": "A",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q03-p1.png",
+     "w": 1178,
+     "h": 1384
+    },
+    {
+     "src": "figures/p3-2024n-q03-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q03-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 1
+    }
+   ],
+   "stem": "3. P transmits a radio signal to Q. Relative to the Earth’s surface, Q is stationary and P moves at a speed of 0.70c as shown. P Q Earth 0.70c",
+   "raw_text": "3.\nP transmits a radio signal to Q. Relative to the Earth’s surface, Q is stationary and P moves\nat a speed of 0.70c as shown.\nP\nQ\nEarth\n0.70c\n(a)\nState, using Galilean relativity, the speed of the radio signal relative to Q.\n[1]\n(b)\nDetermine, using relativistic velocity addition, the speed of the radio signal relative to Q.\n[2]\n(c)\nA paradigm shift in science replaced Galilean relativity with the theory of special relativity.\nExplain how this paradigm shift was linked to Maxwell’s discovery of a set of\nelectromagnetic equations.\n[1]\n(Option A continues on the following page)\n8\n8824   9592\n(Option A continued)"
+  },
+  {
+   "number": 4,
+   "page": 9,
+   "end_page": 13,
+   "option": "A",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q04-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q04-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q04-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q04-p4.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q04-p5.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q04-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 11,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 6
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    }
+   ],
+   "stem": "4. The spacetime diagram (x, ct) for a space station S shows the worldlines of two clocks (clock 1 and clock 2). Each clock is 2.0 km from S. The spacetime diagram also shows the worldline of spaceship A. 0 1 1 2 2 3 3 4 4 5 5 6 7 8 9 10 −1 −2 ct / km x / km A E clock 2 clock 1 (Option A continues on the following page) 9 8824 9592 (Option A, question 4 continued)",
+   "raw_text": "4.\nThe spacetime diagram (x, ct) for a space station S shows the worldlines of two clocks (clock\n1 and clock 2). Each clock is 2.0 km from S. The spacetime diagram also shows the worldline\nof spaceship A.\n0\n1\n1\n2\n2\n3\n3\n4\n4\n5\n5\n6\n7\n8\n9\n10\n−1\n−2\nct / km\nx / km\nA\nE\nclock 2\nclock 1\n(Option A continues on the following page)\n9\n8824   9592\n(Option A, question 4 continued)\n(a)\n(i)\nOutline how clock 1 and clock 2 can be synchronized with a clock on S.\n[2]\n(ii)\nDetermine, in terms of c, the speed of A in the reference frame of S.\n[2]\n(iii)\nClock 1 and clock 2 emit separate light signals when A is at (0,0).\nIdentify, on the diagram, the proper time that elapses between the arrival of the\nlight signals at A.\n[2]\n(b)\nAt event E, spaceship P leaves S to intercept spaceship A. The speed of P is 0.50c in\nthe reference frame of S.\n(i)\nIdentify, with the letter X on the diagram, the event of P intercepting A.\n[1]\n(ii)\nState, in seconds, the time of event X for clock 2.\n[1]\n(Option A continues on page 11)\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n10\n8824   9592\n11\n8824   9592\n(Option A, question 4 continued)\n(c)\nSpaceship A then returns to S.\nThe spacetime diagram shows the rest frame of A on its outward journey (x, ct ) and\non its return journey (x, ct ).\nct\nct ″\nx″\nct ′\nx′\nx\nAn observer in A determines, for the reference frame of S, the time t1 immediately\nbefore the change of velocity of A and the time t2 immediately after the change of\nvelocity of A.\n(i)\nIdentify, with lines and labels on the spacetime diagram, the difference between\nt1 and t2.\n[2]\n(ii)\nExplain how the difference between t1 and t2 arises.\n[1]\n(Option A continues on the following page)\n12\n8824   9592\n(Option A continued)"
+  },
+  {
+   "number": 5,
+   "page": 13,
+   "end_page": 14,
+   "option": "A",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q05-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q05-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q05-ms-p1.png",
+     "w": 1721,
+     "h": 717
+    }
+   ],
+   "total_marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "5. Muons are formed in the Earth’s atmosphere 2.5 km above the surface and then travel vertically downwards at a speed of 0.975c. The mean lifetime of a muon is 2.2 ms when measured in a frame in which the muon is at rest.",
+   "raw_text": "5.\nMuons are formed in the Earth’s atmosphere 2.5 km above the surface and then travel\nvertically downwards at a speed of 0.975c. The mean lifetime of a muon is 2.2 ms when\nmeasured in a frame in which the muon is at rest.\n(a)\nCalculate the mean lifetime of the muon for the reference frame of the Earth.\n[2]\n(b)\nMuons are detected at the Earth’s surface.\nExplain, with supporting calculations, why this is evidence for time dilation.\n[3]\n(Option A continues on the following page)\n13\n8824   9592\n(Option A continued)"
+  },
+  {
+   "number": 6,
+   "page": 14,
+   "end_page": 15,
+   "option": "A",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q06-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q06-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q06-ms-p1.png",
+     "w": 1721,
+     "h": 358
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "6. The graph shows the variation of kinetic energy EK with  (gamma factor) for a muon. 0 1 2 3 4 5 0 50 100 150 250 350 450 200 300 400 γ EK / MeV",
+   "raw_text": "6.\nThe graph shows the variation of kinetic energy EK with  (gamma factor) for a muon.\n0\n1\n2\n3\n4\n5\n0\n50\n100\n150\n250\n350\n450\n200\n300\n400\nγ\nEK / MeV\n(a)\nCalculate the rest energy of the muon.\n[2]\n(b)\nThe muon has the same charge as an electron. Deduce the potential difference\nrequired to accelerate a muon from rest to a speed of 0.96c.\n[2]\n(Option A continues on the following page)\n14\n8824   9592\n(Option A continued)"
+  },
+  {
+   "number": 7,
+   "page": 15,
+   "end_page": 17,
+   "option": "A",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q07-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q07-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q07-p3.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q07-ms-p1.png",
+     "w": 1721,
+     "h": 957
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "7. A distant observer observes a spacecraft that is falling freely towards a black hole. According to an observer in the spacecraft, a light ray enters an observation window of the spacecraft and leaves through a second window directly opposite the first. spacecraft light ray event horizon",
+   "raw_text": "7.\nA distant observer observes a spacecraft that is falling freely towards a black hole.\nAccording to an observer in the spacecraft, a light ray enters an observation window of the\nspacecraft and leaves through a second window directly opposite the first.\nspacecraft\nlight ray\nevent\nhorizon\n(a)\nExplain the difference between the path of the light ray as described by the distant\nobserver and the path of the light ray as described by the observer in the spacecraft.\n[3]\n(Option A continues on the following page)\n15\n8824   9592\n(Option A, question 7 continued)\n(b)\nThe event horizon is 300 km from the centre of the black hole.\nWhen the spacecraft is at 100 km from the event horizon of the black hole it transmits a\nradio signal to the distant observer. The duration of the radio message according to the\nobserver on the spacecraft is 7.5 ms.\n(i)\nCalculate the duration of the radio message as received by the distant observer.\n[2]\n(ii)\nCalculate the mass of the black hole.\n[1]\nEnd of Option A\n16\n8824   9592\nOption B — Engineering physics"
+  },
+  {
+   "number": 8,
+   "page": 17,
+   "end_page": 20,
+   "option": "B",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q08-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q08-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q08-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q08-p4.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q08-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 8,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 6
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "8. A flywheel is a rotating cylinder used to store rotational kinetic energy. Energy can be transferred from the flywheel as it slows down. A flywheel used to store energy has a moment of inertia of 0.072 kg m2 and a maximum angular speed of 8400 rad s-1. (Option B continues on the following page) 17 8824 9592 (Option B, question 8 continued)",
+   "raw_text": "8.\nA flywheel is a rotating cylinder used to store rotational kinetic energy. Energy can be\ntransferred from the flywheel as it slows down.\nA flywheel used to store energy has a moment of inertia of 0.072 kg m2 and a maximum\nangular speed of 8400 rad s-1.\n(Option B continues on the following page)\n17\n8824   9592\n(Option B, question 8 continued)\n(a)\nThe rotational speed of the flywheel is reduced uniformly from the maximum speed to\n3600 rad s-1 in a time of 9.6 s.\n(i)\nShow that an average power of about 200 kW is transferred from the flywheel as\nits speed is reduced.\n[2]\n(ii)\nCalculate the torque acting on the flywheel as it decelerates.\n[2]\n(iii)\nCalculate the number of revolutions that the flywheel makes as it slows down.\n[2]\n(b)\nAn engineer changes the flywheel design to increase the maximum energy that it can store.\nIdentify two factors that the engineer can change to do this.\n[2]\n(Option B continues on page 19)\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n18\n8824   9592\n19\n8824   9592\n(Option B continued)"
+  },
+  {
+   "number": 9,
+   "page": 20,
+   "end_page": 23,
+   "option": "B",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q09-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q09-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q09-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q09-p4.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q09-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 12,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 7
+    },
+    {
+     "label": "(d)",
+     "marks": 2
+    }
+   ],
+   "stem": "9. A fixed mass of an ideal gas is taken through a cycle that consists of three processes: X  Y Isothermal compression from a pressure of 0.10 MPa and volume of 1.20  10-3 m3 to a pressure of 0.48 MPa Y  Z Isobaric expansion Z  X Adiabatic expansion to the initial state",
+   "raw_text": "9.\nA fixed mass of an ideal gas is taken through a cycle that consists of three processes:\nX  Y\nIsothermal compression from a pressure of 0.10 MPa and volume of\n1.20  10-3 m3 to a pressure of 0.48 MPa\nY  Z\nIsobaric expansion\nZ  X\nAdiabatic expansion to the initial state\n(a)\nDraw, on the axes, the pV diagram for this cycle. X and Y are plotted for you. Numbers\nare not required on the axes.\n[2]\np\nV\n0\n0\nY\nX\n(b)\nShow that the volume of the gas at Y is 0.25  10-3 m3.\n[1]\n(Option B continues on the following page)\n20\n8824   9592\n(Option B, question 9 continued)\n(c)\nAn algebraic statement of the first law of thermodynamics is Q\nU\nW\nO V\n1\n.\nData for the cycle are provided in the table.\nProcess\nQ / J\n∆U / J\nW / J\nX  Y\n-188\nY  Z\n+262\n+105\nZ  X\n+157\nwhole cycle\n+74\n(i)\nComplete the table. Use the answer box below for your calculations.\n[3]\n(ii)\nDetermine the volume of the gas at Z.\n[2]\n(iii)\nDetermine the efficiency of this cycle.\n[2]\n(Option B continues on the following page)\n21\n8824   9592\n(Option B, question 9 continued)\n(d)\nOutline why this theoretical cycle is unsuitable for use in a practical heat engine.\n[2]\n(Option B continues on the following page)\n22\n8824   9592\n(Option B continued)"
+  },
+  {
+   "number": 10,
+   "page": 23,
+   "end_page": 25,
+   "option": "B",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q10-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q10-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q10-p3.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q10-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "10. A swimming pool consists of a large tank above ground that is being filled with water. The water flows into the tank through a pipe of radius 0.13 m at a flow speed of 66 mm s-1. diagram not to scale pipe swimming pool small hole 0.80 m Density of water = 1000 kg m-3 Viscosity of water = 1.1  10-3 Pa s",
+   "raw_text": "10.\nA swimming pool consists of a large tank above ground that is being filled with water. The\nwater flows into the tank through a pipe of radius 0.13 m at a flow speed of 66 mm s-1.\ndiagram not to scale\npipe\nswimming pool\nsmall hole\n0.80 m\nDensity of water = 1000 kg m-3\nViscosity of water = 1.1  10-3 Pa s\n(a)\nIdentify whether the flow of the water in the pipe is likely to be turbulent.\n[1]\n(b)\nThere is a small hole in the side of the tank through which water escapes.\nThe small hole is 0.80 m above the bottom of the tank and the radius of the small hole\nis 19 mm. The depth of water d does not change once the flow rate into the tank is\nequal to the flow rate out of the tank.\nDetermine this constant value of d.\n[3]\n(Option B continues on the following page)\n23\n8824   9592\n(Option B, question 10 continued)\n(c)\nA block of wood floats on the surface of the water.\nOutline, with reference to pressure, the origin of the buoyancy force on the block.\n[2]\n(Option B continues on the following page)\n24\n8824   9592\n(Option B continued)"
+  },
+  {
+   "number": 11,
+   "page": 25,
+   "end_page": 28,
+   "option": "B",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q11-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q11-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q11-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q11-p4.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q11-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "11. A person rides a recumbent bicycle that has a suspension unit mounted between the saddle and the bicycle frame. The suspension unit supports the mass of the person and consists of a spring with a damping mechanism. The natural frequency of vibration of the suspension unit is 2.6 Hz. recumbent cycle suspension unit The suspension unit is damaged so that the spring is undamped. The bicycle travels over bumpy ground with bumps separated by equal distances of 1.2 m.",
+   "raw_text": "11.\nA person rides a recumbent bicycle that has a suspension unit mounted between the saddle\nand the bicycle frame. The suspension unit supports the mass of the person and consists of\na spring with a damping mechanism.\nThe natural frequency of vibration of the suspension unit is 2.6 Hz.\nrecumbent cycle\nsuspension unit\nThe suspension unit is damaged so that the spring is undamped.\nThe bicycle travels over bumpy ground with bumps separated by equal distances of 1.2 m.\n(a)\nExplain why the ride is uncomfortable when the speed of the bicycle is 3.0 m s-1.\n[2]\n(Option B continues on the following page)\n25\n8824   9592\n(Option B, question 11 continued)\n(b)\nThe suspension unit is repaired so that the spring is damped.\nDescribe any changes that the person will notice when riding over the same bumpy\nground.\n[2]\nEnd of Option B\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n26\n8824   9592\n27\n8824   9592\nOption C — Imaging"
+  },
+  {
+   "number": 12,
+   "page": 28,
+   "end_page": 29,
+   "option": "C",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q12-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q12-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q12-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "12. A real image, four times larger than the object, is formed 0.40 m from a converging lens.",
+   "raw_text": "12.\nA real image, four times larger than the object, is formed 0.40 m from a converging lens.\n(a)\nCalculate the focal length of the lens.\n[3]\n(b)\nThe converging lens is replaced by a diverging lens of focal length ƒ. The position of\nthe object is shown.\nf\nf\nDetermine, using a ray diagram, the nature of the image formed.\n[2]\n(Option C continues on the following page)\n28\n8824   9592\n(Option C continued)"
+  },
+  {
+   "number": 13,
+   "page": 29,
+   "end_page": 31,
+   "option": "C",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q13-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q13-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q13-p3.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q13-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 8,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    }
+   ],
+   "stem": "13.",
+   "raw_text": "13.\n(a) (i)\nIdentify the optical components in an astronomical reflecting telescope with\nNewtonian mounting.\n[2]\n(ii)\nExplain one advantage that an astronomical reflecting telescope with a\nCassegrain mounting has over one with a Newtonian mounting.\n[1]\n(Option C continues on the following page)\n29\n8824   9592\n(Option C, question 13 continued)\n(b)\nIn a reflecting telescope with a Cassegrain mounting, the primary mirror has a focal\nlength of 8.0 m. The telescope is used to view a feature on the Moon that subtends an\nangle of 2.5 mrad at the axis of the primary mirror.\nX\nprincipal axis\nsecondary mirror\nprimary mirror\n(i)\nCalculate the height of the image formed by the primary mirror.\n[1]\n(ii)\nThe initial paths of two rays parallel to the principal axis are shown on the\ndiagram. Show, by completing the paths of these rays, the formation of the final\nimage at X.\n[2]\n(iii)\nThe secondary mirror is 4.5 m from X. Calculate the focal length of the secondary\nmirror.\n[2]\n(Option C continues on the following page)\n30\n8824   9592\n(Option C continued)"
+  },
+  {
+   "number": 14,
+   "page": 31,
+   "end_page": 33,
+   "option": "C",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q14-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q14-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q14-p3.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q14-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "14. Light propagates along an optic fibre that has a core of refractive index 1.59 and a cladding of refractive index 1.48.",
+   "raw_text": "14.\nLight propagates along an optic fibre that has a core of refractive index 1.59 and a cladding\nof refractive index 1.48.\n(a)\nShow that the critical angle at the core-cladding boundary is approximately 70°.\n[2]\n(b)\nA ray enters the optic fibre from the air through a core surface that is at 90° to the axis\nof the fibre.\nI\ncore\ncladding\n(i)\nDetermine the largest angle of incidence I  that this ray can have in the air for\ntotal internal reflection to occur at the core-cladding boundary.\n[2]\n(ii)\nDescribe what happens to rays of light with angles of incidence greater than I.\n[1]\n(Option C continues on the following page)\n31\n8824   9592\n(Option C, question 14 continued)\n(c)\nThe attenuation per unit length in the core material is 5.5 dB km-1.\nEstimate the length of the optic fibre that will reduce the brightness of light by a factor\nof 106.\n[2]\n(Option C continues on the following page)\n32\n8824   9592\n(Option C continued)"
+  },
+  {
+   "number": 15,
+   "page": 33,
+   "end_page": 35,
+   "option": "C",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q15-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q15-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024n-q15-p3.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q15-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    }
+   ],
+   "stem": "15.",
+   "raw_text": "15.\n(a) Distinguish between mass attenuation coefficient and linear attenuation coefficient as\nused in X-ray imaging.\n[2]\n(Option C continues on the following page)\n33\n8824   9592\n(Option C, question 15 continued)\n(b)\nMonochromatic X-radiation of photon energy E is used to image a bone fracture\nin a human leg. The mass attenuation coefficient for the bone is b and the mass\nattenuation coefficient for the muscle around the bone is m. The graph shows the\nvariation of µ\nµ\nb\nm\nwith ln E MeV\n.\n/.\nln(E / MeV)\nµ\nµ\nb\nm\n−8.0\n−6.0\n−4.0\n−2.0\n0.0\n0.0\n2.0\n2.0\n1.0\n4.0\n3.0\n6.0\n5.0\n4.0\nJustify, in eV, the photon energy that is most suitable for imaging the bone fracture.\n[4]\n(Option C continues on the following page)\n34\n8824   9592\n(Option C continued)"
+  },
+  {
+   "number": 16,
+   "page": 35,
+   "end_page": 36,
+   "option": "C",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q16-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q16-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q16-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "16. In a nuclear magnetic resonance (NMR) scanner, a patient is placed in a magnetic field formed by combining gradient and uniform fields.",
+   "raw_text": "16.\nIn a nuclear magnetic resonance (NMR) scanner, a patient is placed in a magnetic field\nformed by combining gradient and uniform fields.\n(a)\nOutline why magnetic fields are used.\n[1]\n(b)\nOutline how the gradient magnetic field allows the location of a signal from the patient\nto be determined.\n[3]\nEnd of Option C\n35\n8824   9592\nOption D — Astrophysics"
+  },
+  {
+   "number": 17,
+   "page": 36,
+   "end_page": 37,
+   "option": "D",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q17-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q17-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q17-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "17.",
+   "raw_text": "17.\n(a)\nOutline the differences between open stellar clusters and globular stellar clusters.\n[2]\n(b)\nDiscuss how Cepheid variable stars are used for distance determinations in astronomy.\n[3]\n(c)\nGalactic dust absorbs light.\nPredict the effect that galactic dust has on the estimate of the distance to a Cepheid\nvariable star.\n[2]\n(Option D continues on the following page)\n36\n8824   9592\n(Option D continued)"
+  },
+  {
+   "number": 18,
+   "page": 37,
+   "end_page": 38,
+   "option": "D",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q18-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q18-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q18-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "18. Data for the main-sequence star 10 Lacertae are provided. T¤ and L¤ refer to the temperature of the Sun and to the luminosity of the Sun. surface temperature of 10 Lacertae = 6.3 T¤ luminosity of 10 Lacertae = 100 000 L¤",
+   "raw_text": "18.\nData for the main-sequence star 10 Lacertae are provided. T¤ and L¤ refer to the\ntemperature of the Sun and to the luminosity of the Sun.\nsurface temperature of 10 Lacertae = 6.3 T¤\nluminosity of 10 Lacertae\n= 100 000 L¤\n(a)\nCalculate radius of 10 Lacertae\nradius of the Sun\n.\n[3]\n(b)\nShow that the mass of 10 Lacertae is about 30 times the mass of the Sun.\n[2]\n(c)\nOutline, with reference to its mass, the likely final state of 10 Lacertae.\n[2]\n(Option D continues on the following page)\n37\n8824   9592\n(Option D continued)"
+  },
+  {
+   "number": 19,
+   "page": 38,
+   "end_page": 39,
+   "option": "D",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q19-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q19-p2.png",
+     "w": 1178,
+     "h": 110
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q19-ms-p1.png",
+     "w": 1721,
+     "h": 646
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 0
+    },
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    }
+   ],
+   "stem": "19. The galaxy NGC 6251 is 350 Mly from Earth and has a redshift of 0.025.",
+   "raw_text": "19.\nThe galaxy NGC 6251 is 350 Mly from Earth and has a redshift of 0.025.\n(a)\nShow that the NGC 6251 data lead to an estimate for the Hubble constant of about\n70 km s-1 Mpc-1.\n[3]\n(b)\n(i)\nEstimate, using your answer to (a), the age of the universe in seconds.\n[2]\n(ii)\nState the assumption you made in your estimate for (b)(i).\n[1]\n(Option D continues on the following page)\n38\n8824   9592\n(Option D continued)\nCRT"
+  },
+  {
+   "number": 20,
+   "page": 39,
+   "end_page": 40,
+   "option": "D",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q20-p1.png",
+     "w": 1178,
+     "h": 1516
+    },
+    {
+     "src": "figures/p3-2024n-q20-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q20-ms-p1.png",
+     "w": 1721,
+     "h": 430
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    }
+   ],
+   "stem": "20. The Jeans mass Mj of an interstellar gas cloud is equal to CRT m where: R is the radius of the gas cloud T is the temperature of the gas cloud m is the mass of the particles in the cloud C is a constant that has the value 6.2  10-13 kg2 m-1 K-1.",
+   "raw_text": "20.\nThe Jeans mass Mj of an interstellar gas cloud is equal to CRT\nm\nwhere:\nR is the radius of the gas cloud\nT is the temperature of the gas cloud\nm is the mass of the particles in the cloud\nC is a constant that has the value 6.2  10-13 kg2 m-1 K-1.\n(a)\nOutline the significance of Mj.\n[2]\n(b)\nA spherical gas cloud of radius 7  1015 m contains particles of mass 3.3  10-27 kg at a\ndensity of 5.0  10-19 kg m-3. The mean temperature of the cloud is 10 K.\nDetermine the stability of this cloud.\n[4]\n(Option D continues on the following page)\n39\n8824   9592\n(Option D continued)"
+  },
+  {
+   "number": 21,
+   "page": 40,
+   "end_page": 41,
+   "option": "D",
+   "pages": [
+    {
+     "src": "figures/p3-2024n-q21-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024n-q21-p2.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024n-q21-ms-p1.png",
+     "w": 1721,
+     "h": 957
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "21.",
+   "raw_text": "21.\n(a)\nExplain why the cosmological principle suggests that there can be no boundary to\nthe universe.\n[2]\n(b)\nThe Planck Space Observatory revealed temperature fluctuations in the Cosmic\nMicrowave Background (CMB) radiation. Outline one consequence of these fluctuations. [2]\nEnd of Option D\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked."
+  }
+ ]
+}

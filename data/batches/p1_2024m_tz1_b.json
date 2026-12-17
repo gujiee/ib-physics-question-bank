@@ -1,0 +1,510 @@
+{
+  "questions": [
+    {
+      "id": "p1-2024m-tz1-q11",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 11,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "简谐运动中位移与加速度的相位差",
+      "syllabus": "4.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An object is undergoing simple harmonic motion. For this object, what is the phase difference between the variation of displacement with time and the variation of acceleration with time?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$0$",
+        "B": "$\\frac{\\pi}{4}\\,\\mathrm{rad}$",
+        "C": "$\\frac{\\pi}{2}\\,\\mathrm{rad}$",
+        "D": "$\\pi\\,\\mathrm{rad}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "简谐运动中位移 $x=x_0\\sin(\\omega t)$，加速度由 $a=-\\omega^2 x$ 给出，即 $a=-\\omega^2 x_0\\sin(\\omega t)=\\omega^2 x_0\\sin(\\omega t+\\pi)$。负号表示加速度始终与位移反向（指向平衡位置），两者相位相差 $\\pi\\,\\mathrm{rad}$，故选 D。速度 $v=\\omega x_0\\cos(\\omega t)$ 才与位移相差 $\\frac{\\pi}{2}\\,\\mathrm{rad}$；A 忽略了 $a=-\\omega^2x$ 中的负号；B 的 $\\frac{\\pi}{4}$ 是把 $\\pi$ 与 $\\frac14$ 个周期混在一起，不是简谐运动中各运动学量之间的相位差。",
+      "tags": [
+        "shm",
+        "phase-difference",
+        "acceleration"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "shm",
+          "why": "把位移与加速度当成同相，忽略了 $a=-\\omega^2x$ 的负号——加速度方向始终与位移相反、指向平衡位置。"
+        },
+        "B": {
+          "gap": "shm",
+          "why": "把相位差误当成 $45^{\\circ}$（即 $\\frac{\\pi}{4}$ 或 $\\frac18$ 个周期）；简谐运动中位移与加速度的相位差只能是 $0$ 或 $\\pi$。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "把速度与位移的相位差 $\\frac{\\pi}{2}$ 错记成加速度与位移的相位差；实际上加速度与速度才相差 $\\frac{\\pi}{2}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q12",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 12,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "两端固定弦的谐波频率",
+      "syllabus": "4.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A vibrating string is fixed at both ends. The frequency of the second harmonic of a stationary wave generated on the string is $240\\,\\mathrm{Hz}$. What is the frequency of the fifth harmonic?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$96\\,\\mathrm{Hz}$",
+        "B": "$360\\,\\mathrm{Hz}$",
+        "C": "$600\\,\\mathrm{Hz}$",
+        "D": "$1200\\,\\mathrm{Hz}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "两端固定的弦上驻波频率为 $f_n=\\frac{nv}{2L}=n f_1$，各次谐波频率都是基频的整数倍。由第二谐波 $2f_1=240\\,\\mathrm{Hz}$ 得基频 $f_1=120\\,\\mathrm{Hz}$，故第五谐波 $f_5=5f_1=600\\,\\mathrm{Hz}$，选 C。D 把 $240\\,\\mathrm{Hz}$ 当成基频直接乘 5（$1200\\,\\mathrm{Hz}$）；B 的 $360\\,\\mathrm{Hz}$ 其实是第三谐波 $3f_1$；A 按反比 $240\\times\\frac25=96\\,\\mathrm{Hz}$ 计算，误以为谐波次数越大频率越低。",
+      "tags": [
+        "standing-waves",
+        "harmonics",
+        "string"
+      ],
+      "covers": [
+        "standing-waves"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "standing-waves",
+          "why": "按反比 $240\\times\\frac{2}{5}=96\\,\\mathrm{Hz}$ 计算，误以为谐波次数越大频率越低；实际上 $f_n=nf_1$ 与次数成正比。"
+        },
+        "B": {
+          "gap": "standing-waves",
+          "why": "$360\\,\\mathrm{Hz}$ 实际是第三谐波 $3f_1$：把相邻谐波的间隔 $f_1=120\\,\\mathrm{Hz}$ 只加了一次（$240+120$），把第三谐波当成了第五谐波。"
+        },
+        "D": {
+          "gap": "standing-waves",
+          "why": "把 $240\\,\\mathrm{Hz}$ 误当基频直接乘 5：$240\\times5=1200\\,\\mathrm{Hz}$；第二谐波已是 $2f_1$，应乘 $\\frac52$ 而不是 5。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q13",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 13,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "波速、波长与周期及质点运动",
+      "syllabus": "4.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A longitudinal wave travels along a horizontal spring. The frequency of the wave is $4.0\\,\\mathrm{Hz}$ and the speed of the wave is $2.0\\,\\mathrm{m\\,s^{-1}}$. A particle in the wave",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "changes direction 4 times every second.",
+        "B": "moves in phase with a particle $0.25\\,\\mathrm{m}$ away.",
+        "C": "oscillates with a time period of $0.25\\,\\mathrm{s}$.",
+        "D": "travels at a constant speed of $2.0\\,\\mathrm{m\\,s^{-1}}$."
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "周期 $T=\\frac{1}{f}=\\frac{1}{4.0}=0.25\\,\\mathrm{s}$，故 C 正确。波长 $\\lambda=\\frac{v}{f}=\\frac{2.0}{4.0}=0.50\\,\\mathrm{m}$，相距 $0.25\\,\\mathrm{m}=\\frac{\\lambda}{2}$ 的两点相位差为 $\\pi$，是反相而不是同相，B 错；一个周期内质点在两个端点各反向一次，每秒反向 $2f=8$ 次，A 错；以 $2.0\\,\\mathrm{m\\,s^{-1}}$ 传播的是波的相位与能量，质点只在平衡位置附近振动，D 错。",
+      "tags": [
+        "wave-speed",
+        "period",
+        "wavelength",
+        "particle-motion"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "把一个周期内方向改变两次（两个端点各反向一次）算成一次；4 Hz 时每秒应反向 $2f=8$ 次。"
+        },
+        "B": {
+          "gap": "wave-basics",
+          "why": "把 $0.25\\,\\mathrm{m}$ 当成一个波长；实际 $\\lambda=0.50\\,\\mathrm{m}$，$0.25\\,\\mathrm{m}=\\frac{\\lambda}{2}$，两点反相。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "把波的传播速度 $2.0\\,\\mathrm{m\\,s^{-1}}$ 当作介质质点的运动速度；质点只在平衡位置附近振动，不随波迁移。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q14",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 14,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "偏振片与马吕斯定律强度反推",
+      "syllabus": "4.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Unpolarized light is incident on a pair of polarizers. The polarizing axis of the second polarizer is at $60^{\\circ}$ to the axis of the first polarizer. The light emerging from the second polarizer has an intensity $I$.\n\n$\\cos(60^{\\circ})=0.50$\n\nWhat light intensity is incident on the first polarizer?",
+      "figure": {
+        "src": "figures/p1-2024m-tz1-q14-full.png",
+        "alt": "两块偏振片示意图：自然光从左侧入射，依次通过第一块、第二块偏振片，出射光强为 I，两偏振轴夹角为 60°",
+        "caption": "两块偏振片与光强 I"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$8I$",
+        "B": "$4I$",
+        "C": "$2I$",
+        "D": "$\\frac{I\\sqrt{2}}{2}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "设入射自然光强为 $I_0$。自然光通过第一块偏振片后变为线偏振光，强度减半：$I_1=\\frac{I_0}{2}$。再通过与第一块成 $60^{\\circ}$ 的第二块偏振片，由 Malus 定律 $I=I_1\\cos^2 60^{\\circ}=\\frac{I_0}{2}\\times\\left(\\frac12\\right)^2=\\frac{I_0}{8}$，故 $I_0=8I$，选 A。B 只用了 $\\cos^2 60^{\\circ}=\\frac14$ 而漏掉第一块偏振片的减半；C 只算第一块的减半、漏掉 Malus 因子；D 算出的入射强度 $\\frac{I\\sqrt2}{2}\\approx0.71I$ 比出射的 $I$ 还小，违背能量守恒。",
+      "tags": [
+        "polarization",
+        "malus-law",
+        "intensity"
+      ],
+      "covers": [
+        "polarization"
+      ],
+      "review_note": "配图（两偏振片示意图）未被自动裁出，暂用整题截图作为 figure；题干与图一致，不影响作答。",
+      "diagnostics": {
+        "B": {
+          "gap": "polarization",
+          "why": "用 $I=I_0\\cos^2 60^{\\circ}=\\frac{I_0}{4}$ 得 $I_0=4I$，漏掉自然光通过第一块偏振片时强度减半这一步。"
+        },
+        "C": {
+          "gap": "polarization",
+          "why": "只考虑自然光过第一块偏振片减半（误写 $I=\\frac{I_0}{2}$），忘了第二块偏振片还要乘 $\\cos^2 60^{\\circ}=\\frac14$。"
+        },
+        "D": {
+          "gap": "polarization",
+          "why": "把自然光减半与 Malus 定律混算成 $\\frac{1}{\\sqrt2}$ 一类的因子，得到 $I_0=\\frac{I\\sqrt2}{2}<I$；入射强度必然大于出射强度 $I$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q15",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 15,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "通电直导线周围的磁场方向",
+      "syllabus": "5.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Electrons are moving in a long wire that is normal to the plane of the paper. The electrons move into the paper.\n\nWhat is the direction of the magnetic field at point P?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024m-tz1-q15-options.png",
+        "alt": "图中导线截面位于右侧（标注 wire），P 点在导线左侧；以 P 为公共起点画有四个方向箭头：A 竖直向上、B 水平向右、C 竖直向下、D 水平向左"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "电子带负电，电子向纸内运动对应常规电流方向向纸外（指向读者）。用右手螺旋定则：拇指指向电流方向（垂直纸面向外），四指弯曲方向即磁场方向，从读者一侧看为逆时针。P 点在导线左侧（相当于 9 点钟位置），逆时针圆周在该处的切线竖直向下，对应箭头 C。A 把电流方向或该处切向判反；B、D 把磁场当成水平径向（指向或背离导线），而通电直导线周围的磁场是垂直于导线的同心圆切线方向。",
+      "tags": [
+        "magnetic-field",
+        "current-carrying-wire",
+        "right-hand-rule"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "review_note": "A–D 四个选项以图中的方向箭头给出，故用整题截图作为选项图（option_mode=image）；P 点在导线左侧，答案为竖直向下（C）。",
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "把电子运动方向直接当成电流方向，或把逆时针圆周在导线左侧（9 点钟位置）的切向判成向上；该处切向应为竖直向下。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "把磁场方向误当成沿径向由 P 指向导线（水平向右）；通电直导线周围磁场是同心圆的切线，P 点处应沿竖直方向。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "把磁场方向误当成沿径向由导线指向 P（水平向左）；磁场不是径向场，且 P 在导线左侧时切向竖直向下。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q16",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 16,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "measurement",
+      "subtopic": "电阻单位的量纲推导",
+      "syllabus": "1.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "What is a possible unit of electrical resistance?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\mathrm{W\\,A^{-2}}$",
+        "B": "$\\mathrm{A\\,V^{-1}}$",
+        "C": "$\\mathrm{V\\,W^{-2}}$",
+        "D": "$\\mathrm{W\\,V^{-2}}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "电阻 $R=\\frac{V}{I}$，单位是 $\\mathrm{V\\,A^{-1}}=\\Omega$。由电功率 $P=I^2R$ 得 $R=\\frac{P}{I^2}$，故 $\\mathrm{W\\,A^{-2}}$ 是电阻的单位，A 正确。B：$\\mathrm{A\\,V^{-1}}=\\mathrm{A/V}$ 是电导（西门子）的单位，是电阻的倒数；C：$\\mathrm{V\\,W^{-2}}=\\frac{\\mathrm{V}}{\\mathrm{V^2A^2}}=\\frac{1}{\\mathrm{VA}}=\\mathrm{W^{-1}}$，量纲不符；D：$\\mathrm{W\\,V^{-2}}=\\frac{\\mathrm{VA}}{\\mathrm{V^2}}=\\frac{\\mathrm{A}}{\\mathrm{V}}$ 同样是电导单位（由 $P=\\frac{V^2}{R}$ 得 $R=\\mathrm{V^2\\,W^{-1}}$，指数写反了）。",
+      "tags": [
+        "units",
+        "dimensions",
+        "resistance"
+      ],
+      "covers": [
+        "units-si"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "units-si",
+          "why": "把 $R=\\frac{V}{I}$ 误写成 $\\frac{I}{V}$，得到 $\\mathrm{A\\,V^{-1}}$；这是电导单位，是电阻的倒数。"
+        },
+        "C": {
+          "gap": "units-si",
+          "why": "没有把 $\\mathrm{W}=\\mathrm{V\\,A}$ 代入化简：$\\mathrm{V\\,W^{-2}}=\\frac{\\mathrm{V}}{\\mathrm{V^2A^2}}=\\frac{1}{\\mathrm{VA}}=\\mathrm{W^{-1}}$，不是电阻。"
+        },
+        "D": {
+          "gap": "units-si",
+          "why": "由 $P=\\frac{V^2}{R}$ 应得 $R=\\mathrm{V^2\\,W^{-1}}$，却把指数写反成 $\\mathrm{W\\,V^{-2}}$，算出的 $\\mathrm{A/V}$ 仍是电导。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q17",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 17,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "带电粒子在磁场中的偏转半径",
+      "syllabus": "5.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A particle with charge $Q$ is accelerated from rest through a potential difference $V$ over a distance $s$. The particle then enters a magnetic field of strength $P$ at right angles to the magnetic field direction. What single change will make the radius of curvature of the path of the particle smaller?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Increase $P$",
+        "B": "Decrease $s$",
+        "C": "Increase $V$",
+        "D": "Decrease $Q$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "加速过程由 $QV=\\frac12 mv^2$ 得 $v=\\sqrt{\\frac{2QV}{m}}$（末动能只由电势差 $V$ 决定，加速距离 $s$ 不进入结果）。进入磁场后洛伦兹力提供向心力：$QvP=\\frac{mv^2}{r}$，故 $r=\\frac{mv}{QP}=\\frac{\\sqrt{2mQV}}{QP}=\\frac{\\sqrt{2mV/Q}}{P}$。可见 $r\\propto\\frac{1}{P}$、$r\\propto\\sqrt{V}$、$r\\propto\\frac{1}{\\sqrt{Q}}$，且与 $s$ 无关。因此增大磁场强度 $P$ 会使半径变小，选 A。B：减小 $s$ 不改变末动能与半径；C：增大 $V$ 使 $v$ 增大、半径变大；D：减小 $Q$ 使半径变大。",
+      "tags": [
+        "magnetic-force",
+        "charged-particle",
+        "radius",
+        "energy"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "kin-equations",
+          "why": "把加速过程当成匀变速直线运动套 $v^2=2as$，以为加速距离 $s$ 变短末速度就变小、半径就变小；实际上末动能只由 $QV$ 决定，$r$ 与 $s$ 无关。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "以为增大加速电压 $V$ 粒子会更容易被磁场偏转、半径更小；由 $r=\\frac{\\sqrt{2mQV}}{QP}$ 知 $r\\propto\\sqrt{V}$，增大 $V$ 反而使半径变大。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "以为电荷量 $Q$ 越小受到的磁场力越小、半径越小；实际 $r\\propto\\frac{1}{\\sqrt{Q}}$，减小 $Q$ 使半径变大。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q18",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 18,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "圆周运动向心力与绳的断裂条件",
+      "syllabus": "6.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An object of mass $m$ is attached to the end of a rope. The object is rotated in a horizontal circle at the end of the rope with an increasing speed. The rope breaks when the angular velocity $\\omega$ is reached.\n\nAt what other combination of mass and angular velocity will this rope break?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "mass $3m$, angular velocity $\\frac{\\omega}{2}$",
+        "B": "mass $4m$, angular velocity $\\frac{\\omega}{4}$",
+        "C": "mass $3m$, angular velocity $\\frac{\\omega}{4}$",
+        "D": "mass $4m$, angular velocity $\\frac{\\omega}{2}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "绳中张力提供向心力，绳断裂的条件是所需向心力达到绳能承受的最大值，且绳长（半径 $r$）不变，即原情况满足 $T_{\\max}=m\\omega^2r$。换用其他组合时，绳恰在达到同样张力时断裂需满足 $m'\\omega'^2=m\\omega^2$。逐项代入：A $3m\\left(\\frac{\\omega}{2}\\right)^2=\\frac34m\\omega^2$；B $4m\\left(\\frac{\\omega}{4}\\right)^2=\\frac14m\\omega^2$；C $3m\\left(\\frac{\\omega}{4}\\right)^2=\\frac{3}{16}m\\omega^2$；D $4m\\left(\\frac{\\omega}{2}\\right)^2=m\\omega^2$。只有 D 所需向心力与原情况相同，故选 D。",
+      "tags": [
+        "circular-motion",
+        "centripetal-force",
+        "angular-velocity"
+      ],
+      "covers": [
+        "circular"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "circular",
+          "why": "把角速度减半只使 $\\omega^2$ 变为 $\\frac14$，质量却只取 $3m$：$3m(\\omega/2)^2=\\frac34m\\omega^2$，向心力不足；必须取 $4m$ 才能补偿。"
+        },
+        "B": {
+          "gap": "circular",
+          "why": "质量放大 4 倍，却把角速度缩成 $\\omega/4$（平方后缩为 $\\frac{1}{16}$）：$4m(\\omega/4)^2=\\frac14m\\omega^2$，所需向心力远小于断裂值。"
+        },
+        "C": {
+          "gap": "circular",
+          "why": "质量和角速度两个因子都取错：$3m(\\omega/4)^2=\\frac{3}{16}m\\omega^2$；没有利用 $m\\omega^2$ 保持不变的条件。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q19",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 19,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "四种基本相互作用的相对强度",
+      "syllabus": "7.3",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "What are three fundamental forces listed in decreasing order of strength?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Strong nuclear, gravity, electromagnetic",
+        "B": "Electromagnetic, strong nuclear, gravity",
+        "C": "Strong nuclear, electromagnetic, gravity",
+        "D": "Gravity, weak nuclear, electromagnetic"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "四种基本相互作用以强核力为 1 的相对强度约为：强核力 $1$、电磁力 $\\sim10^{-2}$（约 $\\frac{1}{137}$）、弱核力 $\\sim10^{-6}$、引力 $\\sim10^{-38}$。由强到弱应为强核力、电磁力、弱核力、引力，只有 C 的顺序正确（C 列出前三位、省略弱核力）。A 把引力排在电磁力之前，而引力是最弱的；B 把电磁力排在强核力之前；D 实际是递增顺序（引力 $<$ 弱核力 $<$ 电磁力），且漏掉了最强的强核力。",
+      "tags": [
+        "fundamental-forces",
+        "relative-strength"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "particles",
+          "why": "把引力排在电磁力之前；引力是四种相互作用中最弱的（相对强核力约 $10^{-38}$），比电磁力弱约 $10^{36}$ 倍。"
+        },
+        "B": {
+          "gap": "particles",
+          "why": "把电磁力排在强核力之前；在核尺度上强核力最强（约为电磁力的 100 倍），只能排在第一位。"
+        },
+        "D": {
+          "gap": "particles",
+          "why": "把“由强到弱”误读成“由弱到强”（引力 $\\to$ 弱核力 $\\to$ 电磁力正是递增顺序），且漏掉了最强的强核力。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q20",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 20,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "β+ 衰变方程与守恒律",
+      "syllabus": "7.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Which equation is an example of $\\beta^{+}$ decay?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$^{14}_{6}\\mathrm{C}\\rightarrow{}^{14}_{7}\\mathrm{N}+\\mathrm{e}^{-}+\\nu_{e}$",
+        "B": "$^{14}_{6}\\mathrm{C}\\rightarrow{}^{14}_{7}\\mathrm{N}+\\mathrm{e}^{+}+\\bar{\\nu}_{e}$",
+        "C": "$^{23}_{12}\\mathrm{Mg}\\rightarrow{}^{23}_{11}\\mathrm{Na}+\\mathrm{e}^{+}+\\bar{\\nu}_{e}$",
+        "D": "$^{23}_{12}\\mathrm{Mg}\\rightarrow{}^{23}_{11}\\mathrm{Na}+\\mathrm{e}^{+}+\\nu_{e}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "$\\beta^{+}$ 衰变中一个质子转为中子，质量数不变、原子序数减 1，同时放出正电子 $\\mathrm{e}^{+}$ 和电子中微子 $\\nu_{e}$（轻子数守恒）。A：$^{14}_{6}\\mathrm{C}\\to{}^{14}_{7}\\mathrm{N}$ 的原子序数由 6 升到 7，是 $\\beta^{-}$ 衰变，且产物应为反中微子 $\\bar{\\nu}_{e}$（$\\mathrm{e}^{-}$ 与 $\\nu_{e}$ 的轻子数之和为 $+2$，不守恒）。B：电荷数不守恒（左边 $Z=6$，右边 $7+1=8$），且正电子使原子序数无法升高。C：质量数与电荷数都守恒，但正电子与反中微子的轻子数均为 $-1$，总轻子数为 $-2$，不守恒。D：$23=23$、$12=11+1$，质量数与电荷数守恒；$\\mathrm{e}^{+}$ 的 $L_e=-1$ 与 $\\nu_{e}$ 的 $L_e=+1$ 之和为 0，且原子序数由 12 减到 11 符合 $\\beta^{+}$ 衰变，故选 D。",
+      "tags": [
+        "beta-plus-decay",
+        "conservation-laws",
+        "lepton-number"
+      ],
+      "covers": [
+        "radioactive-decay",
+        "particles"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "radioactive-decay",
+          "why": "把 $^{14}_{6}\\mathrm{C}\\to{}^{14}_{7}\\mathrm{N}$（原子序数加 1）的 $\\beta^{-}$ 衰变当成 $\\beta^{+}$；$\\beta^{+}$ 应原子序数减 1，且 $\\beta^{-}$ 应放出反中微子 $\\bar{\\nu}_{e}$。"
+        },
+        "B": {
+          "gap": "radioactive-decay",
+          "why": "只看了反应式形式像 $\\beta^{+}$，没有检查电荷数：左边 $Z=6$，右边 $7+1=8$，电荷不守恒，该式不存在。"
+        },
+        "C": {
+          "gap": "particles",
+          "why": "只检查了质量数和电荷数守恒就选 C；正电子（$L_e=-1$）与反中微子（$L_e=-1$）的轻子数之和为 $-2$，不守恒，$\\beta^{+}$ 衰变应放出 $\\nu_{e}$。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [
+    15
+  ],
+  "note": "2024 May Paper 1 (HL) TZ1，q11–q20（part B）；无 markscheme，答案均由推导得出并逐项复核。"
+}

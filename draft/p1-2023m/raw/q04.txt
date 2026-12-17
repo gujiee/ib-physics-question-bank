@@ -1,0 +1,28 @@
+PAGE 5
+
+4.
+A stone of mass m is projected vertically upwards with speed u from the top of a cliff. The speed of
+the stone when it is just about to hit the ground is v.
+u
+v
+What is the magnitude of the change in momentum of the stone?
+1
+m v
+u
+
+A.
+
+2
+3
+m v
+u
+
+B.
+
+2
+m (v + u)
+C.
+m (v - u)
+D.
+
+FIGURES: []

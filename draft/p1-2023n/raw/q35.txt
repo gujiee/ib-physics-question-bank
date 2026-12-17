@@ -1,0 +1,21 @@
+PAGE 20
+
+A fully charged capacitor discharges through a resistor. The time constant of the circuit is t .
+35.
+The initial energy stored in the capacitor is E. What is the energy stored in the capacitor
+at time t = t ?
+E
+A.
+2
+E
+B.
+4
+E
+C.
+e
+E
+D.
+2
+e
+
+FIGURES: []

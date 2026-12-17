@@ -1,0 +1,1018 @@
+{
+  "questions": [
+    {
+      "id": "p1a-2025m-tz3-q21",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 21,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "横波质点振动方向与波传播方向",
+      "syllabus": "4.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The diagram below shows a snapshot of a transverse wave on a rope. Points P and Q are two points on the rope at a position shown in the diagram. The subsequent motion of P is upwards.\n\nWhat is the direction of motion of Q and the direction of travel of the wave?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz3-q21-full.png",
+        "alt": "题干配图与选项表（原卷）：一条横波的瞬时波形（绳上各点的位移–位置曲线），P 点位于平衡位置（水平虚线）上且处在波形的上升段，Q 点位于右侧波谷之后、平衡位置下方的上升段；下方选项表两列分别为“Direction of motion of Q”和“Direction of travel of the wave”。",
+        "caption": "绳上横波的瞬时波形与 P、Q 两点"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Upwards; left to right",
+        "B": "Downwards; left to right",
+        "C": "Upwards; right to left",
+        "D": "Downwards; right to left"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "用波形平移（或“上下坡法”）判断：P 在平衡位置且位于上升段，已知 P 向上运动，说明波形正向左移动，即波从右向左传播。Q 在波谷右侧的上升段（平衡位置下方），波向左平移时 Q 处被右侧较高的波形取代，故 Q 向上运动。所以 Q 向上、波从右向左，选 C。A、B 认为波从左向右传播，与 P 向上运动矛盾；D 波向判断正确，但误以为 Q 在波谷附近只能向下运动。",
+      "tags": [
+        "transverse-wave",
+        "wave-direction",
+        "particle-oscillation"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "由 P 向上推出 Q 也向上（这一步碰巧对），但把质点振动方向当成波的传播方向，误判波从左向右传播。"
+        },
+        "B": {
+          "gap": "wave-basics",
+          "why": "默认波从左向右传播，再按“上坡下、下坡上”得出 Q 向下；忽略了“P 向上”这一条件恰恰说明波向左传播。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "波传播方向判断正确（右向左），但把 Q 当成“在波谷附近随波下沉”，没有用波形平移判断出 Q 实际向上。"
+        }
+      },
+      "review_note": "波形图（含 P、Q 两点）未自动裁出（draft 无 q21-fig*.png），暂用整题截图作为 figure（p1a-2025m-tz3-q21-full.png）；图中 P 在平衡位置上升段、Q 在右侧波谷后的上升段均清晰可辨，不影响作答。"
+    },
+    {
+      "id": "p1a-2025m-tz3-q22",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 22,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "波前夹角与斯涅尔定律换算",
+      "syllabus": "4.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The diagram shows wavefronts of light incident on an air–glass boundary.\n\nThe angle between the incident wavefront and the normal, N, is $\\theta$.\n\nWhich of the following gives the correct expression for the refractive index of the glass, where $r$ is the angle of refraction?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz3-q22-full.png",
+        "alt": "题干配图（原卷）：水平实线为 air–glass 分界面，竖直虚线为法线 N（上方标 N）；空气中三条平行斜线表示入射波前，波前与法线 N 之间的夹角标为 θ；分界面上方标 air、下方标 glass。",
+        "caption": "入射到空气–玻璃分界面的波前与法线 N"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{\\sin\\theta}{\\sin r}$",
+        "B": "$\\dfrac{\\sin(90^\\circ-\\theta)}{\\sin r}$",
+        "C": "$\\dfrac{\\sin r}{\\sin\\theta}$",
+        "D": "$\\dfrac{\\sin r}{\\sin(90^\\circ-\\theta)}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "由斯涅尔定律 $n_{\\text{air}}\\sin i=n_{\\text{glass}}\\sin r$，取 $n_{\\text{air}}\\approx1$ 得 $n=\\frac{\\sin i}{\\sin r}$。注意 $\\theta$ 是入射波前与法线 N 的夹角，而入射角 $i$ 是入射光线（波前的法线）与法线的夹角，两者互余：$i=90^\\circ-\\theta$，所以 $n=\\frac{\\sin(90^\\circ-\\theta)}{\\sin r}$，选 B。A 把 $\\theta$ 直接当作入射角；C、D 把折射率定义式的分子分母写反（$n=\\sin r/\\sin i$ 对应光由玻璃射入空气的形式）。",
+      "tags": [
+        "wavefront",
+        "refraction",
+        "snell-law"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "把波前与法线的夹角 $\\theta$ 直接当成入射角代入 $n=\\sin i/\\sin r$，没有换算成 $i=90^\\circ-\\theta$。"
+        },
+        "C": {
+          "gap": "wave-basics",
+          "why": "既没有把 $\\theta$ 换算成入射角，又把折射率定义式倒置成 $\\sin r/\\sin i$。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "入射角换算正确（$i=90^\\circ-\\theta$），但把 $n=\\sin i/\\sin r$ 的分子分母写反，得到 $\\sin r/\\sin(90^\\circ-\\theta)$。"
+        }
+      },
+      "review_note": "波前与法线 N 的示意图未自动裁出（draft 无 q22-fig*.png），暂用整题截图作为 figure（p1a-2025m-tz3-q22-full.png）；图中 θ 标在入射波前与法线 N 之间，与题干一致，不影响作答。"
+    },
+    {
+      "id": "p1a-2025m-tz3-q23",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 23,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "相干波的路程差与振幅叠加",
+      "syllabus": "4.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "$S_1$ and $S_2$ are two coherent sound sources with no phase difference. The wavelength of both waves is $0.20\\,\\mathrm{m}$. P is a point $6.0\\,\\mathrm{m}$ away from $S_1$ and $6.5\\,\\mathrm{m}$ away from $S_2$ respectively. At P the amplitude of the wave from $S_1$ is $x_0$ and from $S_2$ is $2x_0$.\n\nWhat is the resultant amplitude at P?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "0",
+        "B": "$x_0$",
+        "C": "$2x_0$",
+        "D": "$3x_0$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "两波初相相同，到 P 的路程差 $\\Delta s=6.5-6.0=0.5\\,\\mathrm{m}$，是波长 $0.20\\,\\mathrm{m}$ 的 $2.5$ 倍，对应相位差 $2.5\\times2\\pi=5\\pi$，故两波在 P 处反相。反相叠加振幅相减：$A=2x_0-x_0=x_0$，选 B。A 误以为反相就完全抵消，忽略了两波振幅不相等；C 把结果误取为较强波的振幅 $2x_0$；D 是同相叠加 $x_0+2x_0$，源于把 $2.5\\lambda$ 误算成整数个波长。",
+      "tags": [
+        "interference",
+        "path-difference",
+        "superposition"
+      ],
+      "covers": [
+        "superposition-interference"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "superposition-interference",
+          "why": "只看到路程差是半波长的奇数倍就判“完全相消”得 0，忽略了 $x_0\\neq2x_0$、两波振幅不能完全抵消。"
+        },
+        "C": {
+          "gap": "superposition-interference",
+          "why": "把反相叠加错当成“取振幅较大的那一列波”，直接得 $2x_0$，没有做 $2x_0-x_0$ 的相减。"
+        },
+        "D": {
+          "gap": "superposition-interference",
+          "why": "把 $0.5\\,\\mathrm{m}$ 误算成 $2\\lambda$（或漏掉 $2.5$ 中的半个波长），当作同相叠加得 $x_0+2x_0=3x_0$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz3-q24",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 24,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "单缝衍射中央明纹的线宽度",
+      "syllabus": "9.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A parallel beam of monochromatic light of wavelength $\\lambda$ passes through a rectangular slit of width $b$ and is incident on a screen at a distance $x$ from the slit.\n\nWhat is the width of the central maximum of the diffraction pattern on the screen?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{\\lambda}{b}$",
+        "B": "$\\dfrac{2\\lambda}{b}$",
+        "C": "$\\dfrac{\\lambda x}{b}$",
+        "D": "$\\dfrac{2\\lambda x}{b}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "单缝衍射第一极小满足 $b\\sin\\theta=\\lambda$，小角近似下 $\\theta\\approx\\frac{\\lambda}{b}$。中央明纹介于左右两侧第一极小之间，角宽度 $\\Delta\\theta=\\frac{2\\lambda}{b}$，在距缝 $x$ 的屏上线宽 $w=x\\Delta\\theta=\\frac{2\\lambda x}{b}$，选 D。A 只写出第一极小的角位置 $\\lambda/b$，既漏乘 2 又漏乘 $x$，量纲也不是长度；B 是角宽度而非屏上线宽；C 只算了中央明纹的半宽 $\\frac{\\lambda x}{b}$。",
+      "tags": [
+        "single-slit-diffraction",
+        "central-maximum",
+        "diffraction"
+      ],
+      "covers": [
+        "diffraction-grating"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "diffraction-grating",
+          "why": "只写出第一极小条件 $b\\sin\\theta=\\lambda$（角位置 $\\lambda/b$），既漏掉中央明纹两侧各一侧（应乘 2），也漏乘屏距 $x$，量纲不是长度。"
+        },
+        "B": {
+          "gap": "diffraction-grating",
+          "why": "得到角宽度 $2\\lambda/b$ 后直接当作屏上的宽度，忘记乘以缝到屏的距离 $x$。"
+        },
+        "C": {
+          "gap": "diffraction-grating",
+          "why": "把中央明纹的半宽 $\\lambda x/b$（第一极小到中心的距离）当成整个中央明纹的宽度，少乘了 2。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz3-q25",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 25,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "开管与闭管基频的管长关系",
+      "syllabus": "4.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The frequency of the first harmonic for a pipe open at both ends is $f$. The length of the pipe is $0.4\\,\\mathrm{m}$. A second pipe, open at one end and closed at the other, produces a first harmonic of the same frequency $f$.\n\nWhat is the length of the second pipe?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$0.1\\,\\mathrm{m}$",
+        "B": "$0.2\\,\\mathrm{m}$",
+        "C": "$0.4\\,\\mathrm{m}$",
+        "D": "$0.8\\,\\mathrm{m}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "两端开口管第一谐波：$L_1=\\frac{\\lambda}{2}$，$f=\\frac{v}{2L_1}$，得 $\\lambda=2L_1=0.8\\,\\mathrm{m}$、$v=f\\lambda=0.8f$。一端闭口管第一谐波：$L_2=\\frac{\\lambda}{4}$，$f=\\frac{v}{4L_2}$，同频同波速时 $L_2=\\frac{\\lambda}{4}=\\frac{0.8}{4}=0.2\\,\\mathrm{m}$，选 B。A 误把开管波长当作 $0.4\\,\\mathrm{m}$ 再取 $\\lambda/4$ 得 $0.1\\,\\mathrm{m}$；C 误以为同频就同管长，忽略闭管基频对应 $\\lambda/4$、开管对应 $\\lambda/2$；D 把闭管的波长关系记反，误取 $L_2=\\lambda=0.8\\,\\mathrm{m}$。",
+      "tags": [
+        "standing-waves",
+        "open-pipe",
+        "closed-pipe",
+        "harmonics"
+      ],
+      "covers": [
+        "standing-waves"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "standing-waves",
+          "why": "误把开管基频波长当成管长（取 $\\lambda=0.4\\,\\mathrm{m}$），再按闭管 $L=\\lambda/4$ 得 $0.1\\,\\mathrm{m}$；实际开管基频 $\\lambda=2L=0.8\\,\\mathrm{m}$。"
+        },
+        "C": {
+          "gap": "standing-waves",
+          "why": "认为“频率相同则管长相同”，忽略边界条件：开管基频 $L=\\lambda/2$，闭管基频 $L=\\lambda/4$，同频时闭管应只有开管的一半长。"
+        },
+        "D": {
+          "gap": "standing-waves",
+          "why": "把闭管基频的波长关系记反，误以为 $L_2=\\lambda$（或把开管波长 $0.8\\,\\mathrm{m}$ 直接当成闭管管长）。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz3-q26",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 26,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "开普勒第三定律的幂次关系",
+      "syllabus": "6.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The relationship between the period of a planet's orbit $T$ and the distance to the Sun $R$ can be expressed as $T^n\\propto R^m$ where $n$ and $m$ are constants.\n\nWhat is a possible pair of values for $n$ and $m$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$n=1.0$, $m=3.0$",
+        "B": "$n=1.0$, $m=1.5$",
+        "C": "$n=2.0$, $m=1.5$",
+        "D": "$n=2.0$, $m=1.0$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "由万有引力提供向心力 $\\frac{GMm}{R^2}=m\\frac{4\\pi^2}{T^2}R$，得 $T^2=\\frac{4\\pi^2}{GM}R^3$，即 $T^2\\propto R^3$（开普勒第三定律）。两边开平方得 $T\\propto R^{3/2}$，即 $T^{1}\\propto R^{1.5}$，故 $n=1.0$、$m=1.5$，选 B。A 把 $T^2\\propto R^3$ 误写成 $T\\propto R^3$（漏开方）；C 保留了 $T^2$（$n=2.0$）却把右边指数错写成 $1.5$；D 相当于 $T^2\\propto R$，不符合开普勒第三定律。",
+      "tags": [
+        "kepler-third-law",
+        "orbital-period",
+        "gravitation"
+      ],
+      "covers": [
+        "orbital-motion"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "orbital-motion",
+          "why": "由 $T^2\\propto R^3$ 误写成 $T\\propto R^3$（漏了开平方），得 $n=1.0$、$m=3.0$。"
+        },
+        "C": {
+          "gap": "orbital-motion",
+          "why": "保留了左边的 $T^2$（$n=2.0$），却把右边 $R^3$ 的指数错写成 $1.5$，把“平方/立方”与“$3/2$ 次方”混在一起。"
+        },
+        "D": {
+          "gap": "orbital-motion",
+          "why": "既保留 $n=2.0$，又把右边指数写成 $1.0$，相当于 $T^2\\propto R$，不符合开普勒第三定律。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz3-q27",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 27,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "引力场强随距离平方反比",
+      "syllabus": "6.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Point X is at a distance $d$ from the centre of Earth. $d$ is larger than the radius of Earth. The gravitational field strength at X is $g_X$. Point Y is at a distance $3d$ from the centre of Earth.\n\nWhat is the difference in the magnitude of gravitational field strengths between X and Y?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{8g_X}{9}$",
+        "B": "$\\dfrac{3g_X}{4}$",
+        "C": "$\\dfrac{g_X}{4}$",
+        "D": "$\\dfrac{g_X}{9}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "地球外部（$r>R_E$）的引力场强 $g=\\frac{GM}{r^2}\\propto\\frac{1}{r^2}$。$g_X=\\frac{GM}{d^2}$；Y 距地心 $3d$，$g_Y=\\frac{GM}{(3d)^2}=\\frac{g_X}{9}$。场强大小之差 $g_X-g_Y=g_X-\\frac{g_X}{9}=\\frac{8g_X}{9}$，选 A。B 把 $3d$ 误当 $2d$，得 $g_Y=\\frac{g_X}{4}$ 后相减成 $\\frac{3g_X}{4}$；C 把“场强之差”误算成距离差 $3d-d=2d$ 处的场强 $\\frac{GM}{(2d)^2}=\\frac{g_X}{4}$；D 只算出 $g_Y=\\frac{g_X}{9}$ 就停笔，把 Y 处场强当成差值。",
+      "tags": [
+        "gravitational-field-strength",
+        "inverse-square-law"
+      ],
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "gravitational-field",
+          "why": "把 Y 到地心的距离 $3d$ 误当 $2d$，得 $g_Y=g_X/4$，与 $g_X$ 相减得 $\\frac{3g_X}{4}$。"
+        },
+        "C": {
+          "gap": "gravitational-field",
+          "why": "把“场强之差”误当成距离差 $3d-d=2d$ 处的场强 $\\frac{GM}{(2d)^2}=g_X/4$，没有用 $g_X-g_Y$。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "算出了 $g_Y=g_X/9$ 就停笔，把 Y 处的场强当作两者之差，忘记再与 $g_X$ 相减。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz3-q28",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 28,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "引力势的定义与单位质量功",
+      "syllabus": "6.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "The work done per unit mass to move a body from infinity to a point P in a gravitational field is the",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "gravitational field strength at P.",
+        "B": "gravitational force at P.",
+        "C": "gravitational potential energy at P.",
+        "D": "gravitational potential at P."
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "引力势（gravitational potential）定义为把单位质量的物体从无穷远处移到场中 P 点时外力所做的功，$V_P=\\frac{W}{m}$，无穷远处取零，故 D 正确。A 是引力场强，即单位质量所受的引力（$\\mathrm{N\\,kg^{-1}}$）；B 是引力（N）；C 是引力势能 $U=mV$（J），属于质量为 $m$ 的物体，未除以质量。",
+      "tags": [
+        "gravitational-potential",
+        "work-per-unit-mass",
+        "definition"
+      ],
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "gravitational-field",
+          "why": "把“引力场强”当成“单位质量的功”；场强 $g=F/m$ 是单位质量所受的力（$\\mathrm{N\\,kg^{-1}}$），与功（$\\mathrm{J\\,kg^{-1}}$）物理意义和量纲都不同。"
+        },
+        "B": {
+          "gap": "gravitational-field",
+          "why": "把引力本身（力，单位 N）与单位质量的功混为一谈，量纲不符合。"
+        },
+        "C": {
+          "gap": "gravitational-field",
+          "why": "忽略了“per unit mass”：引力势能 $U=mV$（单位 J）属于整个物体，除以质量后才是引力势 $V=U/m$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz3-q29",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 29,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "密立根油滴的电荷与半径标度",
+      "syllabus": "5.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "In a Millikan’s experiment, an oil drop is stationary between two parallel plates. A second oil drop of the same density, between the same plates, has twice the charge and twice the radius of the first oil drop.\n\nThe second oil drop will initially",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "be stationary.",
+        "B": "move with constant velocity downwards.",
+        "C": "accelerate upwards.",
+        "D": "accelerate downwards."
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "第一颗油滴静止：$qE=mg$，其中 $m=\\rho\\cdot\\frac{4}{3}\\pi r^3$。第二颗油滴电荷 $2q$、半径 $2r$：电场力 $q'E=2qE=2mg$，而质量 $m'=\\rho\\cdot\\frac{4}{3}\\pi(2r)^3=8m$、重力 $8mg$。电场力小于重力，合力 $8mg-2mg=6mg$ 向下，故第二颗油滴最初向下加速，选 D。A 误以为电荷与半径都加倍就仍平衡（忽略质量随 $r^3$ 变为 8 倍）；B 判出向下却误以为有恒定速度，初速度为零且有净力时应加速；C 方向判反，只看到电荷加倍而忽略重力变为 8 倍。",
+      "tags": [
+        "millikan-experiment",
+        "electric-force",
+        "scaling",
+        "oil-drop"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "只把电荷与半径都“加倍”当作效果相同而抵消，忽略了质量随半径三次方变为 $8$ 倍、而电场力只变为 $2$ 倍（$2mg<8mg$）。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "判出向下后误以为会以恒定速度下落；油滴初速度为零而合力 $6mg$ 向下，最初是向下加速（空气阻力随速度增大，之后才可能达到收尾速度）。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "把电场力与重力的比较搞反，只注意电荷加倍使电场力变为 $2$ 倍，忽略了半径加倍使重力变为 $8$ 倍。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz3-q30",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 30,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "同一直线上点电荷电场的叠加",
+      "syllabus": "5.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two isolated point charges, X of charge $+Q$ and Y of charge $+2Q$, are separated by a distance $3d$. P is a point $d$ from X and $2d$ from Y respectively.\n\nWhat is the net electric field strength at P?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz3-q30-full.png",
+        "alt": "题干配图（原卷）：一条水平线上从左到右依次为电荷 X（实心点）、P 点（实心点）、电荷 Y（实心点）；X 到 P 的距离用双向箭头标为 d，P 到 Y 的距离标为 2d；下方为 A–D 四个场强表达式选项。",
+        "caption": "X、P、Y 共线且 XP=d、PY=2d"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "0",
+        "B": "$\\dfrac{kQ}{2d^2}$",
+        "C": "$\\dfrac{3kQ}{4d^2}$",
+        "D": "$\\dfrac{3kQ}{2d^2}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "P 在 X、Y 之间。X 带 $+Q$，在 P 处产生的场强 $E_X=\\frac{kQ}{d^2}$，方向向右（远离 X）；Y 带 $+2Q$，在 P 处产生的场强 $E_Y=\\frac{k(2Q)}{(2d)^2}=\\frac{kQ}{2d^2}$，方向向左（远离 Y）。取向右为正：$E=\\frac{kQ}{d^2}-\\frac{kQ}{2d^2}=\\frac{kQ}{2d^2}$，选 B。A 误把 $\\frac{2Q}{(2d)^2}$ 当成 $\\frac{Q}{d^2}$ 而以为两场相消；C 误把 P 到 X 的距离也当作 $2d$，得 $\\frac{kQ}{(2d)^2}+\\frac{k(2Q)}{(2d)^2}=\\frac{3kQ}{4d^2}$；D 两场大小算对却直接相加 $\\frac{kQ}{d^2}+\\frac{kQ}{2d^2}=\\frac{3kQ}{2d^2}$，忽略方向相反。",
+      "tags": [
+        "electric-field",
+        "superposition",
+        "point-charges"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "以为“电荷多一倍、距离也远一倍”使两场强相消，误把 $\\frac{2Q}{(2d)^2}$ 当成 $\\frac{Q}{d^2}$，忽略了 $E_Y=\\frac{kQ}{2d^2}$ 只有 $E_X$ 的一半。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "误把 P 到 X 的距离也当作 $2d$：$\\frac{kQ}{(2d)^2}+\\frac{k(2Q)}{(2d)^2}=\\frac{3kQ}{4d^2}$，既用错距离，又把方向相反的场相加。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "两场大小算对（$\\frac{kQ}{d^2}$ 与 $\\frac{kQ}{2d^2}$）却直接相加；X、Y 都带正电，在 P 处两场方向相反应相减。"
+        }
+      },
+      "review_note": "X、P、Y 位置示意图未自动裁出（draft 无 q30-fig*.png），暂用整题截图作为 figure（p1a-2025m-tz3-q30-full.png）；图中 XP=d、PY=2d 与题干一致，不影响作答。"
+    },
+    {
+      "id": "p1a-2025m-tz3-q31",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 31,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "互相垂直的库仑力矢量合成",
+      "syllabus": "5.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Two isolated positive point charges $Q_1$ and $Q_2$ are equidistant from a third charge $Q_3$ as shown. The force on $Q_3$ due to $Q_1$ is $F$. The force on $Q_3$ due to $Q_2$ is $2F$.\n\nWhat is the resultant force on $Q_3$?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz3-q31-full.png",
+        "alt": "题干配图（原卷）：Q1 与 Q3 位于同一水平虚线上，Q1 在左、Q3 在右；Q2 位于 Q3 正下方，与 Q3 由竖直虚线相连；Q3 处标有直角符号，表示 Q1Q3 ⊥ Q3Q2，且两段虚线等长（Q1、Q2 到 Q3 等距）。",
+        "caption": "Q1、Q2 与 Q3 的直角等距布局"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$F$",
+        "B": "$\\sqrt{3}F$",
+        "C": "$\\sqrt{5}F$",
+        "D": "$3F$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "三个电荷均为正，$Q_1$ 在 $Q_3$ 左侧，对 $Q_3$ 的斥力沿水平方向向右，大小 $F$；$Q_2$ 在 $Q_3$ 下方，对 $Q_3$ 的斥力沿竖直方向向上，大小 $2F$。两力互相垂直，合力大小 $\\sqrt{F^2+(2F)^2}=\\sqrt{5}F$，选 C。A 只取了其中一个力；B 误用 $\\sqrt{(2F)^2-F^2}=\\sqrt3F$ 把两力相减；D 把互相垂直的力按同向直接相加 $F+2F=3F$，忽略矢量方向。",
+      "tags": [
+        "coulomb-force",
+        "vector-addition",
+        "point-charges"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "只考虑其中一个力（或误以为两力大小相等而抵消到只剩 $F$），没有合成互相垂直的两个力。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "把勾股定理用成相减 $\\sqrt{(2F)^2-F^2}=\\sqrt3F$，相当于把两力当反向而非垂直。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "把两个互相垂直的力按同向直接相加 $F+2F=3F$，忽略矢量方向。"
+        }
+      },
+      "review_note": "Q1、Q2、Q3 的直角等距示意图未自动裁出（draft 无 q31-fig*.png），暂用整题截图作为 figure（p1a-2025m-tz3-q31-full.png）；图中 Q1Q3 ⊥ Q3Q2 且两段等长，不影响作答。"
+    },
+    {
+      "id": "p1a-2025m-tz3-q32",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 32,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "能级跃迁与发射谱线条数",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The energy levels of an atom in which an electron transitions from $E_1$ to $E_4$ are shown. $E_1$ is the ground state.\n\nHow many different wavelengths can be emitted when electrons return to the ground state from $E_4$?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz3-q32-full.png",
+        "alt": "题干配图与选项（原卷）：能级示意图（标注 diagram to scale），自下而上为 E1、E2、E3、E4、E5 五条水平能级线（E4、E5 间距很小，E5 略高于 E4）；一根竖直向上的箭头从 E1 指向 E4，表示电子由 E1 跃迁到 E4。",
+        "caption": "原子能级 E1–E5 与 E1→E4 的激发箭头"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "电子只能从 $E_4$ 向下跃迁回 $E_1$，$E_5$ 在 $E_4$ 之上，不参与发射。可能的向下跃迁为 $E_4\\to E_3$、$E_4\\to E_2$、$E_4\\to E_1$、$E_3\\to E_2$、$E_3\\to E_1$、$E_2\\to E_1$，共 $\\frac{4\\times3}{2}=6$ 种不同的能级差，对应 6 种不同波长，选 C。A 只数了 $E_4\\to E_1$ 一条；B 只数了直接回到基态 $E_1$ 的 3 条（$E_4\\to E_1$、$E_3\\to E_1$、$E_2\\to E_1$），漏掉 3 条经中间能级的跃迁；D 重复计数或把 $E_5$ 也计入，得 8 条。",
+      "tags": [
+        "energy-levels",
+        "spectral-lines",
+        "photon-emission"
+      ],
+      "covers": [
+        "energy-levels"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-levels",
+          "why": "只数了 $E_4\\to E_1$ 这一条直接跃迁，忽略电子可先到 $E_2$、$E_3$ 再到基态，以及 $E_3\\to E_2$ 等中间跃迁。"
+        },
+        "B": {
+          "gap": "energy-levels",
+          "why": "只数了直接回到基态 $E_1$ 的 3 条（$E_4\\to E_1$、$E_3\\to E_1$、$E_2\\to E_1$），漏掉 $E_4\\to E_3$、$E_4\\to E_2$、$E_3\\to E_2$ 这 3 条。"
+        },
+        "D": {
+          "gap": "energy-levels",
+          "why": "重复计数或把 $E_5$ 也算进向下跃迁；电子只被激发到 $E_4$，而 $E_5$ 在 $E_4$ 之上不参与发射，正确数为 $\\binom{4}{2}=6$。"
+        }
+      },
+      "review_note": "能级图未自动裁出（draft 无 q32-fig*.png），暂用整题截图作为 figure（p1a-2025m-tz3-q32-full.png）；图中 E5 在 E4 之上、激发箭头由 E1 指向 E4，不影响作答。"
+    },
+    {
+      "id": "p1a-2025m-tz3-q33",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 33,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "核半径与核密度的标度关系",
+      "syllabus": "7.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The nucleus of an element X has radius $R$ and density $\\rho$.\n\nThe nucleon number of an element Y is 8 times that of X.\n\nWhat is the radius and density of the nucleus of Y?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$8R$; $8\\rho$",
+        "B": "$2R$; $8\\rho$",
+        "C": "$8R$; $\\rho$",
+        "D": "$2R$; $\\rho$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "核半径 $R=r_0A^{1/3}$。Y 的核子数是 X 的 8 倍，故 $R_Y=r_0(8A)^{1/3}=2r_0A^{1/3}=2R$。核质量 $M\\approx Am_{\\mathrm{u}}\\propto A$，核体积 $\\frac{4}{3}\\pi R^3\\propto A$，所以核密度 $\\rho=\\frac{M}{V}$ 与核子数无关，$\\rho_Y=\\rho$，选 D。A 把半径按 $A$ 成正比放大成 $8R$，并把密度也误乘 8；B 半径 $2R$ 正确，但误以为核子数 8 倍密度也变 8 倍，忘了体积同步变为 8 倍；C 密度正确，但半径错用 $R\\propto A$ 得 $8R$。",
+      "tags": [
+        "nuclear-radius",
+        "nuclear-density",
+        "scaling"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "把半径按 $A$（而非 $A^{1/3}$）成正比放大得 $8R$，同时误以为核子数变为 8 倍密度也变为 8 倍。"
+        },
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "半径标度正确得 $2R$（$8^{1/3}=2$），但误以为核子数变为 8 倍密度也变 8 倍，忘记核体积同样变为 8 倍。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "密度判断正确（核密度与 $A$ 无关，仍为 $\\rho$），但把半径按 $A$ 正比放大得 $8R$，没有用 $R\\propto A^{1/3}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz3-q34",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 34,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "德布罗意波长与动能的关系",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Which of the following expressions gives the de Broglie wavelength, in metres, of a tennis ball of mass $0.06\\,\\mathrm{kg}$ and kinetic energy $3\\,\\mathrm{J}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{h}{3}$",
+        "B": "$\\dfrac{h}{0.6}$",
+        "C": "$\\dfrac{h}{(0.6)^2}$",
+        "D": "$\\dfrac{h}{0.06}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "德布罗意波长 $\\lambda=\\frac{h}{p}$。由 $E_k=\\frac{p^2}{2m}$ 得 $p=\\sqrt{2mE_k}=\\sqrt{2\\times0.06\\times3}=\\sqrt{0.36}=0.6\\,\\mathrm{kg\\,m\\,s^{-1}}$，所以 $\\lambda=\\frac{h}{0.6}$，选 B。A 把动能 $3\\,\\mathrm{J}$ 直接当动量得 $h/3$；C 算出 $2mE_k=0.36$ 后忘记开方，把 $p^2$ 当作 $p$ 得 $h/(0.6)^2$；D 把质量 $0.06\\,\\mathrm{kg}$ 直接当动量得 $h/0.06$。",
+      "tags": [
+        "de-broglie-wavelength",
+        "matter-waves",
+        "kinetic-energy"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "particles",
+          "why": "把动能 $3\\,\\mathrm{J}$ 直接当成动量代入 $\\lambda=h/p$，没有用 $p=\\sqrt{2mE_k}$ 换算。"
+        },
+        "C": {
+          "gap": "particles",
+          "why": "算出 $2mE_k=0.36$ 后没有开平方，把 $p^2$ 当成 $p$ 代入（或误用 $\\lambda=h/p^2$），得 $h/(0.6)^2$。"
+        },
+        "D": {
+          "gap": "particles",
+          "why": "把质量 $0.06\\,\\mathrm{kg}$ 直接当作动量代入 $\\lambda=h/p$，忽略了速度/动能。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz3-q35",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 35,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "α 衰变与 β⁻ 衰变的核素变化",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Thorium-232 ($^{232}_{90}\\mathrm{Th}$) is an unstable nuclide. It decays by emitting an alpha particle followed by a beta minus ($\\beta^-$) particle.\n\nWhat is the number of protons and neutrons in the final nuclide?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "87; 139",
+        "B": "87; 141",
+        "C": "89; 139",
+        "D": "89; 141"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "$^{232}_{90}\\mathrm{Th}$ 先放出一个 $\\alpha$ 粒子（$^{4}_{2}\\mathrm{He}$）：$^{232}_{90}\\mathrm{Th}\\to{}^{228}_{88}\\mathrm{Ra}+{}^{4}_{2}\\mathrm{He}$，此时质子数 88、质量数 228。随后发生 $\\beta^-$ 衰变，一个中子转化为质子并放出电子：$^{228}_{88}\\mathrm{Ra}\\to{}^{228}_{89}\\mathrm{Ac}+{}^{0}_{-1}\\mathrm{e}+\\bar{\\nu}_e$，质子数变为 89、质量数仍为 228。中子数 $=228-89=139$，选 C。A 把 $\\beta^-$ 也按质子数、中子数各减 1 处理，得 87 与 139；B 把 $\\beta^-$ 的方向搞反，误以为质子变中子（$p-1$、$n+1$），得 87 与 141；D 质子数 89 正确，但误以为 $\\beta^-$ 使中子数加 1 得 141。",
+      "tags": [
+        "alpha-decay",
+        "beta-minus-decay",
+        "nuclear-equation"
+      ],
+      "covers": [
+        "radioactive-decay"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "radioactive-decay",
+          "why": "把 $\\beta^-$ 衰变也按“质子数、中子数各减 1”处理（仿照 $\\alpha$ 粒子），得 87 与 139；$\\beta^-$ 实际使中子变质子（$p+1$、$n-1$）。"
+        },
+        "B": {
+          "gap": "radioactive-decay",
+          "why": "把 $\\beta^-$ 衰变的方向搞反，误以为质子变成中子（$p-1$、$n+1$），得 $88-1=87$ 与 $140+1=141$。"
+        },
+        "D": {
+          "gap": "radioactive-decay",
+          "why": "质子数算对（89），但把 $\\beta^-$ 误当作放出一个中子使中子数加 1 得 141；实际 $\\beta^-$ 是中子变质子，中子数应由 140 减为 139。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz3-q36",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 36,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "半衰期计数与背景扣除",
+      "syllabus": "7.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A pure sample of radon-222 decays into polonium with a half-life of 4 days. A measurement is made of its radioactivity. The initial count rate is 420 counts per second. The measured background count is 20 counts per second.\n\nWhat is the measured count rate after 8 days?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "85",
+        "B": "100",
+        "C": "105",
+        "D": "120"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "测量计数率 = 样品净计数率 + 本底。初始净计数率 $=420-20=400\\,\\mathrm{s^{-1}}$。8 天为 $8/4=2$ 个半衰期，净计数率变为 $400\\times\\left(\\frac{1}{2}\\right)^2=100\\,\\mathrm{s^{-1}}$。本底 20 不随时间变化，测量值 $=100+20=120\\,\\mathrm{s^{-1}}$，选 D。A 用 $420/4-20=85$，把本底也除了 4 又再减一次；B 得 100 是净计数率，忘记加回本底；C 直接用 $420/4=105$，完全没有扣除本底。",
+      "tags": [
+        "half-life",
+        "count-rate",
+        "background-radiation"
+      ],
+      "covers": [
+        "radioactive-decay"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "radioactive-decay",
+          "why": "用 $420/4-20=85$：本底不随样品衰变，不应被除以 4，也不应在最后再减一次；正确为 $(420-20)/4+20=120$。"
+        },
+        "B": {
+          "gap": "radioactive-decay",
+          "why": "正确扣除本底并衰变两次得净计数率 100，但忘记把不随时间变化的本底 20 加回；100 是净计数率而不是测量值。"
+        },
+        "C": {
+          "gap": "radioactive-decay",
+          "why": "直接用 $420/4=105$，没有先扣除本底；本底 20 不衰变，正确做法是 $(420-20)/4+20=120$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz3-q37",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 37,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "核反应堆中慢化剂的作用",
+      "syllabus": "7.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Which component is responsible for slowing down neutrons in a nuclear reactor to increase the likelihood of nuclear fission?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Moderator",
+        "B": "Control rods",
+        "C": "Fuel rods",
+        "D": "Heat exchanger"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "慢化剂（moderator，如石墨、重水）含轻核，裂变产生的快中子与它多次弹性碰撞后动能减小，成为更易被 $^{235}\\mathrm{U}$ 吸收并引发裂变的热中子，选 A。B 控制棒（镉、硼）吸收中子以调节反应速率；C 燃料棒提供可裂变核素；D 热交换器把堆芯热量传给二回路产生蒸汽，与中子减速无关。",
+      "tags": [
+        "moderator",
+        "nuclear-reactor",
+        "fission"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "把控制棒的作用与慢化剂混淆：控制棒（镉/硼）吸收多余中子来调节裂变速率，而不是把快中子慢化。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "燃料棒是可裂变核素（如浓缩铀）的载体，提供裂变反应物，不负责减速中子。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "热交换器（蒸汽发生器）把堆芯热量传给二回路产生蒸汽推动汽轮机，与中子减速无关。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz3-q38",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 38,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "astrophysics",
+      "subtopic": "恒星核聚变所需的高温高密条件",
+      "syllabus": "D.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Which of the following temperature and density conditions are necessary for fusion to occur in a star?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "High; high",
+        "B": "High; low",
+        "C": "Low; high",
+        "D": "Low; low"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "恒星核心的核聚变需要同时满足：温度足够高（约 $10^7\\,\\mathrm{K}$ 量级），使带正电的原子核有足够动能克服库仑斥力而靠近；密度足够大，使核子间碰撞足够频繁、聚变释放的功率足以维持恒星辐射。因此温度高、密度高，选 A。B、C 各只满足一个条件；D 两者都不满足。",
+      "tags": [
+        "stellar-fusion",
+        "temperature",
+        "density"
+      ],
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "astro-stars",
+          "why": "只记得需要高温，却以为低密度也行；低密度下核子碰撞频率太低，聚变速率不足以维持恒星辐射。"
+        },
+        "C": {
+          "gap": "astro-stars",
+          "why": "以为靠高密度挤压就能聚变而温度可以低；温度过低时原子核动能不足以克服库仑势垒，聚变无法发生。"
+        },
+        "D": {
+          "gap": "astro-stars",
+          "why": "把恒星内部当成低温低密环境；恒星核心必须同时具备高温与高密度才能发生聚变。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz3-q39",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 39,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "astrophysics",
+      "subtopic": "赫罗图识读与主序星半径比较",
+      "syllabus": "D.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The HR diagram shows two stars, X and Y.\n\nThree statements are made about star X and star Y.\n\nI. Star X is hotter than star Y.\nII. Star X has a larger radius than star Y.\nIII. Star X is more luminous than star Y.\n\nWhich of the statements are correct?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz3-q39-full.png",
+        "alt": "题干配图（原卷）：赫罗图（HR diagram），纵轴为 luminosity（光度，向上增大），横轴为 surface temperature（表面温度，按 HR 图惯例向左增大）；一条灰色带为主序带，星 X 位于主序带左上方（高温度、高光度），星 Y 位于主序带右下方（低温度、低光度）；下方为陈述 I、II、III 与 A–D 选项。",
+        "caption": "主序带上的两颗星 X 与 Y（HR 图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "赫罗图纵轴光度向上增大，横轴表面温度按惯例向左增大。X 位于主序带左上方而 Y 位于右下方，所以 X 温度更高（I 对）、光度更大（III 对）。两者都在主序带上，主序星质量越大越靠左上方，半径也越大（由 $L=4\\pi R^2\\sigma T^4$ 得 $R\\propto\\frac{\\sqrt L}{T^2}$：X 的光度约为 Y 的 2 倍多而温度只略高，故 $R_X>R_Y$），因此 II 也对，选 D。A 对 I、II 判断正确但把光度轴读反；B 只由“更热、更亮”判断 I、III，误以为高温恒星半径反而小；C 看出 X 光度大、半径大，但把温度轴方向读反，误以为右端的 Y 更热。",
+      "tags": [
+        "hr-diagram",
+        "main-sequence",
+        "luminosity",
+        "stellar-radius"
+      ],
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "astro-stars",
+          "why": "对 I、II 判断正确，但把光度轴方向读反（以为越靠下的 Y 光度越大），漏掉了 III。"
+        },
+        "B": {
+          "gap": "astro-stars",
+          "why": "只由“X 更热、更亮”判断 I、III，误以为高温恒星半径一定小（忽略主序星越靠左上方半径越大、或误用 $R\\propto1/T$），漏掉 II。"
+        },
+        "C": {
+          "gap": "astro-stars",
+          "why": "看出 X 光度大、半径大（II、III），但把温度轴方向读反，以为右端的 Y 温度更高，漏掉 I。"
+        }
+      },
+      "review_note": "自动裁图 q39-fig1.png 只含主序带曲线与 X、Y 两点，缺少坐标轴标签 luminosity 与 surface temperature，属裁图不完整，暂用整题截图作为 figure（p1a-2025m-tz3-q39-full.png）。另请注意：HR 图横轴未画箭头，按 IB 惯例表面温度向左增大；官方 key 为 D，与“主序星越靠左上方温度、光度、半径越大”的定性结论一致；若按横轴向右增大读图会误得 C，建议人工复核图轴约定。"
+    },
+    {
+      "id": "p1a-2025m-tz3-q40",
+      "source": {
+        "session": "p1a-2025m-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 40,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "astrophysics",
+      "subtopic": "视亮度、距离与视差角的标度",
+      "syllabus": "D.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "X is a star of luminosity $L$ and apparent brightness $b$. Y is a star of luminosity $L$ and apparent brightness $2b$.\n\nAs viewed from Earth, what is $\\dfrac{\\text{parallax angle subtended by X}}{\\text{parallax angle subtended by Y}}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{1}{\\sqrt{2}}$",
+        "B": "$\\dfrac{1}{2}$",
+        "C": "$\\sqrt{2}$",
+        "D": "$2$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "视亮度 $b=\\frac{L}{4\\pi d^2}$，所以 $d\\propto\\frac{1}{\\sqrt b}$。X、Y 的光度同为 $L$，而 $b_Y=2b_X$，故 $d_Y=\\frac{d_X}{\\sqrt2}$。视差角 $p\\approx\\frac{1\\,\\mathrm{AU}}{d}\\propto\\frac{1}{d}$，于是 $\\frac{p_X}{p_Y}=\\frac{d_Y}{d_X}=\\frac{1}{\\sqrt2}$，选 A。B 误以为视差角与视亮度成正比（$p\\propto b$），得 $p_X/p_Y=b/(2b)=1/2$；C 把距离与视亮度的关系用反（误写 $d\\propto\\sqrt b$，即 $p\\propto1/\\sqrt b$），得 $p_X/p_Y=\\sqrt{2b/b}=\\sqrt2$；D 误以为视差角与视亮度成反比（$p\\propto1/b$），得 $p_X/p_Y=2b/b=2$。",
+      "tags": [
+        "parallax",
+        "apparent-brightness",
+        "inverse-square-law"
+      ],
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "astro-stars",
+          "why": "把视差角误当成与视亮度成正比（$p\\propto b$），由 $b_Y=2b_X$ 得 $p_X/p_Y=1/2$；实际 $p\\propto1/d$ 且 $d\\propto1/\\sqrt b$，应看 $\\sqrt b$。"
+        },
+        "C": {
+          "gap": "astro-stars",
+          "why": "把视亮度与距离的关系用反（误写 $d\\propto\\sqrt b$，于是 $p\\propto1/\\sqrt b$），得 $p_X/p_Y=\\sqrt{2b/b}=\\sqrt2$。"
+        },
+        "D": {
+          "gap": "astro-stars",
+          "why": "误以为视差角与视亮度成反比（$p\\propto1/b$，或误用 $p\\propto1/d^2$），由 $2b$ 直接得比值 2。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [],
+  "note": "2025 May Paper 1A (HL) TZ3，q21–q40（part B）；答案以官方 mark scheme 为准（answer_source=official），20 题均与官方答案串 CBBDBBADDBCCDBCDAADA 逐题核对一致，独立推导亦全部一致。配图：q21、q22、q30、q31、q32、q39 的配图未被自动裁出（q39 的自动裁图 q39-fig1.png 只含曲线、缺坐标轴标签），均复制整题截图为 <session>-qNN-full.png 作 figure，并在各题 review_note 说明；本段无选项为图的题目，image_option_questions 为空。"
+}

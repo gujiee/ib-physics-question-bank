@@ -1,0 +1,1053 @@
+{
+  "questions": [
+    {
+      "id": "p1a-2025n-tz3-q01",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "自由落体中每秒速度的变化量",
+      "syllabus": "2.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "A stone is released from rest and falls vertically. Air resistance is negligible. What is correct about the stone during each consecutive second of its motion?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "The change in velocity is constant.",
+        "B": "The change in displacement is constant.",
+        "C": "The change in acceleration decreases.",
+        "D": "The change in speed increases."
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "石子只受重力，加速度恒为 $g$（约 $10\\,\\mathrm{m\\,s^{-2}}$，方向竖直向下）。每秒的速度变化量 $\\Delta v=g\\Delta t$，取 $\\Delta t=1\\,\\mathrm{s}$ 时约为 $10\\,\\mathrm{m\\,s^{-1}}$，大小和方向都恒定，A 正确。每秒内的位移依次约为 $5\\,\\mathrm{m}$、$15\\,\\mathrm{m}$、$25\\,\\mathrm{m}$，越来越大而不是恒定，B 错；加速度恒定，其变化量为零，C 错；速度每秒均匀增加约 $10\\,\\mathrm{m\\,s^{-1}}$，是“速度的变化量”恒定而非递增，D 错。",
+      "tags": [
+        "free-fall",
+        "constant-acceleration",
+        "kinematics",
+        "option-a"
+      ],
+      "covers": [
+        "kin-equations"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "kin-equations",
+          "why": "把“每秒内的位移”当成恒定：自由落体每秒位移约为 5 m、15 m、25 m，逐渐增大；恒定的只是相邻每秒位移之差（约 10 m），不是位移本身。"
+        },
+        "C": {
+          "gap": "newton-laws",
+          "why": "误以为速度越大重力加速度越小（把空气阻力或“越落越慢”的直觉带进来）；忽略空气阻力时加速度始终为 g，其变化量为零。"
+        },
+        "D": {
+          "gap": "kin-equations",
+          "why": "把“速度随时间增大”与“速度的变化量越来越大”混为一谈；速度线性增大时，每秒的速度变化量 Δv = gΔt 是恒定的。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q02",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 2,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "平抛运动：射程求时间与高度",
+      "syllabus": "2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A projectile is launched horizontally from the top of a cliff with a speed of $10\\,\\mathrm{m\\,s^{-1}}$. The projectile hits the ground at a distance of $30\\,\\mathrm{m}$ from the base of the cliff. Air resistance is negligible.\n\nWhat is the height of the cliff?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$15\\,\\mathrm{m}$",
+        "B": "$30\\,\\mathrm{m}$",
+        "C": "$45\\,\\mathrm{m}$",
+        "D": "$90\\,\\mathrm{m}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "水平方向匀速：$t=\\frac{30}{10}=3.0\\,\\mathrm{s}$；竖直方向自由落体、初速度为零：$h=\\frac{1}{2}gt^{2}\\approx\\frac{1}{2}\\times9.81\\times3.0^{2}\\approx44\\,\\mathrm{m}$，最接近 $45\\,\\mathrm{m}$（取 $g=10\\,\\mathrm{m\\,s^{-2}}$ 时恰为 $45\\,\\mathrm{m}$），选 C。A 是把 $\\frac{1}{2}gt^2$ 写成 $\\frac{1}{2}gt$（漏掉 $t^2$，$\\frac12\\times10\\times3=15$）；B 把水平射程 30 m 直接当作高度；D 漏掉 $\\frac12$（$gt^2=10\\times9=90$）。",
+      "tags": [
+        "projectile-motion",
+        "horizontal-launch",
+        "free-fall",
+        "option-c"
+      ],
+      "covers": [
+        "projectile"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "projectile",
+          "why": "用 $h=\\frac12 gt$ 时漏掉了 $t^2$（$\\frac12\\times10\\times3=15$），该式量纲也不是长度；竖直方向是匀加速，应为 $h=\\frac12 gt^2$。"
+        },
+        "B": {
+          "gap": "projectile",
+          "why": "把水平射程 30 m 直接当作悬崖高度，混淆了水平位移与竖直位移；两者靠飞行时间 $t=3\\,\\mathrm{s}$ 联系，但数值并不相等。"
+        },
+        "D": {
+          "gap": "kin-equations",
+          "why": "自由落体公式漏掉 $\\frac12$：$h=gt^2=10\\times9=90\\,\\mathrm{m}$，把匀变速位移公式 $s=\\frac12 at^2$ 误写成 $s=at^2$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q03",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 3,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "a–t 图像面积求平均加速度与平均力",
+      "syllabus": "2.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A force is applied to a mass of $3\\,\\mathrm{kg}$. The graph shows the variation with time $t$ of the acceleration $a$ of the mass.\n\nWhat is the average force acting on the mass?",
+      "figure": {
+        "src": "figures/p1a-2025n-tz3-q03-full.png",
+        "alt": "a–t 图像：纵轴为 a / m s⁻²（0 到 5），横轴为 t / s（0 到 6）。图线在 0–2 s 为 a = 1 m s⁻² 的水平线，在 2–6 s 由 (2 s, 1 m s⁻²) 线性上升到 (6 s, 4 m s⁻²)。",
+        "caption": "加速度随时间变化的图像（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$5\\,\\mathrm{N}$",
+        "B": "$6\\,\\mathrm{N}$",
+        "C": "$12\\,\\mathrm{N}$",
+        "D": "$24\\,\\mathrm{N}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "a–t 图线下面积等于速度变化量：$\\Delta v=1\\times2+\\frac{1}{2}(1+4)\\times4=2+10=12\\,\\mathrm{m\\,s^{-1}}$；总时间 $6\\,\\mathrm{s}$，故平均加速度 $\\bar a=\\frac{12}{6}=2.0\\,\\mathrm{m\\,s^{-2}}$，由牛顿第二定律 $\\bar F=m\\bar a=3\\times2=6\\,\\mathrm{N}$，选 B。A 是漏算 2–6 s 段的底值 1（把该段当成 $\\frac12\\times4\\times4=8$，得 $\\Delta v=10$、$\\bar a\\approx1.67$、$\\bar F\\approx5\\,\\mathrm{N}$）；C 直接用了最大加速度 $4\\,\\mathrm{m\\,s^{-2}}$（$3\\times4=12\\,\\mathrm{N}$）；D 把平均加速度误算成 $8\\,\\mathrm{m\\,s^{-2}}$，得 $24\\,\\mathrm{N}$。",
+      "tags": [
+        "acceleration-time-graph",
+        "area-under-graph",
+        "average-acceleration",
+        "newtons-second-law",
+        "option-b"
+      ],
+      "covers": [
+        "kin-graph",
+        "newton-laws"
+      ],
+      "review_note": "自动裁图 q03-fig1 把纵轴标题 a / m s⁻²、横轴标题 t / s 及横轴刻度数字底部截掉，图不完整，故改用整题截图作为 figure（p1a-2025n-tz3-q03-full.png）。",
+      "diagnostics": {
+        "A": {
+          "gap": "kin-graph",
+          "why": "算 2–6 s 段面积时漏掉底值 1 m s⁻²，把该段当 $\\frac12\\times4\\times4=8$（应为 $\\frac12(1+4)\\times4=10$），得 $\\Delta v=10\\,\\mathrm{m\\,s^{-1}}$、$\\bar a\\approx1.67\\,\\mathrm{m\\,s^{-2}}$、$\\bar F\\approx5\\,\\mathrm{N}$。"
+        },
+        "C": {
+          "gap": "newton-laws",
+          "why": "直接取图线最大（末）加速度 $4\\,\\mathrm{m\\,s^{-2}}$ 代入 $F=ma$，得 $12\\,\\mathrm{N}$；题目问的是平均力，应先由面积求平均加速度 $2\\,\\mathrm{m\\,s^{-2}}$。"
+        },
+        "D": {
+          "gap": "kin-graph",
+          "why": "把平均加速度误算成 $8\\,\\mathrm{m\\,s^{-2}}$（如把最大加速度 4 再翻倍，或算了面积却没除以总时间 6 s 一类的错），得 $F=3\\times8=24\\,\\mathrm{N}$；正确 $\\bar a=\\frac{12}{6}=2\\,\\mathrm{m\\,s^{-2}}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q04",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 4,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "完全非弹性碰撞的动能损失",
+      "syllabus": "2.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An object of mass $m$, moving with a speed $v$, collides with a stationary object of mass $m$. The objects stick together.\n\nWhat is the change in kinetic energy in the collision?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Zero",
+        "B": "$\\frac{mv^{2}}{8}$",
+        "C": "$\\frac{mv^{2}}{4}$",
+        "D": "$\\frac{3mv^{2}}{8}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "动量守恒：$mv=(m+m)v'$，得 $v'=\\frac{v}{2}$。初动能 $E_{k,i}=\\frac12 mv^2$，末动能 $E_{k,f}=\\frac12(2m)\\left(\\frac v2\\right)^2=\\frac14 mv^2$，故动能损失 $\\Delta E_k=\\frac12 mv^2-\\frac14 mv^2=\\frac14 mv^2$，选 C。A 误以为动能守恒；B 把末动能 $\\frac12 m\\left(\\frac v2\\right)^2=\\frac18 mv^2$（只算一个物体）当作损失；D 的 $\\frac38 mv^2$ 来自 $\\frac12 mv^2-\\frac18 mv^2$，同样只按一个 $m$ 计算末动能。",
+      "tags": [
+        "inelastic-collision",
+        "momentum-conservation",
+        "kinetic-energy-loss",
+        "option-c"
+      ],
+      "covers": [
+        "momentum",
+        "energy-work"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-work",
+          "why": "误以为动量守恒则动能也守恒，把完全非弹性碰撞当成了弹性碰撞；两物体粘在一起有动能转化为内能，损失 $\\frac14 mv^2$。"
+        },
+        "B": {
+          "gap": "energy-work",
+          "why": "把末动能 $\\frac12 m\\left(\\frac v2\\right)^2=\\frac18 mv^2$ 直接当作损失，且末动能只算了一个物体；碰后总质量是 2m，末动能应为 $\\frac14 mv^2$。"
+        },
+        "D": {
+          "gap": "momentum",
+          "why": "由动量守恒算出 $v'=\\frac v2$ 后，末动能只代一个 $m$ 得 $\\frac18 mv^2$，于是损失算成 $\\frac12 mv^2-\\frac18 mv^2=\\frac38 mv^2$；漏掉碰后的总质量 2m。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q05",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 5,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "竖直圆周最高点的张力与动能",
+      "syllabus": "6.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A mass $m$ is attached to a string and moves in a vertical circle of constant radius $R$. At the top of the circle, the tension in the string is $T$. Air resistance is negligible.\n\nWhat is the kinetic energy of $m$ at the top of the circle?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{R(T-mg)}{2}$",
+        "B": "$\\frac{R(T+mg)}{2}$",
+        "C": "$R(T-mg)$",
+        "D": "$R(T+mg)$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "在最高点，绳的拉力 $T$ 和重力 $mg$ 都竖直向下、指向圆心，两者合力提供向心力：$T+mg=\\frac{mv^2}{R}$，所以 $mv^2=R(T+mg)$。动能 $E_k=\\frac12 mv^2=\\frac{R(T+mg)}{2}$，选 B。A、C 把最高点的重力误当成与拉力反向（写成 $T-mg$）；D 把 $mv^2$ 直接当动能，漏掉 $\\frac12$。",
+      "tags": [
+        "circular-motion",
+        "vertical-circle",
+        "centripetal-force",
+        "option-b"
+      ],
+      "covers": [
+        "circular",
+        "newton-laws"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "circular",
+          "why": "把最高点的重力当成向上、与拉力抵消，写成 $T-mg=\\frac{mv^2}{R}$ 后再取 $\\frac12$，得 $\\frac{R(T-mg)}{2}$；最高点重力与拉力同向向下、都指向圆心。"
+        },
+        "C": {
+          "gap": "circular",
+          "why": "既把重力写成与拉力反向（$T-mg$ 提供向心力），又漏掉动能公式的 $\\frac12$，得 $R(T-mg)$；最高点应为 $T+mg=\\frac{mv^2}{R}$，且 $E_k=\\frac12 mv^2$。"
+        },
+        "D": {
+          "gap": "circular",
+          "why": "向心力方程 $T+mg=\\frac{mv^2}{R}$ 写对了，但把 $mv^2=R(T+mg)$ 直接当作动能，漏乘 $\\frac12$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q06",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 6,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "水泵提升水的功率与效率",
+      "syllabus": "2.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A pump has efficiency $\\eta$ when raising water from a well of depth $d$. The mass of water raised per second is $R$. Changes in kinetic energy of the water are considered negligible.\n\nWhat is the input power to the pump required to raise the water?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{Rd}{\\eta g}$",
+        "B": "$\\frac{\\eta R}{gd}$",
+        "C": "$\\eta Rgd$",
+        "D": "$\\frac{Rdg}{\\eta}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "每秒把质量 $R$ 的水提升高度 $d$，有用功率（重力势能增加的速率）$P_{\\text{useful}}=Rgd$。效率 $\\eta=\\frac{P_{\\text{useful}}}{P_{\\text{input}}}$，故输入功率 $P_{\\text{input}}=\\frac{Rgd}{\\eta}$，选 D。A 把 $g$ 放到了分母（量纲不是功率）；B 把 $\\eta$ 移到分子、$g$ 放到分母，量纲也不对；C 把效率乘上去，得到的是比有用功率还小的值，颠倒了 $\\eta=\\frac{P_{\\text{useful}}}{P_{\\text{input}}}$ 的关系。",
+      "tags": [
+        "power",
+        "efficiency",
+        "gravitational-potential-energy",
+        "option-d"
+      ],
+      "covers": [
+        "energy-work",
+        "power-efficiency"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "power-efficiency",
+          "why": "除以 $\\eta$ 时把 $g$ 也误放进了分母（$\\frac{Rd}{\\eta g}$），该式量纲不是功率；有用功率 $P=Rgd$ 中 $g$ 在分子。"
+        },
+        "B": {
+          "gap": "power-efficiency",
+          "why": "把 $\\eta$ 乘在分子上且把 $g$ 写到分母，既把效率关系弄反、量纲也不对；输入功率应比有用功率大，即 $P_{\\text{useful}}/\\eta$。"
+        },
+        "C": {
+          "gap": "power-efficiency",
+          "why": "把效率乘到有用功率上（$\\eta Rgd$），结果比有用功率还小；效率小于 1，输入功率应为有用功率除以 $\\eta$，比有用功率大。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q07",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 7,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "engineering",
+      "subtopic": "角动量守恒与转动动能（收臂）",
+      "syllabus": "B.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "An ice skater is spinning with their arms extended in a fixed position at a constant angular velocity. The ice skater then quickly pulls their arms closer to their body. Frictional effects are negligible.\n\nThree statements are made about the ice skater’s motion.\n\nI. The angular momentum of the ice skater remains constant.\nII. The rotational kinetic energy of the ice skater remains constant.\nIII. The net torque acting on the ice skater is zero.\n\nWhich of the statements are correct?",
+      "figure": {
+        "src": "figures/p1a-2025n-tz3-q07-full.png",
+        "alt": "冰舞者旋转示意图：左图双臂水平伸展、绕竖直虚线轴旋转（上方圆环箭头表示转动方向）；右图双臂收拢抱在胸前，同样绕竖直轴旋转，转动箭头更密。",
+        "caption": "冰舞者伸展与收拢双臂（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "收臂过程中冰面光滑、无外力矩，角动量守恒，I 对；重力与冰面支持力沿竖直转轴方向（或相互抵消），对转轴的外力矩为零，III 对。收臂使转动惯量 $I$ 减小，由 $L=I\\omega$ 恒定知 $\\omega$ 增大；转动动能 $E_k=\\frac{L^2}{2I}$ 随 $I$ 减小而增大（肌肉做功），II 错。因此只有 I、III 正确，选 B。",
+      "tags": [
+        "angular-momentum",
+        "conservation",
+        "rotational-kinetic-energy",
+        "option-b"
+      ],
+      "covers": [
+        "eng-rotation"
+      ],
+      "review_note": "配图（冰舞者伸展/收拢双臂示意图）未自动裁出（draft 无 q07-fig*.png），暂用整题截图作为 figure（p1a-2025n-tz3-q07-full.png）；图仅为情景示意，题干文字已完整给出条件，不影响作答。",
+      "diagnostics": {
+        "A": {
+          "gap": "eng-rotation",
+          "why": "误以为角动量守恒则转动动能也守恒：收臂时 $I$ 减小、$\\omega$ 增大，$E_k=\\frac{L^2}{2I}$ 增大（肌肉做正功），动能不守恒。"
+        },
+        "C": {
+          "gap": "eng-rotation",
+          "why": "把 II、III 判对而漏 I：可能误以为 $\\omega$ 增大说明角动量变化；无外力矩时角动量守恒，$\\omega$ 增大只因 $I$ 减小。同时转动动能并不守恒。"
+        },
+        "D": {
+          "gap": "eng-rotation",
+          "why": "三项全判对：忽略了收臂使 $I$ 减小、$E_k=\\frac{L^2}{2I}$ 增大这一能量变化，误以为转动动能不变。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q08",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 8,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "relativity",
+      "subtopic": "时空图世界线斜率与速度",
+      "syllabus": "A.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Rocket R travels away from an observer on Earth at a speed of $0.80c$. A space–time diagram shows four world lines.\n\nWhat is the correct world line of R in the reference frame of Earth?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1a-2025n-tz3-q08-options.png",
+        "alt": "时空图（整题截图）：纵轴 ct / km（0 到 4），横轴 x / km（−2 到 2），四条过原点的世界线即四个选项：A 向左上方、到 (−2 km, 2.0 km)；B 向左上方更陡、到 (−2 km, 2.5 km)；C 向右上方陡升、到 (2 km, 4.0 km)；D 向右上方平缓、到 (2 km, 1.6 km)。",
+        "caption": "四条世界线 A–D 的时空图（选项，整题截图）"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "地球系中世界线的斜率 $\\frac{\\Delta(ct)}{\\Delta x}=\\frac{c}{v}$。火箭远离地球，若沿 $x$ 负方向运动则 $v=-0.80c$，斜率 $=\\frac{c}{-0.80c}=-1.25$。图中 B 过原点且在 $x=-2.0\\,\\mathrm{km}$ 处 $ct=2.5\\,\\mathrm{km}$，斜率 $=\\frac{2.5}{-2.0}=-1.25$，对应 $v=-0.80c$，选 B。A 的斜率 $-1.0$ 对应 $v=-c$；C 的斜率 $+2.0$ 对应 $v=+0.50c$（方向与速率都不对）；D 的斜率约 $+0.8$ 对应 $v=1.25c$，超过光速，不可能。",
+      "tags": [
+        "spacetime-diagram",
+        "world-line",
+        "relativity",
+        "option-b"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "review_note": "四个选项就是时空图中标出的 A–D 四条世界线（原卷无文字选项），故用整题截图作为 options_image（option_mode=image；p1a-2025n-tz3-q08-options.png）；自动裁图 q08-fig1 顶部把纵轴标签 ct / km 截掉，未采用。",
+      "diagnostics": {
+        "A": {
+          "gap": "relativity-frames",
+          "why": "把世界线斜率直接当成 $v/c$（读成 1.0）或只看到线向左上方就选 A；斜率 1 对应 $v=c$（光速），不是 $0.80c$（应为斜率 1.25）。"
+        },
+        "C": {
+          "gap": "relativity-frames",
+          "why": "把斜率 $+2.0$ 的方向与速率都读错：该线对应 $v=+0.50c$（沿 +x、速率 0.5c）；也可能把 $ct$、$x$ 轴读反而得 $v=0.5c$。"
+        },
+        "D": {
+          "gap": "relativity-frames",
+          "why": "把斜率约 0.8 直接当作 $v/c$，或把 $ct$ 轴与 $x$ 轴读反：该线 $\\frac{\\Delta(ct)}{\\Delta x}\\approx0.8$ 对应 $v=\\frac{c}{0.8}=1.25c$，超过光速，不可能。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q09",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 9,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "relativity",
+      "subtopic": "长度收缩与固有长度",
+      "syllabus": "A.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The fixed distance between Earth and a star measured in Earth’s reference frame is $d_E$. A spaceship travels from Earth to the star at a constant speed of $0.8c$ relative to Earth. The distance between Earth and the star as measured by the spaceship is $d_s$.\n\nWhat is $\\frac{d_s}{d_E}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{3}{5}$",
+        "B": "$\\frac{4}{5}$",
+        "C": "$\\frac{5}{4}$",
+        "D": "$\\frac{5}{3}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "$d_E$ 是地球系中测得的两点间距离，即固有长度。飞船系测得的是长度收缩后的距离：$d_s=\\frac{d_E}{\\gamma}=d_E\\sqrt{1-\\frac{v^2}{c^2}}=d_E\\sqrt{1-0.8^2}=0.6\\,d_E=\\frac35 d_E$，所以 $\\frac{d_s}{d_E}=\\frac35$，选 A。B 是把 $\\sqrt{1-0.8^2}$ 误算成 $0.8$（或直接拿 $v/c=0.8$ 当收缩因子）；C、D 是长度收缩方向用反（$d_s=\\gamma d_E$），其中 $\\gamma=\\frac{1}{\\sqrt{1-0.8^2}}=\\frac53$。",
+      "tags": [
+        "length-contraction",
+        "proper-length",
+        "lorentz-factor",
+        "option-a"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "relativity-frames",
+          "why": "把 $\\sqrt{1-0.8^2}$ 误算成 0.8（或直接拿 $v/c=0.8$ 当收缩因子），得 $\\frac45$；正确收缩因子是 $\\sqrt{0.36}=0.6$。"
+        },
+        "C": {
+          "gap": "relativity-frames",
+          "why": "误把 $\\gamma=\\frac{1}{\\sqrt{1-0.8^2}}$ 算成 $\\frac{1}{0.8}=\\frac54$（把 $v/c$ 当成 $\\sqrt{1-v^2/c^2}$），或长度收缩方向用反。"
+        },
+        "D": {
+          "gap": "relativity-frames",
+          "why": "把公式用反：$d_s=\\gamma d_E=\\frac53 d_E$（$\\gamma=\\frac53$），相当于把飞船系测得的距离当成固有长度而放大；运动系测得的距离应缩短为 $d_E/\\gamma$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q10",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 10,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "热传导速率与杆径的平方关系",
+      "syllabus": "8.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Insulated solid copper rods of different diameters and fixed length are placed in thermal contact with two objects X and Y, maintained at different temperatures $T_X$ and $T_Y$ respectively. The diagram shows the setup with one such rod.\n\nWhich graph shows the variation with rod diameter $d$ of the rate of thermal energy transfer $\\frac{\\Delta Q}{\\Delta t}$ along the rod?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1a-2025n-tz3-q10-options.png",
+        "alt": "整题截图：上方装置图中物体 X（温度 T_X）与 Y（温度 T_Y）之间隔着一根外包绝热层的实心铜棒；下方为四幅选项图，纵轴均为 ΔQ/Δt、横轴均为 d：A 为不随 d 变化的水平直线；B 为过原点、斜率逐渐减小（上凸、趋于饱和）的曲线；C 为过原点、斜率为正的直线；D 为过原点、斜率逐渐增大（下凸、向上弯曲）的曲线。",
+        "caption": "热传导装置与四幅 ΔQ/Δt–d 选项图（A–D，整题截图）"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "热传导速率 $\\frac{\\Delta Q}{\\Delta t}=\\frac{kA(T_Y-T_X)}{L}$。实心圆杆横截面积 $A=\\frac{\\pi d^2}{4}$，所以 $\\frac{\\Delta Q}{\\Delta t}=\\frac{k\\pi(T_Y-T_X)}{4L}\\,d^2\\propto d^2$：图像是过原点、开口向上的抛物线（斜率随 $d$ 增大），选 D。A 把传热速率当成与直径无关（只想到温差、材料和长度）；B 的上凸曲线表示速率随 $d$ 增大而趋于饱和，不符合 $d^2$ 关系；C 的直线对应速率 $\\propto d$，是错把横截面积当成 $\\propto d$。",
+      "tags": [
+        "thermal-conduction",
+        "area-scaling",
+        "graph-shape",
+        "option-d"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "review_note": "选项 A–D 为四幅 ΔQ/Δt–d 图像（装置示意图也在题图中），故用整题截图作为 options_image（option_mode=image；p1a-2025n-tz3-q10-options.png）。自动裁出的 q10-fig1、q10-fig2 只是选项 C、D 两幅小图、并非题干配图，未单独复制。",
+      "diagnostics": {
+        "A": {
+          "gap": "thermal-transfer",
+          "why": "只想到传热速率由温差、材料和长度决定，忘了横截面积 $A=\\frac{\\pi d^2}{4}$ 随直径变化；直径越大传热越快，不可能是水平线。"
+        },
+        "B": {
+          "gap": "thermal-transfer",
+          "why": "把“d 增大传热加快”与“趋于饱和”混在一起（如按 $\\propto\\sqrt d$ 或 $\\propto\\log d$ 想象）；实际 $\\frac{\\Delta Q}{\\Delta t}\\propto d^2$，曲线应下凸、越来越陡。"
+        },
+        "C": {
+          "gap": "thermal-transfer",
+          "why": "把横截面积当成与直径成正比（$A\\propto d$），得直线；实心圆面积 $A=\\frac{\\pi d^2}{4}\\propto d^2$，应为抛物线。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q11",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 11,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "恒定功率加热求比热容",
+      "syllabus": "3.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "$80\\,\\mathrm{g}$ of a liquid are heated with a constant power output of $100\\,\\mathrm{W}$. All the power goes into the liquid. After $60\\,\\mathrm{s}$, the rise in temperature is $50\\,\\mathrm{K}$.\n\nWhat is the specific heat capacity of the liquid in $\\mathrm{J\\,kg^{-1}\\,K^{-1}}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "120",
+        "B": "960",
+        "C": "1200",
+        "D": "1500"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "液体吸收的热量 $Q=Pt=100\\times60=6000\\,\\mathrm{J}$，质量 $m=80\\,\\mathrm{g}=0.080\\,\\mathrm{kg}$。由 $Q=mc\\Delta T$ 得 $c=\\frac{Q}{m\\Delta T}=\\frac{6000}{0.080\\times50}=1500\\,\\mathrm{J\\,kg^{-1}\\,K^{-1}}$，选 D。A 漏掉质量，只用 $6000/50=120$；B 把 80 g 误换算成 $0.125\\,\\mathrm{kg}$（把 80 g 当成 $\\frac18\\,\\mathrm{kg}$），$6000/(0.125\\times50)=960$；C 把 80 g 当成 $0.1\\,\\mathrm{kg}$，$6000/(0.1\\times50)=1200$。",
+      "tags": [
+        "specific-heat-capacity",
+        "thermal-energy",
+        "unit-conversion",
+        "option-d"
+      ],
+      "covers": [
+        "specific-heat-latent"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "specific-heat-latent",
+          "why": "用 $c=Q/\\Delta T=6000/50=120$，漏掉了质量 $m$；比热容定义是单位质量、单位温升吸收的热量。"
+        },
+        "B": {
+          "gap": "specific-heat-latent",
+          "why": "把 80 g 误换算成 $0.125\\,\\mathrm{kg}$（当成 $\\frac18\\,\\mathrm{kg}$），得 $6000/(0.125\\times50)=960$；80 g = 0.08 kg。"
+        },
+        "C": {
+          "gap": "specific-heat-latent",
+          "why": "把 80 g 当成 $0.1\\,\\mathrm{kg}$（或把 $m\\Delta T$ 误算成 5），得 $6000/(0.1\\times50)=1200$；80 g = 0.08 kg，$c=1500\\,\\mathrm{J\\,kg^{-1}\\,K^{-1}}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q12",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 12,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "energy",
+      "subtopic": "行星气候能量平衡与地表辐射",
+      "syllabus": "8.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The energy balance model of a planet’s climate is shown. The reflected and radiated intensities are given in terms of the incident incoming intensity $I$.\n\nWhat is the radiated intensity from the surface of the planet?",
+      "figure": {
+        "src": "figures/p1a-2025n-tz3-q12-full.png",
+        "alt": "行星气候能量平衡示意图：入射强度 I 从太空射向大气层与行星表面；反射回太空的两支为“reflected from atmosphere 0.25I”和“reflected by planet surface 0.15I”；地表向上的粗箭头通向太空，并在大气层处分出一支向下的箭头“radiated by atmosphere 0.10I”指向地表；图中另标有 atmosphere 与 planet surface。",
+        "caption": "行星气候能量平衡模型（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$0.40I$",
+        "B": "$0.50I$",
+        "C": "$0.70I$",
+        "D": "$1.10I$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "以地表为系统：入射 $I$ 中，大气反射 $0.25I$、地表反射 $0.15I$，真正到达并被地表吸收的是 $(1-0.25-0.15)I=0.60I$；大气又向地表辐射 $0.10I$。地表温度稳定时，向外辐射的总强度等于吸收的总强度：$S=0.60I+0.10I=0.70I$，选 C（其中约 $0.60I$ 射向太空、$0.10I$ 被大气吸收后回辐射；太空总出射 $0.25I+0.15I+0.60I=I$，整体收支平衡）。A 把两个反射项相加 $0.25I+0.15I=0.40I$ 当成了地表辐射；B 只算地表射向太空的部分 $0.60I-0.10I=0.50I$，漏掉大气向下回辐射的 $0.10I$；D 重复计入各支路（如 $0.60I+0.25I+0.15I+0.10I=1.10I$），违背能量守恒。",
+      "tags": [
+        "energy-balance",
+        "albedo",
+        "greenhouse-effect",
+        "option-c"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "review_note": "配图（行星气候能量平衡模型示意图）未自动裁出（draft 无 q12-fig*.png），暂用整题截图作为 figure（p1a-2025n-tz3-q12-full.png）；图中 0.25I、0.15I、0.10I 等标注需配合图阅读。",
+      "diagnostics": {
+        "A": {
+          "gap": "thermal-transfer",
+          "why": "把两个反射项直接相加 $0.25I+0.15I=0.40I$ 当作地表辐射；反射回太空的能量没有被地表吸收，不能算作地表向外辐射。"
+        },
+        "B": {
+          "gap": "thermal-transfer",
+          "why": "只算地表射向太空的那部分 $0.60I-0.10I=0.50I$，漏掉大气向下回辐射的 $0.10I$；地表向外辐射的总强度应为 $0.60I+0.10I=0.70I$。"
+        },
+        "D": {
+          "gap": "thermal-transfer",
+          "why": "把入射与各反射/辐射项重复相加（$0.60I+0.25I+0.15I+0.10I=1.10I$），违背能量守恒：稳定时射向太空的总强度只能等于入射 $I$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q13",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 13,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "理想气体压强与分子平均动能",
+      "syllabus": "3.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A rigid vessel of volume $V$ contains $N$ molecules of an ideal monatomic gas. The average kinetic energy of the molecules is $E_k$. What is the pressure in the vessel?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{2N}{3VE_k}$",
+        "B": "$\\frac{2NE_k}{3V}$",
+        "C": "$\\frac{3N}{2VE_k}$",
+        "D": "$\\frac{3NE_k}{2V}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "单原子理想气体分子的平均动能 $E_k=\\frac32 kT$，所以 $kT=\\frac23 E_k$。由理想气体状态方程 $pV=NkT$ 得 $p=\\frac{NkT}{V}=\\frac{2NE_k}{3V}$，选 B。A、C 把 $E_k$ 放到分母，量纲不对（压强不可能与分子平均动能成反比）；D 是把 $E_k=\\frac32 kT$ 解成 $kT=\\frac32 E_k$（没有取倒数），系数错成 $\\frac32$。",
+      "tags": [
+        "kinetic-theory",
+        "ideal-gas-law",
+        "pressure",
+        "option-b"
+      ],
+      "covers": [
+        "kinetic-theory",
+        "ideal-gas-law"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kinetic-theory",
+          "why": "把 $E_k$ 放到分母（如由 $E_k=\\frac32 kT$ 代换 $T$ 时写反），得 $p=\\frac{2N}{3VE_k}$；压强应与平均动能成正比，$E_k$ 应在分子。"
+        },
+        "C": {
+          "gap": "kinetic-theory",
+          "why": "既把 $E_k$ 放在分母又用错系数 $\\frac32$，得 $\\frac{3N}{2VE_k}$；由 $E_k=\\frac32 kT$ 应得 $kT=\\frac23 E_k$，且 $E_k$ 在分子。"
+        },
+        "D": {
+          "gap": "kinetic-theory",
+          "why": "由 $E_k=\\frac32 kT$ 解 $kT$ 时没有取倒数，直接用 $kT=\\frac32 E_k$，得 $p=\\frac{3NE_k}{2V}$；正确应为 $kT=\\frac23 E_k$，系数是 $\\frac23$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q14",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 14,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "凝固相变中内能与分子势能",
+      "syllabus": "3.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A substance changes from a liquid into a solid without a change in temperature.\n\nWhat is true about the internal energy of the substance and the total intermolecular potential energy of the substance when this phase change occurs?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Internal energy: decrease; total intermolecular potential energy: decrease",
+        "B": "Internal energy: no change; total intermolecular potential energy: decrease",
+        "C": "Internal energy: decrease; total intermolecular potential energy: no change",
+        "D": "Internal energy: no change; total intermolecular potential energy: no change"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "凝固时温度不变，分子平均动能不变；但液体变为固体时分子排列更紧密、分子间势能减小（过程放热）。内能 = 分子动能 + 分子势能，故内能减小，总分子势能也减小，选 A。B、D 认为内能不变，只盯着温度不变而忽略放出的潜热使分子势能减小；C 认为分子势能不变，与凝固时分子间作用增强、势能降低相矛盾。",
+      "tags": [
+        "phase-change",
+        "internal-energy",
+        "intermolecular-potential",
+        "option-a"
+      ],
+      "covers": [
+        "specific-heat-latent"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "specific-heat-latent",
+          "why": "以为温度不变内能就不变、分子势能减小；温度只决定分子平均动能，凝固放热使分子势能减小，内能必然减小。"
+        },
+        "C": {
+          "gap": "specific-heat-latent",
+          "why": "以为温度不变则分子势能也不变，只把内能判为减小；实际上内能减小正来自分子势能减小（分子由较松散的液体排列变为紧密规则的固体排列）。"
+        },
+        "D": {
+          "gap": "specific-heat-latent",
+          "why": "把“温度不变”等同于“内能不变”和“分子势能不变”，忽略凝固是放热过程：分子平均动能不变，但分子势能减小，内能减小。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q15",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 15,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "engineering",
+      "subtopic": "玻尔兹曼熵公式与微观状态数",
+      "syllabus": "B.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The entropy of a system is $S$, and the number of possible microstates is $\\Omega$. What is the number of possible microstates for a system of entropy $\\frac{S}{2}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{\\Omega}{2}$",
+        "B": "$\\frac{\\sqrt{\\Omega}}{2}$",
+        "C": "$\\sqrt{\\Omega}$",
+        "D": "$\\Omega^{2}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "玻尔兹曼熵公式 $S=k\\ln\\Omega$，即 $\\Omega=e^{S/k}$。当熵变为 $\\frac S2$ 时，$\\Omega'=e^{\\frac{S/2}{k}}=e^{\\frac{S}{2k}}=\\left(e^{S/k}\\right)^{1/2}=\\sqrt{\\Omega}$，选 C。A 误把熵减半当成状态数减半；B 开方后又多除了 2；D 把“熵减半”误对应到状态数平方（$\\Omega^2$ 对应的熵是 $2S$，方向反了）。",
+      "tags": [
+        "entropy",
+        "microstates",
+        "boltzmann-relation",
+        "option-c"
+      ],
+      "covers": [
+        "eng-thermo"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "eng-thermo",
+          "why": "把微观状态数与熵当成正比，熵减半就状态数减半得 $\\frac{\\Omega}{2}$；$S=k\\ln\\Omega$ 是对数关系，熵减半对应开方。"
+        },
+        "B": {
+          "gap": "eng-thermo",
+          "why": "开方后又误多除以 2 得 $\\frac{\\sqrt\\Omega}{2}$；$e^{S/(2k)}=\\sqrt{\\Omega}$，前面不应出现系数 $\\frac12$。"
+        },
+        "D": {
+          "gap": "eng-thermo",
+          "why": "把 $S/2$ 与 $\\Omega^2$ 对应（方向弄反）：$S'=k\\ln(\\Omega^2)=2k\\ln\\Omega=2S$；熵减半应把状态数开方。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q16",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 16,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "engineering",
+      "subtopic": "卡诺效率随冷源温度的变化",
+      "syllabus": "B.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The Carnot efficiency of a heat engine is $0.4$ when the cold reservoir temperature is $T_c$. The hot reservoir is held at a constant temperature. What is the Carnot efficiency when the cold reservoir temperature is $\\frac{T_c}{2}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "0.2",
+        "B": "0.3",
+        "C": "0.7",
+        "D": "0.8"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "卡诺效率 $\\eta=1-\\frac{T_c}{T_h}$。由初始 $0.4=1-\\frac{T_c}{T_h}$ 得 $\\frac{T_c}{T_h}=0.6$。冷源温度减半为 $\\frac{T_c}{2}$ 时 $\\frac{T_c/2}{T_h}=0.3$，故 $\\eta'=1-0.3=0.7$，选 C。A 误以为效率与 $T_c$ 成正比，把 $0.4$ 直接减半；B 把 $\\frac{T_c}{T_h}=0.6$ 减半得 $0.3$ 后就直接当作效率（漏掉 $1-$）；D 误以为冷源温度减半、效率就与 $T_c$ 成反比地加倍（$0.4\\times2=0.8$）。",
+      "tags": [
+        "carnot-engine",
+        "efficiency",
+        "thermodynamics",
+        "option-c"
+      ],
+      "covers": [
+        "eng-thermo"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "eng-thermo",
+          "why": "误以为效率与 $T_c$ 成正比：冷源温度减半效率也减半（$0.4/2=0.2$）；由 $\\eta=1-\\frac{T_c}{T_h}$，$T_c$ 降低使温差增大、效率升高。"
+        },
+        "B": {
+          "gap": "eng-thermo",
+          "why": "把 $\\frac{T_c}{T_h}=0.6$ 减半得 $0.3$ 后直接当成新效率，漏掉了 $\\eta=1-\\frac{T_c}{T_h}$ 中的 $1-$；新效率应为 $1-0.3=0.7$。"
+        },
+        "D": {
+          "gap": "eng-thermo",
+          "why": "误以为冷源温度减半效率就成反比加倍（$0.4\\times2=0.8$）；卡诺效率是 $1-\\frac{T_c}{T_h}$，与 $T_c$ 不成反比。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q17",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 17,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "并联电阻的电流分配与节点电流",
+      "syllabus": "5.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "In the circuit shown, the cell has negligible internal resistance.\n\nWhich equation is correct?",
+      "figure": {
+        "src": "figures/p1a-2025n-tz3-q17-full.png",
+        "alt": "电路图：电池在右侧竖直支路（上端为正极），电流 I₁ 从电池向上流出；顶部节点分两路：一路向左经电阻 R 后沿左侧导线向下（标 I₃），另一路向下经中间竖直支路的电阻 3R（标 I₂）；两路在底部节点汇合回到电池。即 R 与 3R 并联在电池两端。",
+        "caption": "含 R 与 3R 的并联电路（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$I_1=4(I_2+I_3)$",
+        "B": "$I_1=4I_2$",
+        "C": "$I_3=4I_2$",
+        "D": "$I_3=\\frac{4I_1}{3}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "电池内阻可忽略，R 与 3R 并联在电池两端、电压相同：$I_3R=I_2(3R)$，故 $I_3=3I_2$。由节点电流 $I_1=I_2+I_3=4I_2$，选 B。A 把 $I_1$ 误当成支路电流之和的 4 倍（节点电流应为 $I_1=I_2+I_3$）；C 把并联分流比弄错，写成 $I_3=4I_2$（应为 $I_3=3I_2$）；D 把比例颠倒——由 $I_1=4I_2$、$I_3=3I_2$ 应得 $I_3=\\frac34 I_1$，而不是 $\\frac43 I_1$。",
+      "tags": [
+        "parallel-circuits",
+        "current-divider",
+        "kirchhoff",
+        "option-b"
+      ],
+      "covers": [
+        "circuit-analysis"
+      ],
+      "review_note": "自动裁图 q17-fig1 顶部把电阻标注 R 截掉大半，图不完整，故改用整题截图作为 figure（p1a-2025n-tz3-q17-full.png）。",
+      "diagnostics": {
+        "A": {
+          "gap": "circuit-analysis",
+          "why": "把 $I_1$ 当成支路电流之和的 4 倍：写 $I_1=4(I_2+I_3)$；节点电流本身是 $I_1=I_2+I_3$，由 $I_3=3I_2$ 才有 $I_1=4I_2$。"
+        },
+        "C": {
+          "gap": "circuit-analysis",
+          "why": "把并联分流比弄错：误以为 3R 支路电流是 R 支路的 4 倍；并联电压相同，电流与电阻成反比，$I_3=3I_2$，大电阻 3R 中电流反而小。"
+        },
+        "D": {
+          "gap": "circuit-analysis",
+          "why": "比例关系用反：由 $I_3=3I_2$ 与 $I_1=4I_2$ 应得 $I_3=\\frac34 I_1$；写成 $\\frac43 I_1$ 相当于把 $I_1/I_3$ 颠倒了。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q18",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 18,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "a–x 图像斜率与简谐运动频率",
+      "syllabus": "4.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "An object undergoes simple harmonic motion with frequency $f$. The graph shows the variation of its acceleration with displacement.\n\nWhat is the value of $f^2$ in $\\mathrm{s^{-2}}$?",
+      "figure": {
+        "src": "figures/p1a-2025n-tz3-q18-full.png",
+        "alt": "a–x 图像：纵轴为 acceleration / m s⁻²（−4 到 4），横轴为 displacement / m（−0.2 到 0.2）。图线为过原点、斜率为负的直线，经过 (−0.2 m, 4 m s⁻²) 与 (0.2 m, −4 m s⁻²)。",
+        "caption": "加速度随位移变化的图像（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{5}{\\pi^{2}}$",
+        "B": "$\\frac{5}{\\pi}$",
+        "C": "$\\frac{100}{\\pi^{2}}$",
+        "D": "$\\frac{100}{\\pi}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "简谐运动 $a=-\\omega^2 x$，a–x 图线斜率 $=-\\omega^2$。由图 $\\omega^2=\\frac{4}{0.2}=20\\,\\mathrm{s^{-2}}$。又 $\\omega=2\\pi f$，故 $f^2=\\frac{\\omega^2}{4\\pi^2}=\\frac{20}{4\\pi^2}=\\frac{5}{\\pi^2}\\,\\mathrm{s^{-2}}$，选 A。B 把 $f^2=\\frac{\\omega^2}{4\\pi^2}$ 的分母写成 $4\\pi$（漏掉 $\\pi$ 的平方）；C 把斜率 20 直接当成 $\\omega$ 再算 $\\frac{\\omega^2}{4\\pi^2}=\\frac{400}{4\\pi^2}=\\frac{100}{\\pi^2}$；D 既把斜率当 $\\omega$ 又把分母的 $\\pi^2$ 写成 $\\pi$。",
+      "tags": [
+        "shm",
+        "acceleration-displacement-graph",
+        "angular-frequency",
+        "option-a"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "review_note": "自动裁图 q18-fig1 把纵轴标题 acceleration / m s⁻² 截掉（只剩右侧 displacement / m），图不完整，故改用整题截图作为 figure（p1a-2025n-tz3-q18-full.png）。",
+      "diagnostics": {
+        "B": {
+          "gap": "shm",
+          "why": "把 $f^2=\\frac{\\omega^2}{4\\pi^2}$ 的分母写成 $4\\pi$（漏掉 $\\pi^2$），得 $\\frac{20}{4\\pi}=\\frac5\\pi$；$\\omega=2\\pi f$ 平方后分母应为 $4\\pi^2$。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "把 a–x 图斜率 20 直接当成 $\\omega$（实际斜率 $=-\\omega^2$，应先开方得 $\\omega=\\sqrt{20}$），于是 $f^2=\\frac{400}{4\\pi^2}=\\frac{100}{\\pi^2}$。"
+        },
+        "D": {
+          "gap": "shm",
+          "why": "既把斜率 20 当成 $\\omega$，又把分母的 $\\pi^2$ 写成 $\\pi$：$\\frac{400}{4\\pi}=\\frac{100}{\\pi}$；正确为 $\\omega^2=20$、$f^2=\\frac{20}{4\\pi^2}=\\frac5{\\pi^2}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q19",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 19,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "简谐运动能量分配与速度",
+      "syllabus": "4.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A mass oscillating vertically on a spring undergoes simple harmonic motion with amplitude $X$, total energy $E$ and maximum speed $v_{\\max}$.\n\nWhat is correct about the elastic potential energy $E_H$ and speed $v$ when the displacement is $\\frac{X}{2}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$E_H<\\frac{E}{2}$; $v>\\frac{v_{\\max}}{2}$",
+        "B": "$E_H<\\frac{E}{2}$; $v<\\frac{v_{\\max}}{2}$",
+        "C": "$E_H>\\frac{E}{2}$; $v>\\frac{v_{\\max}}{2}$",
+        "D": "$E_H>\\frac{E}{2}$; $v<\\frac{v_{\\max}}{2}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "位移 $x=\\frac X2$ 时，弹性势能 $E_H=\\frac12 kx^2=\\frac12 k\\left(\\frac X2\\right)^2=\\frac14\\cdot\\frac12 kX^2=\\frac E4<\\frac E2$。总能量 $E=\\frac12 kX^2=\\frac12 mv_{\\max}^2$，由能量守恒 $\\frac12 mv^2=E-E_H=\\frac34 E$，故 $v=\\sqrt{\\frac34}\\,v_{\\max}\\approx0.87\\,v_{\\max}>\\frac{v_{\\max}}{2}$，选 A。B 势能判断正确，但误把速度按位移线性减半；C、D 把动能与势能弄反（$x=\\frac X2$ 处动能占 $\\frac34 E$、势能只占 $\\frac14 E$），误判 $E_H>\\frac E2$。",
+      "tags": [
+        "shm",
+        "energy-conservation",
+        "elastic-potential-energy",
+        "option-a"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "shm",
+          "why": "势能判对但误以为速度随位移线性减小：$x=\\frac X2$ 时以为 $v=\\frac{v_{\\max}}{2}$ 或更小；实际 $v=\\sqrt{1-\\left(\\frac{x}{X}\\right)^2}\\,v_{\\max}=\\frac{\\sqrt3}{2}v_{\\max}\\approx0.87v_{\\max}$。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "把动能与势能弄反：$x=\\frac X2$ 处动能占 $\\frac34E>\\frac E2$、弹性势能只有 $\\frac14E<\\frac E2$，误把较大的动能当成弹性势能；速度判断是对的。"
+        },
+        "D": {
+          "gap": "shm",
+          "why": "把动能当势能而误判 $E_H>\\frac E2$，又把速度误当成随位移按比例减半（$v<\\frac{v_{\\max}}{2}$）；$x=\\frac X2$ 处 $E_H=\\frac E4$、$v\\approx0.87v_{\\max}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q20",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 20,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "声波折射时的波长与频率",
+      "syllabus": "4.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A sound wave in air is directed towards a water boundary, and part of it is refracted.\n\nThree statements are made about the refracted wave compared to the incident wave.\n\nI. The wavelength is different.\nII. The amplitude is different.\nIII. The frequency is different.\n\nWhich of the statements are correct?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "波从空气进入水中，频率由波源决定、跨越界面不变，III 错；波速改变（水中声速比空气中大），由 $v=f\\lambda$ 知波长改变，I 对；部分波被反射、透射能量减少，且两介质声阻抗不同，透射波振幅改变，II 对。因此 I、II 正确，选 A。",
+      "tags": [
+        "refraction",
+        "wave-properties",
+        "frequency",
+        "amplitude",
+        "option-a"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "wave-basics",
+          "why": "以为折射时波长不变而频率改变：频率由波源决定、跨界面不变，改变的是波速和波长（$v=f\\lambda$）；同时漏掉振幅也会因部分反射而改变。"
+        },
+        "C": {
+          "gap": "wave-basics",
+          "why": "把振幅不变当作必然（漏掉 II），又误以为折射会改变频率；部分能量被反射、透射波振幅不同，而频率不变。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "把三个都判对：误以为频率随介质改变（或随波速改变）；频率只由波源决定，折射时保持不变。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [
+    8,
+    10
+  ],
+  "note": "2025 November Paper 1A (HL) TZ3，q01–q20（part A）。答案以官方 mark scheme 为准（answer_source=official），20 题均与独立推导一致。q03、q07、q12、q17、q18 的自动裁图缺失或不完整，figure 暂用整题截图（<session>-qNN-full.png）并在各题 review_note 说明；q08 的四个选项即时空图中 A–D 四条世界线、q10 选项为四幅 ΔQ/Δt–d 图（装置示意图也在题图中），两题用整题截图作 options_image（option_mode=image，image_option_questions=[8,10]）。"
+}

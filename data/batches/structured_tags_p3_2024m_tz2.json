@@ -1,0 +1,395 @@
+{
+  "items": [
+    {
+      "session": "p3-2024m-tz2",
+      "number": 1,
+      "topic": "measurement",
+      "subtopic": "悬杆摆动周期与图像分析",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "summary": "探究摆杆周期与球间距的关系，检验T∝d假设，求常数A的单位并画T随m变化图。",
+      "tags": [
+        "摆动周期",
+        "图像分析",
+        "控制变量",
+        "单位量纲"
+      ],
+      "covers": [
+        "graph-analysis",
+        "units-si"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 2,
+      "topic": "measurement",
+      "subtopic": "冰熔化潜热测量与误差分析",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "summary": "由冰水混合量热数据求水的熔化潜热及绝对不确定度，并分析忽略容器质量的影响。",
+      "tags": [
+        "熔化潜热",
+        "不确定度传递",
+        "有效数字",
+        "系统误差"
+      ],
+      "covers": [
+        "uncertainty",
+        "sig-figs",
+        "specific-heat-latent"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 3,
+      "topic": "relativity",
+      "subtopic": "参考系变换与速度合成",
+      "syllabus": "A.2",
+      "difficulty": 3,
+      "summary": "在电子参考系中解释磁场偏转，用相对论速度合成求第二电子相对速度，并说明范式转变。",
+      "tags": [
+        "相对论速度合成",
+        "电磁场变换",
+        "惯性参考系",
+        "范式转变"
+      ],
+      "covers": [
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 4,
+      "topic": "relativity",
+      "subtopic": "长度收缩与信号追及时间",
+      "syllabus": "A.2",
+      "difficulty": 4,
+      "summary": "飞船以0.4c飞往火星，求飞船参考系中的距离，并求无线电信号追上飞船所需的时间。",
+      "tags": [
+        "长度收缩",
+        "信号追及",
+        "相对论运动学",
+        "时间膨胀"
+      ],
+      "covers": [
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 5,
+      "topic": "relativity",
+      "subtopic": "时空间图与同时性的相对性",
+      "syllabus": "A.3",
+      "difficulty": 5,
+      "summary": "时空间图上求Q速度、补画x′轴，判断事件先后与同时性，并解释A、D光同时到达Q。",
+      "tags": [
+        "时空间图",
+        "洛伦兹变换",
+        "同时性",
+        "光信号"
+      ],
+      "covers": [
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 6,
+      "topic": "relativity",
+      "subtopic": "相对论能量动量与守恒",
+      "syllabus": "A.4",
+      "difficulty": 4,
+      "summary": "由两π介子的动能与静能求总能量和总动量，再用能量动量守恒计算K介子的静质量。",
+      "tags": [
+        "相对论能量",
+        "能量-动量关系",
+        "动量守恒",
+        "静质量"
+      ],
+      "covers": [
+        "relativity-energy"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 7,
+      "topic": "relativity",
+      "subtopic": "等效原理与GPS时钟修正",
+      "syllabus": "A.5",
+      "difficulty": 3,
+      "summary": "陈述等效原理，并从广义相对论角度解释GPS卫星时钟为何需要相对论修正。",
+      "tags": [
+        "等效原理",
+        "广义相对论",
+        "引力时间膨胀",
+        "GPS"
+      ],
+      "covers": [
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 8,
+      "topic": "engineering",
+      "subtopic": "转动惯量与定轴转动动力学",
+      "syllabus": "B.1",
+      "difficulty": 4,
+      "summary": "求双叶片螺旋桨的转动惯量，并由恒力矩求达到额定角速度的时间、转数与制动力矩。",
+      "tags": [
+        "转动惯量",
+        "平行轴定理",
+        "力矩",
+        "角加速度",
+        "转动运动学"
+      ],
+      "covers": [
+        "eng-rotation"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 9,
+      "topic": "engineering",
+      "subtopic": "热力学循环与熵变分析",
+      "syllabus": "B.2",
+      "difficulty": 4,
+      "summary": "单原子理想气体两等压两绝热循环：求状态参量，判断各步Q、ΔU、W符号并分析熵变。",
+      "tags": [
+        "热力学循环",
+        "绝热过程",
+        "等压过程",
+        "热力学第一定律",
+        "熵"
+      ],
+      "covers": [
+        "eng-thermo"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 10,
+      "topic": "engineering",
+      "subtopic": "斯托克斯阻力与层流判据",
+      "syllabus": "B.3",
+      "difficulty": 3,
+      "summary": "由气泡匀速上升证明v=2ρgR²/9η，求液体黏度并用雷诺数判断是否层流。",
+      "tags": [
+        "斯托克斯定律",
+        "黏度",
+        "雷诺数",
+        "层流"
+      ],
+      "covers": [
+        "eng-fluids"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 11,
+      "topic": "engineering",
+      "subtopic": "阻尼振动与品质因数Q",
+      "syllabus": "B.4",
+      "difficulty": 3,
+      "summary": "由秋千一次全振动后的高度衰减求Q因子，画前两次振动h–t图并估算15 s时高度。",
+      "tags": [
+        "阻尼振动",
+        "品质因数",
+        "振幅衰减",
+        "振动图像"
+      ],
+      "covers": [
+        "shm"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 12,
+      "topic": "imaging",
+      "subtopic": "凸凹透镜成像与组合光路",
+      "syllabus": "C.1",
+      "difficulty": 4,
+      "summary": "求凸、凹透镜成半高像时的物距并作光路图，再补画光线说明组合透镜所成虚像正立。",
+      "tags": [
+        "凸透镜",
+        "凹透镜",
+        "光路图",
+        "放大率",
+        "组合透镜"
+      ],
+      "covers": [
+        "imaging-optics"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 13,
+      "topic": "imaging",
+      "subtopic": "望远镜放大率与反射镜结构",
+      "syllabus": "C.2",
+      "difficulty": 3,
+      "summary": "由物镜焦距与月球张角求目镜焦距，并说明反射望远镜色差小及牛顿、卡塞格林光路差异。",
+      "tags": [
+        "折射望远镜",
+        "角放大率",
+        "反射望远镜",
+        "色差",
+        "卡塞格林光路"
+      ],
+      "covers": [
+        "imaging-instruments"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 14,
+      "topic": "imaging",
+      "subtopic": "光纤色散与脉冲展宽",
+      "syllabus": "C.3",
+      "difficulty": 4,
+      "summary": "说明色散对光纤中光传输的影响，并由折射率差异与光纤长度求最短接收脉冲宽度。",
+      "tags": [
+        "光纤",
+        "色散",
+        "脉冲展宽",
+        "折射率"
+      ],
+      "covers": [
+        "imaging-optics"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 15,
+      "topic": "imaging",
+      "subtopic": "X射线衰减与图像对比度",
+      "syllabus": "C.4",
+      "difficulty": 4,
+      "summary": "比较20与100 keV X射线对比度，求1mm骨及双层肌骨强度比并作衰减图。",
+      "tags": [
+        "X射线衰减",
+        "对比度",
+        "半价层",
+        "吸收系数",
+        "指数衰减"
+      ],
+      "covers": [
+        "imaging-techniques"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 16,
+      "topic": "imaging",
+      "subtopic": "超声成像频率选择与耦合",
+      "syllabus": "C.4",
+      "difficulty": 3,
+      "summary": "解释深部选2.5 MHz、浅表选15 MHz原因，并说明耦合剂匹配声阻抗的作用。",
+      "tags": [
+        "超声成像",
+        "分辨率",
+        "衰减",
+        "声阻抗匹配",
+        "耦合剂"
+      ],
+      "covers": [
+        "imaging-techniques"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 17,
+      "topic": "astrophysics",
+      "subtopic": "太阳光谱、行星轨道与核合成",
+      "syllabus": "D.1/D.2",
+      "difficulty": 3,
+      "summary": "说明太阳元素光谱鉴定，用维恩定律求峰值波长，比较行星与彗星轨道并概述重元素形成。",
+      "tags": [
+        "太阳光谱",
+        "维恩位移定律",
+        "行星与彗星",
+        "核合成",
+        "重元素"
+      ],
+      "covers": [
+        "astro-stars"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 18,
+      "topic": "astrophysics",
+      "subtopic": "双星、赫罗图与Ia型超新星",
+      "syllabus": "D.1/D.2/D.3",
+      "difficulty": 5,
+      "summary": "求半人马αA的距离、亮度与质量，画赫罗图演化路径，比较主序寿命并联系Ia超新星。",
+      "tags": [
+        "视差",
+        "视亮度",
+        "质光关系",
+        "赫罗图",
+        "Ia型超新星"
+      ],
+      "covers": [
+        "astro-stars",
+        "astro-cosmology"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 19,
+      "topic": "astrophysics",
+      "subtopic": "宇宙微波背景与大爆炸证据",
+      "syllabus": "D.3",
+      "difficulty": 3,
+      "summary": "说明CMB辐射的特征及其对大爆炸模型的意义，再举出并解释另一条大爆炸证据。",
+      "tags": [
+        "宇宙微波背景",
+        "大爆炸",
+        "红移",
+        "轻元素丰度"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 20,
+      "topic": "astrophysics",
+      "subtopic": "红移与宇宙尺度因子",
+      "syllabus": "D.3",
+      "difficulty": 2,
+      "summary": "利用红移与尺度因子的关系，证明红移7.5的类星体发光时宇宙约为当前大小的12%。",
+      "tags": [
+        "红移",
+        "尺度因子",
+        "类星体",
+        "宇宙膨胀"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ]
+    },
+    {
+      "session": "p3-2024m-tz2",
+      "number": 21,
+      "topic": "astrophysics",
+      "subtopic": "宇宙命运模型与暗能量",
+      "syllabus": "D.3",
+      "difficulty": 3,
+      "summary": "由宇宙尺度因子演化图判断B线对应临界密度，并指出暗能量对应加速膨胀的D线。",
+      "tags": [
+        "临界密度",
+        "暗能量",
+        "宇宙命运",
+        "加速膨胀"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ]
+    }
+  ],
+  "review_note": "题数核对：draft/p3-2024m-tz2/draft.json 实为 21 题（number 1–21），不是 20 题。已逐张核对页面图：Q20（类星体红移 7.5，[2] 分，q20-p1.png）与 Q21（宇宙命运模型图，4 分，q21-p1.png）均为独立真题；且四个选项各自总分均为 30（A: 6+6+8+7+3；B: 10+10+6+4；C: 11+5+4+6+4；D: 6+13+5+2+4），只有计入 Q20、Q21 时 Option D 才与 A/B/C 同为 30 分，故本批次含全部 21 题（1–21），未丢弃 Q21。draft 中 Q20 的 total_marks=0、parts=[] 属抽取缺漏，raw_text 与页面图均显示 [2] 分，difficulty 按 2 分单公式题记为 2。\n映射说明：Q1 为 Section A 测量/数据分析题（控制变量、图像检验 T∝d、由 T²=Amd²+B 求 A 的基本 SI 单位、画 T–m 图），topic=measurement，covers=[graph-analysis, units-si]，未强行加 shm；Q2 同 TZ1 Q2 归 measurement（1.2），covers 含 specific-heat-latent。Q7（GPS 等效原理与广义相对论修正）taxonomy 无专属 GR gap，沿用 TZ1 Q7 做法映射到 relativity-frames。Q11 为 Option B 的 B.4 阻尼振动/Q 因子，沿用 TZ1 Q12 先例用 shm。Q14 光纤色散/脉冲展宽无专属 gap，沿用 TZ1 Q15 用 imaging-optics。Q17 主体为 D.1（维恩定律）与 D.2（太阳光谱），(d) 重元素形成属 D.4 核合成，syllabus 取主节 D.1/D.2。Q18 横跨 D.1（视差、视亮度、质光关系）、D.2（赫罗图与演化、主序寿命）与 D.3（Ia 型超新星作标准烛光测距），syllabus 记 D.1/D.2/D.3，covers 用 astro-stars + astro-cosmology。Q21（临界密度、暗能量、宇宙命运）按 TZ1 对临界密度/暗物质的处理归 D.3，covers=astro-cosmology。"
+}

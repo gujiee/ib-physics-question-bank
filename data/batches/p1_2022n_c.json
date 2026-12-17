@@ -1,0 +1,497 @@
+{
+  "questions": [
+    {
+      "id": "p1-2022n-q24",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 24,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "聚变与裂变的比结合能",
+      "syllabus": "7.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A fusion reaction of one nucleus of hydrogen-2 and one nucleus of hydrogen-3 converts $0.019\\ \\mathrm{u}$ to energy. A fission reaction of one nucleus of uranium-235 converts a mass of $0.190\\ \\mathrm{u}$ to energy.\n\nWhat is the ratio $\\frac{\\text{specific energy of this fusion of hydrogen}}{\\text{specific energy of this fission of uranium}}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "0.1",
+        "B": "0.2",
+        "C": "5",
+        "D": "10"
+      },
+      "answer": "C",
+      "explanation": "比结合能要按参与的核子数归一。聚变每次释放 $0.019\\ \\mathrm{u}$，涉及氘的 2 个加氚的 3 个共 5 个核子，故 $\\frac{0.019}{5}=3.8\\times10^{-3}\\ \\mathrm{u}$ 每核子；裂变每次释放 $0.190\\ \\mathrm{u}$，涉及 235 个核子，故 $\\frac{0.190}{235}=8.1\\times10^{-4}\\ \\mathrm{u}$ 每核子。两者之比 $\\frac{3.8\\times10^{-3}}{8.1\\times10^{-4}}\\approx4.7$，最接近 5，选 C。",
+      "tags": [
+        "fusion",
+        "fission",
+        "specific-energy",
+        "binding-energy"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "直接用总质量亏损作比 $\\frac{0.019}{0.190}\\approx0.1$，忘了比结合能必须按核子数归一。"
+        },
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "先算出 0.1，再乘以 2（误以为聚变只涉及 2 个核子），凑成 0.2。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "只按氘的 2 个核子归一：$\\frac{0.019/2}{0.190/235}\\approx12$，取成 10。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q25",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 25,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "energy",
+      "subtopic": "风能功率与抽水效率",
+      "syllabus": "8.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Water is to be pumped through a vertical height difference of $12.5\\ \\mathrm{m}$. The pump is driven by a wind turbine that has an efficiency of 50 % and an area swept by the blades of $100\\ \\mathrm{m^{2}}$. The average wind speed is $5.0\\ \\mathrm{m\\,s^{-1}}$ and the air density is $1.2\\ \\mathrm{kg\\,m^{-3}}$.\n\nWhat is the maximum mass of water that can be pumped every second?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$3\\ \\mathrm{kg}$",
+        "B": "$30\\ \\mathrm{kg}$",
+        "C": "$60\\ \\mathrm{kg}$",
+        "D": "$120\\ \\mathrm{kg}$"
+      },
+      "answer": "B",
+      "explanation": "风吹过叶片扫过面积的动能通量为 $P=\\frac{1}{2}\\rho Av^{3}=\\frac{1}{2}\\times1.2\\times100\\times5.0^{3}=7500\\ \\mathrm{W}$，效率 50 % 后可用功率为 $3750\\ \\mathrm{W}$。每秒把质量 $m$ 的水提升 $h$ 做功 $mgh=\\frac{P}{1\\ \\mathrm{s}}$，故 $m=\\frac{3750}{9.8\\times12.5}\\approx31\\ \\mathrm{kg}$，选 B（30 kg）。",
+      "tags": [
+        "wind-turbine",
+        "efficiency",
+        "gravitational-potential-energy"
+      ],
+      "covers": [
+        "energy-sources",
+        "power-efficiency"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "power-efficiency",
+          "why": "量级错位：把 $\\rho A v^{3}$ 的 7500 W 又按面积（或密度）多除一次，结果小 10 倍。"
+        },
+        "C": {
+          "gap": "power-efficiency",
+          "why": "漏掉动能通量里的 $\\frac{1}{2}$，功率算成 $15000\\ \\mathrm{W}$，于是得到 60 kg。"
+        },
+        "D": {
+          "gap": "power-efficiency",
+          "why": "既漏 $\\frac{1}{2}$ 又漏效率 50 %，直接用 $15000\\ \\mathrm{W}$ 提升水，得到 120 kg。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q26",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 26,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "黑体辐射峰值波长",
+      "syllabus": "8.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The electromagnetic spectrum radiated by a black body at temperature $T$ shows a peak at wavelength $\\lambda_{\\mathrm{p}}$.\n\nWhat is the variation of $\\lambda_{\\mathrm{p}}$ with $T$?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {},
+      "options_image": {
+        "src": "figures/p1-2022n-q26-options.png",
+        "alt": "四个选项的图象：峰值波长随温度变化的四种曲线（A 为反比型下降曲线，B 为上升直线，C 为下降直线，D 为先升后降的峰形曲线）"
+      },
+      "answer": "A",
+      "explanation": "维恩位移定律给出 $\\lambda_{\\mathrm{p}}=\\frac{b}{T}$，峰值波长与温度成反比。$T$ 增大时 $\\lambda_{\\mathrm{p}}$ 按 $\\frac{1}{T}$ 减小，曲线是单调下降且越来越平缓的双曲线形状，对应 A。B 表示正比增大，C 表示线性减小，D 把黑体谱（强度随波长有峰值）的形状画到了 $\\lambda_{\\mathrm{p}}$–$T$ 图上，都不对。",
+      "tags": [
+        "black-body",
+        "wien-law",
+        "peak-wavelength"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "thermal-transfer",
+          "why": "把 $\\lambda_{\\mathrm{p}}\\propto\\frac{1}{T}$ 记成 $\\lambda_{\\mathrm{p}}\\propto T$，画成上升直线。"
+        },
+        "C": {
+          "gap": "thermal-transfer",
+          "why": "知道温度升高峰值波长减小，但画成线性下降，混淆了反比与线性关系。"
+        },
+        "D": {
+          "gap": "thermal-transfer",
+          "why": "把黑体辐射谱（强度随波长先升后降）的曲线形状套到 $\\lambda_{\\mathrm{p}}$–$T$ 图上。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q27",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 27,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "薄膜干涉的相位突变",
+      "syllabus": "9.3",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "A ray of white light is normally incident on a thin layer of oil on water. The refractive index of oil is $\\frac{3}{2}$ and the refractive index of water is $\\frac{4}{3}$.\n\nThe wavelength of violet light in air is $\\lambda_{\\mathrm{v}}$.\n\nWhat is the minimum thickness of the thin layer of oil so that the colour of the reflected light is violet?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{\\lambda_{\\mathrm{v}}}{6}$",
+        "B": "$\\frac{3\\lambda_{\\mathrm{v}}}{4}$",
+        "C": "$\\frac{\\lambda_{\\mathrm{v}}}{2}$",
+        "D": "$\\frac{\\lambda_{\\mathrm{v}}}{3}$"
+      },
+      "answer": "A",
+      "explanation": "空气到油 $n$ 由 1 增到 $\\frac{3}{2}$，第一界面反射有 $\\pi$ 的相位突变；油到水 $n$ 由 $\\frac{3}{2}$ 减到 $\\frac{4}{3}$，第二界面反射无突变，故两束反射光的净相位差为 $\\pi$。相长干涉条件为 $2nt=\\left(m+\\frac{1}{2}\\right)\\lambda$，最小厚度取 $m=0$：$t=\\frac{\\lambda}{4n}=\\frac{\\lambda_{\\mathrm{v}}}{4\\times1.5}=\\frac{\\lambda_{\\mathrm{v}}}{6}$，选 A。",
+      "tags": [
+        "thin-film",
+        "interference",
+        "phase-change",
+        "refractive-index"
+      ],
+      "covers": [
+        "superposition-interference"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "superposition-interference",
+          "why": "把最小厚度取成第 2 级 $2nt=\\frac{3}{2}\\lambda$，又忽略油的折射率，得 $\\frac{3\\lambda_{\\mathrm{v}}}{4}$。"
+        },
+        "C": {
+          "gap": "superposition-interference",
+          "why": "忽略油的折射率（用真空中波长）且认为两界面相位变化相同，取 $2t=\\lambda$，得 $\\frac{\\lambda_{\\mathrm{v}}}{2}$。"
+        },
+        "D": {
+          "gap": "superposition-interference",
+          "why": "以为两次反射都有 $\\pi$ 突变、净相位差为零，取 $2nt=\\lambda$，得 $\\frac{\\lambda_{\\mathrm{v}}}{3}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q28",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 28,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "望远镜的分辨极限",
+      "syllabus": "9.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A telescope can just resolve images that are separated by an angle of $2\\times10^{-7}\\ \\mathrm{rad}$. Two stars are a distance of $4\\times10^{16}\\ \\mathrm{m}$ from each other.\n\nWhat is the maximum distance between the stars and the telescope for their images to be resolved by the telescope?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$2\\times10^{9}\\ \\mathrm{m}$",
+        "B": "$2\\times10^{11}\\ \\mathrm{m}$",
+        "C": "$2\\times10^{23}\\ \\mathrm{m}$",
+        "D": "$4\\times10^{23}\\ \\mathrm{m}$"
+      },
+      "answer": "C",
+      "explanation": "最小分辨角对应 $\\theta=\\frac{s}{D}$，其中 $s$ 为两星间距、$D$ 为到望远镜的距离。故 $D=\\frac{s}{\\theta}=\\frac{4\\times10^{16}}{2\\times10^{-7}}=2\\times10^{23}\\ \\mathrm{m}$，超过这个距离角间距就小于分辨极限、无法分辨，选 C。",
+      "tags": [
+        "resolution",
+        "rayleigh-criterion",
+        "angular-separation"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "指数符号弄错，把 $10^{-7}$ 当作 $10^{7}$ 做除法，得 $2\\times10^{9}$。"
+        },
+        "B": {
+          "gap": "wave-basics",
+          "why": "指数运算少两位，把角度当成 $2\\times10^{-5}\\ \\mathrm{rad}$，得 $2\\times10^{11}$。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "漏掉角度里的 2，用 $\\theta=10^{-7}\\ \\mathrm{rad}$，得 $4\\times10^{23}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q29",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 29,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "多普勒效应的符号约定",
+      "syllabus": "9.5",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "An ambulance emitting a sound of frequency $f$ is moving towards a point X at a velocity of $+40\\ \\mathrm{m\\,s^{-1}}$. A car is moving away from X at a velocity of $+20\\ \\mathrm{m\\,s^{-1}}$.\n\nThe speed of sound is $v$.\n\nWhat is the frequency detected in the car?",
+      "figure": {
+        "src": "figures/p1-2022n-q29-fig1.png",
+        "alt": "示意图：一辆救护车在地面上向右（朝 X 点）行驶；图中只画出救护车，汽车与 X 点的位置见题干",
+        "caption": ""
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$f\\frac{(v-20)}{(v-40)}$",
+        "B": "$f\\frac{v}{(v-20)}$",
+        "C": "$f\\frac{(v+20)}{(v+40)}$",
+        "D": "$f\\frac{(v+20)}{(v-40)}$"
+      },
+      "answer": "A",
+      "explanation": "声源（救护车）朝观察者（汽车）运动，声源项使波长变短，分母取 $v-v_{\\mathrm{s}}=v-40$；观察者背离声源运动，观察者项使接收频率降低，分子取 $v-v_{\\mathrm{o}}=v-20$。故 $f'=f\\frac{v-20}{v-40}$，选 A。",
+      "tags": [
+        "doppler-effect",
+        "sound",
+        "sign-convention"
+      ],
+      "covers": [
+        "doppler"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "doppler",
+          "why": "只考虑汽车的运动，且把远离当成接近，分子用 $v-20$、分母仍用 $v$。"
+        },
+        "C": {
+          "gap": "doppler",
+          "why": "把两个速度的符号都弄反（当声源远离、观察者接近），得 $\\frac{v+20}{v+40}$。"
+        },
+        "D": {
+          "gap": "doppler",
+          "why": "只修正了救护车的运动，分子却用 $v+20$，把汽车远离误当成接近。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q30",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 30,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "平行板电容器的场与等势面",
+      "syllabus": "11.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A parallel-plate capacitor is fully charged using a battery.\n\nThe capacitor has a capacitance $C$ and a charge $Q$. The plates X and Y of the capacitor are a distance $d$ apart. Edge effects are negligible.\n\nThree statements about the fully charged capacitor are:\n\nI. The electric field strength between the plates is $\\frac{Q}{Cd}$.\nII. The electric field lines are at right angles to the plates.\nIII. The equipotential surfaces are parallel to the plates.\n\nWhich statements are correct?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "explanation": "由 $V=\\frac{Q}{C}$ 与匀强场的 $E=\\frac{V}{d}$ 得 $E=\\frac{Q}{Cd}$，I 正确。忽略边缘效应时极板间是匀强电场，场线垂直于极板，II 正确。等势面处处与场线垂直，因而平行于极板，III 正确。三条都正确，选 D。",
+      "tags": [
+        "capacitance",
+        "parallel-plate",
+        "equipotential",
+        "field-lines"
+      ],
+      "covers": [
+        "capacitance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "capacitance",
+          "why": "以为等势面与场线平行（即垂直于极板），把 III 判错。"
+        },
+        "B": {
+          "gap": "capacitance",
+          "why": "以为边缘效应使场线弯曲、不垂直于极板，把 II 判错。"
+        },
+        "C": {
+          "gap": "capacitance",
+          "why": "不确定 $E=\\frac{V}{d}=\\frac{Q}{Cd}$，认为场强与电荷、电容无关，把 I 判错。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q31",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 31,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "匀强电场中电荷受力",
+      "syllabus": "5.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An electric field is established between two electrodes separated by distance $d$, held at a potential difference of $V$. A charged particle in this field experiences a force $F$.\n\nWhat is the charge on the particle?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{d}{FV}$",
+        "B": "$\\frac{FV}{d}$",
+        "C": "$\\frac{V}{Fd}$",
+        "D": "$\\frac{Fd}{V}$"
+      },
+      "answer": "D",
+      "explanation": "电极间是匀强电场，$E=\\frac{V}{d}$；电荷受力 $F=qE$，故 $q=\\frac{F}{E}=\\frac{F}{V/d}=\\frac{Fd}{V}$，选 D。",
+      "tags": [
+        "electric-field",
+        "uniform-field",
+        "charge"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "把 $q=\\frac{F}{E}$ 写成 $q=\\frac{E}{F}$ 又代错 $E$，凑出 $\\frac{d}{FV}$。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "把 $F=qE$ 误记成 $q=FE$，于是 $q=F\\frac{V}{d}=\\frac{FV}{d}$。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "取 $q=\\frac{E}{F}=\\frac{V}{Fd}$，分子分母颠倒。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q32",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 32,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "圆轨道周期与总能量",
+      "syllabus": "6.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two satellites are in circular orbits around the Earth. Both satellites have the same mass and satellite X is closer to Earth than satellite Y.\n\nWhat is correct for the orbital periods of X and Y and the total energies of X and Y?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Orbital period: X greater than Y; total energy: X greater than Y",
+        "B": "Orbital period: X greater than Y; total energy: Y greater than X",
+        "C": "Orbital period: Y greater than X; total energy: X greater than Y",
+        "D": "Orbital period: Y greater than X; total energy: Y greater than X"
+      },
+      "answer": "D",
+      "explanation": "由 $\\frac{GMm}{r^{2}}=\\frac{mv^{2}}{r}$ 得 $v=\\sqrt{\\frac{GM}{r}}$，$T=\\frac{2\\pi r}{v}\\propto r^{3/2}$：X 的半径小，周期小，故周期 Y 大于 X。圆轨道总能量 $E=-\\frac{GMm}{2r}$，半径越小越负（数值越小），故 X 的总能量小于 Y，即 Y 大于 X。两者都是 Y 大于 X，选 D。",
+      "tags": [
+        "orbital-motion",
+        "period",
+        "total-energy",
+        "satellite"
+      ],
+      "covers": [
+        "gravitational-field",
+        "orbital-motion"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "orbital-motion",
+          "why": "把周期与半径的关系弄反，又以为总能量随半径减小而增大，两项都错。"
+        },
+        "B": {
+          "gap": "orbital-motion",
+          "why": "以为越靠近地球周期越大（把 $T\\propto r^{3/2}$ 记反），总能量判断正确。"
+        },
+        "C": {
+          "gap": "orbital-motion",
+          "why": "周期判断正确，但把总能量当成 $+\\frac{GMm}{r}$，以为越近总能量越大。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q33",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 33,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "动生电动势与图像斜率",
+      "syllabus": "11.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A resistor connects two parallel conducting rails a distance $d$ apart. A conducting bar rolls along the rails at a constant velocity $v$ through a uniform magnetic field of $2.0\\ \\mathrm{T}$ perpendicular to the rails as shown.\n\nThe voltage $V$ across the resistor is measured.\n\nThe graph shows the variation of $V$ with $d$.\n\nWhat is $v$?",
+      "figure": {
+        "src": "figures/p1-2022n-q33-fig1.png",
+        "alt": "图象：纵轴为电阻两端电压 V、横轴为导轨间距 d，图线是一条过原点附近的上升直线",
+        "caption": ""
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$0.33\\ \\mathrm{m\\,s^{-1}}$",
+        "B": "$3.0\\ \\mathrm{m\\,s^{-1}}$",
+        "C": "$6.0\\ \\mathrm{m\\,s^{-1}}$",
+        "D": "$12.0\\ \\mathrm{m\\,s^{-1}}$"
+      },
+      "answer": "B",
+      "explanation": "导体棒切割磁感线产生动生电动势 $V=Bdv$，故 $V$–$d$ 图线是直线，斜率等于 $Bv$。由图象读得 $d=1.0\\ \\mathrm{m}$ 时 $V=6.0\\ \\mathrm{V}$，斜率 $=\\frac{6.0}{1.0}=6.0\\ \\mathrm{V\\,m^{-1}}$。于是 $v=\\frac{6.0}{B}=\\frac{6.0}{2.0}=3.0\\ \\mathrm{m\\,s^{-1}}$，选 B。",
+      "tags": [
+        "motional-emf",
+        "graph-slope",
+        "magnetic-flux"
+      ],
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "emf-internal-resistance",
+          "why": "把 $V=Bdv$ 解成 $v=\\frac{B}{\\text{slope}}$，算得 0.33。"
+        },
+        "C": {
+          "gap": "emf-internal-resistance",
+          "why": "直接把斜率 6.0 当作速度，忘了除以 $B=2.0\\ \\mathrm{T}$。"
+        },
+        "D": {
+          "gap": "emf-internal-resistance",
+          "why": "关系式记成 $V=2Bdv$，把斜率乘上 $B$（$6.0\\times2.0$）。"
+        }
+      }
+    }
+  ]
+}

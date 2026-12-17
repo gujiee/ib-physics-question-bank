@@ -1,0 +1,838 @@
+{
+  "questions": [
+    {
+      "id": "p1-2019n2-q01",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "measurement",
+      "subtopic": "基本单位与量纲",
+      "syllabus": "1.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Which quantity has the fundamental SI units of $\\mathrm{kg\\,m^{-1}\\,s^{-2}}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Energy",
+        "B": "Force",
+        "C": "Momentum",
+        "D": "Pressure"
+      },
+      "answer": "D",
+      "explanation": "压强是力除以面积：$\\mathrm{N\\,m^{-2}}=\\mathrm{kg\\,m\\,s^{-2}}\\cdot\\mathrm{m^{-2}}=\\mathrm{kg\\,m^{-1}\\,s^{-2}}$，与题给单位一致。能量的单位是 $\\mathrm{kg\\,m^{2}\\,s^{-2}}$，力是 $\\mathrm{kg\\,m\\,s^{-2}}$，动量是 $\\mathrm{kg\\,m\\,s^{-1}}$，量纲都不符。",
+      "tags": [
+        "units",
+        "dimensions"
+      ],
+      "covers": [
+        "units-si"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "units-si",
+          "why": "把能量单位 $\\mathrm{kg\\,m^{2}\\,s^{-2}}$ 与题给单位混淆，多了一个 $\\mathrm{m^{2}}$。"
+        },
+        "B": {
+          "gap": "units-si",
+          "why": "只想到力是 N，忘了 N 还要再除以面积才是压强，少了一个 $\\mathrm{m^{-1}}$。"
+        },
+        "C": {
+          "gap": "units-si",
+          "why": "把动量单位 $\\mathrm{kg\\,m\\,s^{-1}}$ 误记成 $\\mathrm{kg\\,m^{-1}\\,s^{-2}}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q02",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 2,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "变力作用下的运动",
+      "syllabus": "2.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two forces act along a straight line on an object that is initially at rest. One force is constant; the second force is in the opposite direction and proportional to the velocity of the object. What is correct about the motion of the object?",
+      "figure": {
+        "src": "figures/p1-2019n2-q02-fig1.png",
+        "alt": "受力示意图：水平方向上恒力与随速度变化的阻力。",
+        "caption": ""
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "The acceleration increases from zero to a maximum.",
+        "B": "The acceleration increases from zero to a maximum and then decreases.",
+        "C": "The velocity increases from zero to a maximum.",
+        "D": "The velocity increases from zero to a maximum and then decreases."
+      },
+      "answer": "C",
+      "explanation": "初始速度为零，与速度成正比的反向力也为零，合力等于恒力，所以加速度一开始就最大。随着速度增大，反向力 $kv$ 增大，合力 $F-kv$ 减小，加速度随之减小，但合力仍向前，速度继续增大；当 $kv=F$ 时加速度为零，速度达到最大值并保持不变。因此速度从零增大到最大值（C），加速度是从最大值减小而不是增大，A、B 错；速度不会减小，D 错。",
+      "tags": [
+        "variable-force",
+        "terminal-velocity",
+        "newton-second-law"
+      ],
+      "covers": [
+        "newton-laws"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "newton-laws",
+          "why": "以为加速度会随速度一起增大，忽略了反向阻力也随速度增大、合力反而减小。"
+        },
+        "B": {
+          "gap": "newton-laws",
+          "why": "把阻力增大误当成合力增大，于是以为加速度先增后减。"
+        },
+        "D": {
+          "gap": "newton-laws",
+          "why": "以为反向阻力最终会大于恒力使速度减小；实际上阻力最多增大到等于恒力，合力不会反向。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q03",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 3,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "自由落体每秒位移",
+      "syllabus": "2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A ball falls from rest in the absence of air resistance. The position of the centre of the ball is determined at one-second intervals from the instant at which it is released. What are the distances, in metres, travelled by the centre of the ball during each second for the first $4.0\\ \\mathrm{s}$ of the motion?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "5, 10, 15, 20",
+        "B": "5, 15, 25, 35",
+        "C": "5, 20, 45, 80",
+        "D": "5, 25, 70, 150"
+      },
+      "answer": "B",
+      "explanation": "取 $g=10\\ \\mathrm{m\\,s^{-2}}$，前 $n$ 秒的总位移 $s_n=\\frac12 g n^{2}$ 依次为 5、20、45、80 m。第 $n$ 秒内的位移是相邻两个总位移之差：5、15、25、35 m，所以选 B。A 是假设每秒位移线性增加（相当于恒定速度）；C 把累计位移当成了每秒位移。",
+      "tags": [
+        "free-fall",
+        "kinematics"
+      ],
+      "covers": [
+        "kin-equations"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kin-equations",
+          "why": "把每秒位移当成 5、10、15、20 的线性增加，没有用 $s\\propto t^{2}$。"
+        },
+        "C": {
+          "gap": "kin-equations",
+          "why": "把累计位移 5、20、45、80 m 直接当成了每一秒内的位移。"
+        },
+        "D": {
+          "gap": "kin-equations",
+          "why": "记错 $s=\\frac12gt^{2}$ 的比例关系，算出 5、25、70、150 这类数值。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q05",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 5,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "加速度图像求速度变化",
+      "syllabus": "2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The variation with time $t$ of the acceleration $a$ of an object is shown. What is the change in velocity of the object from $t = 0$ to $t = 6\\ \\mathrm{s}$?",
+      "figure": {
+        "src": "figures/p1-2019n2-q05-fig1.png",
+        "alt": "加速度随时间变化的图像（0–6 s）。",
+        "caption": ""
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$6\\ \\mathrm{m\\,s^{-1}}$",
+        "B": "$8\\ \\mathrm{m\\,s^{-1}}$",
+        "C": "$10\\ \\mathrm{m\\,s^{-1}}$",
+        "D": "$14\\ \\mathrm{m\\,s^{-1}}$"
+      },
+      "answer": "C",
+      "explanation": "a–t 图线下的面积等于速度变化量。0–2 s 的矩形面积为 $1.0\\times2=2$；2–6 s 的梯形面积为 $\\frac{1.0+3.0}{2}\\times4=8$。总面积为 $2+8=10\\ \\mathrm{m\\,s^{-1}}$，所以选 C。A 漏掉了 2–6 s 中的大部分面积；B 把梯形面积算成 6；D 把末值 3.0 当成平均加速度。",
+      "tags": [
+        "a-t-graph",
+        "area"
+      ],
+      "covers": [
+        "kin-graph"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kin-graph",
+          "why": "只算了 0–2 s 的矩形面积 2，漏掉后面梯形的大部分面积。"
+        },
+        "B": {
+          "gap": "kin-graph",
+          "why": "把 2–6 s 的梯形面积算成 6（如用 1.5×4），面积分割或平均加速度取错。"
+        },
+        "D": {
+          "gap": "kin-graph",
+          "why": "把末值 3.0 当作整段的平均加速度乘以 4 s，再与 2 相加得到 14。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q06",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 6,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "动能与单位换算",
+      "syllabus": "2.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A nuclear particle has an energy of $10^{8}\\ \\mathrm{eV}$. A grain of sand has a mass of $32\\ \\mathrm{mg}$. What speed must the grain of sand have for its kinetic energy to equal the energy of the nuclear particle?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$1\\ \\mathrm{mm\\,s^{-1}}$",
+        "B": "$3\\ \\mathrm{mm\\,s^{-1}}$",
+        "C": "$10\\ \\mathrm{mm\\,s^{-1}}$",
+        "D": "$16\\ \\mathrm{mm\\,s^{-1}}$"
+      },
+      "answer": "A",
+      "explanation": "先把两处单位换成 SI：$E=10^{8}\\times1.6\\times10^{-19}=1.6\\times10^{-11}\\ \\mathrm{J}$，$m=32\\ \\mathrm{mg}=3.2\\times10^{-5}\\ \\mathrm{kg}$。由 $E_k=\\frac12mv^{2}$ 得 $v=\\sqrt{\\frac{2E}{m}}=\\sqrt{\\frac{3.2\\times10^{-11}}{3.2\\times10^{-5}}}=1.0\\times10^{-3}\\ \\mathrm{m\\,s^{-1}}$，即 $1\\ \\mathrm{mm\\,s^{-1}}$。B、C、D 都是 eV 或 mg 的 $10^{3}$ 换算出错（或漏掉 $\\frac12$）后开方得到的。",
+      "tags": [
+        "kinetic-energy",
+        "unit-conversion"
+      ],
+      "covers": [
+        "energy-work"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "energy-work",
+          "why": "开方前 10 的幂次算错（如把 $1.6\\times10^{-11}$ 记成 $10^{-10}$ 量级），结果偏大 3 倍。"
+        },
+        "C": {
+          "gap": "energy-work",
+          "why": "把 $32\\ \\mathrm{mg}$ 换算错（如当成 $3.2\\times10^{-4}\\ \\mathrm{kg}$），速度偏大 10 倍。"
+        },
+        "D": {
+          "gap": "energy-work",
+          "why": "漏掉 $E_k=\\frac12mv^{2}$ 中的 $\\frac12$，速度偏大 $\\sqrt{2}$ 倍左右。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q08",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 8,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "比热与熔化潜热",
+      "syllabus": "3.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A mass $m$ of water is at a temperature of $290\\ \\mathrm{K}$. The specific heat capacity of water is $c$. Ice, at its melting point, is added to the water to reduce the water temperature to the freezing point. The specific latent heat of fusion for ice is $L$. What is the minimum mass of ice that is required?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{17mc}{L}$",
+        "B": "$\\dfrac{290mc}{L}$",
+        "C": "$\\dfrac{17mL}{c}$",
+        "D": "$\\dfrac{290mL}{c}$"
+      },
+      "answer": "A",
+      "explanation": "水从 290 K 降到冰点 273 K，温差为 $290-273=17\\ \\mathrm{K}$，放出的热量 $Q=mc\\Delta T=17mc$。这些热量恰好供冰熔化：$m_{\\mathrm{ice}}L=17mc$，所以 $m_{\\mathrm{ice}}=\\dfrac{17mc}{L}$。B、D 把绝对温度 290 K 当成温差；C 把 $L$ 与 $c$ 的位置写反了。",
+      "tags": [
+        "latent-heat",
+        "specific-heat-capacity"
+      ],
+      "covers": [
+        "specific-heat-latent"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "specific-heat-latent",
+          "why": "用绝对温度 290 K 代替温差 $290-273=17\\ \\mathrm{K}$。"
+        },
+        "C": {
+          "gap": "specific-heat-latent",
+          "why": "把能量守恒式 $m_{\\mathrm{ice}}L=mc\\Delta T$ 中的 $L$ 与 $c$ 位置颠倒。"
+        },
+        "D": {
+          "gap": "specific-heat-latent",
+          "why": "既用了 290 K 代替温差，又把 $L$ 与 $c$ 的位置颠倒。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q09",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 9,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "理想气体的适用条件",
+      "syllabus": "3.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Under which conditions of pressure and density will a real gas approximate to an ideal gas?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "high pressure, high density",
+        "B": "high pressure, low density",
+        "C": "low pressure, high density",
+        "D": "low pressure, low density"
+      },
+      "answer": "D",
+      "explanation": "理想气体模型忽略分子本身的体积和分子间作用力。只有在低压、低密度（分子间距大、碰撞稀疏）时，真实气体的行为才接近理想气体。高压或高密度都会使分子靠得很近，分子体积与相互作用不可忽略，偏离最大，所以选 D。",
+      "tags": [
+        "ideal-gas",
+        "assumptions"
+      ],
+      "covers": [
+        "ideal-gas-law"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "ideal-gas-law",
+          "why": "以为高压把分子压紧就更接近理想模型，恰恰相反：高压下分子间作用力不可忽略。"
+        },
+        "B": {
+          "gap": "ideal-gas-law",
+          "why": "只看到低压，忽略了高密度时分子体积与相互作用同样使气体偏离理想气体。"
+        },
+        "C": {
+          "gap": "ideal-gas-law",
+          "why": "低压与高密度对固定质量气体不能同时成立，也不是理想气体的近似条件。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q10",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 10,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "定压下的气体质量比",
+      "syllabus": "3.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two flasks P and Q contain an ideal gas and are connected with a tube of negligible volume compared to that of the flasks. The volume of P is twice the volume of Q. P is held at a temperature of $200\\ \\mathrm{K}$ and Q is held at a temperature of $400\\ \\mathrm{K}$. What is $\\dfrac{\\text{mass of gas in P}}{\\text{mass of gas in Q}}$?",
+      "figure": {
+        "src": "figures/p1-2019n2-q10-fig1.png",
+        "alt": "Two flasks connected by a narrow tube: large flask P on the left, small flask Q on the right"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{1}{8}$",
+        "B": "$\\dfrac{1}{4}$",
+        "C": "$4$",
+        "D": "$8$"
+      },
+      "answer": "C",
+      "explanation": "两瓶连通，压强相同；同种气体质量比等于物质的量比。由 $pV=nRT$ 得 $n=\\dfrac{pV}{RT}$，所以 $\\dfrac{n_{\\mathrm{P}}}{n_{\\mathrm{Q}}}=\\dfrac{V_{\\mathrm{P}}/T_{\\mathrm{P}}}{V_{\\mathrm{Q}}/T_{\\mathrm{Q}}}=\\dfrac{2/200}{1/400}=4$。A、B 把 $n\\propto V/T$ 写成了 $T/V$；D 把体积比 2 与温度比 2 相乘。",
+      "tags": [
+        "ideal-gas",
+        "mole-ratio"
+      ],
+      "covers": [
+        "ideal-gas-law"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "ideal-gas-law",
+          "why": "把 $n\\propto V/T$ 写成 $n\\propto T/V$ 并且只用了体积比的一半。"
+        },
+        "B": {
+          "gap": "ideal-gas-law",
+          "why": "只用了温度比 $200/400$，忽略了 P 的体积是 Q 的两倍。"
+        },
+        "D": {
+          "gap": "ideal-gas-law",
+          "why": "把体积比 2 与温度比 2 相乘（或相除方向反了）得到 8。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q11",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 11,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "横波图像与相位",
+      "syllabus": "4.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A transverse travelling wave is moving through a medium. The graph shows, for one instant, the variation with distance of the displacement of particles in the medium. The frequency of the wave is $25\\ \\mathrm{Hz}$ and the speed of the wave is $100\\ \\mathrm{m\\,s^{-1}}$. What is correct for this wave?",
+      "figure": {
+        "src": "figures/p1-2019n2-q11-fig1.png",
+        "alt": "某一时刻横波上各质点的位移—距离图像，标出 X、Y、Z。",
+        "caption": ""
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "The particles at X and Y are in phase.",
+        "B": "The velocity of the particle at X is a maximum.",
+        "C": "The horizontal distance between X and Z is $3.0\\ \\mathrm{m}$.",
+        "D": "The velocity of the particle at Y is $100\\ \\mathrm{m\\,s^{-1}}$."
+      },
+      "answer": "C",
+      "explanation": "$\\lambda=\\dfrac{v}{f}=\\dfrac{100}{25}=4.0\\ \\mathrm{m}$。图中 X 在波峰（距原点 $\\lambda/4=1.0\\ \\mathrm{m}$），Z 在距原点一个波长处（$4.0\\ \\mathrm{m}$），两者水平距离为 $4.0-1.0=3.0\\ \\mathrm{m}$，C 正确。X 在波峰、Y 在波谷，相位差 180°（反相）；波峰处质点速度为零；$100\\ \\mathrm{m\\,s^{-1}}$ 是波的传播速度，不是质点振动速度。",
+      "tags": [
+        "wave-graph",
+        "phase",
+        "wave-speed"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "把波峰与波谷误认为同相，实际两者相位差 180°。"
+        },
+        "B": {
+          "gap": "wave-basics",
+          "why": "把位移最大误认为速度最大；波峰处质点速度为零。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "把波的传播速度当成质点振动速度，质点速度应为 $v=\\omega A$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q12",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 12,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "读图求频率与振幅",
+      "syllabus": "4.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The graph shows the variation with time for the displacement of a particle in a travelling wave. What are the frequency and amplitude for the oscillation of the particle?",
+      "figure": {
+        "src": "figures/p1-2019n2-q12-fig1.png",
+        "alt": "Displacement–time graph of a particle oscillating between +2.0 µm and −2.0 µm with period 20 µs"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Frequency $20\\ \\mathrm{kHz}$, amplitude $2\\ \\mu\\mathrm{m}$",
+        "B": "Frequency $20\\ \\mathrm{kHz}$, amplitude $4\\ \\mu\\mathrm{m}$",
+        "C": "Frequency $50\\ \\mathrm{kHz}$, amplitude $2\\ \\mu\\mathrm{m}$",
+        "D": "Frequency $50\\ \\mathrm{kHz}$, amplitude $4\\ \\mu\\mathrm{m}$"
+      },
+      "answer": "C",
+      "explanation": "图象中相邻两个波峰的时间间隔就是周期：$T=20\\ \\mu\\mathrm{s}=2.0\\times10^{-5}\\ \\mathrm{s}$，所以 $f=1/T=5.0\\times10^{4}\\ \\mathrm{Hz}=50\\ \\mathrm{kHz}$。振幅是偏离平衡位置的最大位移，图线峰值给出 $2.0\\ \\mu\\mathrm{m}$（峰–峰值为 $4.0\\ \\mu\\mathrm{m}$）。A、B 的频率来自把时间轴标度读错（取成 50 µs 的周期）。",
+      "tags": [
+        "wave-graph",
+        "frequency",
+        "amplitude"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "把周期读成 50 µs 得到 20 kHz；振幅倒是读对了。"
+        },
+        "B": {
+          "gap": "wave-basics",
+          "why": "频率读错，同时把峰–峰值 $4\\ \\mu\\mathrm{m}$ 当成了振幅。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "频率读对，但把峰–峰值 $4\\ \\mu\\mathrm{m}$ 当成了振幅。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q13",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 13,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "偏振片旋转的强度",
+      "syllabus": "4.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Unpolarized light is incident on two polarizing filters X and Y. They are arranged so that light emerging from Y has a maximum intensity. X is fixed and Y is rotated through $\\theta$ about the direction of the incident beam in its own plane. What are the first three successive values of $\\theta$ for which the final transmitted intensity is a maximum?",
+      "figure": {
+        "src": "figures/p1-2019n2-q13-fig1.png",
+        "alt": "两个偏振片 X、Y 与夹角 θ 的示意图。",
+        "caption": ""
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$90^{\\circ}$, $180^{\\circ}$, $270^{\\circ}$",
+        "B": "$90^{\\circ}$, $270^{\\circ}$, $450^{\\circ}$",
+        "C": "$180^{\\circ}$, $360^{\\circ}$, $540^{\\circ}$",
+        "D": "$180^{\\circ}$, $540^{\\circ}$, $720^{\\circ}$"
+      },
+      "answer": "C",
+      "explanation": "非偏振光通过 X 后强度变为 $I_0/2$ 并沿 X 的透振方向偏振；再通过相对 X 转过 $\\theta$ 的 Y 时，由马吕斯定律 $I=\\dfrac{I_0}{2}\\cos^{2}\\theta$。强度最大要求 $\\cos^{2}\\theta=1$，即 $\\theta=0^{\\circ},180^{\\circ},360^{\\circ},\\dots$。初始 $\\theta=0$ 已是最大，因此接下来的三个依次是 180°、360°、540°。A、B 按 90° 间隔算，那对应强度为零。",
+      "tags": [
+        "polarization",
+        "malus-law"
+      ],
+      "covers": [
+        "polarization"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "polarization",
+          "why": "误以为两偏振片透振方向成 90° 时强度最大；实际上 $\\cos^{2}90^{\\circ}=0$，是最小。"
+        },
+        "B": {
+          "gap": "polarization",
+          "why": "把 90° 的间隔与 180° 的周期性混在一起，得到交替的极大与极小。"
+        },
+        "D": {
+          "gap": "polarization",
+          "why": "漏掉了 360° 这个极大值，没有取连续的三个。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q14",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 14,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "闭管驻波谐频",
+      "syllabus": "4.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A pipe of length $0.6\\ \\mathrm{m}$ is filled with a gas and closed at one end. The speed of sound in the gas is $300\\ \\mathrm{m\\,s^{-1}}$. What are the frequencies of the first two harmonics in the tube?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$125\\ \\mathrm{Hz}$ and $250\\ \\mathrm{Hz}$",
+        "B": "$125\\ \\mathrm{Hz}$ and $375\\ \\mathrm{Hz}$",
+        "C": "$250\\ \\mathrm{Hz}$ and $500\\ \\mathrm{Hz}$",
+        "D": "$250\\ \\mathrm{Hz}$ and $750\\ \\mathrm{Hz}$"
+      },
+      "answer": "B",
+      "explanation": "闭管一端为位移节点、开口端为波腹，基频对应 $\\lambda_1=4L$，所以 $f_1=\\dfrac{v}{4L}=\\dfrac{300}{4\\times0.6}=125\\ \\mathrm{Hz}$。闭管只存在奇次谐波，第二谐波（第一泛音）为 $3f_1=375\\ \\mathrm{Hz}$。A 把闭管当成两端开口管（$f_2=2f_1$）；C、D 把基频算成 $v/2L=250\\ \\mathrm{Hz}$。",
+      "tags": [
+        "standing-waves",
+        "closed-pipe",
+        "harmonics"
+      ],
+      "covers": [
+        "standing-waves"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "standing-waves",
+          "why": "把一端闭的管子当成两端开口管，用了 $f_2=2f_1$。"
+        },
+        "C": {
+          "gap": "standing-waves",
+          "why": "把基频算成 $v/2L=250\\ \\mathrm{Hz}$，相当于误用 $\\lambda=2L$。"
+        },
+        "D": {
+          "gap": "standing-waves",
+          "why": "基频算成 250 Hz，又把第二谐波写成 $3\\times250=750\\ \\mathrm{Hz}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q15",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 15,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "电场中的平衡与运动",
+      "syllabus": "5.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A negatively charged particle in a uniform gravitational field is positioned mid-way between two charged conducting plates. The potential difference between the plates is adjusted until the particle is held at rest relative to the plates. What change will cause the particle to accelerate downwards relative to the plates?",
+      "figure": {
+        "src": "figures/p1-2019n2-q15-fig1.png",
+        "alt": "两块带电平行板之间的带电粒子（重力场竖直向下）。",
+        "caption": ""
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Decreasing the charge on the particle",
+        "B": "Decreasing the separation of the plates",
+        "C": "Increasing the length of the plates",
+        "D": "Increasing the potential difference between the plates"
+      },
+      "answer": "A",
+      "explanation": "粒子静止时向上的电场力与重力平衡：$qE=mg$，其中匀强电场 $E=\\dfrac{V}{d}$。减小粒子电荷量会使电场力 $qE$ 变小，合力向下，粒子加速下落，A 正确。减小板间距 $d$ 或增大电势差 $V$ 都会使 $E$ 变大、向上的电场力变大，粒子反而向上加速；增大板长不改变匀强电场的场强。",
+      "tags": [
+        "electric-field",
+        "equilibrium"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "electric-field",
+          "why": "忘记 $E=V/d$ 随 $d$ 减小而增大，误以为电场力会变小。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "误以为板越长场强越大；匀强电场中板长不影响 $E=V/d$。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "增大电势差使 $E$ 增大、电场力变大，粒子会向上加速，方向判断反了。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q16",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 16,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "电桥平衡与电势差",
+      "syllabus": "5.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two power supplies, one of constant emf $24\\ \\mathrm{V}$ and the other of variable emf $P$, are connected to two resistors as shown. Both power supplies have negligible internal resistances. What is the magnitude of $P$ for the reading on the ammeter to be zero?",
+      "figure": {
+        "src": "figures/p1-2019n2-q16-fig1.png",
+        "alt": "含 24 V 电源、可变电源 P、9 Ω 与 3 Ω 电阻和电流表 A 的电路图。",
+        "caption": ""
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Zero",
+        "B": "$6\\ \\mathrm{V}$",
+        "C": "$8\\ \\mathrm{V}$",
+        "D": "$18\\ \\mathrm{V}$"
+      },
+      "answer": "B",
+      "explanation": "安培计读数为零说明该支路没有电流，于是 P 两端的电势差等于 3 Ω 电阻两端的电压。24 V 电源加在 9 Ω 与 3 Ω 的串联组合上，3 Ω 上分得 $U=24\\times\\dfrac{3}{9+3}=6\\ \\mathrm{V}$，故 $P=6\\ \\mathrm{V}$。D 取的是 9 Ω 上的 18 V；C 把分压比错算成 $9/3$。",
+      "tags": [
+        "potential-divider",
+        "ammeter-zero"
+      ],
+      "covers": [
+        "circuit-analysis"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "circuit-analysis",
+          "why": "以为安培计读数为零就不需要 P，忽略了 24 V 电源仍会在两支路间产生电势差。"
+        },
+        "C": {
+          "gap": "circuit-analysis",
+          "why": "把分压比写成 $9/3$ 得到 8 V，实际应为 $3/(9+3)=1/4$。"
+        },
+        "D": {
+          "gap": "circuit-analysis",
+          "why": "取的是 9 Ω 电阻上的电压 18 V，而 P 与 3 Ω 电阻并联（电势差相同）。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q17",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 17,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "磁场力的方向",
+      "syllabus": "5.4",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "When a wire with an electric current $I$ is placed in a magnetic field of strength $B$ it experiences a magnetic force $F$. What is the direction of $F$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "In a direction determined by $I$ only",
+        "B": "In a direction determined by $B$ only",
+        "C": "In the plane containing $I$ and $B$",
+        "D": "At $90^{\\circ}$ to the plane containing $I$ and $B$"
+      },
+      "answer": "D",
+      "explanation": "磁场力 $F=BIL\\sin\\theta$，其方向由左手定则（或 $\\mathbf{F}=I\\mathbf{L}\\times\\mathbf{B}$ 的叉乘）决定，总是同时垂直于电流 $I$ 与磁场 $B$，即垂直于二者所确定的平面，所以 D 正确。A、B 只强调其中一个量，忽略了方向由两者共同决定；C 把力错误地放进了 $I$、$B$ 所在平面。",
+      "tags": [
+        "magnetic-force",
+        "fleming-left-hand"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "只考虑电流方向，忽略了磁场方向同样决定力的方向。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "只考虑磁场方向，忽略了电流方向同样决定力的方向。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "把磁场力当成 $I$、$B$ 平面内的力，忘记叉乘结果垂直于该平面。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q19",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 19,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "衰变路线的核素关系",
+      "syllabus": "7.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Nuclide X can decay by two routes. In Route 1 alpha ($\\alpha$) decay is followed by beta-minus ($\\beta^{-}$) decay. In Route 2 $\\beta^{-}$ decay is followed by $\\alpha$ decay. P and R are the intermediate products and Q and S are the final products. Which statement is correct?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Q and S are different isotopes of the same element.",
+        "B": "The mass numbers of X and R are the same.",
+        "C": "The atomic numbers of P and R are the same.",
+        "D": "X and R are different isotopes of the same element."
+      },
+      "answer": "B",
+      "explanation": "Route 2 的第一步是 $\\beta^{-}$ 衰变：质量数不变、原子序数加 1，所以 R 与 X 的质量数相同，B 正确。Route 1 先 $\\alpha$ 后 $\\beta^{-}$，Q 的 (A, Z) 为 (A−4, Z−3)；Route 2 最终 S 为 (A−4, Z−1)，两者原子序数不同，不是同位素。P 为 (A−4, Z−2)，与 R 的原子序数不同；X 与 R 质量数相同但原子序数相差 1，属于不同元素，不是同位素。",
+      "tags": [
+        "alpha-decay",
+        "beta-decay",
+        "isotopes"
+      ],
+      "covers": [
+        "radioactive-decay"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "radioactive-decay",
+          "why": "以为两条路线的终点相同，忽略了 α 与 β 的先后顺序对原子序数的影响不同。"
+        },
+        "C": {
+          "gap": "radioactive-decay",
+          "why": "以为两条路线的中间产物原子序数相同；P 比 X 少 2，R 比 X 多 1。"
+        },
+        "D": {
+          "gap": "radioactive-decay",
+          "why": "把质量数相同误当成同位素；同位素要求质子数（原子序数）相同。"
+        }
+      }
+    },
+    {
+      "id": "p1-2019n2-q20",
+      "source": {
+        "session": "p1-2019n2",
+        "paper": "Paper 1 (HL)",
+        "question": 20,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "荷质比的大小比较",
+      "syllabus": "7.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A proton, an electron and an alpha particle are at rest. Which particle has the smallest magnitude of ratio of charge to mass and which particle has the largest magnitude of ratio of charge to mass?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Smallest: alpha; largest: electron",
+        "B": "Smallest: electron; largest: alpha",
+        "C": "Smallest: electron; largest: proton",
+        "D": "Smallest: proton; largest: electron"
+      },
+      "answer": "A",
+      "explanation": "荷质比大小为 $\\dfrac{q}{m}$：$\\alpha$ 粒子为 $\\dfrac{2e}{4u}=0.5\\dfrac{e}{u}$，质子为 $1.0\\dfrac{e}{u}$，电子为 $\\dfrac{e}{m_{\\mathrm{e}}}\\approx1836\\dfrac{e}{u}$。所以最小的是 $\\alpha$ 粒子、最大的是电子，选 A。B、C 把电子说成最小；D 把质子与电子的大小关系弄反。",
+      "tags": [
+        "charge-to-mass-ratio",
+        "particles"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "particles",
+          "why": "把电子当成荷质比最小，实际电子质量最小、荷质比最大。"
+        },
+        "C": {
+          "gap": "particles",
+          "why": "把质子当成荷质比最大，忽略了电子质量比质子小约 1836 倍。"
+        },
+        "D": {
+          "gap": "particles",
+          "why": "把质子与电子的大小关系完全颠倒：质子荷质比远小于电子。"
+        }
+      }
+    }
+  ]
+}

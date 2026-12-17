@@ -1,0 +1,26 @@
+PAGE 4
+
+5.
+The diagram shows the trajectory of a projectile and the velocity v of the projectile at point P in its
+trajectory. P is located before the projectile reaches the peak altitude. Air resistance acts on the
+projectile. The acceleration of the projectile at P is a.
+v
+P
+What are the magnitudes of the horizontal component and the vertical component of the
+acceleration of the projectile at P?
+Horizontal component of a
+Vertical component of a
+greater than 9.8 m s-2
+zero
+A.
+greater than 9.8 m s-2
+non-zero
+B.
+9.8 m s-2
+zero
+C.
+9.8 m s-2
+non-zero
+D.
+
+FIGURES: [q05-fig1.png]

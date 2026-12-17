@@ -1,0 +1,33 @@
+PAGE 24
+
+31.
+A negatively charged particle is stationary halfway between two horizontal charged plates. The
+plates are separated by a distance d with potential difference V between them.
+particle
+d
+What is the magnitude of the electric field and direction of the electric field at the position of
+the particle?
+Magnitude of
+Direction of
+electric field
+electric field
+2V
+up
+A.
+d
+V
+up
+B.
+d
+2V
+down
+C.
+d
+V
+down
+D.
+d
+32.
+The escape speed from the surface of earth is vesc. The radius of earth is R. A satellite of mass m
+
+FIGURES: []

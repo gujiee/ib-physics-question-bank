@@ -1,0 +1,116 @@
+{
+ "source_pdf": "HL202511(1B)-TZ3.pdf",
+ "ms_pdf": "2025n-1b-TZ3.pdf",
+ "session": "p1b-2025n-tz3",
+ "label": "2025 年 11 月 · Paper 1B HL · TZ3",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 3,
+   "end_page": 7,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p1b-2025n-tz3-q01-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p1b-2025n-tz3-q01-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025n-tz3-q01-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025n-tz3-q01-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p1b-2025n-tz3-q01-ms-p1.png",
+     "w": 1721,
+     "h": 991
+    }
+   ],
+   "total_marks": 12,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 8
+    }
+   ],
+   "stem": "1. A group of students is trying to determine the density and the viscosity of a liquid. To determine the density, they use a balance to read the mass m of a sphere in air and immersed in the liquid. They use a sphere of volume V = 1.827 × 10−7 m3. The readings are mair = 1.427 g in air and mlmmersed = 1.208 g in the liquid. The readings are different due to buoyancy. The buoyancy force Fb is given by Fb = ρ V g, where V is the volume of the sphere and ρ is the density of the liquid.",
+   "raw_text": "1.\nA group of students is trying to determine the density and the viscosity of a liquid.\nTo determine the density, they use a balance to read the mass m of a sphere in air and\nimmersed in the liquid.\nThey use a sphere of volume V = 1.827 × 10−7 m3.\nThe readings are mair = 1.427 g in air and mlmmersed = 1.208 g in the liquid.\nThe readings are different due to buoyancy. The buoyancy force Fb is given by\nFb = ρ V g,\nwhere V is the volume of the sphere and ρ is the density of the liquid.\n(a)\nState the level of precision in the measurement of m.\n[1]\n(b)\nShow that Fb is about 2 mN.\n[1]\n(c)\nCalculate the density of the liquid.\n[2]\n(This question continues on the following page)\n3\n8825   6720\n(Question 1 continued)\nTo determine the viscosity, they immerse the sphere in the liquid and drop it from rest.\nThey collect values and plot a graph of the position d of the sphere from the moment they\ndrop it. They verify that the sphere reaches terminal velocity vt after 0.5 s.\n0\n0\n0.2\n0.4\n0.6\n0.8\n0.2\n0.4\n0.6\n0.8\n1.0\ntime / s\nposition / m\n(d)\nDraw the line of best fit on the graph.\n[2]\n(e)\nOutline how the students may verify that the sphere reaches terminal velocity.\n[1]\n(This question continues on page 5)\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n4\n8825   6720\n5\n8825   6720\n(Question 1 continued)\nThey repeat the experiment several times and estimate an average for\nvt = (0.71 ± 0.05) m s−1.\nThey use the equation\nη = m g\nV g\nrv\nair\nt\n6\n,\nwhere\nr = radius of the sphere,\nvt = terminal velocity of the sphere,\nη = viscosity of the liquid.\nThe radius r of the sphere is 3.520 mm.\n(f)\nCalculate the viscosity of the liquid and its absolute uncertainty. Ignore uncertainties in\nthe mass, radius and volume of the sphere. Give your answer in the form η ± Δη, to an\nappropriate number of significant figures, including units.\n[4]\nThe students search literature values and find the viscosity of this liquid to be 0.24, when\nexpressed in SI base units.\n(g)\nSuggest a conclusion reached by the students.\n[1]\n6\n8825   6720"
+  },
+  {
+   "number": 2,
+   "page": 7,
+   "end_page": 9,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p1b-2025n-tz3-q02-p1.png",
+     "w": 1178,
+     "h": 1589
+    },
+    {
+     "src": "figures/p1b-2025n-tz3-q02-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025n-tz3-q02-p3.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p1b-2025n-tz3-q02-ms-p1.png",
+     "w": 1721,
+     "h": 955
+    }
+   ],
+   "total_marks": 8,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 2
+    }
+   ],
+   "stem": "2. A student investigates whether the Stefan–Boltzmann law, L = 4π σ R 2T 4, applies to stars. L = luminosity of the star, in W σ = Stefan–Boltzmann constant R = radius of the star, in m T = surface temperature of the star, in K To verify the law, they obtain values from databases and manipulate the data as shown. Star L R T L R2 log( L R2 ) log(T ) 10 Lacertae 3.92 × 1031 5.75 × 109 3.62 × 104 1.19 × 1012 12.1 4.56 σ-Orionis A 1.60 × 1031 3.90 × 109 3.49 × 104 1.05 × 1012 12.0 4.54 σ-Orionis B 6.08 × 1030 3.48 × 109 2.91 × 104 5.02 × 1011 11.7 4.46 Polaris B 1.50 × 1027 9.60 × 108 6.90 × 103 ",
+   "raw_text": "2.\nA student investigates whether the Stefan–Boltzmann law, L = 4π σ R 2T 4, applies to stars.\nL = luminosity of the star, in W\nσ = Stefan–Boltzmann constant\nR = radius of the star, in m\nT = surface temperature of the star, in K\nTo verify the law, they obtain values from databases and manipulate the data as shown.\nStar\nL\nR\nT\nL\nR2\nlog( L\nR2 )\nlog(T )\n10 Lacertae\n3.92 × 1031\n5.75 × 109\n3.62 × 104\n1.19 × 1012\n12.1\n4.56\nσ-Orionis A\n1.60 × 1031\n3.90 × 109\n3.49 × 104\n1.05 × 1012\n12.0\n4.54\nσ-Orionis B\n6.08 × 1030\n3.48 × 109\n2.91 × 104\n5.02 × 1011\n11.7\n4.46\nPolaris B\n1.50 × 1027\n9.60 × 108\n6.90 × 103\n9.21\nα-Centauri A\n5.77 × 1026\n8.49 × 108\n5.79 × 103\n8.00 × 108\n8.90\n3.76\nα-Centauri B\n1.92 × 1026\n5.97 × 108\n5.26 × 103\n5.39 × 108\n8.73\n3.72\nε-Indi\n8.08 × 1025\n4.95 × 108\n4.65 × 103\n3.30 × 108\n8.52\n3.67\nSun\n3.85 × 1026\n6.96 × 108\n5.78 × 103\n7.95 × 108\n8.90\n3.76\n(a)\nComplete the table with the missing values for Polaris B.\n[2]\n(This question continues on the following page)\n7\n8825   6720\n(Question 2 continued)\nThe student plots the variation with log T of log ( L\nR2 ) and draws the line of best fit.\n0\n−10\n10\n20\n2\n4\n6\nlog T\nlog (L/R\n2)\nThe student uses a GDC (graphical display calculator) to determine the equation of the line\nof best fit as y = 3.99 x − 6.15.\n(b)\nExplain how the gradient of the line of best fit relates to the Stefan–Boltzmann law.\n[2]\n(This question continues on the following page)\n8\n8825   6720\n(Question 2 continued)\n(c)\nCalculate the Stefan–Boltzmann constant obtained in this investigation.\n[2]\n(d)\nOutline a conclusion for the investigation.\n[1]\n(e)\nSuggest a possible improvement of the investigation, related to the range of the\nsurface temperatures of the stars selected.\n[1]"
+  }
+ ]
+}

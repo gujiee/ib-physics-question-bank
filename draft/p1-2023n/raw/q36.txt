@@ -1,0 +1,31 @@
+PAGE 21
+
+Light falls on a metallic surface whose threshold frequency is  f 0 . The number of photons incident
+36.
+per second is constant. Which graph correctly shows how the current  I  emitted from the surface
+depends on the frequency  f  of the incident light?
+A.
+B.
+I
+I
+f 0
+f
+f 0
+f
+0
+0
+C.
+D.
+I
+I
+f 0
+f
+f 0
+f
+0
+0
+In the Bohr model for the hydrogen atom, what is angular momentum of first excited state
+37.
+?
+
+FIGURES: [q36-fig1.png]

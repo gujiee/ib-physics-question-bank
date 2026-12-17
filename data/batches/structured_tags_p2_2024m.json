@@ -1,0 +1,235 @@
+{
+  "items": [
+    {
+      "session": "p2-2024m-tz1",
+      "number": 1,
+      "topic": "mechanics",
+      "subtopic": "弹丸嵌入摆球的动量与能量",
+      "syllabus": "2.4",
+      "difficulty": 4,
+      "summary": "弹丸射入悬挂摆球并嵌入：求碰后速度、解释动能损失、画最高点受力图并求上升高度。",
+      "tags": ["momentum", "inelastic-collision", "energy-loss", "free-body-diagram", "energy-conservation"],
+      "covers": ["momentum", "energy-work", "newton-laws"]
+    },
+    {
+      "session": "p2-2024m-tz1",
+      "number": 2,
+      "topic": "mechanics",
+      "subtopic": "斜抛运动分解与打墙高度",
+      "syllabus": "2.1",
+      "difficulty": 3,
+      "summary": "球斜抛向墙：画P点速度与加速度箭头，证明初速约9 m/s并求击中墙时高度。",
+      "tags": ["projectile-motion", "velocity-components", "acceleration-vector", "kinematics"],
+      "covers": ["projectile", "kin-equations"]
+    },
+    {
+      "session": "p2-2024m-tz1",
+      "number": 3,
+      "topic": "thermal",
+      "subtopic": "等温压缩图像与气体动理论",
+      "syllabus": "3.2",
+      "difficulty": 3,
+      "summary": "一定量空气等温压缩的p-V图：判断是否近似理想气体、求温度，并概述气体动理论。",
+      "tags": ["ideal-gas-law", "isothermal-process", "kinetic-theory", "p-V-graph"],
+      "covers": ["ideal-gas-law", "kinetic-theory"]
+    },
+    {
+      "session": "p2-2024m-tz1",
+      "number": 4,
+      "topic": "waves",
+      "subtopic": "玻璃与水界面的折射和全反射",
+      "syllabus": "4.4",
+      "difficulty": 4,
+      "summary": "光从玻璃射入水：求水中光速与波长变化、反射光偏振，并判断改射入空气能否出射。",
+      "tags": ["refraction", "snells-law", "wavelength", "polarization", "total-internal-reflection"],
+      "covers": ["wave-basics", "polarization"]
+    },
+    {
+      "session": "p2-2024m-tz1",
+      "number": 5,
+      "topic": "electricity",
+      "subtopic": "内阻、并联电路与电阻率",
+      "syllabus": "5.3",
+      "difficulty": 3,
+      "summary": "电池接50 Ω电阻：由电流求内阻，解释并联后两表读数变化，并由电阻率求k及单位。",
+      "tags": ["internal-resistance", "parallel-circuit", "ammeter", "voltmeter", "resistivity"],
+      "covers": ["emf-internal-resistance", "circuit-analysis", "resistance-resistivity"]
+    },
+    {
+      "session": "p2-2024m-tz1",
+      "number": 6,
+      "topic": "modern",
+      "subtopic": "半衰期、聚变与结合能",
+      "syllabus": "7.2",
+      "difficulty": 4,
+      "summary": "氚衰变与氘氚聚变：求半衰期、产物X与释放能，估算1 kg燃料能量并说明聚变优点。",
+      "tags": ["half-life", "nuclear-fusion", "binding-energy", "mass-defect", "specific-energy"],
+      "covers": ["radioactive-decay", "nuclear-energy", "energy-sources"]
+    },
+    {
+      "session": "p2-2024m-tz1",
+      "number": 7,
+      "topic": "energy",
+      "subtopic": "温室效应与地球辐射平衡",
+      "syllabus": "8.2",
+      "difficulty": 3,
+      "summary": "地球辐射平衡模型：解释温室气体增多使大气再辐射增强，并由辐射平衡求地表平均温度。",
+      "tags": ["greenhouse-effect", "energy-balance", "stefan-boltzmann", "black-body-radiation"],
+      "covers": ["thermal-transfer"]
+    },
+    {
+      "session": "p2-2024m-tz1",
+      "number": 8,
+      "topic": "fields",
+      "subtopic": "引力势、卫星轨道与能量变化",
+      "syllabus": "6.2",
+      "difficulty": 4,
+      "summary": "由引力势图求卫星轨道处的g与引力，说明半径微增时g近似不变，并求总轨道能量变化。",
+      "tags": ["gravitational-potential", "gravitational-field-strength", "orbital-motion", "orbital-energy"],
+      "covers": ["gravitational-field", "orbital-motion"]
+    },
+    {
+      "session": "p2-2024m-tz1",
+      "number": 9,
+      "topic": "waves",
+      "subtopic": "简谐运动的能量图像与周期",
+      "syllabus": "9.1",
+      "difficulty": 4,
+      "summary": "弹簧振子动能-位移图：求振幅、画势能曲线、判断能量相等次数，求周期与最大回复力。",
+      "tags": ["simple-harmonic-motion", "energy-displacement-graph", "amplitude", "period", "restoring-force"],
+      "covers": ["shm", "graph-analysis"]
+    },
+    {
+      "session": "p2-2024m-tz1",
+      "number": 10,
+      "topic": "electricity",
+      "subtopic": "电容器充放电与整流滤波",
+      "syllabus": "11.3",
+      "difficulty": 4,
+      "summary": "电容充放电与整流滤波：求电动势、解释电流衰减，由V-t图估算耗能并说明滤波作用。",
+      "tags": ["capacitor-charging", "rc-discharge", "energy-dissipation", "rectification", "smoothing"],
+      "covers": ["capacitance", "circuit-analysis"]
+    },
+    {
+      "session": "p2-2024m-tz1",
+      "number": 11,
+      "topic": "modern",
+      "subtopic": "光电效应图像与逸出功",
+      "syllabus": "12.1",
+      "difficulty": 4,
+      "summary": "光电效应：光子模型解释截止频率，I-V图的截止与饱和，由波长和遏止电压求逸出功。",
+      "tags": ["photoelectric-effect", "photon-model", "threshold-frequency", "stopping-potential", "work-function"],
+      "covers": ["photoelectric-effect", "graph-analysis"]
+    },
+    {
+      "session": "p2-2024m-tz2",
+      "number": 1,
+      "topic": "mechanics",
+      "subtopic": "落体阻力、终极速度与冲量",
+      "syllabus": "2.2",
+      "difficulty": 5,
+      "summary": "阻力F=kv²下落：求k单位与终极速度，由v-t图求k及平均功率，并求反弹时间。",
+      "tags": ["drag-force", "terminal-velocity", "v-t-graph", "power", "impulse"],
+      "covers": ["newton-laws", "energy-work", "momentum"]
+    },
+    {
+      "session": "p2-2024m-tz2",
+      "number": 2,
+      "topic": "thermal",
+      "subtopic": "冰的加热曲线与比潜热",
+      "syllabus": "3.1",
+      "difficulty": 3,
+      "summary": "碎冰升温曲线：由升温段求供热功率，估计熔化比潜热，比较0°C冰与等质量水的内能。",
+      "tags": ["heating-curve", "specific-heat-capacity", "specific-latent-heat", "internal-energy"],
+      "covers": ["specific-heat-latent"]
+    },
+    {
+      "session": "p2-2024m-tz2",
+      "number": 3,
+      "topic": "waves",
+      "subtopic": "管中驻波、粒子振动与能量",
+      "syllabus": "4.5",
+      "difficulty": 5,
+      "summary": "驻波：求波长与声速、画P点位移与速度，算粒子能量及等能时位移，解释降频不成驻波。",
+      "tags": ["standing-waves", "open-closed-pipe", "wave-speed", "particle-oscillation", "shm-energy"],
+      "covers": ["standing-waves", "shm", "wave-basics"]
+    },
+    {
+      "session": "p2-2024m-tz2",
+      "number": 4,
+      "topic": "electricity",
+      "subtopic": "电路内阻与质子圆周运动",
+      "syllabus": "5.3",
+      "difficulty": 4,
+      "summary": "电路与磁场：由电流守恒、端电压求内阻与并联读数变化，画质子速度并推回旋频率。",
+      "tags": ["kirchhoff-first-law", "internal-resistance", "parallel-circuits", "magnetic-force", "cyclotron-frequency"],
+      "covers": ["circuit-analysis", "emf-internal-resistance", "circular"]
+    },
+    {
+      "session": "p2-2024m-tz2",
+      "number": 5,
+      "topic": "fields",
+      "subtopic": "转动小行星与太阳辐射平衡",
+      "syllabus": "6.2",
+      "difficulty": 4,
+      "summary": "赤道探测器：由受力图推支持力与自转极限，再由4倍日距求太阳辐射强度与平衡温度。",
+      "tags": ["gravitational-field", "circular-motion", "normal-force", "inverse-square-law", "black-body-radiation"],
+      "covers": ["gravitational-field", "circular", "thermal-transfer"]
+    },
+    {
+      "session": "p2-2024m-tz2",
+      "number": 6,
+      "topic": "modern",
+      "subtopic": "夸克、结合能与α衰变",
+      "syllabus": "7.2",
+      "difficulty": 4,
+      "summary": "夸克与结合能：判断Λ0衰变相互作用，解释结合能并算α衰变释放能，说明γ辐射来源。",
+      "tags": ["quarks", "fundamental-interactions", "binding-energy", "alpha-decay", "gamma-emission"],
+      "covers": ["particles", "nuclear-energy", "radioactive-decay"]
+    },
+    {
+      "session": "p2-2024m-tz2",
+      "number": 7,
+      "topic": "waves",
+      "subtopic": "单缝衍射与望远镜分辨本领",
+      "syllabus": "9.2",
+      "difficulty": 4,
+      "summary": "单缝衍射与望远镜：推首极小条件，估算可分辨最小尺寸，判断波长变长对分辨率的影响。",
+      "tags": ["single-slit-diffraction", "phase-difference", "rayleigh-criterion", "resolution", "telescope-aperture"],
+      "covers": ["superposition-interference", "imaging-instruments"]
+    },
+    {
+      "session": "p2-2024m-tz2",
+      "number": 8,
+      "topic": "fields",
+      "subtopic": "逃逸条件与引力等势面",
+      "syllabus": "6.2",
+      "difficulty": 4,
+      "summary": "球形行星：由动能与引力势能判断抛体能否逃逸，并由等势面电势差估算g、画出E2。",
+      "tags": ["escape-speed", "gravitational-potential-energy", "equipotential-surfaces", "potential-gradient"],
+      "covers": ["gravitational-field", "energy-work"]
+    },
+    {
+      "session": "p2-2024m-tz2",
+      "number": 9,
+      "topic": "electricity",
+      "subtopic": "动生电动势、旋转线圈与电容",
+      "syllabus": "11.1",
+      "difficulty": 4,
+      "summary": "电磁感应：推V=vBL并判负端，画旋转线圈emf-t图，判断插入介质后电荷变化。",
+      "tags": ["electromagnetic-induction", "motional-emf", "faraday-law", "emf-graph", "dielectric"],
+      "covers": ["emf-internal-resistance", "capacitance"]
+    },
+    {
+      "session": "p2-2024m-tz2",
+      "number": 10,
+      "topic": "modern",
+      "subtopic": "玻尔模型、波函数与不确定原理",
+      "syllabus": "12.1",
+      "difficulty": 4,
+      "summary": "玻尔模型：说明量子化对能量影响、求轨道速率比，比较波函数描述并估算中子最小动能。",
+      "tags": ["bohr-model", "angular-momentum-quantization", "wave-function", "uncertainty-principle", "kinetic-energy"],
+      "covers": ["energy-levels"]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "questions": [
+    {
+      "id": "p1b-2025m-tz3-q01",
+      "source": {
+        "session": "p1b-2025m-tz3",
+        "paper": "Paper 1B (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 13
+      },
+      "topic": "measurement",
+      "subtopic": "压强与钉入深度关系探究",
+      "syllabus": "1.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A group of students uses pressurized air to move a piston that forces a nail into a block of wood. A gauge is used to measure the pressure P",
+      "summary": "探究d=k√P：补点，由P的百分不确定度求√P误差并画误差棒，定k的SI单位。",
+      "pages": [
+        {
+          "src": "figures/p1b-2025m-tz3-q01-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz3-q01-p2.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz3-q01-p3.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz3-q01-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p1b-2025m-tz3-q01-ms-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz3-q01-ms-p2.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz3-q01-ms-p3.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz3-q01-ms-p4.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 5
+        },
+        {
+          "label": "(c)",
+          "marks": 6
+        },
+        {
+          "label": "(d)",
+          "marks": 1
+        }
+      ],
+      "tags": [
+        "压强",
+        "平方根关系",
+        "误差棒",
+        "不确定度",
+        "量纲分析"
+      ],
+      "covers": [
+        "uncertainty",
+        "graph-analysis",
+        "units-si"
+      ],
+      "diagnostics": {},
+      "raw_text": "1. A group of students uses pressurized air to move a piston that forces a nail into a block of wood. A gauge is used to measure the pressure P of compressed air above atmospheric pressure. The nail enters the wood perpendicular to its surface. pressurized air pressure gauge wood block piston nail The students use a ruler to measure the length of the nail which remains above the surface of the wood as shown. The depth of the nail inside the wood is d. All necessary length measurements are recorded using a ruler with uncertainty ±1 mm. d (a) Describe one consideration that must be made when placing the ruler to ensure that the length of the nail remaining above the surface of the wood is measured accurately. [1] (This question continues on the following page) 3 2225 6720 (Question 1 continued) (b) The students systematically increase the pressure and calculate d. Pressure P / kPa Nail depth in wood d / m × 10-3 50 15 100 21 150 26 200 30 250 33 300 37 (i) State one variable that needs to be controlled when collecting the data. [1] (ii) Outline how the students determined the value of d. [1] (iii) State the absolute uncertainty of d. [1] (iv) By using two sets of data in the table, show that the relationship between d and P is not directly proportional. [2] (This question continues on the following page) 4 2225 6720 (Question 1 continued) (c) The students suggest the following relationship between d and P : d k P = where k is a constant. To verify the relationship, the variatio"
+    },
+    {
+      "id": "p1b-2025m-tz3-q02",
+      "source": {
+        "session": "p1b-2025m-tz3",
+        "paper": "Paper 1B (HL)",
+        "question": 2,
+        "page": 7,
+        "marks": 7
+      },
+      "topic": "waves",
+      "subtopic": "双缝干涉测波长与误差",
+      "syllabus": "9.3",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "Students set up a double slit experiment to determine the wavelength λ of monochromatic light. A light source is directed at a double slit w",
+      "summary": "双缝干涉测波长：说明减小s不确定度的方法及小d影响，确定图线横轴并报告λ±Δλ。",
+      "pages": [
+        {
+          "src": "figures/p1b-2025m-tz3-q02-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz3-q02-p2.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz3-q02-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p1b-2025m-tz3-q02-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "双缝干涉",
+        "条纹间距",
+        "不确定度",
+        "线性化",
+        "有效数字"
+      ],
+      "covers": [
+        "superposition-interference",
+        "uncertainty",
+        "graph-analysis"
+      ],
+      "diagnostics": {},
+      "raw_text": "2. Students set up a double slit experiment to determine the wavelength λ of monochromatic light. A light source is directed at a double slit with variable separation d. An interference pattern is formed on a screen at a fixed distance from the slits. The separation of the fringes is s. At close range the pattern is shown as a set of constructive interference fringes. monochromatic light double slits interference pattern screen d s (a) Students use a ruler with millimetre intervals to measure s. Describe a method to determine s such that its absolute uncertainty is reduced. [2] (b) Discuss the effect on the fractional uncertainty in s when using a smaller value of d. [2] (This question continues on the following page) 7 2225 6720 (Question 2 continued) (c) (i) To determine λ students plot a graph with s on the vertical axis. State the variable that must be plotted on the horizontal axis to obtain a line of best fit that is straight. [1] (ii) The calculator value obtained from the graph gives λ = 611.089 nm with a percentage uncertainty of ±5 %. Deduce how this value should be recorded in a conclusion, including the absolute uncertainty, to the appropriate number of significant digits. [2] Please do not write on this page. Answers written on this page will not be marked."
+    }
+  ]
+}

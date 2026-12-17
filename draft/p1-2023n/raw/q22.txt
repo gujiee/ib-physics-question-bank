@@ -1,0 +1,20 @@
+PAGE 13
+
+A black body at temperature T (kelvin) has a peak wavelength l . What is the peak wavelength
+22.
+when the temperature increases by 33 %?
+λ
+A.
+3
+3
+B.
+4 λ
+4
+C.
+3 λ
+3 l
+D.
+A particle is executing simple harmonic oscillations with total energy E and amplitude x0.
+23.
+
+FIGURES: []

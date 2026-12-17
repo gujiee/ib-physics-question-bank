@@ -1,0 +1,25 @@
+PAGE 22
+
+Source S produces sound waves of speed v and frequency  f . S moves with constant velocity v
+29.
+5
+away from a stationary observer.
+observer
+v
+5
+S
+What is the frequency measured by the observer?
+4
+5 f
+A.
+5
+6 f
+B.
+6
+5 f
+C.
+5
+4 f
+D.
+
+FIGURES: []

@@ -1,0 +1,17 @@
+PAGE 19
+
+A simple pendulum oscillates with frequency  f . The length of the pendulum is halved. What is the
+26.
+new frequency of the pendulum?
+2 f
+A.
+2 f
+B.
+f
+C.
+2
+f
+D.
+2
+
+FIGURES: []

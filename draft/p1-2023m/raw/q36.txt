@@ -1,0 +1,32 @@
+PAGE 27
+
+36.
+A resistor of resistance R is connected to an alternating current power supply. The peak voltage
+across the resistor is V0.
+What is the mean power dissipated by the resistor?
+2 2
+V
+0
+A.
+R
+2
+V
+0
+B.
+R
+2
+V
+0
+C.
+2
+R
+2
+V
+0
+D.
+2
+R
+37.
+A gamma ray can split into an electron and a positron when it passes through certain materials.
+
+FIGURES: []

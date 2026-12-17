@@ -1,0 +1,803 @@
+{
+  "source_pdf": "D:\\Education\\IB Studio\\Physic\\Test paper\\All\\Physics_paper_1__TZ1_HL 2023.pdf",
+  "page_count": 29,
+  "zoom": 2.6,
+  "questions": [
+    {
+      "number": 1,
+      "page": 3,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        211.5
+      ],
+      "crop": "q01.png",
+      "figures": [],
+      "raw_text": "1.\t\nThe ratio of the diameter of an atom to the diameter of its nucleus is:\nA.\t\n101\nB.\t\n103\nC.\t\n105\nD.\t\n107\n"
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "bbox": [
+        30.0,
+        206.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q02.png",
+      "figures": [
+        {
+          "file": "q02-fig1.png",
+          "bbox": [
+            264.1,
+            330.5,
+            392.3,
+            459.4
+          ]
+        }
+      ],
+      "raw_text": "2.\t\nThe kinetic energy of a body is determined from measurements of its momentum p and its mass m.\nThe percentage uncertainties in the measurements are:\np\n± 3 %\nm\n± 4 %\nWhat is the percentage uncertainty in the kinetic energy?\nA.\t\n7 %\nB.\t\n10 %\nC.\t\n13 %\nD.\t\n14 %\n"
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q03.png",
+      "figures": [
+        {
+          "file": "q03-fig1.png",
+          "bbox": [
+            235.2,
+            112.8,
+            390.8,
+            268.9
+          ]
+        }
+      ],
+      "raw_text": "3.\t\nA car travels clockwise around a circular track of radius R. What is the magnitude of displacement \nfrom X to Y?\nX\nY\nR\nA.\t\nR 3\n2\nπ\nB.\t\nR π\n2\nC.\t\n2\nR\nD.\t\n R\n"
+    },
+    {
+      "number": 4,
+      "page": 5,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q04.png",
+      "figures": [],
+      "raw_text": "4.\t\nA stone of mass m is projected vertically upwards with speed u from the top of a cliff. The speed of \nthe stone when it is just about to hit the ground is v.\nu\nv\nWhat is the magnitude of the change in momentum of the stone?\nA.\t\nm v\nu\n1\n\u001e\n\u001d\u001c\n\u001b\n\u001a\u0019\n2\nB.\t\nm v\nu\n3\n\u001e\n\u001d\u001c\n\u001b\n\u001a\u0019\n2\nC.\t\n m (v + u)\nD.\t\n m (v - u)\n"
+    },
+    {
+      "number": 5,
+      "page": 6,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q05.png",
+      "figures": [],
+      "raw_text": "5.\t\nA car accelerates uniformly. The car passes point X at time t1 with velocity v1 and point Y at time t2 \nwith velocity v2 . The distance XY is s.\nX\nY\ns\nThe following expressions are proposed for the magnitude of its acceleration a:\nI.\t\na\ns\nt\nt\n=\n2\n2\n1\n2\n3\n.\n/\nII.\t\na\nv\nv\ns\n=\n2\n2\n1\n2\n2\n-\nIII.\t\na\nv\nv\nt\nt\n=\n2\n1\n2\n1\n-\n-\nWhich is correct?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 6,
+      "page": 7,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q06.png",
+      "figures": [
+        {
+          "file": "q06-fig1.png",
+          "bbox": [
+            225.5,
+            107.3,
+            371.5,
+            227.8
+          ]
+        }
+      ],
+      "raw_text": "6.\t\nA ball attached to a string is made to rotate with constant speed along a horizontal circle. The string \nis attached to the ceiling and makes an angle of θ ° with the vertical. The tension in the string is T.\n \nθ\nvertical\nWhat is correct about the horizontal component and vertical component of the net force on \nthe ball?\nHorizontal component\nVertical component\nA.\nT cos θ\nT sin θ\nB.\nT sin θ\nT cos θ\nC.\nT cos θ\n0\nD.\nT sin θ\n0\n"
+    },
+    {
+      "number": 7,
+      "page": 8,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        355.3
+      ],
+      "crop": "q07.png",
+      "figures": [
+        {
+          "file": "q07-fig1.png",
+          "bbox": [
+            204.6,
+            120.9,
+            375.7,
+            183.3
+          ]
+        }
+      ],
+      "raw_text": "7.\t\nA block of mass 2.0 kg is placed on a trolley of mass 5.0 kg, moving horizontally. A force of 8.0 N \nis applied to the block which slides on the surface of the trolley. The frictional force between the \ntrolley and the ground is zero.\n8.0 N\nThe trolley accelerates at a rate of 1.0 m s-2. What is the coefficient of dynamic friction between the \nblock and the trolley?\nA.\t\n0.05\nB.\t\n0.15\nC.\t\n0.25\nD.\t\n0.35\n"
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "bbox": [
+        30.0,
+        350.3,
+        565.3,
+        512.7
+      ],
+      "crop": "q08.png",
+      "figures": [],
+      "raw_text": "8.\t\nThe input power of an electric motor is 200 W. It is used to raise a mass of 10 kg at constant speed. \nIf the efficiency of the motor is 40 %, through what height will the mass be raised in 1 second?\nA.\t\n0.5 m\nB.\t\n0.8 m\nC.\t\n1.2 m\nD.\t\n2.0 m\n"
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "bbox": [
+        30.0,
+        507.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q09.png",
+      "figures": [],
+      "raw_text": "9.\t\nThe temperature of an object is changed from θ1 °C to θ2 °C. What is the change in temperature \nmeasured in kelvin?\nA.\t\n(θ2 - θ1)\nB.\t\n(θ2 - θ1) + 273\nC.\t\n(θ2 - θ1) - 273\nD.\t\n273 - (θ2 - θ1)\n"
+    },
+    {
+      "number": 10,
+      "page": 9,
+      "bbox": [
+        30.0,
+        62.6,
+        565.3,
+        272.1
+      ],
+      "crop": "q10.png",
+      "figures": [],
+      "raw_text": "10.\t\nA metal cube X of length L is heated gaining thermal energy Q. Its temperature rises by ΔT. A \nsecond cube Y, of length 2L, made of the same material, gains thermal energy of 2Q.\nWhat is the temperature rise of Y?\nA.\t\nΔT\n8\nB.\t\nΔT\n4\nC.\t\nΔT\nD.\t\n2ΔT\n"
+    },
+    {
+      "number": 11,
+      "page": 9,
+      "bbox": [
+        30.0,
+        267.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q11.png",
+      "figures": [
+        {
+          "file": "q11-fig1.png",
+          "bbox": [
+            131.1,
+            363.8,
+            244.4,
+            448.8
+          ]
+        },
+        {
+          "file": "q11-fig2.png",
+          "bbox": [
+            386.2,
+            363.8,
+            499.6,
+            448.8
+          ]
+        },
+        {
+          "file": "q11-fig3.png",
+          "bbox": [
+            131.1,
+            538.9,
+            244.4,
+            634.9
+          ]
+        },
+        {
+          "file": "q11-fig4.png",
+          "bbox": [
+            386.2,
+            538.9,
+            499.6,
+            634.9
+          ]
+        }
+      ],
+      "raw_text": "11.\t\nWhich graph represents the variation with displacement of the potential energy P and the total \nenergy T of a system undergoing simple harmonic motion (SHM)?\nA.\nT\nP\nenergy\ndisplacement\nB.\nT\nP\nenergy\ndisplacement\nC.\nP\nT\nenergy\ndisplacement\nD.\nT\nP\nenergy\ndisplacement\n"
+    },
+    {
+      "number": 12,
+      "page": 10,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        237.7
+      ],
+      "crop": "q12.png",
+      "figures": [],
+      "raw_text": "12.\t\nA wave is polarized. What must be correct about the wave?\nIt is a…\nA.\t\ntransverse wave.\nB.\t\nlongitudinal wave.\nC.\t\nstanding wave.\nD.\t\ntravelling wave.\n"
+    },
+    {
+      "number": 13,
+      "page": 10,
+      "bbox": [
+        30.0,
+        232.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q13.png",
+      "figures": [
+        {
+          "file": "q13-fig1.png",
+          "bbox": [
+            201.2,
+            373.3,
+            349.7,
+            455.8
+          ]
+        }
+      ],
+      "raw_text": "13.\t\nA group of students perform an experiment to find the refractive index of a glass block. They \nmeasure various values of the angle of incidence i and angle of refraction r for a ray entering the \nglass from air. They plot a graph of the sin r against sin i.\n0\n0\nsin r\nsin i\nThey determine the gradient of the graph to be m.\nWhich of the following gives the critical angle of the glass?\nA.\t\n sin-1(m)\nB.\t\nsin3 \u001e\n\u001d\u001c\n\u001b\n\u001a\u0019\n1\n1\nm\nC.\t\n m\nD.\t\n1\nm\n"
+    },
+    {
+      "number": 14,
+      "page": 11,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        418.7
+      ],
+      "crop": "q14.png",
+      "figures": [
+        {
+          "file": "q14-fig1.png",
+          "bbox": [
+            212.6,
+            109.5,
+            382.7,
+            205.6
+          ]
+        },
+        {
+          "file": "q14-fig2.png",
+          "bbox": [
+            400.0,
+            101.7,
+            524.7,
+            207.7
+          ]
+        }
+      ],
+      "raw_text": "14.\t\nA standing wave is formed in a pipe open at one end and closed at the other. The length of the \npipe is L and the speed of sound in the pipe is V.\nL\nn is a positive integer.\nWhat expression is correct about the frequencies of the harmonics in the pipe?\nA.\t\n2\n1\n2\nn\nV\nL\n3\n.\n/\nB.\t\n2\n1\n4\nn\nV\nL\n3\n.\n/\nC.\t\nnV\nL\n2\nD.\t\nnV\nL\n4\n"
+    },
+    {
+      "number": 15,
+      "page": 11,
+      "bbox": [
+        30.0,
+        413.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q15.png",
+      "figures": [],
+      "raw_text": "15.\t\nTwo positive charges of magnitude q and 2q are fixed as shown. At which position is the electric \nfield, due to these charges, equal to zero?\nA\nB\nC\nD\nq\n2q\n"
+    },
+    {
+      "number": 16,
+      "page": 12,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q16.png",
+      "figures": [
+        {
+          "file": "q16-fig1.png",
+          "bbox": [
+            238.0,
+            157.1,
+            357.3,
+            242.5
+          ]
+        }
+      ],
+      "raw_text": "16.\t\nP and Q are two conductors of the same material connected in series. Q has a diameter twice \nthat of P.\nWhat is drift speed of electrons in P\ndrift speed of electrons in Q ?\nP\nQ\nA.\t\n 4\nB.\t\n 2\nC.\t\n1\n2\nD.\t\n1\n4\n"
+    },
+    {
+      "number": 17,
+      "page": 13,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q17.png",
+      "figures": [
+        {
+          "file": "q17-fig1.png",
+          "bbox": [
+            233.4,
+            153.8,
+            373.0,
+            321.9
+          ]
+        }
+      ],
+      "raw_text": "17.\t\nThree lamps (X, Y and Z) are connected as shown in the circuit. The emf of the cell is 20 V. The \ninternal resistance of the cell is negligible. The power dissipated by X, Y and Z is 10 W, 20 W and \n20 W respectively.\nX\nY\nZ\n20 V\nWhat is the voltage across Lamp X and Lamp Y?\nLamp X\nLamp Y\nA.\n16 V\n4 V\nB.\n4 V\n16 V\nC.\n4 V\n8 V\nD.\n16 V\n16 V\n"
+    },
+    {
+      "number": 18,
+      "page": 14,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q18.png",
+      "figures": [
+        {
+          "file": "q18-fig1.png",
+          "bbox": [
+            118.9,
+            338.6,
+            205.8,
+            411.4
+          ]
+        },
+        {
+          "file": "q18-fig2.png",
+          "bbox": [
+            118.9,
+            511.7,
+            222.4,
+            589.7
+          ]
+        },
+        {
+          "file": "q18-fig3.png",
+          "bbox": [
+            374.0,
+            511.7,
+            477.6,
+            589.7
+          ]
+        },
+        {
+          "file": "q18-fig4.png",
+          "bbox": [
+            258.9,
+            124.0,
+            405.0,
+            209.1
+          ]
+        }
+      ],
+      "raw_text": "18.\t\nAn electron enters a region of uniform magnetic field at a speed v. The direction of the electron is \nperpendicular to the magnetic field. The path of the electron inside the magnetic field is circular \nwith radius r.\nmagnetic field\nelectron\nThe speed of the electron is varied to obtain different values of r.\nWhich graph represents the variation of speed v with r ?\nA.\nv\nr\nB.\nv\nr\nC.\nv\nr\nD.\nv\nr\n"
+    },
+    {
+      "number": 19,
+      "page": 15,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q19.png",
+      "figures": [
+        {
+          "file": "q19-fig1.png",
+          "bbox": [
+            180.3,
+            159.2,
+            259.2,
+            221.2
+          ]
+        }
+      ],
+      "raw_text": "19.\t\nP and R are parallel wires carrying the same current into the plane of the paper. P and R are \nequidistant from a point Q. The line PQ is perpendicular to the line RQ.\nP\nQ\nR\nThe magnetic field due to P at Q is X. What is the magnitude of the resultant magnetic field at Q \ndue to both wires?\nA.\t\nX\n2\nB.\t\nX\nC.\t\nX\n2\nD.\t\n2X\n"
+    },
+    {
+      "number": 20,
+      "page": 16,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q20.png",
+      "figures": [
+        {
+          "file": "q20-fig1.png",
+          "bbox": [
+            198.2,
+            97.6,
+            397.1,
+            258.7
+          ]
+        },
+        {
+          "file": "q20-fig2.png",
+          "bbox": [
+            137.1,
+            314.6,
+            219.8,
+            403.2
+          ]
+        },
+        {
+          "file": "q20-fig3.png",
+          "bbox": [
+            393.1,
+            314.6,
+            475.7,
+            404.5
+          ]
+        },
+        {
+          "file": "q20-fig4.png",
+          "bbox": [
+            137.1,
+            457.9,
+            219.8,
+            561.3
+          ]
+        },
+        {
+          "file": "q20-fig5.png",
+          "bbox": [
+            392.3,
+            457.9,
+            474.9,
+            559.6
+          ]
+        }
+      ],
+      "raw_text": "20.\t\nA stuntman rides a motorcycle on the inside surface of a cylinder.\nWhich is the correct free-body diagram showing all the forces acting on the cyclist at that position?\nA.\ncylinder wall\nB.\ncylinder wall\nC.\ncylinder wall\nD.\ncylinder wall\n"
+    },
+    {
+      "number": 21,
+      "page": 17,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q21.png",
+      "figures": [],
+      "raw_text": "21.\t\nThe energy levels E of an atom are shown.\nE5 E4\nE3\nE1\nE2\nWhich emission spectrum represents the transitions?\nA.\nincreasing wavelength\nB.\nincreasing wavelength\nC.\nincreasing wavelength\nD.\nincreasing wavelength\n"
+    },
+    {
+      "number": 22,
+      "page": 18,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        316.6
+      ],
+      "crop": "q22.png",
+      "figures": [],
+      "raw_text": "22.\t\nThree claims are made about the structure of the atom.\nI.\t\nMost of the atom is empty space.\nII.\t\nThe positive charge of the atom is concentrated in a small volume.\nIII.\t\nThe electrons have discrete energy levels.\nWhich of these claims can be deduced from the Rutherford-Geiger-Marsden scattering \nexperiment?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 23,
+      "page": 18,
+      "bbox": [
+        30.0,
+        311.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q23.png",
+      "figures": [],
+      "raw_text": "23.\t\nThis interaction between a proton and a pion violates two or more conservation laws.\np + π- → K - + π+\nQuark composition of particles:\nπ- = d ū,  π+ = u d̄, K - = s ū, p = u u d\nWhich laws are violated by this interaction?\nI.\t\nConservation of charge\nII.\t\nConservation of strangeness\nIII.\t\nConservation of baryon number\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 24,
+      "page": 19,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        303.4
+      ],
+      "crop": "q24.png",
+      "figures": [],
+      "raw_text": "24.\t\nA student claims that the following three factors may affect the rate of global warming.\nI.\t\nIncreased volcanic activity\nII.\t\nIncreased solubility of carbon dioxide (CO2) in the ocean\nIII.\t\nIncreased rate of deforestation\nWhich factors can increase the rate of global warming?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 25,
+      "page": 19,
+      "bbox": [
+        30.0,
+        298.4,
+        565.3,
+        519.1
+      ],
+      "crop": "q25.png",
+      "figures": [],
+      "raw_text": "25.\t\nTwo surfaces X and Y emit radiation of the same surface intensity. X emits a radiation of peak \nwavelength twice that of Y.\nWhat is emissivity of X\nemissivity of Y ?\nA.\t\n1\n16\nB.\t\n1\n2\nC.\t\n2\nD.\t\n16\n"
+    },
+    {
+      "number": 26,
+      "page": 19,
+      "bbox": [
+        30.0,
+        514.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q26.png",
+      "figures": [],
+      "raw_text": "26.\t\nA simple pendulum oscillates with frequency  f . The length of the pendulum is halved. What is the \nnew frequency of the pendulum?\nA.\t\n2 f \nB.\t\n2 f\nC.\t\nf\n2\nD.\t\nf\n2\n"
+    },
+    {
+      "number": 27,
+      "page": 20,
+      "bbox": [
+        30.0,
+        62.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q27.png",
+      "figures": [
+        {
+          "file": "q27-fig1.png",
+          "bbox": [
+            198.2,
+            127.2,
+            351.0,
+            275.6
+          ]
+        }
+      ],
+      "raw_text": "27.\t\nThe intensity pattern of monochromatic light of wavelength λ, is projected onto a screen.\n−0.3\n0.3\n0\nintensity\nθ / rad\nWhat combination produces this pattern?\nNumber of slits\nWidth of slits\nA.\n1\nsmaller than λ\nB.\n1\ngreater than λ\nC.\n2\nsmaller than λ\nD.\n2\ngreater than λ\n"
+    },
+    {
+      "number": 28,
+      "page": 21,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q28.png",
+      "figures": [],
+      "raw_text": "28.\t\nWhat is the pattern observed when white light passes through a diffraction grating?\nA.\nwhite\nwhite\nwhite\nwhite\nwhite\nB.\nred\norange\nyellow\ngreen\nblue\nindigo\nviolet\nC.\nred\norange\nyellow\ngreen\nblue\nindigo\nviolet\nred\norange\nyellow\ngreen\nblue\nindigo\nviolet\nwhite\nD.\nwhite\n"
+    },
+    {
+      "number": 29,
+      "page": 22,
+      "bbox": [
+        30.0,
+        73.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q29.png",
+      "figures": [],
+      "raw_text": "29.\t\nSource S produces sound waves of speed v and frequency  f . S moves with constant velocity v\n5 \naway from a stationary observer.\nS\nv\n5\nobserver\nWhat is the frequency measured by the observer?\nA.\t\n4\n5 f\nB.\t\n5\n6 f\nC.\t\n6\n5 f\nD.\t\n5\n4 f\n"
+    },
+    {
+      "number": 30,
+      "page": 23,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q30.png",
+      "figures": [],
+      "raw_text": "30.\t\nTwo isolated point masses, P of mass m and Q of mass 2m, are separated by a distance 3d. X is a \npoint a distance d from P and 2d from Q.\nP\nQ\nd\n2d\nX\nWhat is the net gravitational field strength at X and the net gravitational potential at X?\nNet gravitational field \nstrength at X\nNet gravitational \npotential at X\nA.\nGm\nd 2\n0\nB.\nGm\nd 2\n- 2Gm\nd\nC.\nGm\nd\n2\n2\n0\nD.\nGm\nd\n2\n2\n- 2Gm\nd\n"
+    },
+    {
+      "number": 31,
+      "page": 24,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        459.7
+      ],
+      "crop": "q31.png",
+      "figures": [],
+      "raw_text": "31.\t\nA negatively charged particle is stationary halfway between two horizontal charged plates. The \nplates are separated by a distance d with potential difference V between them.\nparticle\nd\nWhat is the magnitude of the electric field and direction of the electric field at the position of \nthe particle?\nMagnitude of \nelectric field\nDirection of \nelectric field\nA.\n2V\nd\nup\nB.\nV\nd\nup\nC.\n2V\nd\ndown\nD.\nV\nd\ndown\n"
+    },
+    {
+      "number": 32,
+      "page": 24,
+      "bbox": [
+        30.0,
+        454.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q32.png",
+      "figures": [],
+      "raw_text": "32.\t\nThe escape speed from the surface of earth is vesc. The radius of earth is R. A satellite of mass m \nis in orbit at a height R\n4 above the surface of the Earth. What is the energy required to move the \nsatellite to infinity?\nA.\t\nmvesc\n2\n5\nB.\t\n2\n5\n2\nmvesc\nC.\t\n mv 2\nesc\nD.\t\n 2mv 2\nesc\n"
+    },
+    {
+      "number": 33,
+      "page": 25,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q33.png",
+      "figures": [],
+      "raw_text": "33.\t\nWhich law is equivalent to the law of conservation of energy?\nA.\t\nCoulomb’s law\nB.\t\nOhm’s Law\nC.\t\nNewton’s first law\nD.\t\nLenz’s law\n"
+    },
+    {
+      "number": 34,
+      "page": 26,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q34.png",
+      "figures": [
+        {
+          "file": "q34-fig1.png",
+          "bbox": [
+            156.3,
+            94.1,
+            298.1,
+            179.2
+          ]
+        },
+        {
+          "file": "q34-fig2.png",
+          "bbox": [
+            245.6,
+            259.6,
+            317.3,
+            337.8
+          ]
+        },
+        {
+          "file": "q34-fig3.png",
+          "bbox": [
+            116.6,
+            570.0,
+            216.4,
+            626.7
+          ]
+        },
+        {
+          "file": "q34-fig4.png",
+          "bbox": [
+            357.0,
+            542.0,
+            471.5,
+            612.5
+          ]
+        }
+      ],
+      "raw_text": "34.\t\nWire XY moves perpendicular to a magnetic field in the direction shown.\nX\nY\nmagnetic field into the\nplane of paper\nThe graph shows the variation with time of the displacement of XY.\ns\nt\nWhat is the graph of the electromotive force (emf) ε induced across XY?\nA.\nε\nt\nB.\nε\nt\nC.\nε\nt\nD.\nε\nt\n"
+    },
+    {
+      "number": 35,
+      "page": 27,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        303.4
+      ],
+      "crop": "q35.png",
+      "figures": [],
+      "raw_text": "35.\t\nThree changes are made to a transformer.\nI.\t\nincreasing the thickness of wire in the coils\nII.\t\nlaminating the soft iron core\nIII.\t\nusing wire with lower resistivity\nWhich changes will reduce power losses in the transformer?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 36,
+      "page": 27,
+      "bbox": [
+        30.0,
+        298.4,
+        565.3,
+        524.1
+      ],
+      "crop": "q36.png",
+      "figures": [],
+      "raw_text": "36.\t\nA resistor of resistance R is connected to an alternating current power supply. The peak voltage \nacross the resistor is V0.\nWhat is the mean power dissipated by the resistor?\nA.\t\nV\nR\n0\n2 2\nB.\t\nV\nR\n0\n2\nC.\t\nV\nR\n0\n2\n2\nD.\t\nV\nR\n0\n2\n2\n"
+    },
+    {
+      "number": 37,
+      "page": 27,
+      "bbox": [
+        30.0,
+        519.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q37.png",
+      "figures": [],
+      "raw_text": "37.\t\nA gamma ray can split into an electron and a positron when it passes through certain materials. \nWhich process describes this phenomenon?\nA.\t\nPair production\nB.\t\nPair annihilation\nC.\t\nNuclear fission\nD.\t\nRadioactive decay\n"
+    },
+    {
+      "number": 38,
+      "page": 28,
+      "bbox": [
+        30.0,
+        62.6,
+        565.3,
+        288.3
+      ],
+      "crop": "q38.png",
+      "figures": [],
+      "raw_text": "38.\t\nIn the Bohr model for hydrogen, the radius of the electron orbit in the n = 2 state is four times that \nof the radius in the n = 1 state.\nWhat is speed of the electron in the n = 2 state\nspeed of the electron in the n =1 state ?\nA.\t\n1\n4\nB.\t\n1\n2\nC.\t\n2\nD.\t\n4\n"
+    },
+    {
+      "number": 39,
+      "page": 28,
+      "bbox": [
+        30.0,
+        283.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q39.png",
+      "figures": [],
+      "raw_text": "39.\t\nWhich statement about atomic nuclei is correct?\nThe density is…\nA.\t\ndirectly proportional to mass number.\nB.\t\ninversely proportional to nuclear radius.\nC.\t\ninversely proportional to volume.\nD.\t\nconstant for all nuclei.\n"
+    },
+    {
+      "number": 40,
+      "page": 29,
+      "bbox": [
+        30.0,
+        62.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q40.png",
+      "figures": [
+        {
+          "file": "q40-fig1.png",
+          "bbox": [
+            229.3,
+            177.3,
+            361.0,
+            275.1
+          ]
+        }
+      ],
+      "raw_text": "40.\nRadioactive nuclide X decays into a stable nuclide Y. The decay constant of X is λ. The variation\nwith time t of number of nuclei of X and Y are shown on the same axes.\nt\nY\nX\ns\n0,0\nnumber of nuclei\nWhat is the expression for s?\nA.\t\nln2\nλ\nB.\t\n1\nλ\nC.\t\nλ\nln2\nD.\nln2\nReferences:\n© International Baccalaureate Organization 2023\n"
+    }
+  ]
+}

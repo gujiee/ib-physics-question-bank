@@ -1,0 +1,370 @@
+{
+  "items": [
+    {
+      "session": "p2-2025n-tz1",
+      "number": 1,
+      "topic": "mechanics",
+      "subtopic": "黏滞阻力与终极速度",
+      "syllabus": "2.2",
+      "difficulty": 4,
+      "summary": "油滴在水中上浮：求体积与初始加速度，解释加速度变化，并由受力平衡推证终极速度。",
+      "tags": [
+        "黏滞阻力",
+        "终极速度",
+        "v-t图像",
+        "牛顿第二定律",
+        "浮力"
+      ],
+      "covers": [
+        "newton-laws",
+        "kin-graph"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz1",
+      "number": 2,
+      "topic": "electricity",
+      "subtopic": "电动势内阻与汽化熵变",
+      "syllabus": "5.3",
+      "difficulty": 3,
+      "summary": "电池与变阻器电路：由V-I图求内阻和电动势，并由水的汽化潜热求熵变、说明其为正。",
+      "tags": [
+        "电动势",
+        "内阻",
+        "V-I图像",
+        "熵变",
+        "汽化潜热"
+      ],
+      "covers": [
+        "emf-internal-resistance",
+        "circuit-analysis",
+        "eng-thermo"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz1",
+      "number": 3,
+      "topic": "waves",
+      "subtopic": "简谐运动能量与最大速度比",
+      "syllabus": "4.1",
+      "difficulty": 3,
+      "summary": "弹簧振子简谐运动：证总能量公式、求最大弹性势能，并比较质量加倍后最大速度之比。",
+      "tags": [
+        "简谐运动",
+        "弹性势能",
+        "最大速度",
+        "能量守恒"
+      ],
+      "covers": [
+        "shm",
+        "energy-work"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz1",
+      "number": 4,
+      "topic": "fields",
+      "subtopic": "动生电流、安培力与楞次定律",
+      "syllabus": "11.1",
+      "difficulty": 4,
+      "summary": "金属棒沿导轨右移：求电流与电子受力，解释磁场叠加、楞次定律及两轨间单位长度受力。",
+      "tags": [
+        "电磁感应",
+        "安培力",
+        "楞次定律",
+        "磁场叠加",
+        "国际单位制"
+      ],
+      "covers": [
+        "emf-internal-resistance",
+        "units-si"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz1",
+      "number": 5,
+      "topic": "fields",
+      "subtopic": "引力势图、场强与飞船质量",
+      "syllabus": "6.2",
+      "difficulty": 4,
+      "summary": "引力势-距离图：由斜率求r=15 Mm处场强及行星半径，由引力做功求飞船质量。",
+      "tags": [
+        "引力势",
+        "引力场强",
+        "引力做功",
+        "图像斜率"
+      ],
+      "covers": [
+        "gravitational-field",
+        "graph-analysis",
+        "energy-work"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz1",
+      "number": 6,
+      "topic": "modern",
+      "subtopic": "核力、β衰变与放射性活度",
+      "syllabus": "7.1/7.3",
+      "difficulty": 4,
+      "summary": "核力证据与β衰变：写K-40衰变方程、求β粒子波长及半衰期、衰变常数与活度。",
+      "tags": [
+        "强核力",
+        "β衰变",
+        "半衰期",
+        "衰变常数",
+        "放射性活度"
+      ],
+      "covers": [
+        "radioactive-decay",
+        "particles"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz1",
+      "number": 7,
+      "topic": "astrophysics",
+      "subtopic": "主序星性质、光谱与视向速度",
+      "syllabus": "D.1/D.2",
+      "difficulty": 5,
+      "summary": "主序星A：解释稳定与对流，求距离、光度、视亮度，维恩定律与蓝移求能量和视向速度。",
+      "tags": [
+        "主序星",
+        "视差",
+        "光度",
+        "维恩定律",
+        "多普勒蓝移"
+      ],
+      "covers": [
+        "astro-stars",
+        "thermal-transfer",
+        "doppler"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz1",
+      "number": 8,
+      "topic": "engineering",
+      "subtopic": "气囊承重、绝热膨胀与滚动杆",
+      "syllabus": "B.1/B.2",
+      "difficulty": 5,
+      "summary": "运船气囊：求压强与最大载重、绝热内能变化、斜面阻力，及滚动杆角位移和P点速度。",
+      "tags": [
+        "理想气体",
+        "绝热膨胀",
+        "滚动",
+        "转动运动学",
+        "简谐运动"
+      ],
+      "covers": [
+        "eng-thermo",
+        "eng-rotation",
+        "newton-laws"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz3",
+      "number": 1,
+      "topic": "modern",
+      "subtopic": "氢原子能级跃迁与最长波长",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "summary": "氢原子最低三条能级：判断能发射光子的跃迁数目，并由最小能级差求最大光子波长。",
+      "tags": [
+        "能级跃迁",
+        "光子能量",
+        "波长",
+        "氢原子"
+      ],
+      "covers": [
+        "energy-levels"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz3",
+      "number": 2,
+      "topic": "mechanics",
+      "subtopic": "加速车厢摆球与半圆弯道",
+      "syllabus": "2.2/6.1",
+      "difficulty": 4,
+      "summary": "加速卡车摆球：画受力图求加速度，判上坡偏角，求弯道最大速度及熄火后能否到站。",
+      "tags": [
+        "牛顿第二定律",
+        "圆周运动",
+        "静摩擦",
+        "动能定理",
+        "受力分析"
+      ],
+      "covers": [
+        "newton-laws",
+        "circular",
+        "energy-work"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz3",
+      "number": 3,
+      "topic": "fields",
+      "subtopic": "点电荷场强叠加与洛伦兹力",
+      "syllabus": "5.1/5.4",
+      "difficulty": 3,
+      "summary": "带电球在R点合场强：求电荷量Q；由洛伦兹力推圆周半径及空气中螺旋轨迹。",
+      "tags": [
+        "点电荷电场",
+        "场强叠加",
+        "洛伦兹力",
+        "圆周运动",
+        "螺旋轨迹"
+      ],
+      "covers": [
+        "electric-field",
+        "circular",
+        "energy-work"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz3",
+      "number": 4,
+      "topic": "modern",
+      "subtopic": "β+衰变、半衰期与结合能",
+      "syllabus": "7.1/7.2",
+      "difficulty": 4,
+      "summary": "Bi-204的β+衰变：扣本底估半衰期，比较结合能，说明α源距离并求释放能。",
+      "tags": [
+        "β+衰变",
+        "半衰期",
+        "本底计数",
+        "结合能",
+        "质量亏损"
+      ],
+      "covers": [
+        "radioactive-decay",
+        "nuclear-energy",
+        "graph-analysis"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz3",
+      "number": 5,
+      "topic": "engineering",
+      "subtopic": "热机循环吸放热与效率",
+      "syllabus": "B.2",
+      "difficulty": 4,
+      "summary": "单原子理想气体热机循环：由P-V图求B→C过程放热，并结合等温过程功求热机效率。",
+      "tags": [
+        "热机循环",
+        "等压过程",
+        "等温过程",
+        "绝热过程",
+        "效率"
+      ],
+      "covers": [
+        "eng-thermo",
+        "ideal-gas-law"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz3",
+      "number": 6,
+      "topic": "engineering",
+      "subtopic": "滑轮转动惯量与角动量守恒",
+      "syllabus": "B.1",
+      "difficulty": 4,
+      "summary": "有质量滑轮连接两物块：联立牛顿定律与转动定律证a=2g/7，并判断角动量守恒。",
+      "tags": [
+        "滑轮",
+        "转动惯量",
+        "牛顿第二定律",
+        "角动量守恒",
+        "力矩"
+      ],
+      "covers": [
+        "eng-rotation",
+        "newton-laws"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz3",
+      "number": 7,
+      "topic": "waves",
+      "subtopic": "单缝衍射中央极大与波长",
+      "syllabus": "9.2",
+      "difficulty": 3,
+      "summary": "单缝衍射：用对称光线程差解释中央极大，并由光强-衍射角图的首极小角求光波长。",
+      "tags": [
+        "单缝衍射",
+        "中央极大",
+        "光程差",
+        "衍射角",
+        "波长"
+      ],
+      "covers": [
+        "superposition-interference",
+        "diffraction-grating",
+        "graph-analysis"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz3",
+      "number": 8,
+      "topic": "fields",
+      "subtopic": "电磁阻尼与电动机终极速度",
+      "syllabus": "11.1",
+      "difficulty": 3,
+      "summary": "导轨金属棒：解释运动棒受安培力阻碍而停下，并分析接通电池后棒的运动与终极速度。",
+      "tags": [
+        "电磁感应",
+        "楞次定律",
+        "安培力",
+        "动生电动势",
+        "终极速度"
+      ],
+      "covers": [
+        "emf-internal-resistance",
+        "newton-laws"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz3",
+      "number": 9,
+      "topic": "waves",
+      "subtopic": "铜棒纵驻波、昆特管与声速",
+      "syllabus": "4.5/3.1",
+      "difficulty": 5,
+      "summary": "铜棒驻波：估原子质量与间距、熔化热及固液内能，画振动图，借空气柱求铜中声速。",
+      "tags": [
+        "纵驻波",
+        "昆特管",
+        "比潜热",
+        "内能",
+        "声速"
+      ],
+      "covers": [
+        "standing-waves",
+        "specific-heat-latent",
+        "wave-basics"
+      ]
+    },
+    {
+      "session": "p2-2025n-tz3",
+      "number": 10,
+      "topic": "modern",
+      "subtopic": "光子动量、辐射压与木星轨道",
+      "syllabus": "12.1/6.2",
+      "difficulty": 5,
+      "summary": "光子动量证据与太阳帆：推辐射压、估算加速度与赴木星时间，由环绕轨道求木星密度。",
+      "tags": [
+        "光子动量",
+        "辐射压",
+        "太阳帆",
+        "椭圆轨道",
+        "木星密度"
+      ],
+      "covers": [
+        "photoelectric-effect",
+        "orbital-motion",
+        "kin-equations"
+      ]
+    }
+  ]
+}

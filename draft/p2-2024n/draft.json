@@ -1,0 +1,489 @@
+{
+ "source_pdf": "HL202411(2).pdf",
+ "ms_pdf": "2024n-p2.pdf",
+ "session": "p2-2024n",
+ "label": "2024 年 11 月 · Paper 2 HL",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 3,
+   "end_page": 4,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024n-q01-p1.png",
+     "w": 1178,
+     "h": 1532
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024n-q01-ms-p1.png",
+     "w": 1721,
+     "h": 380
+    }
+   ],
+   "total_marks": 3,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "1. A train starting from rest travels from A to B with acceleration 0.20 m s-2 and then decelerates to rest from B to C. The total distance from A to C is 1800 m. The graph shows the variation with time of the speed of the train. diagram not to scale B A 0 C T speed time 0.80T The time of travel from A to C is T and the time from A to B is 0.80 T.",
+   "raw_text": "1.\nA train starting from rest travels from A to B with acceleration 0.20 m s-2 and then decelerates\nto rest from B to C. The total distance from A to C is 1800 m. The graph shows the variation\nwith time of the speed of the train.\ndiagram not to scale\nB\nA\n0\nC\nT\nspeed\ntime\n0.80T\nThe time of travel from A to C is T  and the time from A to B is 0.80 T.\n(a)\nWrite down the speed of the train when at point B in terms of T.\n[1]\n(b)\nDetermine T.\n[2]\n3\n8824   9591"
+  },
+  {
+   "number": 2,
+   "page": 4,
+   "end_page": 8,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024n-q02-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024n-q02-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024n-q02-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024n-q02-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024n-q02-ms-p1.png",
+     "w": 1721,
+     "h": 696
+    }
+   ],
+   "total_marks": 13,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 6
+    },
+    {
+     "label": "(b)",
+     "marks": 7
+    }
+   ],
+   "stem": "2.",
+   "raw_text": "2.\n(a) In a “loop-the-loop” toy, a car of mass 0.12 kg is released from rest. The initial position\nof the car is 45 cm above level ground. The radius of the circular loop is 15 cm. The car\nreaches the top of the loop at position P. Frictional and air resistance forces are negligible.\ndiagram not to scale\n45 cm\n15 cm\nP\nlevel ground\ninitial position of car\n(i)\nShow that the speed of the car at P is 1.7 m s-1.\n[2]\n(ii)\nDetermine the normal force exerted by the loop on the car at P.\n[3]\n(iii)\nState why the car stays in contact with the loop.\n[1]\n(This question continues on the following page)\n4\n8824   9591\n(Question 2 continued)\n(b)\nAt point A the car collides with a block of mass 0.18 kg and sticks to it. After the\ncollision, the car and the block move together with speed 1.2 m s-1.\ndiagram not to scale\nA\nB\nrough\nsurface\n0.20 m\n(i)\nCalculate the speed of the car just before it collides with the block.\n[2]\n(ii)\nThe surface from A to B is rough and the combined car and block come to rest at\nB. The distance AB is 0.20 m. Determine the rate of change of momentum of the\ncombined car and block from A to B.\n[3]\n(This question continues on the following page)\n5\n8824   9591\n(Question 2 continued)\n(iii)\nCalculate the dynamic coefficient of friction between the rough surface and the\ncombined car and block.\n[2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n6\n8824   9591\n7\n8824   9591"
+  },
+  {
+   "number": 3,
+   "page": 8,
+   "end_page": 9,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024n-q03-p1.png",
+     "w": 1178,
+     "h": 1590
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024n-q03-ms-p1.png",
+     "w": 1721,
+     "h": 685
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    }
+   ],
+   "stem": "3.",
+   "raw_text": "3.\n(a) Outline, by reference to Newton’s third law, how a gas in a container exerts pressure\non the container walls.\n[2]\n(b)\nState one difference between an ideal gas and a real gas.\n[1]\n(c)\nTwo containers of volume 0.20 m3 and 0.10 m3 are filled with an ideal gas. The\npressure in the larger container is 3.0  104 Pa. The pressure in the smaller container\nis 9.0  104 Pa. The temperature of the gas in both containers is the same. A thin tube\nwith a valve joins the containers. The valve is initially closed.\n0.20 m3\n0.10 m3\n3.0 × 104 Pa\n9.0 × 104 Pa\nvalve\nThe valve is opened so that gas can move from one container to the other. The\ntemperature remains unchanged.\nDetermine the new pressure of the gas.\n[3]\n8\n8824   9591"
+  },
+  {
+   "number": 4,
+   "page": 9,
+   "end_page": 12,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024n-q04-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024n-q04-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024n-q04-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024n-q04-ms-p1.png",
+     "w": 1721,
+     "h": 647
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 7
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 1
+    }
+   ],
+   "stem": "4.",
+   "raw_text": "4.\n(a)\n(i)\nState what is meant by a transverse wave.\n[1]\nA transverse wave is travelling to the right on a string. The graph shows, at one\nparticular time, the variation of the displacement y with distance x along the string.\nTwo points, P and Q, on the string have been marked.\n2\n4\n0\n−2\n−4\ny / cm\nx / m\nQ\nP\n0.5\n1.0\n1.5\n2.0\n2.5\n3.0\n(ii)\nExplain whether P or Q has the greater acceleration.\n[2]\n(This question continues on the following page)\n9\n8824   9591\n(Question 4 continued)\n(iii)\nThe speed of the wave is 62 m s-1. Calculate the period of the wave giving your\nanswer to the correct number of significant figures.\n[2]\n(iv)\nCalculate the average speed of P during one complete oscillation.\n[2]\n(b)\nThe string is now stretched between an oscillator and a fixed point. When the oscillator\nis set to a frequency of 120 Hz the standing wave shown in the diagram is observed on\nthe string.\nDraw the standing wave that would be observed on the same string when the oscillator\nis set to a frequency of 180 Hz.\n[1]\n(c)\nPhysicists and engineers study simple harmonic oscillations even though most\noscillations are not simple harmonic. Suggest why this is a useful thing to do.\n[1]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n10\n8824   9591\n11\n8824   9591"
+  },
+  {
+   "number": 5,
+   "page": 12,
+   "end_page": 15,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024n-q05-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024n-q05-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024n-q05-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024n-q05-p4.png",
+     "w": 1178,
+     "h": 58
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024n-q05-ms-p1.png",
+     "w": 1721,
+     "h": 263
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 5
+    }
+   ],
+   "stem": "5.",
+   "raw_text": "5.\n(a) Two resistors, X and Y, are connected in series to a cell of emf E and negligible internal\nresistance. The resistances of X and Y are constant.\nE\nX\nY\nThe power dissipated in X is greater than that in Y.\nState and explain how the resistance of X compares with the resistance of Y.\n[2]\n(b)\nX and Y are now connected in parallel to the same cell.\nE\nX\nY\nState and explain which resistor has the greater power dissipation.\n[2]\n(This question continues on the following page)\n12\n8824   9591\n(Question 5 continued)\n(c)\nA lamp Z and a resistor R have the I-V characteristics shown in the graph.\n0\n20\n40\n60\n80\n100\nI / mA\nV / V\n0\n2\n4\n6\n8\n10\nZ\nR\n(i)\nDescribe the variation with voltage of the resistance of Z.\n[2]\n(This question continues on the following page)\n13\n8824   9591\n(Question 5 continued)\n(ii)\nR and Z are connected in series to a cell of emf 12 V and negligible internal resistance.\nR\nZ\n12 V\nDetermine, using the graph, the power dissipated in lamp Z.\n[3]\n14\n8824   9591"
+  },
+  {
+   "number": 6,
+   "page": 15,
+   "end_page": 18,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024n-q06-p1.png",
+     "w": 1178,
+     "h": 1568
+    },
+    {
+     "src": "figures/p2-2024n-q06-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024n-q06-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024n-q06-ms-p1.png",
+     "w": 1721,
+     "h": 536
+    }
+   ],
+   "total_marks": 12,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    },
+    {
+     "label": "(c)",
+     "marks": 4
+    }
+   ],
+   "stem": "6. The binding energy of the stable nuclide 54 131Xe is 1.105 GeV.",
+   "raw_text": "6.\nThe binding energy of the stable nuclide 54\n131Xe is 1.105 GeV.\n(a)\n(i)\nOutline what is meant by binding energy.\n[1]\n(ii)\nCalculate, in GeV c-2, the mass of a nucleus of 54\n131Xe.\n[2]\n(b)\n54\n133Xe and 54\n131Xe are two isotopes of xenon.\n(i)\nOutline what is meant by isotopes.\n[2]\n(ii)\n54\n133Xe is radioactive. Suggest how the binding energy per nucleon for 54\n131Xe\ncompares with that of 54\n133Xe.\n[1]\n(This question continues on the following page)\n15\n8824   9591\n(Question 6 continued)\n(iii)\nDetermine the number of up quarks (u quarks) in the nucleus of 54\n131Xe.\n[2]\n(This question continues on the following page)\n16\n8824   9591\n(Question 6 continued)\n(c)\nThe graph shows the variation with time of the activity of a pure sample of 54\n133Xe.\n0\n0\n2\n2\n4\n4\n6\n6\n8\n8\n10\n10\nA / 107 Bq\nt / days\n(i)\nEstimate the half-life of 54\n133Xe.\n[1]\n(ii)\nCalculate the activity of the sample after 25 days as a fraction of the initial activity.\n[3]\n17\n8824   9591"
+  },
+  {
+   "number": 7,
+   "page": 18,
+   "end_page": 19,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024n-q07-p1.png",
+     "w": 1178,
+     "h": 1590
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024n-q07-ms-p1.png",
+     "w": 1721,
+     "h": 677
+    }
+   ],
+   "total_marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "7.",
+   "raw_text": "7.\n(a) Describe the energy transfers taking place in a wind generator.\n[2]\n(b)\nThe maximum power that can be extracted from a wind generator is given by P\nAv\nO 1\n2\n3\n£\n.\nState one assumption made in deriving this equation.\n[1]\n(c)\nThe following data are available for a wind generator:\nBlade radius\n= 2.5 m\nAir density\n= 1.2 kg m-3\nWind speed incident on blades\n= 6.8 m s-1\nWind speed after leaving blades = 2.6 m s-1\nDetermine the maximum power, stating the correct unit, produced by this wind generator. [2]\n18\n8824   9591"
+  },
+  {
+   "number": 8,
+   "page": 19,
+   "end_page": 21,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024n-q08-p1.png",
+     "w": 1178,
+     "h": 1589
+    },
+    {
+     "src": "figures/p2-2024n-q08-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024n-q08-ms-p1.png",
+     "w": 1721,
+     "h": 399
+    }
+   ],
+   "total_marks": 10,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 8
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "8.",
+   "raw_text": "8.\n(a) Light of wavelength 6.0  10-7 m is incident on two parallel slits.\nThe graph shows the variation with diffraction angle   of the intensity I  of light\nobserved on a screen far from the slits. I0 is the intensity of light on the screen due to\none slit only.\n2I0\nI0\n3I0\n4I0\nI\nθ / rad\n−0.02\n−0.04\n−0.06\n0.00\n0.02\n0.04\n0.06\n(i)\nIdentify a feature of this graph that suggests that the slit width is not negligible.\n[1]\n(ii)\nEstimate the slit width.\n[2]\n(This question continues on the following page)\n19\n8824   9591\n(Question 8 continued)\n(iii)\nOutline how the central maximum is formed.\n[3]\n(iv)\nExplain why the intensity of the central maximum is equal to 4 I0.\n[2]\n(b)\nThe spectrum of sodium contains two lines at wavelengths 589.0 nm and 589.6 nm.\n400 slits of a diffraction grating are illuminated. Determine whether these lines are\nresolved in the second order.\n[2]\n20\n8824   9591"
+  },
+  {
+   "number": 9,
+   "page": 21,
+   "end_page": 22,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024n-q09-p1.png",
+     "w": 1178,
+     "h": 1590
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024n-q09-ms-p1.png",
+     "w": 1721,
+     "h": 228
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    }
+   ],
+   "stem": "9.",
+   "raw_text": "9.\n(a)\nThe gravitational potential due to an isolated point mass is zero at infinity. Explain why\nthe gravitational potential at all other points is negative.\n[2]\n(b)\nA probe is launched from the surface of a planet with a speed 0.9 vesc where vesc is the\nescape speed from the planet.\n(i)\nState what is meant by escape speed.\n[1]\n(ii)\nThe radius of the planet is R. Determine, in terms of R, the maximum height\nabove the surface the probe can reach.\n[3]\n21\n8824   9591"
+  },
+  {
+   "number": 10,
+   "page": 22,
+   "end_page": 25,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024n-q10-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024n-q10-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024n-q10-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024n-q10-ms-p1.png",
+     "w": 1721,
+     "h": 452
+    }
+   ],
+   "total_marks": 10,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    },
+    {
+     "label": "(d)",
+     "marks": 0
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    }
+   ],
+   "stem": "10. The diagram shows an ideal transformer with an iron core. A resistor R is connected to the secondary coil. R primary coil secondary coil iron core",
+   "raw_text": "10.\nThe diagram shows an ideal transformer with an iron core. A resistor R is connected to the\nsecondary coil.\nR\nprimary\ncoil\nsecondary\ncoil\niron core\n(a)\nDescribe the function of the iron core.\n[1]\n(b)\nAn alternating voltage is applied to the primary coil. Explain, using Faraday’s law, why\na voltage is induced in the secondary coil.\n[3]\n(This question continues on the following page)\n22\n8824   9591\n(Question 10 continued)\n(c)\nThe graph shows the variation with time t  of the voltage V  in the primary coil.\n0\n20\n40\n−20\n−40\n5\n10\n15\n20\n25\n30\nV / V\nt / m s\nThe number of turns in the primary coil is 600. The peak value of the voltage in the\nsecondary coil is 120 V.\n(i)\nCalculate the number of turns in the secondary coil.\n[2]\n(ii)\nCalculate the frequency of voltage in the secondary coil.\n[1]\n(This question continues on the following page)\n23\n8824   9591\n(Question 10 continued)\n(d)\nFor the input voltage in (c) the average power dissipated in the resistor R is 2.5 W.\nDetermine\n(i)\nthe root mean square (rms) current in R.\n[2]\n(ii)\nthe resistance of R.\n[1]\n24\n8824   9591"
+  },
+  {
+   "number": 11,
+   "page": 25,
+   "end_page": 29,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024n-q11-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024n-q11-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024n-q11-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024n-q11-p4.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024n-q11-p5.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024n-q11-ms-p1.png",
+     "w": 1721,
+     "h": 592
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    }
+   ],
+   "stem": "11.",
+   "raw_text": "11.\n(a)\nElectrons are emitted from a metal surface when very low intensity light is incident on it.\nThis emission occurs with no observable time delay.\nOutline why this observation is not consistent with the wave theory of light.\n[2]\n(b)\nLight of wavelength 5.2  10-7 m is incident on a metal surface and causes the\nemission of electrons of maximum kinetic energy 1.8 eV.\ne−\nlight\ncollecting\nplate\n(i)\nEstimate, in eV, the work function of the metal surface.\n[2]\n(This question continues on the following page)\n25\n8824   9591\n(Question 11 continued)\n(ii)\nThe emf of the power supply is set at 0.60 V. Determine the speed of the\nelectrons as they arrive at the collecting plate.\n[3]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked."
+  }
+ ]
+}

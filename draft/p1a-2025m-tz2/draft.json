@@ -1,0 +1,755 @@
+{
+  "source_pdf": "D:\\Education\\IB Studio\\Physic\\Test paper\\HL\\HL202505(1A)-TZ2.pdf",
+  "page_count": 22,
+  "zoom": 2.6,
+  "questions": [
+    {
+      "number": 1,
+      "page": 3,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        251.4
+      ],
+      "crop": "q01.png",
+      "figures": [],
+      "raw_text": "1.\t\nA ball is initially 50 m above the ground. The ball is thrown vertically upwards and takes 5.0 s to \nreach the ground. Air resistance is negligible.\nWhat is the initial speed of the ball? \nA.\t\n10 m s-1\nB.\t\n15 m s-1\nC.\t\n25 m s-1\nD.\t\n35 m s-1\n"
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "bbox": [
+        30.0,
+        246.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q02.png",
+      "figures": [
+        {
+          "file": "q02-fig1.png",
+          "bbox": [
+            198.3,
+            295.7,
+            397.0,
+            371.7
+          ]
+        }
+      ],
+      "raw_text": "2.\t\nAn object is sliding from rest down a frictionless inclined plane. The vertical displacement of the \nobject is 1.5 m during the first second.\nWhat is the vertical displacement during the next second?\nA.\t\n1.5 m\nB.\t\n3.0 m\nC.\t\n4.5 m\nD.\t\n5.0 m\n"
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q03.png",
+      "figures": [
+        {
+          "file": "q03-fig1.png",
+          "bbox": [
+            146.9,
+            138.6,
+            443.4,
+            270.8
+          ]
+        }
+      ],
+      "raw_text": "3.\t\nThe diagram shows the path of a ball in the absence of air resistance. Q is the highest point of the \nball’s trajectory and a is the vertical acceleration at Q. At impact the velocity makes an angle θ  to \nthe horizontal.\nQ\nlaunch\npoint\nimpact\npoint\na\nθ\nThree statements about the actual motion of the ball when there is air resistance are:\nI.\t\n\tQ is lower.\nII.\t\na remains the same.\nIII.\t\n\tθ  increases.\nWhich statements are correct?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 4,
+      "page": 5,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        544.8
+      ],
+      "crop": "q04.png",
+      "figures": [
+        {
+          "file": "q04-fig1.png",
+          "bbox": [
+            231.0,
+            110.8,
+            364.2,
+            165.1
+          ]
+        },
+        {
+          "file": "q04-fig2.png",
+          "bbox": [
+            102.7,
+            218.2,
+            201.2,
+            352.1
+          ]
+        },
+        {
+          "file": "q04-fig3.png",
+          "bbox": [
+            272.8,
+            218.2,
+            371.2,
+            352.1
+          ]
+        },
+        {
+          "file": "q04-fig4.png",
+          "bbox": [
+            102.7,
+            383.2,
+            201.2,
+            517.1
+          ]
+        },
+        {
+          "file": "q04-fig5.png",
+          "bbox": [
+            272.8,
+            382.7,
+            371.2,
+            517.1
+          ]
+        }
+      ],
+      "raw_text": "4.\t\nA car of weight W  is travelling at maximum speed in a circular path along a horizontal banked road. \nThe surface exerts a normal force N  and a friction force Ff.\nWhat is the correct free-body diagram for the car?\nA.\nN\nW\nFf\nB.\nN\nFf\nW\nC.\nN\nFf\nW\nD.\nN\nFf\nW\n"
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "bbox": [
+        30.0,
+        539.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q05.png",
+      "figures": [],
+      "raw_text": "5.\t\nSphere X falls through a fluid with terminal velocity v. Sphere Y is made of the same material and \nfalls through the same fluid. The radius of sphere Y is double that of sphere X.\nWhat is the terminal velocity of sphere Y?\nA.\t\nv\n2\nB.\t\n v\nC.\t\n 2v\nD.\t\n 4v\n"
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        251.4
+      ],
+      "crop": "q06.png",
+      "figures": [],
+      "raw_text": "6.\t\nA wheel, initially at rest, rolls without slipping down an incline for 4.0 s. The final angular velocity of \nthe wheel is 5π rad s-1.\nHow many revolutions did the wheel complete?\nA.\t\n5\nB.\t\n10\nC.\t\n15\nD.\t\n30\n"
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "bbox": [
+        30.0,
+        246.4,
+        565.3,
+        395.7
+      ],
+      "crop": "q07.png",
+      "figures": [],
+      "raw_text": "7.\t\nWhat is the unit of angular impulse?\nA.\t\nN s\nB.\t\nN m\nC.\t\nN m s-1\nD.\t\nN m s\n"
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "bbox": [
+        30.0,
+        390.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q08.png",
+      "figures": [],
+      "raw_text": "8.\t\nA car of total mass M  is travelling with a constant speed v. Each of the four wheels of the car has a \nmass m and a radius R  and rolls without slipping. \nThe moment of inertia of each wheel is I = 1\n2\n2\nmR .\nWhat is sum of the rotational kinetic energy of all four wheels\ntranslational kinetic energy of the car\n?\nA.\t\nm\nM\n2\nB.\t\nm\nM\nC.\t\n2m\nM\nD.\t\n4m\nM\n"
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        268.5
+      ],
+      "crop": "q09.png",
+      "figures": [],
+      "raw_text": "9.\t\nX and Y are two spherical black-body radiators. X has a radius R and emits half the total power \nof Y. The absolute temperature of X is double that of Y.\nWhat is the radius of Y?\nA.\t\n2 2R\nB.\t\n 4R\nC.\t\n4 2R\nD.\t\n 16R\n"
+    },
+    {
+      "number": 10,
+      "page": 7,
+      "bbox": [
+        30.0,
+        263.5,
+        565.3,
+        519.0
+      ],
+      "crop": "q10.png",
+      "figures": [],
+      "raw_text": "10.\t\nThe albedo of the atmosphere above a small region on the Earth’s surface is 0.25. The solar \nconstant is S.\nWhat is the incoming intensity of solar radiation incident on this region when the Sun is \ndirectly overhead?\nA.\t\n3\n16\nS\nB.\t\nS\n4\nC.\t\n3\n4\nS\nD.\t\n S\n"
+    },
+    {
+      "number": 11,
+      "page": 7,
+      "bbox": [
+        30.0,
+        514.0,
+        565.3,
+        774.0
+      ],
+      "crop": "q11.png",
+      "figures": [],
+      "raw_text": "11.\t\nA gas is held in a container. An identical container holds the same number of more massive \nmolecules of another gas at the same temperature. \nWhat is true about the density and pressure in both containers?\nDensity in both containers\nPressure in both containers\nA.\nsame\nsame\nB.\nsame\ndifferent\nC.\ndifferent\nsame\nD.\ndifferent\ndifferent\n"
+    },
+    {
+      "number": 12,
+      "page": 8,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        504.6
+      ],
+      "crop": "q12.png",
+      "figures": [
+        {
+          "file": "q12-fig1.png",
+          "bbox": [
+            119.7,
+            109.5,
+            449.7,
+            306.5
+          ]
+        }
+      ],
+      "raw_text": "12.\t\nA cyclic process for an ideal gas is shown. The cycle has three stages: isovolumetric, adiabatic, \nand isothermal. Work is done on the gas during the isothermal stage.\nStage Y\nPressure\nStage Z\nVolume\nWhich stage is isothermal and what is the direction of the cyclic process?\nStage\nDirection\nA.\nY\nAnti-clockwise\nB.\nZ\nAnti-clockwise\nC.\nY\nClockwise\nD.\nZ\nClockwise\n"
+    },
+    {
+      "number": 13,
+      "page": 8,
+      "bbox": [
+        30.0,
+        499.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q13.png",
+      "figures": [],
+      "raw_text": "13.\t\nA wire of length L is used in an electric heater. When the potential difference across the wire is \n200 V, the power transferred in the wire is 500 W. A second wire is made from the same metal and \nhas the same cross-sectional area. When a potential difference of 400 V is applied across the \nsecond wire, the power transferred is 2000 W.\nWhat is the length of the second wire?\nA.\t\nL\n4\nB.\t\nL\n2\nC.\t\n L\nD.\t\n 2L\n"
+    },
+    {
+      "number": 14,
+      "page": 9,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        439.7
+      ],
+      "crop": "q14.png",
+      "figures": [
+        {
+          "file": "q14-fig1.png",
+          "bbox": [
+            232.8,
+            111.3,
+            372.7,
+            197.9
+          ]
+        }
+      ],
+      "raw_text": "14.\t\nFour identical resistors are connected as shown.\nX\nY\nWhat is current in X\ncurrent in Y ?\nA.\t\n1\n2\nB.\t\n2\n3\nC.\t\n3\n2\nD.\t\n  3\n"
+    },
+    {
+      "number": 15,
+      "page": 9,
+      "bbox": [
+        30.0,
+        434.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q15.png",
+      "figures": [
+        {
+          "file": "q15-fig1.png",
+          "bbox": [
+            357.6,
+            513.3,
+            520.6,
+            610.6
+          ]
+        },
+        {
+          "file": "q15-fig2.png",
+          "bbox": [
+            363.6,
+            674.9,
+            436.0,
+            747.3
+          ]
+        }
+      ],
+      "raw_text": "15.\t\nA mass–spring system is oscillating with simple harmonic motion.\nWhich graph represents the variation of acceleration with displacement?\nA.\nacceleration\ndisplacement\nB.\nacceleration\ndisplacement\nC.\nacceleration\ndisplacement\nD.\nacceleration\ndisplacement\n"
+    },
+    {
+      "number": 16,
+      "page": 10,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        271.5
+      ],
+      "crop": "q16.png",
+      "figures": [],
+      "raw_text": "16.\t\nA mass–spring system oscillates in simple harmonic motion with maximum elastic potential \nenergy E. The mass is tripled and the amplitude is doubled.\nWhat is the new maximum elastic potential energy of the system?\nA.\t\n4\n3 E\nB.\t\n 4E\nC.\t\n 6E\nD.\t\n 12E\n"
+    },
+    {
+      "number": 17,
+      "page": 10,
+      "bbox": [
+        30.0,
+        266.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q17.png",
+      "figures": [
+        {
+          "file": "q17-fig1.png",
+          "bbox": [
+            154.3,
+            314.3,
+            445.3,
+            505.5
+          ]
+        }
+      ],
+      "raw_text": "17.\t\nA transverse wave of period 20 ms travels through a medium. The graph shows the variation of \nparticle displacement with distance for the wave.\n5.0\n10.0\n5.0\n20.0\n15.0\n25.0\n4.0\n3.0\n2.0\n1.0\n0\n1.0\n2.0\n3.0\n4.0\n5.0\ndistance / cm\ndisplacement / cm\nWhat is the average speed of the particle motion and the direction of particle motion relative to the \ndirection of the wave travel during one cycle?\nAverage speed of particle / m s-1\nDirection of particle motion\nA.\n8\nparallel\nB.\n8\nperpendicular\nC.\n10\nparallel\nD.\n10\nperpendicular\n"
+    },
+    {
+      "number": 18,
+      "page": 11,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        258.4
+      ],
+      "crop": "q18.png",
+      "figures": [],
+      "raw_text": "18.\t\nAn ultraviolet wave is travelling in a vacuum.\nWhat is the frequency and the nature of the wave?\nWave frequency / Hz\nNature of the wave\nA.\n1015\ntransverse\nB.\n1015\nlongitudinal\nC.\n10-7\ntransverse\nD.\n10-7\nlongitudinal\n"
+    },
+    {
+      "number": 19,
+      "page": 11,
+      "bbox": [
+        30.0,
+        253.4,
+        565.3,
+        428.8
+      ],
+      "crop": "q19.png",
+      "figures": [],
+      "raw_text": "19.\t\nA fifth-harmonic standing wave is formed in a pipe of length 25 cm that is closed at both ends.\nWhat two points along the pipe have a phase difference of π ?\nA.\t\n2 cm and 7 cm\nB.\t\n4 cm and 21 cm\nC.\t\n7 cm and 9 cm\nD.\t\n11 cm and 14 cm\n"
+    },
+    {
+      "number": 20,
+      "page": 11,
+      "bbox": [
+        30.0,
+        423.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q20.png",
+      "figures": [],
+      "raw_text": "20.\t\nFor a lightly damped oscillation…\nA.\t\nthe amplitude goes to zero within one period of oscillation.\nB.\t\nthe oscillation frequency does not change with time.\nC.\t\nenergy is transferred from the oscillation as quickly as possible.\nD.\t\nthe oscillation frequency equals the undamped oscillation frequency.\n"
+    },
+    {
+      "number": 21,
+      "page": 12,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        264.4
+      ],
+      "crop": "q21.png",
+      "figures": [],
+      "raw_text": "21.\t\nA planet of mass m is in a circular orbit of radius R  around a star. The orbital speed of the planet \nis v. A second planet of mass 2m is in a circular orbit of radius 1.5R  around the same star. \nWhat is the orbital speed of the second planet?\nA.\t\n2\n3 v\nB.\t\n2v\nC.\t\n3v\nD.\t\n 2v\n"
+    },
+    {
+      "number": 22,
+      "page": 12,
+      "bbox": [
+        30.0,
+        259.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q22.png",
+      "figures": [],
+      "raw_text": "22.\t\nA charge +Q and a charge +2Q are a distance 3x apart. Point P is on the line joining the charges, \nat a distance x from one of the charges as shown.\nP\nQ\n2Q\n2 x\nx\nWhat is the electric field strength E at P?\nMagnitude of E\nDirection of E\nA.\nkQ\n2\n2x\nleft\nB.\nkQ\n2\n2x\nright\nC.\nkQ\nx2\nleft\nD.\nkQ\nx2\nright\n"
+    },
+    {
+      "number": 23,
+      "page": 13,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        379.7
+      ],
+      "crop": "q23.png",
+      "figures": [
+        {
+          "file": "q23-fig1.png",
+          "bbox": [
+            108.1,
+            128.5,
+            261.1,
+            194.9
+          ]
+        },
+        {
+          "file": "q23-fig2.png",
+          "bbox": [
+            349.1,
+            128.5,
+            502.1,
+            194.9
+          ]
+        },
+        {
+          "file": "q23-fig3.png",
+          "bbox": [
+            108.1,
+            244.7,
+            178.6,
+            325.8
+          ]
+        },
+        {
+          "file": "q23-fig4.png",
+          "bbox": [
+            191.0,
+            244.9,
+            261.1,
+            326.0
+          ]
+        },
+        {
+          "file": "q23-fig5.png",
+          "bbox": [
+            349.1,
+            244.7,
+            419.5,
+            325.8
+          ]
+        },
+        {
+          "file": "q23-fig6.png",
+          "bbox": [
+            431.6,
+            244.7,
+            502.1,
+            325.8
+          ]
+        }
+      ],
+      "raw_text": "23.\t\nTwo bar magnets are held in place with the north poles facing each other.\nWhich diagram shows four correct magnetic field lines?\nA.\nS\nN\nN\nS\nB.\nS\nN\nN\nS\nC.\nS\nN\nN\nS\nD.\nS\nN\nN\nS\n"
+    },
+    {
+      "number": 24,
+      "page": 13,
+      "bbox": [
+        30.0,
+        374.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q24.png",
+      "figures": [],
+      "raw_text": "24.\t\nA pair of parallel conducting plates are separated by 50 cm. The electric potential of one plate is \n+200 V and the electric potential of the other plate is +450 V. A proton travels from the +200 V plate \nto the +450 V plate.\nWhat is the electric field strength between the plates and the change in the kinetic energy of \nthe proton?\nMagnitude / N C-1\nChange in kinetic energy\nA.\n500\npositive\nB.\n500\nnegative\nC.\n900\npositive\nD.\n900\nnegative\n"
+    },
+    {
+      "number": 25,
+      "page": 14,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q25.png",
+      "figures": [],
+      "raw_text": "25.\t\nThe diagram shows possible paths Q, R, and S of particles moving into a region of uniform \nmagnetic field. The field is directed into the plane of the page.\nQ\nS\nR\nWhat particles are shown by each path?\nQ\nR\nS\nA.\nproton\nneutron\nelectron\nB.\nneutron \nelectron\nalpha particle\nC.\nelectron\nneutron\nalpha particle\nD.\nproton\nelectron\nneutron\n"
+    },
+    {
+      "number": 26,
+      "page": 15,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        439.3
+      ],
+      "crop": "q26.png",
+      "figures": [
+        {
+          "file": "q26-fig1.png",
+          "bbox": [
+            198.9,
+            124.0,
+            396.3,
+            255.6
+          ]
+        }
+      ],
+      "raw_text": "26.\t\nA circuit is created with a cell, two parallel conducting wires and a moveable metal rod of length L. \nWhen a uniform magnetic field B  is directed out of the page through the circuit, the metal rod \nmoves to the right with velocity v. The initial current in the circuit is I.\nCell\nv\nL\nWhat is the direction of the current through the circuit and the initial force on the metal rod?\nDirection of I\nInitial force on the metal rod\nA.\nanti-clockwise\nBIL sin (90°)\nB.\nclockwise\nBIL sin (90°)\nC.\nanti-clockwise\nBIL sin (0°)\nD.\nclockwise\nBIL sin (0°)\n"
+    },
+    {
+      "number": 27,
+      "page": 15,
+      "bbox": [
+        30.0,
+        434.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q27.png",
+      "figures": [],
+      "raw_text": "27.\t\nTwo parallel wires X and Y carry the same current. There is a repulsive force per unit length F  on \neach wire. The direction of the current in each wire is reversed. The current in X is doubled and the \ncurrent in Y stays the same. The separation of X and Y is also doubled. \nWhat is the magnitude and direction of the force per unit length on each wire?\nMagnitude\nDirection\nA.\nF\nrepulsive\nB.\nF\nattractive\nC.\nF\n2\nrepulsive\nD.\nF\n2\nattractive\n"
+    },
+    {
+      "number": 28,
+      "page": 16,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        264.6
+      ],
+      "crop": "q28.png",
+      "figures": [],
+      "raw_text": "28.\t\nA horizontal conducting ring is perpendicular to a uniform vertical magnetic field. When the ring \nis rotated through 180° about the horizontal axis, an average emf of 2.0 μV is induced in the ring. \nThe area enclosed by the ring is 4.0 cm2 and the rotation takes 2.0 s.\nWhat is the magnetic field?\nA.\t\n2.5 mT\nB.\t\n5.0 mT\nC.\t\n10.0 mT\nD.\t\n20.0 mT\n"
+    },
+    {
+      "number": 29,
+      "page": 16,
+      "bbox": [
+        30.0,
+        259.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q29.png",
+      "figures": [
+        {
+          "file": "q29-fig1.png",
+          "bbox": [
+            117.8,
+            351.9,
+            287.9,
+            452.6
+          ]
+        }
+      ],
+      "raw_text": "29.\t\nA rectangular coil rotates at a constant angular velocity. At the instant shown, the plane of the coil \nis at right angles to the line ZZ'. A uniform magnetic field acts in the direction YY'. The variation of \nemf with time t  is shown.\n0\n0\nemf\nt\nZ\nX\nY\nZ \nX \nY \nWhat coil rotation about the axis specified produces this graph?\nA.\t\nThrough π\n2 about XX'\nB.\t\nThrough π about XX'\nC.\t\nThrough π\n2 about YY'\nD.\t\nThrough π about YY'\n"
+    },
+    {
+      "number": 30,
+      "page": 17,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q30.png",
+      "figures": [
+        {
+          "file": "q30-fig1.png",
+          "bbox": [
+            223.1,
+            97.6,
+            322.7,
+            185.9
+          ]
+        },
+        {
+          "file": "q30-fig2.png",
+          "bbox": [
+            259.2,
+            196.1,
+            380.4,
+            279.4
+          ]
+        },
+        {
+          "file": "q30-fig3.png",
+          "bbox": [
+            215.1,
+            367.7,
+            349.2,
+            484.9
+          ]
+        }
+      ],
+      "raw_text": "30.\t\nA magnet attached to a spring oscillates above a coil as shown. The period of the oscillation is T.\nN\nS\nmagnet\nspring\nA\nThe graph shows the variation with time t of the current I  in the coil.\nI\nT\nt\nI0\n−I0\n0\n(This question continues on the following page)\n"
+    },
+    {
+      "number": 31,
+      "page": 19,
+      "bbox": [
+        30.0,
+        72.8,
+        565.3,
+        287.7
+      ],
+      "crop": "q31.png",
+      "figures": [],
+      "raw_text": "31.\t\nGases in the atmosphere are compounds of 6\n12C, 1\n1H, 8\n16O and 7\n14N.\nFour of these gases are CO2, N2O, CH4 and H2O. A pure sample of each gas is produced. \nEach sample has the same volume, pressure, and temperature.\nWhich sample has the smallest mass?\nA.\t\nCH4\nB.\t\nN2O\nC.\t\nCO2\nD.\t\nH2O\n"
+    },
+    {
+      "number": 32,
+      "page": 19,
+      "bbox": [
+        30.0,
+        282.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q32.png",
+      "figures": [],
+      "raw_text": "32.\t\nSome transitions between the energy states of an atom are shown.\nn = 4\nn = 3\nn = 2\nn = 1\nE2\nE4\nE1\nE3\nWhich transition will emit a photon with the longest wavelength?\nA.\t\nE1\nB.\t\nE2\nC.\t\nE3\nD.\t\nE4\n"
+    },
+    {
+      "number": 33,
+      "page": 20,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        307.5
+      ],
+      "crop": "q33.png",
+      "figures": [],
+      "raw_text": "33.\t\nIn the Geiger–Marsden–Rutherford experiment, alpha particles were accelerated through a \npotential difference of 7.7 MV and incident on a thin foil of gold. The proton number of gold is 79.\nWhat is the distance of closest approach?\nA.\t\n158\n7 7\n106\nke\n. ×\nB.\t\n158\n7 7\n10\n2\n6\nke\n. ×\nC.\t\n79\n7 7\n106\nke\n. ×\nD.\t\n79\n7 7\n10\n2\n6\nke\n. ×\n"
+    },
+    {
+      "number": 34,
+      "page": 20,
+      "bbox": [
+        30.0,
+        302.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q34.png",
+      "figures": [
+        {
+          "file": "q34-fig1.png",
+          "bbox": [
+            216.2,
+            393.3,
+            386.5,
+            517.1
+          ]
+        }
+      ],
+      "raw_text": "34.\t\nIn two experiments X and Y measurements were made of the kinetic energies Ek of photoelectrons \nemitted when light is incident on two different metal surfaces.\nThe graph shows the variation of Ek with frequency f  of the incident photons for both surfaces.\nEk\nX\nY\nf\nIt can be deduced that in experiment Y…\nA.\t\nthe surface has a smaller work function than the surface in experiment X.\nB.\t\nthe surface has a larger work function than the surface in experiment X.\nC.\t\nthe intensity of the incident light is less than in experiment X.\nD.\t\nthe intensity of the incident light is more than in experiment X.\n"
+    },
+    {
+      "number": 35,
+      "page": 21,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        265.3
+      ],
+      "crop": "q35.png",
+      "figures": [],
+      "raw_text": "35.\t\nThe intensity of electromagnetic radiation incident on a surface is I. The wavelength of the \nradiation is doubled and the number of photons incident per unit time per unit area is doubled. \nWhat is the new intensity of radiation incident on the surface?\nA.\t\nI\n2\nB.\t\n I\nC.\t\n 2I\nD.\t\n 4I\n"
+    },
+    {
+      "number": 36,
+      "page": 21,
+      "bbox": [
+        30.0,
+        260.3,
+        565.3,
+        496.2
+      ],
+      "crop": "q36.png",
+      "figures": [],
+      "raw_text": "36.\t\nA fusion reaction of one nucleus of hydrogen-2 and one nucleus of hydrogen-3 converts a mass \nof 0.024 u into energy. A fission reaction of one nucleus of uranium-235 converts a mass of 0.48 u \ninto energy.\nWhat is energy released per unit mass of hydrogen\nenergy released per unit mass of uranium ?\nA.\t\n0.050\nB.\t\n0.426\nC.\t\n2.35\nD.\t\n20.0\n"
+    },
+    {
+      "number": 37,
+      "page": 21,
+      "bbox": [
+        30.0,
+        491.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q37.png",
+      "figures": [],
+      "raw_text": "37.\t\nThree statements about gamma radiation are:\nI.\t\nIt travels faster than beta radiation in a vacuum.\nII.\t\nIt has a greater penetration ability than beta radiation.\nIII.\t\nIt has a greater ionizing ability than beta radiation.\nWhich statements are correct?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 38,
+      "page": 22,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        238.2
+      ],
+      "crop": "q38.png",
+      "figures": [],
+      "raw_text": "38.\t\nA pure sample of 4.4 g of Radon-222 has an activity of 2.5x1016 Bq. \nWhat is the decay constant of Radon-222?\nA.\t\n2.1 × 10-10 s-1\nB.\t\n8.3 × 10-10 s-1\nC.\t\n2.1 × 10-6 s-1\nD.\t\n8.3 × 10-6 s-1\n"
+    },
+    {
+      "number": 39,
+      "page": 22,
+      "bbox": [
+        30.0,
+        233.2,
+        565.3,
+        382.5
+      ],
+      "crop": "q39.png",
+      "figures": [],
+      "raw_text": "39.\t\nThe moderator in a nuclear power station…\nA.\t\nincreases the proportion of U-235 in the fuel source.\nB.\t\ntransfers internal energy from the reactor to the turbines.\nC.\t\nallows operators to regulate the rate of power production.\nD.\t\ndecreases the kinetic energy of neutrons in the reactor.\n"
+    },
+    {
+      "number": 40,
+      "page": 22,
+      "bbox": [
+        30.0,
+        377.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q40.png",
+      "figures": [],
+      "raw_text": "40.\t\nStars X and Y have the same surface temperature. Star X has a radius R and is a distance d from \nEarth. The distance of star Y from Earth is d\n2 . The apparent brightness of Y is double that of X.\nWhat is the radius of star Y?\nA.\t\nR\n2\nB.\t\n2\n2 R\nC.\t\n R\nD.\t\n 2R\n\b\n"
+    }
+  ]
+}

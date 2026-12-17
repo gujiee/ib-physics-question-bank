@@ -1,0 +1,31 @@
+PAGE 4
+
+4.
+Ball 1 is dropped from rest from an initial height h. At the same instant, ball 2 is launched vertically
+upwards at an initial velocity u.
+height
+h
+ball 1
+ball 2
+0,0
+time
+t
+At what time are both balls at the same distance above the ground?
+h
+A.
+4
+u
+h
+B.
+2
+u
+h
+C.
+u
+2h
+D.
+u
+5.
+The diagram shows the trajectory of a projectile and the velocity v of the projectile at point P in its
+
+FIGURES: [q04-fig1.png]

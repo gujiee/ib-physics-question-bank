@@ -1,0 +1,501 @@
+{
+ "source_pdf": "Physics_paper_2__HL.pdf",
+ "ms_pdf": "Physics_paper_2__HL_markscheme.pdf",
+ "session": "p2-2019n2",
+ "label": "Paper 2 (HL)",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 3,
+   "end_page": 4,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2019n2-q01-p1.png",
+     "w": 1178,
+     "h": 1533
+    },
+    {
+     "src": "figures/p2-2019n2-q01-p2.png",
+     "w": 1178,
+     "h": 1079
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2019n2-q01-ms-p1.png",
+     "w": 1721,
+     "h": 1009
+    },
+    {
+     "src": "figures/p2-2019n2-q01-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    },
+    {
+     "label": "(d)",
+     "marks": 2
+    }
+   ],
+   "stem": "1. The graph shows the variation with time t of the horizontal force F exerted on a tennis ball by a racket. 150 100 50 0 0 10 20 30 40 F / N t / ms The tennis ball was stationary at the instant when it was hit. The mass of the tennis ball is 5.8 × 10–2 kg. The area under the curve is 0.84 N s.",
+   "raw_text": "1.\nThe graph shows the variation with time t of the horizontal force F exerted on a tennis ball by\na racket.\n150\n100\n50\n0\n0\n10\n20\n30\n40\nF / N\nt / ms\nThe tennis ball was stationary at the instant when it was hit. The mass of the tennis ball is\n5.8 × 10–2 kg. The area under the curve is 0.84 N s.\n(a)\nCalculate the speed of the ball as it leaves the racket.\n[2]\n(b)\nShow that the average force exerted on the ball by the racket is about 50 N.\n[2]\n(This question continues on the following page)\n(Question 1 continued)\n(c)\nDetermine, with reference to the work done by the average force, the horizontal\ndistance travelled by the ball while it was in contact with the racket.\n[3]\n(d)\nDraw a graph to show the variation with t of the horizontal speed v of the ball while it\nwas in contact with the racket. Numbers are not required on the axes.\n[2]\nv\nt\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n3"
+  },
+  {
+   "number": 2,
+   "page": 4,
+   "end_page": 6,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2019n2-q02-p1.png",
+     "w": 1178,
+     "h": 547
+    },
+    {
+     "src": "figures/p2-2019n2-q02-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2019n2-q02-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 8,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "2. The air in a kitchen has pressure 1.0 × 105 Pa and temperature 22°C. A refrigerator of internal volume 0.36 m3 is installed in the kitchen.",
+   "raw_text": "2.\nThe air in a kitchen has pressure 1.0 × 105 Pa and temperature 22°C. A refrigerator of internal\nvolume 0.36 m3 is installed in the kitchen.\n(a)\nWith the door open the air in the refrigerator is initially at the same temperature and\npressure as the air in the kitchen. Calculate the number of molecules of air in the\nrefrigerator.\n[2]\n(This question continues on the following page)\n(Question 2 continued)\n(b)\nThe refrigerator door is closed. The air in the refrigerator is cooled to 5.0°C and the\nnumber of air molecules in the refrigerator stays the same.\n(i)\nDetermine the pressure of the air inside the refrigerator.\n[2]\n(ii)\nThe door of the refrigerator has an area of 0.72 m2. Show that the minimum force\nneeded to open the refrigerator door is about 4 kN.\n[2]\n(iii)\nComment on the magnitude of the force in (b)(ii).\n[2]\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n4\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n5"
+  },
+  {
+   "number": 3,
+   "page": 6,
+   "end_page": 8,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2019n2-q03-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2019n2-q03-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2019n2-q03-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "3. The solid line in the graph shows the variation with distance x of the displacement y of a travelling wave at t = 0. The dotted line shows the wave 0.20 ms later. The period of the wave is longer than 0.20 ms. 6 4 2 0 – 2 – 4 – 6 0.2 0.0 0.4 0.8 1.0 0.6 y / cm x / m P Q",
+   "raw_text": "3.\nThe solid line in the graph shows the variation with distance x of the displacement y of a\ntravelling wave at t = 0. The dotted line shows the wave 0.20 ms later. The period of the wave\nis longer than 0.20 ms.\n6\n4\n2\n0\n– 2\n– 4\n– 6\n0.2\n0.0\n0.4\n0.8\n1.0\n0.6\ny / cm\nx / m\nP\nQ\n(a)\n(i)\nCalculate, in m s–1, the speed for this wave.\n[1]\n(ii)\nCalculate, in Hz, the frequency for this wave.\n[2]\n(b)\nThe graph also shows the displacement of two particles, P and Q, in the medium at\nt = 0. State and explain which particle has the larger magnitude of acceleration at t = 0.\n[2]\n(This question continues on the following page)\n(Question 3 continued)\n(c)\nOne end of a string is attached to an oscillator and the other is fixed to a wall. When\nthe frequency of the oscillator is 360 Hz the standing wave shown is formed on the string.\n2.1 m\noscillator\nPoint X (not shown) is a point on the string at a distance of 10 cm from the oscillator.\n(i)\nState the number of all other points on the string that have the same amplitude\nand phase as X.\n[1]\n(ii)\nThe frequency of the oscillator is reduced to 120 Hz. On the diagram, draw the\nstanding wave that will be formed on the string.\n[1]\n2.1 m\noscillator\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n6\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n7"
+  },
+  {
+   "number": 4,
+   "page": 8,
+   "end_page": 9,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2019n2-q04-p1.png",
+     "w": 1178,
+     "h": 1591
+    },
+    {
+     "src": "figures/p2-2019n2-q04-p2.png",
+     "w": 1178,
+     "h": 748
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2019n2-q04-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 8,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "4. A proton is moving in a region of uniform magnetic field. The magnetic field is directed into the plane of the paper. The arrow shows the velocity of the proton at one instant and the dotted circle gives the path followed by the proton. proton",
+   "raw_text": "4.\nA proton is moving in a region of uniform magnetic field. The magnetic field is directed into\nthe plane of the paper. The arrow shows the velocity of the proton at one instant and the\ndotted circle gives the path followed by the proton.\nproton\n(a)\nExplain why the path of the proton is a circle.\n[2]\n(b)\nThe speed of the proton is 2.0 × 106 m s–1 and the magnetic field strength B is 0.35 T.\n(i)\nShow that the radius of the path is about 6 cm.\n[2]\n(This question continues on the following page)\n(Question 4 continued)\n(ii)\nCalculate the time for one complete revolution.\n[2]\n(c)\nExplain why the kinetic energy of the proton is constant.\n[2]\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n8"
+  },
+  {
+   "number": 5,
+   "page": 9,
+   "end_page": 10,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2019n2-q05-p1.png",
+     "w": 1178,
+     "h": 878
+    },
+    {
+     "src": "figures/p2-2019n2-q05-p2.png",
+     "w": 1178,
+     "h": 524
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2019n2-q05-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    }
+   ],
+   "stem": "5. An electron is placed at a distance of 0.40 m from a fixed point charge of –6.0 mC. – 6.0 mC electron 0.40 m",
+   "raw_text": "5.\nAn electron is placed at a distance of 0.40 m from a fixed point charge of –6.0 mC.\n– 6.0 mC\nelectron\n0.40 m\n(a)\nShow that the electric field strength due to the point charge at the position of the\nelectron is 3.4 × 108 N C–1.\n[2]\n(b)\n(i)\nCalculate the magnitude of the initial acceleration of the electron.\n[2]\n(This question continues on the following page)\n(Question 5 continued)\n(ii)\nDescribe the subsequent motion of the electron.\n[3]\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n9"
+  },
+  {
+   "number": 6,
+   "page": 10,
+   "end_page": 11,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2019n2-q06-p1.png",
+     "w": 1178,
+     "h": 1102
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2019n2-q06-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 0
+    },
+    {
+     "label": "(a)",
+     "marks": 1
+    }
+   ],
+   "stem": "6. Wind is incident on the blades of a wind turbine. The radius of the blades is 12 m. The following data are available for the air immediately before and after impact with the blades. Before After Density of air 1.20 kg m–3 1.32 kg m–3 Wind speed 8.0 m s–1 4.0 m s–1",
+   "raw_text": "6.\nWind is incident on the blades of a wind turbine. The radius of the blades is 12 m. The\nfollowing data are available for the air immediately before and after impact with the blades.\nBefore\nAfter\nDensity of air\n1.20 kg m–3\n1.32 kg m–3\nWind speed\n8.0 m s–1\n4.0 m s–1\n(a)\nDetermine the maximum power that can be extracted from the wind by this turbine.\n[3]\n(b)\nSuggest why the answer in (a) is a maximum.\n[1]\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n10"
+  },
+  {
+   "number": 7,
+   "page": 11,
+   "end_page": 12,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2019n2-q07-p1.png",
+     "w": 1178,
+     "h": 1591
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2019n2-q07-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    }
+   ],
+   "stem": "7.",
+   "raw_text": "7.\n(a)\nRadioactive decay is said to be “random” and “spontaneous”. Outline what is meant by\neach of these terms.\n[2]\nRandom:\nSpontaneous:\n(b)\nA stationary nucleus of uranium-238 undergoes alpha decay to form thorium-234.\nThe following data are available.\nEnergy released in decay\n4.27 MeV\nBinding energy per nucleon for helium\n7.07 MeV\nBinding energy per nucleon for thorium\n7.60 MeV\n(i)\nCalculate the binding energy per nucleon for uranium-238.\n[3]\n(ii)\nCalculate the ratio kinetic energy of alpha particle\nkinetic energy of thorium nucleus .\n[2]\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n11"
+  },
+  {
+   "number": 8,
+   "page": 12,
+   "end_page": 14,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2019n2-q08-p1.png",
+     "w": 1178,
+     "h": 1591
+    },
+    {
+     "src": "figures/p2-2019n2-q08-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2019n2-q08-ms-p1.png",
+     "w": 1721,
+     "h": 1009
+    },
+    {
+     "src": "figures/p2-2019n2-q08-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 11,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 5
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    }
+   ],
+   "stem": "8.",
+   "raw_text": "8.\n(a)\nIn a classical model of the singly-ionized helium atom, a single electron orbits the\nnucleus in a circular orbit of radius r .\nhelium nucleus\nr\nelectron\n(i)\nShow that the speed v of the electron with mass m, is given by v\nke\nmr\n=\n2\n2\n.\n[1]\n(ii)\nHence, deduce that the total energy of the electron is given by E\nke\nr\nTOT = −\n2\n.\n[2]\n(iii)\nIn this model the electron loses energy by emitting electromagnetic waves.\nDescribe the predicted effect of this emission on the orbital radius of the electron.\n[2]\n(This question continues on the following page)\n(Question 8 continued)\n(b)\nThe Bohr model for hydrogen can be applied to the singly-ionized helium atom. In\nthis model the radius r , in m, of the orbit of the electron is given by r = 2.7 × 10–11 × n2\nwhere n is a positive integer.\n(i)\nShow that the de Broglie wavelength  λ  of the electron in the n = 3 state is\nλ = 5.1 × 10–10 m.\nThe formula for the de Broglie wavelength of a particle is λ = h\nmv .\n[2]\n(ii)\nEstimate for n = 3, the ratio\ncircumference of orbit\nde Broglie wavelength of electron .\nState your answer to one significant figure.\n[1]\n(c)\nThe description of the electron is different in the Schrodinger theory than in the Bohr\nmodel. Compare and contrast the description of the electron according to the Bohr\nmodel and to the Schrodinger theory.\n[3]\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n12\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n13"
+  },
+  {
+   "number": 9,
+   "page": 14,
+   "end_page": 15,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2019n2-q09-p1.png",
+     "w": 1178,
+     "h": 1591
+    },
+    {
+     "src": "figures/p2-2019n2-q09-p2.png",
+     "w": 1178,
+     "h": 434
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2019n2-q09-ms-p1.png",
+     "w": 1721,
+     "h": 1009
+    },
+    {
+     "src": "figures/p2-2019n2-q09-ms-p2.png",
+     "w": 1721,
+     "h": 285
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    },
+    {
+     "label": "(c)",
+     "marks": 0
+    },
+    {
+     "label": "(a)",
+     "marks": 0
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "9. X has a capacitance of 18 µF. X is charged so that the one plate has a charge of 48 µC. X is then connected to an uncharged capacitor Y and a resistor via an open switch S. X Y S",
+   "raw_text": "9.\nX has a capacitance of 18 µF. X is charged so that the one plate has a charge of 48 µC. X is\nthen connected to an uncharged capacitor Y and a resistor via an open switch S.\nX\nY\nS\n(a)\nCalculate, in J, the energy stored in X with the switch S open.\n[2]\n(b)\nThe capacitance of Y is 12 µF. S is now closed.\n(i)\nCalculate the final charge on X and the final charge on Y.\n[3]\n(ii)\nCalculate the final total energy, in J, stored in X and Y.\n[2]\n(This question continues on the following page)\n(Question 9 continued)\n(c)\nSuggest why the answers to (a) and (b)(ii) are different.\n[2]\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n14"
+  },
+  {
+   "number": 10,
+   "page": 15,
+   "end_page": 18,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2019n2-q10-p1.png",
+     "w": 1178,
+     "h": 1191
+    },
+    {
+     "src": "figures/p2-2019n2-q10-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2019n2-q10-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2019n2-q10-ms-p1.png",
+     "w": 1721,
+     "h": 843
+    },
+    {
+     "src": "figures/p2-2019n2-q10-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 11,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    },
+    {
+     "label": "(c)",
+     "marks": 4
+    }
+   ],
+   "stem": "10. The lens of an optical system is coated with a thin film of magnesium fluoride of thickness d. Monochromatic light of wavelength 656 nm in air is incident on the lens. The angle of incidence is θ . Two reflected rays, X and Y, are shown. magnesium fluoride lens θ d X Y The following refractive indices are available. Air = 1.00 Magnesium fluoride = 1.38 Lens = 1.58",
+   "raw_text": "10.\nThe lens of an optical system is coated with a thin film of magnesium fluoride of thickness d.\nMonochromatic light of wavelength 656 nm in air is incident on the lens. The angle of\nincidence is θ . Two reflected rays, X and Y, are shown.\nmagnesium\nfluoride\nlens\nθ\nd\nX Y\nThe following refractive indices are available.\nAir\n= 1.00\nMagnesium fluoride\t= 1.38\nLens\n= 1.58\n(a)\nPredict whether reflected ray X undergoes a phase change.\n[2]\n(This question continues on the following page)\n(Question 10 continued)\n(b)\nThe thickness of the magnesium fluoride film is d . For the case of normal incidence (θ = 0),\n(i)\nstate, in terms of d , the path difference between the reflected rays X and Y.\n[1]\n(ii)\ncalculate the smallest value of d that will result in destructive interference\nbetween ray X and ray Y.\n[2]\n(iii)\ndiscuss a practical advantage of this arrangement.\n[2]\n(This question continues on the following page)\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n15\n(Question 10 continued)\n(c)\nLight from a point source is incident on the pupil of the eye of an observer.\nThe diameter of the pupil is 2.8 mm.\n(i)\nDraw, on the axes, the variation with diffraction angle of the intensity of light\nincident on the retina of the observer.\n[2]\nIntensity\nDiffraction angle\n(ii)\nEstimate, in rad, the smallest angular separation of two distinct point sources of\nlight of wavelength 656 nm that can be resolved by the eye of this observer.\n[2]\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n16\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n17"
+  },
+  {
+   "number": 11,
+   "page": 18,
+   "end_page": 21,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2019n2-q11-p1.png",
+     "w": 1178,
+     "h": 1591
+    },
+    {
+     "src": "figures/p2-2019n2-q11-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2019n2-q11-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2019n2-q11-p4.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2019n2-q11-ms-p1.png",
+     "w": 1721,
+     "h": 981
+    },
+    {
+     "src": "figures/p2-2019n2-q11-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 4
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    }
+   ],
+   "stem": "11.",
+   "raw_text": "11.\n(a)\nMonochromatic light of very low intensity is incident on a metal surface. The light\ncauses the emission of electrons almost instantaneously. Explain how this observation\n(i)\ndoes not support the wave nature of light.\n[2]\n(ii)\ndoes support the photon nature of light.\n[2]\n(This question continues on the following page)\n(Question 11 continued)\n(b)\nIn an experiment to demonstrate the photoelectric effect, light of wavelength 480 nm is\nincident on a metal surface.\nlight\ncathode\n0 V\nThe graph shows the variation of the current I in the ammeter with the potential V of the\ncathode.\n2.5\n2.0\n1.5\n1.0\n0.5\n0\n– 1.5\n– 2.0\n– 1.0\n0\n0.5\n– 0.5\nI / nA\nV / V\n(i)\nCalculate, in eV, the work function of the metal surface.\n[3]\n(This question continues on the following page)\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n18\n(Question 11 continued)\n(ii)\nThe intensity of the light incident on the surface is reduced by half without\nchanging the wavelength. Draw, on the graph, the variation of the current I with\npotential V after this change.\n[2]\nN19/4/PHYSI/HP2/ENG/TZ0/XX\n19\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked."
+  }
+ ]
+}

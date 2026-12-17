@@ -1,0 +1,765 @@
+{
+  "source_pdf": "D:\\Education\\IB Studio\\Physic\\Test paper\\HL\\HL202411(1).pdf",
+  "page_count": 23,
+  "zoom": 2.6,
+  "questions": [
+    {
+      "number": 1,
+      "page": 3,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        318.2
+      ],
+      "crop": "q01.png",
+      "figures": [],
+      "raw_text": "1.\t\nThe radius of a sphere is R. The absolute uncertainty in R is R.\nWhat is the fractional uncertainty in the volume of the sphere?\nA.\t\n3∆R\nR\nB.\t\nVR\nR\n\u001e\n\u001d\u001c\n\u001b\n\u001a\u0019\n3\nC.\t\n4\n3\n°VR\nR\nD.\t\n4° VR\nR\n\u001d\n\u001c\u001b\n\u001a\n\u0019\u0018\n3\n"
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "bbox": [
+        30.0,
+        313.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q02.png",
+      "figures": [],
+      "raw_text": "2.\t\nAstronomers have measured that the magnetic fields of some stars are of order 1010 T. Physicists \nhave measured the magnetic fields of some laboratory magnets to be 1 T. \nThree types of uncertainty are:\nI.\t\nabsolute uncertainty.\nII.\t\nfractional uncertainty.\nIII.\t\npercentage uncertainty.\nWhat types should the groups use to compare the precision of their measurements?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        415.9
+      ],
+      "crop": "q03.png",
+      "figures": [
+        {
+          "file": "q03-fig1.png",
+          "bbox": [
+            113.8,
+            164.4,
+            249.5,
+            227.2
+          ]
+        },
+        {
+          "file": "q03-fig2.png",
+          "bbox": [
+            354.7,
+            151.5,
+            490.4,
+            227.2
+          ]
+        },
+        {
+          "file": "q03-fig3.png",
+          "bbox": [
+            354.7,
+            276.5,
+            475.6,
+            376.9
+          ]
+        }
+      ],
+      "raw_text": "3.\t\nA runner accelerates from rest and reaches a constant speed at time T. \nWhat is the variation of displacement with time?\nA.\n0\n0\nT\ndisplacement\ntime\nB.\n0\n0\nT\ndisplacement\ntime\nC.\n0\n0\nT\ndisplacement\ntime\nD.\n0\n0\nT\ndisplacement\ntime\n"
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "bbox": [
+        30.0,
+        410.9,
+        565.3,
+        774.0
+      ],
+      "crop": "q04.png",
+      "figures": [],
+      "raw_text": "4.\t\nA balloon rises at a steady vertical velocity of 10 m s–1. An object is released at rest relative to the \nballoon when the object is at a height 120 m above the ground. Air resistance is negligible. \nWhat time, to the nearest second, does the object take to hit the ground?\nA.\t\n4 s\nB.\t\n5 s\nC.\t\n6 s\nD.\t\n12 s\n"
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        318.3
+      ],
+      "crop": "q05.png",
+      "figures": [],
+      "raw_text": "5.\t\nWhen a horizontal spring is extended by a distance x, the force acting on the spring is F. The \nextension of the spring is directly proportional to the force.\nWhat is the energy stored in the spring?\nA.\t\nF\n2x\nB.\t\n F x\nC.\t\nFx\n2\nD.\t\nFx2\n2\n"
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "bbox": [
+        30.0,
+        313.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q06.png",
+      "figures": [],
+      "raw_text": "6.\t\nA toy car collides with an identical toy car at rest. The cars stick together. The surface \nis frictionless.\nThree statements about this collision are:\nI.\t\nThe speed of one car decreases and the speed of the other car increases.\nII.\t\nTotal momentum is conserved.\nIII.\t\nKinetic energy is conserved.\nWhich statements are true?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        432.7
+      ],
+      "crop": "q07.png",
+      "figures": [
+        {
+          "file": "q07-fig1.png",
+          "bbox": [
+            356.1,
+            132.0,
+            444.0,
+            191.4
+          ]
+        }
+      ],
+      "raw_text": "7.\t\nA trolley of mass m is moving with speed u. A load is dropped onto the trolley so that it immediately \nattaches to the trolley. The speed of the trolley and the load becomes v.\nu\nv\nload\nbefore\nafter\nWhat is the mass of the load?\nA.\t\nm u\nv\nv\n3\n.\n/\nB.\t\nm u\nv\nv\n1\n.\n/\nC.\t\nmu\nv\nD.\t\nmv\nu\n"
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "bbox": [
+        30.0,
+        427.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q08.png",
+      "figures": [],
+      "raw_text": "8.\t\nAn object of mass m is being heated by a source of constant power P.\nThe rate of change of the temperature of the object is S.\nWhat is the specific heat capacity of the object?\nA.\t\nm\nP\nS\nB.\t\nmP\nS\nC.\t\nS\nmP\nD.\t\nP\nmS\n"
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        238.2
+      ],
+      "crop": "q09.png",
+      "figures": [],
+      "raw_text": "9.\t\nAn ideal gas is in a container with a movable piston. The piston compresses the gas rapidly.\nThe temperature of the gas increases because\nA.\t\nmolecules bounce off the piston with increased speed.\nB.\t\nmolecules collide with the piston more frequently.\nC.\t\nmolecules exert a greater force on the piston.\nD.\t\nthe number of molecules per cubic metre has increased.\n"
+    },
+    {
+      "number": 10,
+      "page": 7,
+      "bbox": [
+        30.0,
+        233.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q10.png",
+      "figures": [
+        {
+          "file": "q10-fig1.png",
+          "bbox": [
+            122.1,
+            281.1,
+            450.9,
+            523.7
+          ]
+        }
+      ],
+      "raw_text": "10.\t\nA travelling wave of time period 2.0 s is moving through a medium. The graph shows, for one \ninstant, the variation with distance of the displacement of particles in the medium.\ndisplacement of\nparticles\ndistance / m\n0.0\n0.75\n1.50\n2.25\n3.0\nWhat is the speed of the wave?\nA.\t\n0.75 m s–1\nB.\t\n1.5 m s–1\nC.\t\n3.0 m s–1\nD.\t\n6.0 m s–1\n"
+    },
+    {
+      "number": 11,
+      "page": 8,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        421.4
+      ],
+      "crop": "q11.png",
+      "figures": [
+        {
+          "file": "q11-fig1.png",
+          "bbox": [
+            156.0,
+            142.4,
+            431.9,
+            227.7
+          ]
+        }
+      ],
+      "raw_text": "11.\t\nSource X and source Y both emit waves of wavelength 0.40 m. There is a constant phase \ndifference of  rad between the sources. Point P is 5.2 m from X and 4.6 m from Y. The amplitude \nof each wave at P is A.\ndiagram not to scale\nP\nX\nY\n5.2 m\n4.6 m\nWhat is the amplitude of the resultant wave at P?\nA.\t\n 0\nB.\t\n A\nC.\t\n3\n2 A\nD.\t\n 2A\n"
+    },
+    {
+      "number": 12,
+      "page": 8,
+      "bbox": [
+        30.0,
+        416.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q12.png",
+      "figures": [],
+      "raw_text": "12.\t\nAn electromagnetic wave travels from medium 1 to medium 2. The wavelength of the wave in \nmedium 1 is l1. The wavelength of the wave in medium 2 is l2. The refractive index of medium \n1 is n.\nn\nλ1\nλ2\nmedium 1\nmedium 2\nWhat is the refractive index of medium 2?\nA.\t\nλ\nλ\n1\n2\nn\nB.\t\nλ\nλ\n2\n1\nn\nC.\t\nλ\nλ\n2\n1\nD.\t\nλ\nλ\n1\n2\n"
+    },
+    {
+      "number": 13,
+      "page": 9,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q13.png",
+      "figures": [],
+      "raw_text": "13.\t\nA single pulse travels towards the free end of a hanging vertical string. The pulse is reflected.\ndirection of\nincident pulse\nfree end\nWhat is the shape of the reflected pulse?\nA.\ndirection of\nreflected pulse\nfree end\nB.\ndirection of\nreflected pulse\nfree end\nC.\ndirection of\nreflected pulse\nfree end\nD.\ndirection of\nreflected pulse\nfree end\n"
+    },
+    {
+      "number": 14,
+      "page": 10,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        212.0
+      ],
+      "crop": "q14.png",
+      "figures": [],
+      "raw_text": "14.\t\nElectric field lines\nA.\t\ncan cross each other.\nB.\t\nare parallel to equipotential surfaces.\nC.\t\nare directed from negative to positive charges.\nD.\t\nshow field strength by their density.\n"
+    },
+    {
+      "number": 15,
+      "page": 10,
+      "bbox": [
+        30.0,
+        207.0,
+        565.3,
+        356.2
+      ],
+      "crop": "q15.png",
+      "figures": [],
+      "raw_text": "15.\t\nWhat is the unit of resistivity in fundamental SI units?\nA.\t\nkg m s–3 A–1\nB.\t\nkg m2 s–3 A–2\nC.\t\nkg m3 s–3 A–2\nD.\t\nkg m3 s–3 A–1\n"
+    },
+    {
+      "number": 16,
+      "page": 10,
+      "bbox": [
+        30.0,
+        351.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q16.png",
+      "figures": [
+        {
+          "file": "q16-fig1.png",
+          "bbox": [
+            231.1,
+            395.7,
+            364.2,
+            583.0
+          ]
+        }
+      ],
+      "raw_text": "16.\t\nA cell has an emf of 17.0 V and internal resistance r. It is connected to two 10 W external resistors.\n10 Ω\n10 Ω\nr\nThere is a current of 1.5 A in one of the external resistors.\nWhat is the value of r ?\nA.\t\n0.34 Ω\nB.\t\n0.50 Ω\nC.\t\n0.67 Ω\nD.\t\n1.3 Ω\n"
+    },
+    {
+      "number": 17,
+      "page": 11,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        297.8
+      ],
+      "crop": "q17.png",
+      "figures": [
+        {
+          "file": "q17-fig1.png",
+          "bbox": [
+            275.7,
+            135.7,
+            376.5,
+            226.0
+          ]
+        }
+      ],
+      "raw_text": "17.\t\nP and Q are two parallel wires perpendicular to the page that carry currents of equal magnitude in \nopposite directions. The current in P is out of the page. R is a fixed point equidistant from P and Q.\nWhat is the direction of the magnetic field produced at R?\n \nX\nA.\nB.\nC.\nD.\nR\nwire P\nwire Q\n"
+    },
+    {
+      "number": 18,
+      "page": 11,
+      "bbox": [
+        30.0,
+        292.8,
+        565.3,
+        570.4
+      ],
+      "crop": "q18.png",
+      "figures": [],
+      "raw_text": "18.\t\nAn aircraft of mass M turns in a horizontal circle. The net force on the aircraft is F.\nA second aircraft makes a horizontal turn with double the radius at the same speed. The mass of \nthe second aircraft is 1.5 M. \nWhat is the net force on the second aircraft?\nA.\t\n2\n3 F\nB.\t\n3\n4 F\nC.\t\n3\n2 F\nD.\t\n4\n3 F\n"
+    },
+    {
+      "number": 19,
+      "page": 11,
+      "bbox": [
+        30.0,
+        565.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q19.png",
+      "figures": [],
+      "raw_text": "19.\t\nAn unstable nuclide has too many protons.\nWhat is the most likely decay of the nuclide?\nA.\t\nAlpha\nB.\t\nBeta minus\nC.\t\nBeta plus\nD.\t\nGamma\n"
+    },
+    {
+      "number": 20,
+      "page": 12,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q20.png",
+      "figures": [],
+      "raw_text": "20.\t\nThe four energy states for an atom are shown.\nE4\nE3\nE2\nE1\nenergy increasing\nWhat is the lowest frequency of radiation that can be absorbed by the atom?\nA.\t\nE\nE\nh\n1\n4\n−\nB.\t\nE\nE\nh\n4\n1\n−\nC.\t\nE\nE\nh\n3\n4\n−\nD.\t\nE\nE\nh\n4\n3\n−\n"
+    },
+    {
+      "number": 21,
+      "page": 13,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        383.5
+      ],
+      "crop": "q21.png",
+      "figures": [
+        {
+          "file": "q21-fig1.png",
+          "bbox": [
+            109.5,
+            106.8,
+            256.6,
+            207.0
+          ]
+        },
+        {
+          "file": "q21-fig2.png",
+          "bbox": [
+            327.8,
+            106.8,
+            461.1,
+            210.6
+          ]
+        },
+        {
+          "file": "q21-fig3.png",
+          "bbox": [
+            109.5,
+            241.1,
+            242.9,
+            346.5
+          ]
+        },
+        {
+          "file": "q21-fig4.png",
+          "bbox": [
+            327.8,
+            242.4,
+            482.5,
+            346.3
+          ]
+        }
+      ],
+      "raw_text": "21.\t\nWhich Feynman diagram shows beta minus (b-) decay?\nA.\nu\nd\nW+\ne−\nve\ntime\nB.\nu\nd\nW−\ne−\nve\ntime\nC.\nu\nd\nW−\ne−\nve\ntime\nD.\nu\nd\nW−\ne−\nve\ntime\n"
+    },
+    {
+      "number": 22,
+      "page": 13,
+      "bbox": [
+        30.0,
+        378.5,
+        565.3,
+        556.0
+      ],
+      "crop": "q22.png",
+      "figures": [],
+      "raw_text": "22.\t\nThe X 0 particle is a baryon.\nWhat is the quark structure of this particle?\nA.\t\n uus\nB.\t\n uss\nC.\t\nus\nD.\t\n us\n"
+    },
+    {
+      "number": 23,
+      "page": 13,
+      "bbox": [
+        30.0,
+        551.0,
+        565.3,
+        774.0
+      ],
+      "crop": "q23.png",
+      "figures": [],
+      "raw_text": "23.\t\nOnce research is completed, scientists gather support for the validity of their work by\nA.\t\nusing common terminology.\nB.\t\ncollaborating with others.\nC.\t\nimproving their instrumentation.\nD.\t\nobtaining a review by independent scientists.\n"
+    },
+    {
+      "number": 24,
+      "page": 14,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        303.9
+      ],
+      "crop": "q24.png",
+      "figures": [],
+      "raw_text": "24.\t\nThree energy sources for power stations are:\nI.\t\nnuclear fuel.\nII.\t\nsunlight.\nIII.\t\nfossil fuel.\nWhich energy sources are primary sources?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 25,
+      "page": 14,
+      "bbox": [
+        30.0,
+        298.9,
+        565.3,
+        507.4
+      ],
+      "crop": "q25.png",
+      "figures": [],
+      "raw_text": "25.\t\nThe surface of a planet absorbs an intensity of 400 W m-2 and reflects 100 W m-2. The surface of \nthe planet is at equilibrium at a constant temperature.\nWhat is the albedo of the planet surface and the radiated intensity?\nAlbedo of the planet surface\nRadiated intensity / W m-2 \nA.\n0.20\n300\nB.\n0.20\n400\nC.\n0.25\n300\nD.\n0.25\n400\n"
+    },
+    {
+      "number": 26,
+      "page": 14,
+      "bbox": [
+        30.0,
+        502.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q26.png",
+      "figures": [],
+      "raw_text": "26.\t\nAn iceberg oscillates up and down in the sea with simple harmonic motion. At time t = 0 the iceberg \nis at the lowest point in its motion. At this instant its displacement is -x0 relative to the equilibrium \nsea level. The angular frequency of the iceberg is w.\nWhat is the velocity of the iceberg at time t ?\nA.\t\nw x 0 cos w t\nB.\t\nw x 0 sin w t\nC.\t\n-w x 0 cos w t\nD.\t\n-w x 0 sin w t\n"
+    },
+    {
+      "number": 27,
+      "page": 15,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        332.1
+      ],
+      "crop": "q27.png",
+      "figures": [],
+      "raw_text": "27.\t\nLight of wavelength l is incident on a slit of width b and forms a diffraction pattern. The central \nmaximum has a width of q  radians. The wavelength of the light is now changed to 2\n3 λ and the slit \nwidth is changed to 1\n6 b. \nWhat is the angle between the first diffraction minimum and the point of maximum intensity?\nA.\t\n1\n4θ\nB.\t\n1\n2θ\nC.\t\n 2q\nD.\t\n 4q\n9\n"
+    },
+    {
+      "number": 28,
+      "page": 15,
+      "bbox": [
+        30.0,
+        327.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q28.png",
+      "figures": [],
+      "raw_text": "28.\t\nMonochromatic light of wavelength l is incident normally on a diffraction grating of slit spacing 9\n2 λ .\nWhat is the total number of maxima that can be produced using this arrangement?\nA.\t\n4\nB.\t\n5\nC.\t\n9\nD.\t\n11\n"
+    },
+    {
+      "number": 29,
+      "page": 16,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q29.png",
+      "figures": [
+        {
+          "file": "q29-fig1.png",
+          "bbox": [
+            175.5,
+            163.3,
+            416.0,
+            275.9
+          ]
+        },
+        {
+          "file": "q29-fig2.png",
+          "bbox": [
+            112.4,
+            411.7,
+            268.3,
+            483.3
+          ]
+        },
+        {
+          "file": "q29-fig3.png",
+          "bbox": [
+            337.8,
+            411.7,
+            507.0,
+            483.3
+          ]
+        },
+        {
+          "file": "q29-fig4.png",
+          "bbox": [
+            347.8,
+            569.9,
+            486.2,
+            637.0
+          ]
+        }
+      ],
+      "raw_text": "29.\t\nSource 1 and source 2 are observed by an optical system. When a green filter is used in the \noptical system, the two sources are just resolved. The diffraction pattern for the two sources is \nshown.\nrelative intensity\nsource\n1\nsource\n2\nangle\nA blue filter is now used. \nWhat diffraction patterns will be observed for the two sources?\nA.\nrelative intensity\nsource\n1\nsource\n2\nangle\nB.\nrelative intensity\nsource\n1\nsource\n2\nangle\nC.\nrelative intensity\nsource\n1\nsource\n2\nangle\nD.\nsource\n1\nsource\n2\nrelative intensity\nangle\n"
+    },
+    {
+      "number": 30,
+      "page": 17,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        283.2
+      ],
+      "crop": "q30.png",
+      "figures": [],
+      "raw_text": "30.\t\nX shows the position of a spectral line in the emission spectrum of helium from a stationary source \nin a laboratory on Earth. The emission spectrum of helium from a star moving towards Earth is also \nobserved. The speed of the star relative to Earth is 0.1 c.\nWhat is the observed position of the same spectral line in the emission spectrum of helium from \nthe star?\nA.\nB.\nC.\nD.\nX\n400\n500\n600\n700\nwavelength / nm\n"
+    },
+    {
+      "number": 31,
+      "page": 17,
+      "bbox": [
+        30.0,
+        278.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q31.png",
+      "figures": [
+        {
+          "file": "q31-fig1.png",
+          "bbox": [
+            167.3,
+            313.1,
+            413.2,
+            433.2
+          ]
+        }
+      ],
+      "raw_text": "31.\t\nThe diagram shows gravitational equipotential surfaces around two identical masses.\nW\nX\nY\nZ\nThe greatest external work is done when a test mass is moved from\nA.\t\nX to Y.\nB.\t\nW to Y.\nC.\t\nY to Z.\nD.\t\nW to Z.\n"
+    },
+    {
+      "number": 32,
+      "page": 18,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        450.2
+      ],
+      "crop": "q32.png",
+      "figures": [
+        {
+          "file": "q32-fig1.png",
+          "bbox": [
+            254.4,
+            175.1,
+            362.8,
+            257.3
+          ]
+        }
+      ],
+      "raw_text": "32.\t\nThe graph shows the variation of the gravitational potential V with distance r  from the centre of a \nplanet of radius R.\nr\nV\nR\n3R\n0,0\nA mass m is placed at r = 3R. \nWhat quantity when multiplied by m gives the gravitational potential energy of m due to the planet? \nA.\t\nGradient of a tangent line at 3R\nB.\t\nArea under the curve between R and 3R\nC.\t\nGravitational potential value at 3R\nD.\t\nDifference in gravitational potential values at 3R and R\n"
+    },
+    {
+      "number": 33,
+      "page": 18,
+      "bbox": [
+        30.0,
+        445.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q33.png",
+      "figures": [],
+      "raw_text": "33.\t\nThe escape speed from planet X is vesc. Planet Y has twice the density and half the radius of \nplanet X.\nWhat is the speed required to escape the gravitational field of planet Y?\nA.\t\nvesc\n4\nB.\t\nvesc\n2\nC.\t\nvesc\n2\n2\nD.\t\nvesc\n2\n"
+    },
+    {
+      "number": 34,
+      "page": 19,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q34.png",
+      "figures": [
+        {
+          "file": "q34-fig1.png",
+          "bbox": [
+            107.7,
+            144.1,
+            196.6,
+            207.2
+          ]
+        },
+        {
+          "file": "q34-fig2.png",
+          "bbox": [
+            276.6,
+            129.5,
+            482.1,
+            246.9
+          ]
+        },
+        {
+          "file": "q34-fig3.png",
+          "bbox": [
+            110.9,
+            324.3,
+            322.8,
+            415.2
+          ]
+        },
+        {
+          "file": "q34-fig4.png",
+          "bbox": [
+            110.9,
+            439.3,
+            322.8,
+            530.2
+          ]
+        },
+        {
+          "file": "q34-fig5.png",
+          "bbox": [
+            118.9,
+            554.2,
+            322.8,
+            613.5
+          ]
+        }
+      ],
+      "raw_text": "34.\t\nA circular coil of wire is in a region of uniform magnetic field directed out of the page, refer to \nFigure 1. The area of coil in the region varies with time as shown in the graph.\nFigure 1\nposition X\ntime = 0\nT\nT\n2\narea\ntime\nWhat is the induced current in the loop plotted with time?\nA.\ntime\nclockwise\ninduced current\ncounterclockwise\nB.\ntime\nclockwise\ninduced current\ncounterclockwise\nC.\ntime\nclockwise\ninduced current\ncounterclockwise\nD.\ntime\nclockwise\ninduced current\ncounterclockwise\n"
+    },
+    {
+      "number": 35,
+      "page": 20,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q35.png",
+      "figures": [
+        {
+          "file": "q35-fig1.png",
+          "bbox": [
+            363.1,
+            454.5,
+            468.6,
+            506.8
+          ]
+        }
+      ],
+      "raw_text": "35.\t\nAn alternating current (ac) generator rotates 300 times in 60 s. The dashed line shows how the \ninduced emf varies with time.\nemf\ntime\nWhich graph represents the induced emf produced when the same generator rotates 400 times in \n40 s? The original induced emf is shown by the dashed line.\nA.\nemf\ntime\nB.\nemf\ntime\nC.\nemf\ntime\nD.\nemf\ntime\n"
+    },
+    {
+      "number": 36,
+      "page": 21,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q36.png",
+      "figures": [
+        {
+          "file": "q36-fig1.png",
+          "bbox": [
+            172.2,
+            170.6,
+            416.3,
+            324.3
+          ]
+        }
+      ],
+      "raw_text": "36.\t\nA capacitor discharges through a resistor. The graph shows the variation with time t  of the voltage \nV across the capacitor.\nGiven 1\ne is 0.37.\nV / V\nt / s\n0.0\n0.0\n0.2\n0.2\n0.4\n0.4\n0.6\n0.6\n0.8\n0.8\n1.0\n1.0\n1.2\n1.2\n1.4\n1.6\nWhat is the time constant t  for the circuit?\nA.\t\n0.12 s\nB.\t\n0.32 s\nC.\t\n0.44 s\nD.\t\n0.68 s\n"
+    },
+    {
+      "number": 37,
+      "page": 22,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        348.9
+      ],
+      "crop": "q37.png",
+      "figures": [],
+      "raw_text": "37.\t\nFour 10 mF capacitors are connected.\n \nP\nQ\nWhat is the total capacitance between P and Q?\nA.\t\n0.25 mF\nB.\t\n4.0 mF\nC.\t\n5.0 mF\nD.\t\n25 mF\n"
+    },
+    {
+      "number": 38,
+      "page": 22,
+      "bbox": [
+        30.0,
+        343.9,
+        565.3,
+        532.5
+      ],
+      "crop": "q38.png",
+      "figures": [],
+      "raw_text": "38.\t\nElectrons are accelerated through a potential difference and are incident on a sample of crystal \natoms causing a diffraction pattern.\nWhen the potential difference is increased, the maxima\nA.\t\nare closer together.\nB.\t\nare farther apart.\nC.\t\nhave a similar intensity.\nD.\t\nare unchanged.\n"
+    },
+    {
+      "number": 39,
+      "page": 22,
+      "bbox": [
+        30.0,
+        527.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q39.png",
+      "figures": [],
+      "raw_text": "39.\t\nAn electron exists in an excited state for about 10-10 s.\nWhat is an estimate of the minimum uncertainty in the electron’s energy?\nA.\t\n105 J\nB.\t\n10-5 J\nC.\t\n105 eV\nD.\t\n10-5 eV\n"
+    },
+    {
+      "number": 40,
+      "page": 23,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q40.png",
+      "figures": [],
+      "raw_text": "40.\t\nThe radius of a nucleus of a particular nuclide X is 4.8 fm. \nWhat is the nucleon number of X?\nA.\t\n48\nB.\t\n64\nC.\t\n128\nD.\t\n148\n\b\n"
+    }
+  ]
+}

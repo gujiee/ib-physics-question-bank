@@ -1,0 +1,513 @@
+{
+  "items": [
+    {
+      "session": "p2-2025m-tz1",
+      "number": 1,
+      "topic": "mechanics",
+      "subtopic": "F-d图求功、功率与单位",
+      "syllabus": "2.3",
+      "difficulty": 3,
+      "summary": "由F-d图面积求汽车末速，再由恒定功率和阻力F=cv²求c并确定其基本单位。",
+      "tags": [
+        "F-d图像",
+        "功与动能",
+        "功率",
+        "SI基本单位"
+      ],
+      "covers": [
+        "energy-work",
+        "graph-analysis",
+        "units-si"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz1",
+      "number": 2,
+      "topic": "fields",
+      "subtopic": "开普勒第三定律与引力场强",
+      "syllabus": "6.2",
+      "difficulty": 3,
+      "summary": "由行星周期比求轨道半径比，说明如何测太阳质量，并用引力势差估算地球处引力场强。",
+      "tags": [
+        "开普勒第三定律",
+        "轨道半径",
+        "太阳质量",
+        "引力势",
+        "引力场强度"
+      ],
+      "covers": [
+        "orbital-motion",
+        "gravitational-field"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz1",
+      "number": 3,
+      "topic": "modern",
+      "subtopic": "卢瑟福散射、衰变与能级",
+      "syllabus": "7.1",
+      "difficulty": 4,
+      "summary": "卢瑟福散射偏离与核半径估算，Au-198衰变常数、子体质量及γ能级分立证据。",
+      "tags": [
+        "卢瑟福散射",
+        "核半径",
+        "放射性衰变",
+        "半衰期",
+        "γ能级"
+      ],
+      "covers": [
+        "radioactive-decay",
+        "energy-levels"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz1",
+      "number": 4,
+      "topic": "engineering",
+      "subtopic": "微观态数、熵与过程自发性",
+      "syllabus": "B.2",
+      "difficulty": 3,
+      "summary": "比较十个可分辨粒子两构型的微观态数，用熵与概率解释A→B比B→A更易发生。",
+      "tags": [
+        "微观态",
+        "熵",
+        "热力学第二定律",
+        "自发过程"
+      ],
+      "covers": [
+        "eng-thermo"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz1",
+      "number": 5,
+      "topic": "waves",
+      "subtopic": "声波多普勒、干涉与全反射",
+      "syllabus": "4.4",
+      "difficulty": 4,
+      "summary": "由多普勒频移求探测器速度，用波程差解释相消干涉，并判断声波在P点能否进入水中。",
+      "tags": [
+        "多普勒效应",
+        "波的干涉",
+        "波程差",
+        "全反射",
+        "临界角"
+      ],
+      "covers": [
+        "doppler",
+        "superposition-interference",
+        "wave-basics"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz1",
+      "number": 6,
+      "topic": "fields",
+      "subtopic": "电子在电场中的加速与偏转",
+      "syllabus": "5.1",
+      "difficulty": 4,
+      "summary": "求电子加速电势差与平行板电场中的偏转距离，并由电场力与磁场力平衡求磁感应强度。",
+      "tags": [
+        "带电粒子",
+        "匀强电场",
+        "类平抛运动",
+        "速度选择器",
+        "洛伦兹力"
+      ],
+      "covers": [
+        "electric-field",
+        "kin-equations",
+        "newton-laws"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz1",
+      "number": 7,
+      "topic": "relativity",
+      "subtopic": "时空间隔、不变量与同时性",
+      "syllabus": "A.3",
+      "difficulty": 4,
+      "summary": "由时空图求两事件时空间隔并解释不变量，画S′系坐标轴并由同时性求其相对速度。",
+      "tags": [
+        "时空图",
+        "时空间隔",
+        "不变量",
+        "同时性的相对性",
+        "洛伦兹变换"
+      ],
+      "covers": [
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz1",
+      "number": 8,
+      "topic": "energy",
+      "subtopic": "太阳辐射平衡、聚变与赫罗图",
+      "syllabus": "8.2",
+      "difficulty": 5,
+      "summary": "求太阳常量、温室辐射收支与太阳功率，算聚变放能，比较心宿二与太阳并判读赫罗图。",
+      "tags": [
+        "太阳常量",
+        "温室效应",
+        "辐射平衡",
+        "核聚变",
+        "赫罗图"
+      ],
+      "covers": [
+        "thermal-transfer",
+        "nuclear-energy",
+        "astro-stars"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz1",
+      "number": 9,
+      "topic": "waves",
+      "subtopic": "弹簧振子能量图像与电磁阻尼",
+      "syllabus": "9.1",
+      "difficulty": 5,
+      "summary": "由Ep-t图求振幅、最大速度与动能，分析能量转化，讨论感应电动势大小及阻尼。",
+      "tags": [
+        "简谐运动",
+        "弹性势能",
+        "能量图像",
+        "电磁感应",
+        "阻尼振荡"
+      ],
+      "covers": [
+        "shm",
+        "energy-work",
+        "emf-internal-resistance"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz2",
+      "number": 1,
+      "topic": "mechanics",
+      "subtopic": "弹性碰撞、平均力与弹簧储能",
+      "syllabus": "2.4",
+      "difficulty": 4,
+      "summary": "由v-t图证明碰撞弹性，求Y受平均力、平均功率及t=30 ms时弹簧储能。",
+      "tags": [
+        "弹性碰撞",
+        "v-t图",
+        "冲量",
+        "平均功率",
+        "弹簧储能"
+      ],
+      "covers": [
+        "momentum",
+        "energy-work",
+        "graph-analysis"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz2",
+      "number": 2,
+      "topic": "thermal",
+      "subtopic": "导热速率、分子数与第二定律",
+      "syllabus": "8.2",
+      "difficulty": 4,
+      "summary": "说明热传导机制并估算墙的热流率，由降温图求分子数增幅，并用第二定律讨论房间冷却。",
+      "tags": [
+        "热传导",
+        "热流速率",
+        "理想气体定律",
+        "降温曲线",
+        "热力学第二定律"
+      ],
+      "covers": [
+        "thermal-transfer",
+        "ideal-gas-law",
+        "eng-thermo"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz2",
+      "number": 3,
+      "topic": "fields",
+      "subtopic": "α粒子在电场中的加速与偏转",
+      "syllabus": "5.1",
+      "difficulty": 4,
+      "summary": "求平行板电场场强、α粒子加速度、到达时间与动能，由受力平衡求磁场，并画电子轨迹。",
+      "tags": [
+        "平行板电容器",
+        "匀强电场",
+        "α粒子",
+        "速度选择器",
+        "电子轨迹"
+      ],
+      "covers": [
+        "electric-field",
+        "kin-equations",
+        "newton-laws"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz2",
+      "number": 4,
+      "topic": "waves",
+      "subtopic": "双缝干涉、相干性与光栅级次",
+      "syllabus": "9.3",
+      "difficulty": 4,
+      "summary": "说明相干条件与能量守恒，求双缝暗纹角间距，并判断光栅中央明纹与全波段最大级次。",
+      "tags": [
+        "相干光源",
+        "双缝干涉",
+        "角间距",
+        "光栅方程",
+        "最大级次"
+      ],
+      "covers": [
+        "superposition-interference",
+        "diffraction-grating"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz2",
+      "number": 5,
+      "topic": "modern",
+      "subtopic": "康普顿散射、光子动量与能量",
+      "syllabus": "12.1",
+      "difficulty": 4,
+      "summary": "说明康普顿散射是粒子性更佳证据，由波长变化求散射光子能量、电子动能与散射角θ。",
+      "tags": [
+        "康普顿散射",
+        "光子动量",
+        "能量守恒",
+        "动量守恒",
+        "散射角"
+      ],
+      "covers": [
+        "photoelectric-effect",
+        "momentum",
+        "energy-work"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz2",
+      "number": 6,
+      "topic": "relativity",
+      "subtopic": "飞船时间膨胀与光信号时空图",
+      "syllabus": "A.3",
+      "difficulty": 4,
+      "summary": "由地球测得时间求飞船固有时，在时空图上画回传信号世界线并求S测得的传播时间。",
+      "tags": [
+        "时间膨胀",
+        "固有时",
+        "时空图",
+        "世界线",
+        "光信号"
+      ],
+      "covers": [
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz2",
+      "number": 7,
+      "topic": "astrophysics",
+      "subtopic": "太阳聚变、主序寿命与自转",
+      "syllabus": "D.2",
+      "difficulty": 5,
+      "summary": "说明太阳聚变条件，算pp链放能、主序寿命与质量损失，并求峰值波长和自转周期。",
+      "tags": [
+        "恒星聚变",
+        "pp链",
+        "主序寿命",
+        "维恩定律",
+        "太阳自转"
+      ],
+      "covers": [
+        "astro-stars",
+        "nuclear-energy",
+        "doppler"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz2",
+      "number": 8,
+      "topic": "fields",
+      "subtopic": "卫星阻力、轨道能量与衰减",
+      "syllabus": "6.2",
+      "difficulty": 5,
+      "summary": "推导阻力与卫星轨道能量，解释其归宿，由ISS高度图估算能耗、温升与燃料体积。",
+      "tags": [
+        "尘埃阻力",
+        "轨道能量",
+        "卫星衰变",
+        "比热容",
+        "燃料能量"
+      ],
+      "covers": [
+        "orbital-motion",
+        "momentum",
+        "energy-work"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz3",
+      "number": 1,
+      "topic": "mechanics",
+      "subtopic": "静摩擦、做功与箱体翻倒",
+      "syllabus": "2.2",
+      "difficulty": 4,
+      "summary": "由静摩擦求最小推力，用功-能关系求距离d，再由翻倒临界力矩求F并解释不滑动。",
+      "tags": [
+        "静摩擦",
+        "动摩擦",
+        "动能定理",
+        "力矩平衡",
+        "翻倒"
+      ],
+      "covers": [
+        "friction",
+        "energy-work",
+        "newton-laws"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz3",
+      "number": 2,
+      "topic": "relativity",
+      "subtopic": "时空图、同时性与列车长度",
+      "syllabus": "A.3",
+      "difficulty": 3,
+      "summary": "画x′轴与光到前后镜的路径，据TB、TF判断谁认为同时，并读出地面系列车长度。",
+      "tags": [
+        "时空图",
+        "同时性的相对性",
+        "世界线",
+        "长度收缩"
+      ],
+      "covers": [
+        "relativity-frames"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz3",
+      "number": 3,
+      "topic": "engineering",
+      "subtopic": "理想气体循环、绝热过程与功",
+      "syllabus": "B.2",
+      "difficulty": 3,
+      "summary": "由p-V图与等温、绝热条件求C点温度，用第一定律求C–A做功并说明其可作热机。",
+      "tags": [
+        "p-V图",
+        "等温过程",
+        "绝热过程",
+        "热力学第一定律",
+        "热机"
+      ],
+      "covers": [
+        "eng-thermo",
+        "ideal-gas-law"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz3",
+      "number": 4,
+      "topic": "waves",
+      "subtopic": "声波图像、多普勒效应与红移",
+      "syllabus": "9.5",
+      "difficulty": 4,
+      "summary": "比较声波与光波差异，由位移图求波长、周期与波速，用多普勒求车速及星系退行速度。",
+      "tags": [
+        "机械波与光波",
+        "波长与周期",
+        "多普勒效应",
+        "红移",
+        "声源"
+      ],
+      "covers": [
+        "wave-basics",
+        "doppler",
+        "astro-cosmology"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz3",
+      "number": 5,
+      "topic": "modern",
+      "subtopic": "α衰变能、动量分配与核半径",
+      "syllabus": "7.3",
+      "difficulty": 4,
+      "summary": "镭-226 α衰变求放能与α粒子能量份额，说明卢瑟福散射并算最近距离与核半径比。",
+      "tags": [
+        "α衰变",
+        "质能方程",
+        "动量守恒",
+        "卢瑟福散射",
+        "核半径"
+      ],
+      "covers": [
+        "radioactive-decay",
+        "nuclear-energy",
+        "momentum"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz3",
+      "number": 6,
+      "topic": "modern",
+      "subtopic": "光电效应遏止电压与逸出功",
+      "syllabus": "12.1",
+      "difficulty": 3,
+      "summary": "由遏止电压-波长图求逸出功与4.0×10⁻⁷ m光的遏止电压，并解释红光无电流。",
+      "tags": [
+        "光电效应",
+        "遏止电压",
+        "逸出功",
+        "光子模型",
+        "截止频率"
+      ],
+      "covers": [
+        "photoelectric-effect",
+        "graph-analysis"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz3",
+      "number": 7,
+      "topic": "thermal",
+      "subtopic": "浮体振荡、密度异常与结冰",
+      "syllabus": "3.1",
+      "difficulty": 5,
+      "summary": "分析浮体受力与简谐运动，解释密度异常，求冰山质量、碰后速度及冰层导热与结冰放热。",
+      "tags": [
+        "浮力",
+        "简谐运动",
+        "水的密度异常",
+        "热传导",
+        "比热与潜热"
+      ],
+      "covers": [
+        "thermal-transfer",
+        "specific-heat-latent",
+        "shm"
+      ]
+    },
+    {
+      "session": "p2-2025m-tz3",
+      "number": 8,
+      "topic": "electricity",
+      "subtopic": "电磁感应、磁场力与电子轨道",
+      "syllabus": "11.1",
+      "difficulty": 5,
+      "summary": "求载流杆受力与磁场，分析电流变化时线圈的感应电动势，求电子在磁场中的轨道半径。",
+      "tags": [
+        "安培力",
+        "电流的磁场",
+        "法拉第定律",
+        "楞次定律",
+        "洛伦兹力"
+      ],
+      "covers": [
+        "emf-internal-resistance",
+        "circular",
+        "units-si"
+      ]
+    }
+  ]
+}

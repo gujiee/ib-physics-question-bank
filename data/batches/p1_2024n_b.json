@@ -1,0 +1,1058 @@
+{
+  "questions": [
+    {
+      "id": "p1-2024n-q21",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 21,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "β⁻ 衰变的费曼图与夸克流",
+      "syllabus": "7.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Which Feynman diagram shows beta minus ($\\beta^-$) decay?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024n-q21-options.png",
+        "alt": "四个 β 衰变的费曼图选项（时间轴竖直向上）：A 左侧 d→u 并放出 W⁺，W⁺ 衰变为 e⁻ 与 νe；B 左侧 d→u 放出 W⁻，W⁻ 衰变为 e⁻（出射）与 ν̄e（入射）；C 左侧 u→d（u 入射、d 出射）放出 W⁻，W⁻ 衰变为 e⁻ 与 ν̄e；D 左侧 d→u 放出 W⁻，W⁻ 衰变为 e⁻（出射）与 ν̄e（入射）；B 与 D 的粒子内容和箭头方向相同，仅 ν̄e 线更平缓、标注位置不同。"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "$\\beta^-$ 衰变是弱相互作用过程：中子中的一个 $d$ 夸克变为 $u$ 夸克，放出一个 $W^-$ 玻色子，$W^-$ 再衰变为电子 $e^-$ 和反电子中微子 $\\bar{\\nu}_e$，即 $d\\to u+W^-$、$W^-\\to e^-+\\bar{\\nu}_e$。在费曼图（时间轴向上）中，$d$ 夸克线箭头指向顶点（入射）、$u$ 夸克线箭头背离顶点（出射），$e^-$ 线箭头背离顶点（出射），反中微子 $\\bar{\\nu}_e$ 线箭头指向顶点（入射）。选项 D 的夸克流与轻子流及其箭头方向均符合，故选 D。A 画成 $W^+$，而 $d\\to u+W^+$ 电荷不守恒（$W^+$ 是 $\\beta^+$ 的玻色子）；C 把夸克箭头画成 $u$ 入射、$d$ 出射（$u\\to d+W^-$ 电荷不守恒）；B 的粒子与箭头方向其实与 D 相同，仅 $\\bar{\\nu}_e$ 线倾角不同（见 review_note）。",
+      "tags": [
+        "feynman-diagram",
+        "beta-minus-decay",
+        "weak-interaction",
+        "quarks"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "needs_review": true,
+      "review_note": "官方 key 为 D。独立推导也为 D：$\\beta^-$ 衰变应为 $d\\to u+W^-$、$W^-\\to e^-+\\bar{\\nu}_e$（d 入射、u 出射，e⁻ 出射、ν̄e 入射）。但逐条核对箭头后发现选项 B 的夸克线与轻子线箭头方向与 D 完全相同（同为 d→u+W⁻、e⁻ 出射、ν̄e 入射），仅 ν̄e 线倾角与标注位置不同，疑似原卷 B/D 图形重复；按官方 key 记 D，建议人工复核原卷。",
+      "diagnostics": {
+        "A": {
+          "gap": "particles",
+          "why": "把 $\\beta^-$ 的弱相互作用玻色子误记成 $W^+$（那是 $\\beta^+$ 衰变），没有用“$d\\to u$ 使电荷增加 $+1$，必须放出带负电的 $W^-$”来检验电荷守恒。"
+        },
+        "B": {
+          "gap": "particles",
+          "why": "没有逐条核对费曼图的箭头：B 的夸克线（$d$ 入射、$u$ 出射）和轻子线（$e^-$ 出射、$\\bar{\\nu}_e$ 入射）实际与 D 相同，只是 $\\bar{\\nu}_e$ 线更平缓；若凭“图形眼熟/线更平缓”选 B 则并未真正判断。原卷 B/D 疑似重复，建议人工复核。"
+        },
+        "C": {
+          "gap": "particles",
+          "why": "把夸克箭头画反：$u$ 入射、$d$ 出射相当于 $u\\to d$ 的逆过程，与 $W^-$ 搭配时电荷不守恒；$\\beta^-$ 应为 $d$ 入射、$u$ 出射。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q22",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 22,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "Ξ⁰ 重子的夸克组成与电荷",
+      "syllabus": "7.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The $\\Xi^{0}$ particle is a baryon.\n\nWhat is the quark structure of this particle?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$uus$",
+        "B": "$uss$",
+        "C": "$u\\bar{s}$",
+        "D": "$us$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "重子由三个夸克（$qqq$）组成，重子数为 1；$\\Xi^0$ 为电中性，总电荷应为 0。夸克电荷为 $u=+\\frac{2}{3}$、$d=-\\frac{1}{3}$、$s=-\\frac{1}{3}$。逐项检验：$uus$ 电荷 $\\frac23+\\frac23-\\frac13=+1$，不是中性；$uss$ 电荷 $\\frac23-\\frac13-\\frac13=0$，且为三个夸克、重子数 1，故 B 正确。C 为夸克–反夸克对 $u\\bar{s}$（电荷 $+1$、重子数 0），D 只有两个夸克 $us$（电荷 $+\\frac13$、重子数 0），都是介子型组合，不是重子。",
+      "tags": [
+        "quarks",
+        "baryon",
+        "xi-zero",
+        "charge-conservation"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "particles",
+          "why": "只凑够三个夸克、重子数为 1，却没用中性条件检验电荷：$uus$ 电荷为 $\\frac23+\\frac23-\\frac13=+1$，对应的是带电重子而不是 $\\Xi^0$。"
+        },
+        "C": {
+          "gap": "particles",
+          "why": "把 $u\\bar{s}$ 这种“夸克–反夸克”组合误当重子；它重子数为 0（介子），且 $u+\\bar{s}$ 电荷为 $\\frac23+\\frac13=+1$，既不中性也不是重子。"
+        },
+        "D": {
+          "gap": "particles",
+          "why": "只写两个夸克 $us$，重子数为 0 而非 1（属于介子型组合），电荷 $\\frac23-\\frac13=+\\frac13$ 也不是 0；重子必须由三个夸克组成且净电荷为 0。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q23",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 23,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "measurement",
+      "subtopic": "同行评审与科学结论的检验",
+      "syllabus": "1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Once research is completed, scientists gather support for the validity of their work by",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "using common terminology.",
+        "B": "collaborating with others.",
+        "C": "improving their instrumentation.",
+        "D": "obtaining a review by independent scientists."
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "科学研究完成后，结论是否可靠要由独立同行进行评审（peer review）：同行专家审查方法、数据与推理，其他人重复实验，才能形成学术界的共识与认可，故选 D。A 统一术语只是便于交流，不能验证结论正确；B 合作者往往共享同一思路，不构成独立检验；C 改进仪器属于研究过程中减小误差的手段，不能替代发表后的独立评审。",
+      "tags": [
+        "peer-review",
+        "scientific-method",
+        "nature-of-science"
+      ],
+      "covers": [
+        "uncertainty"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "uncertainty",
+          "why": "以为统一术语就能保证结论有效；术语一致只便于交流与比较，不能检验数据与推理是否可靠，更不能替代独立评审。"
+        },
+        "B": {
+          "gap": "uncertainty",
+          "why": "把“与他人合作”等同于验证；合作者可能共享同一假设或利益，不是独立检验，不能据此确认成果的有效性。"
+        },
+        "C": {
+          "gap": "uncertainty",
+          "why": "把改进仪器当作验证成果；改进仪器提高的是测量精度（研究过程中的误差控制），并不能代替其他科学家对已发表结论的独立审查。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q24",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 24,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "energy",
+      "subtopic": "一次能源的识别",
+      "syllabus": "8.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Three energy sources for power stations are:\n\nI. nuclear fuel.\nII. sunlight.\nIII. fossil fuel.\n\nWhich energy sources are primary sources?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "一次能源（primary source）是指能从自然界直接获取、未经转换的能源。核燃料（铀矿等）直接来自天然矿物，太阳辐射直接来自太阳，化石燃料（煤、石油、天然气）是自然界中储存的化学能，三者都属于一次能源，故选 D。A、B、C 都漏掉了其中一类：核燃料是天然开采的，太阳光可直接利用，化石燃料也并非由电站加工出来的二次能源。",
+      "tags": [
+        "primary-energy-sources",
+        "energy-resources"
+      ],
+      "covers": [
+        "energy-sources"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-sources",
+          "why": "漏了化石燃料：误以为煤、石油、天然气要经过电站加工才算能源，其实它们是自然界直接存在的化学能，属一次能源。"
+        },
+        "B": {
+          "gap": "energy-sources",
+          "why": "漏了太阳光：误以为只有经过光伏板或集热器转换后才算能源，其实太阳辐射本身就是可以直接利用的一次能源。"
+        },
+        "C": {
+          "gap": "energy-sources",
+          "why": "漏了核燃料：误以为核燃料需要浓缩/加工就不算一次能源；铀等核燃料直接开采自天然铀矿，属一次能源。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q25",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 25,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "行星反照率与辐射平衡",
+      "syllabus": "8.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The surface of a planet absorbs an intensity of $400\\,\\mathrm{W\\,m^{-2}}$ and reflects $100\\,\\mathrm{W\\,m^{-2}}$. The surface of the planet is at equilibrium at a constant temperature.\n\nWhat is the albedo of the planet surface and the radiated intensity?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024n-q25-options.png",
+        "alt": "两列表格选项：左列 Albedo of the planet surface，右列 Radiated intensity / W m⁻²；A 行 0.20 与 300；B 行 0.20 与 400；C 行 0.25 与 300；D 行 0.25 与 400。"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "反照率 $a=\\dfrac{\\text{反射强度}}{\\text{入射总强度}}$；投射到表面的入射总强度为 $400+100=500\\,\\mathrm{W\\,m^{-2}}$，故 $a=\\dfrac{100}{500}=0.20$。表面温度恒定即处于辐射平衡：吸收多少就辐射多少，反射的 $100\\,\\mathrm{W\\,m^{-2}}$ 并未进入表面能量收支，所以辐射强度等于吸收强度 $400\\,\\mathrm{W\\,m^{-2}}$，选 B。A 的反照率对，但把辐射强度错算成 $400-100=300$；C 的反照率错用 $100/400=0.25$ 且辐射强度也为 300；D 辐射强度 400 正确，但反照率分母错用 400，得 0.25。",
+      "tags": [
+        "albedo",
+        "radiative-equilibrium",
+        "intensity"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "review_note": "选项以两列表格给出（A–D 为四行数据），故 option_mode=image，用整题截图作选项图（表格内容同时写进 alt）。",
+      "diagnostics": {
+        "A": {
+          "gap": "thermal-transfer",
+          "why": "反照率算对，但把平衡时的辐射强度写成 $400-100=300\\,\\mathrm{W\\,m^{-2}}$；反射出去的 100 本来就不在表面吸收的能量里，平衡条件应为“辐射=吸收=400”。"
+        },
+        "C": {
+          "gap": "thermal-transfer",
+          "why": "把反照率算成 $100/400=0.25$（误用吸收强度而非法向入射总强度 500 作分母），又把辐射强度错取成 $400-100=300$。"
+        },
+        "D": {
+          "gap": "thermal-transfer",
+          "why": "辐射强度 400 正确，但反照率分母只用了吸收的 400：$100/400=0.25$；入射总量应是吸收与反射之和 500，故反照率应为 0.20。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q26",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 26,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "简谐运动速度的相位与符号",
+      "syllabus": "4.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An iceberg oscillates up and down in the sea with simple harmonic motion. At time $t=0$ the iceberg is at the lowest point in its motion. At this instant its displacement is $-x_0$ relative to the equilibrium sea level. The angular frequency of the iceberg is $\\omega$.\n\nWhat is the velocity of the iceberg at time $t$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\omega x_0\\cos\\omega t$",
+        "B": "$\\omega x_0\\sin\\omega t$",
+        "C": "$-\\omega x_0\\cos\\omega t$",
+        "D": "$-\\omega x_0\\sin\\omega t$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "设向上为正。$t=0$ 时在最低点 $x=-x_0$ 且速度为零，位移应取余弦形式 $x=-x_0\\cos\\omega t$（满足 $x(0)=-x_0$、$\\dot x(0)=0$）。求导得 $v=\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}=+\\omega x_0\\sin\\omega t$；$t$ 略大于 0 时 $v>0$，即从最低点向上运动，符合实际，故选 B。A 对应 $x=x_0\\sin\\omega t$，$t=0$ 时 $v=\\omega x_0\\neq0$，不符合“最低点由静止释放”；C 对应 $x=-x_0\\sin\\omega t$，同样不满足 $v(0)=0$；D 是 $x=x_0\\cos\\omega t$（从最高点释放）的速度，符号与相位都不对。",
+      "tags": [
+        "shm",
+        "velocity-time",
+        "phase"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "shm",
+          "why": "把位移写成 $x=x_0\\sin\\omega t$ 再求导得 $v=\\omega x_0\\cos\\omega t$；这只对应 $t=0$ 时在平衡位置且向上运动，而题设 $t=0$ 在最低点、速度为零。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "把位移写成 $x=-x_0\\sin\\omega t$ 求导得 $-\\omega x_0\\cos\\omega t$（或把余弦求导的符号弄错）；$t=0$ 时速度不为零，与“最低点由静止开始”矛盾。"
+        },
+        "D": {
+          "gap": "shm",
+          "why": "符号取反：这是从最高点 $x=+x_0$ 由静止释放（$x=x_0\\cos\\omega t$）的速度 $v=-\\omega x_0\\sin\\omega t$；$t>0$ 时 $v<0$ 向下，与实际从最低点向上运动相反。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q27",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 27,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "单缝衍射中央极大宽度变化",
+      "syllabus": "9.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Light of wavelength $\\lambda$ is incident on a slit of width $b$ and forms a diffraction pattern. The central maximum has a width of $\\theta$ radians. The wavelength of the light is now changed to $\\frac{2}{3}\\lambda$ and the slit width is changed to $\\frac{1}{6}b$.\n\nWhat is the angle between the first diffraction minimum and the point of maximum intensity?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{1}{4}\\theta$",
+        "B": "$\\frac{1}{2}\\theta$",
+        "C": "$2\\theta$",
+        "D": "$4\\theta$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "单缝衍射第一极小在 $b\\sin\\theta_1=\\lambda$，小角度下 $\\theta_1\\approx\\frac{\\lambda}{b}$。中央极大宽度 $\\theta$ 是第一极小到中央极大（即第一极小角）的两倍：$\\theta=2\\theta_1=\\frac{2\\lambda}{b}$，故 $\\theta_1=\\frac{\\theta}{2}$。改变后 $\\theta_1'=\\frac{\\lambda'}{b'}=\\frac{\\frac23\\lambda}{\\frac16 b}=\\frac{4\\lambda}{b}=4\\theta_1=2\\theta$，选 C。A 把比值取反（得 $\\frac14$）——波长变小、缝宽变小都使衍射角变大，不可能变小；B 直接沿用原第一极小角 $\\frac{\\theta}{2}$ 而没有代入新参数；D 把中央极大宽度 $\\theta$ 误当成第一极小角（忘了 $\\theta=2\\theta_1$），于是把 $4\\theta_1$ 写成 $4\\theta$。",
+      "tags": [
+        "single-slit-diffraction",
+        "diffraction-minimum",
+        "angular-width"
+      ],
+      "covers": [
+        "diffraction-grating"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "diffraction-grating",
+          "why": "把比例算反：$\\theta_1'\\propto\\frac{\\lambda'}{b'}$ 应是 $\\frac{\\lambda'/b'}{\\lambda/b}=\\frac{2/3}{1/6}=4$ 倍，误取倒数得 $\\frac14$；波长和缝宽都变小，第一极小角只会变大。"
+        },
+        "B": {
+          "gap": "diffraction-grating",
+          "why": "没有代入新参数：$\\frac{\\theta}{2}$ 是原来的第一极小角；波长变为 $\\frac23$、缝宽变为 $\\frac16$ 后，$\\frac{\\lambda'}{b'}$ 变为原来的 4 倍，应为 $2\\theta$。"
+        },
+        "D": {
+          "gap": "diffraction-grating",
+          "why": "把题给的中央极大宽度 $\\theta$ 当成第一极小角；中央极大宽度是两个第一极小之间的角宽 $\\theta=2\\lambda/b$，所以 $\\theta_1=\\frac{\\theta}{2}$，新角是 $4\\theta_1=2\\theta$ 而不是 $4\\theta$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q28",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 28,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "光栅衍射极大总数与级数上限",
+      "syllabus": "9.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Monochromatic light of wavelength $\\lambda$ is incident normally on a diffraction grating of slit spacing $\\frac{9}{2}\\lambda$.\n\nWhat is the total number of maxima that can be produced using this arrangement?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "9",
+        "D": "11"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "光栅主极大条件为 $d\\sin\\theta=n\\lambda$，$\\sin\\theta$ 必须满足 $|\\sin\\theta|\\le 1$，故 $|n|\\le\\frac{d}{\\lambda}=\\frac{9}{2}=4.5$，$n$ 只能取 $0,\\pm1,\\pm2,\\pm3,\\pm4$。总数为 $1+2\\times4=9$，选 C。A 只数了某一侧（$n=1$ 到 $4$）的 4 个极大；B 只取 $n=0,1,2,3,4$（单侧加零级）而漏掉负级；D 把 $4.5$ 向上取整成 5，误以为 $n=\\pm5$ 也能出现（此时 $\\sin\\theta=\\frac{10}{4.5}>1$，不可能）。",
+      "tags": [
+        "diffraction-grating",
+        "maxima",
+        "orders"
+      ],
+      "covers": [
+        "diffraction-grating"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "diffraction-grating",
+          "why": "只数了中央极大一侧的 $n=1,2,3,4$ 共 4 个，漏掉零级与另一侧的对称极大；总数为 $1+2\\times4=9$。"
+        },
+        "B": {
+          "gap": "diffraction-grating",
+          "why": "只取 $n=0,1,2,3,4$ 共 5 个（单侧加零级），漏掉 $n=-1$ 到 $-4$ 的 4 个极大；光栅图样对零级对称。"
+        },
+        "D": {
+          "gap": "diffraction-grating",
+          "why": "把 $d/\\lambda=4.5$ 向上取整成 5，误以为 $n=\\pm5$ 级也能出现；$n=5$ 时 $\\sin\\theta=\\frac{5\\lambda}{4.5\\lambda}=\\frac{10}{9}>1$，该级不存在，应为 $n=0,\\pm1,\\dots,\\pm4$ 共 9 个。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q29",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 29,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "蓝光滤镜下瑞利判据与分辨",
+      "syllabus": "9.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Source 1 and source 2 are observed by an optical system. When a green filter is used in the optical system, the two sources are just resolved. The diffraction pattern for the two sources is shown.\n\nA blue filter is now used.\n\nWhat diffraction patterns will be observed for the two sources?",
+      "figure": {
+        "src": "figures/p1-2024n-q29-fig1.png",
+        "alt": "绿光滤镜下两源刚能分辨时的光强–角度分布图：实线为 source 1、虚线为 source 2，两峰高度相同，一个源的中央极大落在另一个源的第一极小附近；横轴为 angle，纵轴为 relative intensity。",
+        "caption": "绿光下两源刚分辨的衍射图样"
+      },
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024n-q29-options.png",
+        "alt": "四个光强–角度选项图（每图叠加实线 source 1 与虚线 source 2）：A 两个主极大明显变宽、几乎重合；B 图样与绿光原图基本相同（峰宽不变）；C 两峰变窄但仍大量重叠、峰间距很小；D 两峰明显变窄且彼此分开、可清晰分辨。"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "两源刚能分辨（瑞利判据）时，一个源的中央极大恰好落在另一个源的第一极小附近，这取决于两源对光学系统的角间距与衍射图样的角宽度。换成蓝光后波长变短（$\\lambda_{\\text{蓝}}<\\lambda_{\\text{绿}}$），由 $\\theta\\approx\\frac{1.22\\lambda}{D}$ 可知每个源的衍射图样变窄；而两源的角间距由光源位置和光学系统决定，与滤光片无关，保持不变。因此两个变窄的峰相互分得更开、中间出现明显凹陷，即分辨得更清楚，选 D。A 画成峰变宽、几乎重叠，等于把蓝光波长当成比绿光更长；B 与绿光图样几乎相同，忽略了换滤光片改变了波长；C 虽把峰变窄，却把两峰间距也一起缩小，仍严重重叠，误以为两源角间距与波长成正比。",
+      "tags": [
+        "rayleigh-criterion",
+        "resolution",
+        "diffraction",
+        "optical-instruments"
+      ],
+      "covers": [
+        "diffraction-grating"
+      ],
+      "review_note": "题干配图（绿光下两源刚分辨的图样）自动裁出为 q29-fig1.png；A–D 四个选项均为光强–角度图，故 option_mode=image，选项图用整题截图（含原图与四个选项）。",
+      "diagnostics": {
+        "A": {
+          "gap": "diffraction-grating",
+          "why": "把蓝光波长当作比绿光长：图样变宽、两峰更加重叠；实际上蓝光 $\\lambda$ 更短，衍射角宽度 $\\propto\\lambda$ 应减小。"
+        },
+        "B": {
+          "gap": "diffraction-grating",
+          "why": "以为换滤光片只改变亮度/颜色，不改变衍射图样的角宽度；衍射角宽度 $\\theta\\approx1.22\\lambda/D$ 与波长成正比，蓝光下每个源的峰应更窄。"
+        },
+        "C": {
+          "gap": "diffraction-grating",
+          "why": "把峰变窄了，却连两峰间距也一起缩小（误以为两源角间距随 $\\lambda$ 变化）；两源的真实角间距与滤光片无关，峰变窄后应分得更开。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q30",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 30,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "恒星视向运动的多普勒蓝移",
+      "syllabus": "9.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "X shows the position of a spectral line in the emission spectrum of helium from a stationary source in a laboratory on Earth. The emission spectrum of helium from a star moving towards Earth is also observed. The speed of the star relative to Earth is $0.1c$.\n\nWhat is the observed position of the same spectral line in the emission spectrum of helium from the star?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024n-q30-options.png",
+        "alt": "波长轴（wavelength / nm，标出 400、500、600、700）：实线 X 位于约 590 nm；虚线 A 约 475 nm、B 约 540 nm、C 约 640 nm、D 约 715 nm。"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "恒星朝地球运动（接近观察者）时发生多普勒蓝移，观测波长比静止实验室的波长短。图上静止谱线 X 约在 $590\\,\\mathrm{nm}$。相对速度 $v=0.1c$：按非相对论近似 $\\frac{\\Delta\\lambda}{\\lambda}\\approx\\frac{v}{c}=0.10$，得 $\\lambda'\\approx590\\times0.90\\approx531\\,\\mathrm{nm}$；按相对论多普勒公式 $\\lambda'=\\lambda\\sqrt{\\frac{1-\\beta}{1+\\beta}}$（$\\beta=0.1$）得 $\\lambda'\\approx590\\times0.905\\approx534\\,\\mathrm{nm}$。两者都约为 $530$–$540\\,\\mathrm{nm}$，对应选项 B（约 $540\\,\\mathrm{nm}$）。A（约 $475\\,\\mathrm{nm}$）蓝移约 20%，位移量过大；C（约 $640\\,\\mathrm{nm}$）与 D（约 $715\\,\\mathrm{nm}$）都在 X 右侧，是退行时的红移，方向相反。",
+      "tags": [
+        "doppler-effect",
+        "blueshift",
+        "spectral-line"
+      ],
+      "covers": [
+        "doppler"
+      ],
+      "review_note": "A–D 为波长轴上四个位置（选项以图给出），无独立题干插图，故 option_mode=image，用整题截图作选项图（其中同时含实线 X 与波长轴）。",
+      "diagnostics": {
+        "A": {
+          "gap": "doppler",
+          "why": "蓝移方向对，但位移量算大了：把 $0.1c$ 的位移当成约 20%（如误用 $\\frac{\\Delta\\lambda}{\\lambda}\\approx\\frac{2v}{c}$ 或套错公式），使约 590 nm 的谱线移到约 475 nm；$0.1c$ 只应蓝移约 10%。"
+        },
+        "C": {
+          "gap": "doppler",
+          "why": "方向判反：把“恒星朝地球运动”当作退行（红移），于是取 X 右侧约 640 nm；接近观察者应为波长变短的蓝移。"
+        },
+        "D": {
+          "gap": "doppler",
+          "why": "方向判反且位移量过大：既按红移取到 X 右侧，又把它当成约 20% 的位移（约 715 nm）；正确应为蓝移约 10%（约 530–540 nm）。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q31",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 31,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "双星等势面与外力做功",
+      "syllabus": "6.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The diagram shows gravitational equipotential surfaces around two identical masses.\n\nThe greatest external work is done when a test mass is moved from",
+      "figure": {
+        "src": "figures/p1-2024n-q31-fig1.png",
+        "alt": "两个相同的黑色实心质量左右并排；每个质量周围各有一个小圆形等势面（内圈），外面包着一条哑铃形的闭合等势面（外圈）。W 点在左质量左侧、内圈之外、外圈之内；X 点在左质量的内圈上；Y 点在右质量的内圈上；Z 点在外圈右侧边界上。",
+        "caption": "双引力源的等势面与 W、X、Y、Z 四点"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "X to Y.",
+        "B": "W to Y.",
+        "C": "Y to Z.",
+        "D": "W to Z."
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "外力把检验质量 $m$ 从初位置移到末位置做功 $W_{\\text{ext}}=m(V_{\\text{末}}-V_{\\text{初}})=m\\Delta V$，要最大正功就要从引力势最低（最负）处移到最高（最不负）处。引力势 $V=-\\frac{GM}{r}$：越靠近质量越负，故两质量各自周围的内圈（X、Y）势最低，外圈（Z 所在）势最高，而 W 位于内外圈之间，$V_Y<V_W<V_Z$。因此 Y→Z 的势差 $V_Z-V_Y$ 最大，外力做功最多，选 C。A：两质量相同且 X、Y 都在同样半径的内圈上，$V_X=V_Y$，势差为零，做功为零；B：从 W 到 Y 是向势更低处移动，引力做正功、外力做负功；D：W→Z 虽为正功，但势差 $V_Z-V_W$ 小于 $V_Z-V_Y$。",
+      "tags": [
+        "gravitational-potential",
+        "equipotential",
+        "work"
+      ],
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "gravitational-field",
+          "why": "只看位置不同就以为有势差；两质量相同且 X、Y 位于同样半径的内圈上，属同一等势面，$V_X=V_Y$，外力做功为零。"
+        },
+        "B": {
+          "gap": "gravitational-field",
+          "why": "方向弄反：从 W（内、外圈之间）移到内圈上的 Y 是向势更低（更负）处运动，引力做正功、外力做负功，不是最大正功。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "以为 W、Z 在不同等势面上就一定做功最大；W 在外圈内侧、其势高于 Y 而低于 Z，$V_Z-V_W<V_Z-V_Y$，故 W→Z 的外力功小于 Y→Z。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q32",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 32,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "引力势能定义与 V–r 图像",
+      "syllabus": "6.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The graph shows the variation of the gravitational potential $V$ with distance $r$ from the centre of a planet of radius $R$.\n\nA mass $m$ is placed at $r=3R$.\n\nWhat quantity when multiplied by $m$ gives the gravitational potential energy of $m$ due to the planet?",
+      "figure": {
+        "src": "figures/p1-2024n-q32-full.png",
+        "alt": "整题截图（原卷）：V–r 图，纵轴 V 向上、横轴 r 向右并标出 R 与 3R；图线在 r<R 段从负值上升，r>R 段为一条从下方渐近趋向 V=0 的凹向下曲线。",
+        "caption": "引力势 V 随距离 r 的变化（V 在 r→∞ 趋于 0）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Gradient of a tangent line at $3R$",
+        "B": "Area under the curve between $R$ and $3R$",
+        "C": "Gravitational potential value at $3R$",
+        "D": "Difference in gravitational potential values at $3R$ and $R$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "引力势 $V$ 的定义是单位质量检验质量在該点的引力势能（取无穷远处为零）：$U=mV$。所以在 $r=3R$ 处，势能就是把该点的引力势值 $V(3R)$ 乘以 $m$，选 C。A 的斜率 $\\frac{\\mathrm{d}V}{\\mathrm{d}r}=-g$ 是引力场强的负值（量纲为 $\\mathrm{N\\,kg^{-1}}$），与势能无关；B 中 $V$–$r$ 图下的面积量纲为 $\\mathrm{J\\,kg^{-1}\\,m}$，并不是 $\\mathrm{J\\,kg^{-1}}$，不能代表势能；D 的 $m[V(3R)-V(R)]$ 只是把质量从 $R$ 移到 $3R$ 的势能变化（外力做功），不是 $r=3R$ 处（以无穷远为零）的绝对势能。",
+      "tags": [
+        "gravitational-potential",
+        "potential-energy",
+        "graph"
+      ],
+      "covers": [
+        "gravitational-field"
+      ],
+      "review_note": "自动裁图 q32-fig1.png 只裁出 V–r 曲线本身，缺少坐标轴、R 与 3R 刻度及 V 轴标签，故 figure 改用整题截图 p1-2024n-q32-full.png。",
+      "diagnostics": {
+        "A": {
+          "gap": "gravitational-field",
+          "why": "把 $V$–$r$ 图的斜率当成势能相关的量；$V$–$r$ 切线斜率 $\\frac{\\mathrm{d}V}{\\mathrm{d}r}=-g$ 给出场强（量纲 $\\mathrm{N\\,kg^{-1}}$），不是引力势，乘 $m$ 也得不到能量。"
+        },
+        "B": {
+          "gap": "gravitational-field",
+          "why": "把“势能=力对位移积分”错套成“势对位移积分”：$V$–$r$ 图面积量纲为 $\\mathrm{J\\,kg^{-1}\\,m}$，不是 $\\mathrm{J\\,kg^{-1}}$；势能应由该点的 $V$ 值乘 $m$ 得到，而不是图线面积。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "把势能变化当成势能本身：$m[V(3R)-V(R)]$ 是质量从 $R$ 移到 $3R$ 时势能的改变（外力做功），而 $r=3R$ 处以无穷远为零的势能是 $mV(3R)$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q33",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 33,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "逃逸速度与半径密度的比例",
+      "syllabus": "6.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The escape speed from planet X is $v_{\\mathrm{esc}}$. Planet Y has twice the density and half the radius of planet X.\n\nWhat is the speed required to escape the gravitational field of planet Y?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{v_{\\mathrm{esc}}}{4}$",
+        "B": "$\\frac{v_{\\mathrm{esc}}}{2}$",
+        "C": "$\\frac{v_{\\mathrm{esc}}\\sqrt{2}}{2}$",
+        "D": "$v_{\\mathrm{esc}}\\sqrt{2}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "逃逸速度 $v_{\\text{esc}}=\\sqrt{\\frac{2GM}{R}}$。把 $M=\\frac43\\pi R^3\\rho$ 代入得 $v_{\\text{esc}}=\\sqrt{\\frac{8\\pi G\\rho R^2}{3}}=R\\sqrt{\\frac{8\\pi G\\rho}{3}}$，即 $v_{\\text{esc}}\\propto R\\sqrt{\\rho}$。行星 Y 的半径 $R_Y=\\frac12R_X$、密度 $\\rho_Y=2\\rho_X$，故 $v_Y=\\frac12\\sqrt2\\,v_X=\\frac{\\sqrt2}{2}v_{\\text{esc}}$，选 C。A 把半径的影响错记成平方（或把两次变化都当成减半）得 $\\frac14$；B 只考虑半径减半而漏掉密度加倍；D 只考虑密度加倍而漏掉半径减半。",
+      "tags": [
+        "escape-speed",
+        "gravitational-field",
+        "scaling"
+      ],
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "gravitational-field",
+          "why": "对比例关系处理错误：误把 $v_{\\text{esc}}\\propto R^2$ 或把“半径减半”与“密度加倍”都当成使速度减半，得 $(1/2)^2=\\frac14$；正确为 $v\\propto R\\sqrt{\\rho}$。"
+        },
+        "B": {
+          "gap": "gravitational-field",
+          "why": "只用了半径减半（把 $v\\propto R$ 直接乘 $\\frac12$），漏掉密度加倍带来的 $\\sqrt2$ 因子；正确因子是 $\\frac12\\times\\sqrt2=\\frac{\\sqrt2}{2}$。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "只用了密度加倍（把 $v\\propto\\sqrt{\\rho}$ 乘 $\\sqrt2$），漏掉半径减半带来的 $\\frac12$ 因子；正确因子是 $\\frac{\\sqrt2}{2}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q34",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 34,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "面积变化下感应电流的波形",
+      "syllabus": "11.1",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "A circular coil of wire is in a region of uniform magnetic field directed out of the page, refer to Figure 1. The area of coil in the region varies with time as shown in the graph.\n\nWhat is the induced current in the loop plotted with time?",
+      "figure": {
+        "src": "figures/p1-2024n-q34-full.png",
+        "alt": "整题截图（原卷）：Figure 1 为处于垂直纸面向外匀强磁场中的圆形线圈（磁场用带圆点的圆圈表示）；右侧为面积–时间图，面积从 t=0 的较大值起先平缓后变陡地减小，在 T/2 处达到最小，随后增大并在 t=T 回到原水平；下方为 A–D 四个感应电流–时间选项图。",
+        "caption": "线圈与面积–时间图（四个选项见选项图）"
+      },
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024n-q34-options.png",
+        "alt": "四个感应电流–时间选项图，纵轴向上为顺时针（clockwise）、向下为逆时针（counterclockwise）：A 从 0 起先顺时针达峰、T/2 过零后逆时针达谷、T 回零；B 从 0 起先逆时针达谷、T/2 过零后顺时针达峰、T 回零；C 全段为顺时针的单峰（0 与 T 为零）；D 全段为逆时针的单谷（0 与 T 为零）。"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "磁场垂直纸面向外且均匀，穿过线圈的磁通量 $\\Phi=BA$（向外）。由法拉第定律，感应电动势大小 $\\varepsilon=\\left|\\frac{\\mathrm{d}\\Phi}{\\mathrm{d}t}\\right|=B\\left|\\frac{\\mathrm{d}A}{\\mathrm{d}t}\\right|$，即电流大小正比于面积–时间图线斜率的绝对值；面积图在 $t=0$、$T/2$、$T$ 处斜率为零，故这些时刻电流为零，在 $T/4$ 与 $3T/4$ 附近斜率最大、电流达峰值。方向由楞次定律判断：$0\\to T/2$ 面积减小使向外磁通减少，感应电流的磁场应向外，由右手螺旋定则电流为逆时针；$T/2\\to T$ 面积增大使向外磁通增加，感应电流的磁场应向里，电流为顺时针。故图 B：从 0 开始先逆时针（负）到谷、$T/2$ 回零，再顺时针（正）到峰、$T$ 回零。A 把 $0\\to T/2$ 画成顺时针且 $t=0$ 电流最大；C 全程顺时针单峰，漏掉后半段反向；D 全程逆时针单谷，同样漏掉 $T/2$ 后的反向。",
+      "tags": [
+        "electromagnetic-induction",
+        "lenz-law",
+        "faraday-law"
+      ],
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "review_note": "自动裁图 q34-fig1、q34-fig2 均有截断（Figure 1 下方 position X / time = 0 被切、面积图 T/2 的分母被切），且选项为 A–D 四幅感应电流–时间图，故题干 figure 与选项图均用整题截图（p1-2024n-q34-full.png / -options.png）。",
+      "diagnostics": {
+        "A": {
+          "gap": "emf-internal-resistance",
+          "why": "楞次定律方向判反（$0\\to T/2$ 向外磁通减少，感应磁场向外、电流应逆时针，A 却画成顺时针），并且把 $t=0$ 的电流画成峰值——面积图在 $t=0$ 斜率为零，感应电流应为零。"
+        },
+        "C": {
+          "gap": "emf-internal-resistance",
+          "why": "只画了始终顺时针的单峰：漏掉 $T/2\\to T$ 面积回升、向外磁通增加时感应电流反向为逆时针；且把峰值放在 $T/2$，而该处面积最小、斜率为零，电流应为零。"
+        },
+        "D": {
+          "gap": "emf-internal-resistance",
+          "why": "虽然第一个半周期方向（逆时针）取对，却把整个周期画成逆时针单谷，漏掉 $T/2$ 后面积增大使电流反向为顺时针；同时电流应在 $t=0$、$T/2$、$T$ 为零，峰值应在 $T/4$ 与 $3T/4$ 附近。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q35",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 35,
+        "page": 20,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "转速对感应电动势幅频的影响",
+      "syllabus": "11.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "An alternating current (ac) generator rotates 300 times in 60 s. The dashed line shows how the induced emf varies with time.\n\nWhich graph represents the induced emf produced when the same generator rotates 400 times in 40 s? The original induced emf is shown by the dashed line.",
+      "figure": {
+        "src": "figures/p1-2024n-q35-full.png",
+        "alt": "整题截图（原卷）：上方为原发电机感应电动势随时间变化的图，虚线正弦从 0 开始，一个完整周期占 8 个小格、峰值高 2 格；下方 A–D 为四个选项图，每图都叠加了原虚线波形作参照。",
+        "caption": "原 emf–时间图（虚线）与四个选项图"
+      },
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024n-q35-options.png",
+        "alt": "四个 emf–time 选项图（均叠加原虚线波形）：A 实线周期约为原 2 倍、峰值约 1.5 倍；B 实线周期约为原 2 倍、峰值略高于虚线；C 实线频率为原 2 倍、峰值与原虚线相同；D 实线频率为原 2 倍、峰值约为原虚线 2 倍。"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "原发电机转速 $f_1=\\frac{300}{60}=5\\,\\mathrm{Hz}$，周期 $T_1=\\frac15=0.2\\,\\mathrm{s}$；新转速 $f_2=\\frac{400}{40}=10\\,\\mathrm{Hz}$，周期 $T_2=0.1\\,\\mathrm{s}=\\frac{T_1}{2}$，即频率加倍，同样长时间内应有 2 个完整周期。峰值方面，$\\varepsilon_0=NAB\\omega=NAB\\cdot2\\pi f$，同一台发电机 $N,A,B$ 不变，故 $\\varepsilon_0\\propto f$：转速加倍，峰值也加倍。因此实线应为“周期减半、峰值加倍”的正弦，图 D 符合。A、B 的周期比原虚线更长（把新转速误判为变慢）且峰值比例不对；C 的频率加倍了，但峰值与原虚线相同，漏了 $\\varepsilon_0\\propto\\omega$。",
+      "tags": [
+        "ac-generator",
+        "induced-emf",
+        "frequency",
+        "amplitude"
+      ],
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "review_note": "自动裁图 q35-fig1.png 实际裁到了选项区域（含实线与虚线叠加的图），并非题干中的虚线原图；题干图与四个图选项均完整包含在整题截图内，故 figure 与选项图均用整题截图。",
+      "diagnostics": {
+        "A": {
+          "gap": "emf-internal-resistance",
+          "why": "把“400 次 / 40 s”误判成转速变慢（只看到 400>300 或把周期算反），实线周期画成约 2 倍；实际 $f$ 由 5 Hz 变为 10 Hz，周期应减半。"
+        },
+        "B": {
+          "gap": "emf-internal-resistance",
+          "why": "同样把周期判成比原来长（频率看反），只把峰值略微调大；正确应为周期减半、峰值加倍。"
+        },
+        "C": {
+          "gap": "emf-internal-resistance",
+          "why": "频率加倍（两个周期）画对了，但峰值保持与原虚线相同：漏掉 $\\varepsilon_0=NAB\\omega\\propto f$，转速加倍时峰值也应加倍。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q36",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 36,
+        "page": 21,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "电容放电曲线与时间常数",
+      "syllabus": "11.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A capacitor discharges through a resistor. The graph shows the variation with time $t$ of the voltage $V$ across the capacitor.\n\nGiven $\\frac{1}{e}$ is $0.37$.\n\nWhat is the time constant $\\tau$ for the circuit?",
+      "figure": {
+        "src": "figures/p1-2024n-q36-full.png",
+        "alt": "整题截图（原卷）：V–t 图，纵轴 V/V 从 0.0 到 1.2（每 0.2 标注），横轴 t/s 从 0.0 到 1.6（每 0.2 标注）；曲线从 (0, 1.0 V) 开始指数衰减，在 t≈0.44 s 时 V≈0.37 V，t=0.8 s 时约 0.16 V，t≥1.2 s 后趋近 0。",
+        "caption": "电容放电的 V–t 图"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$0.12\\,\\mathrm{s}$",
+        "B": "$0.32\\,\\mathrm{s}$",
+        "C": "$0.44\\,\\mathrm{s}$",
+        "D": "$0.68\\,\\mathrm{s}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "电容放电时 $V=V_0 e^{-t/\\tau}$，当 $t=\\tau$ 时 $V=V_0/e=0.37V_0$。由图 $V_0=1.0\\,\\mathrm{V}$，故应找 $V=0.37\\,\\mathrm{V}$ 对应的时刻。读图：$V=0.37\\,\\mathrm{V}$ 时 $t\\approx0.44\\,\\mathrm{s}$。检验：$t=0.2\\,\\mathrm{s}$ 时 $V\\approx0.64\\,\\mathrm{V}$，而 $e^{-0.2/0.44}\\approx0.635$；$t=0.6\\,\\mathrm{s}$ 时 $V\\approx0.26\\,\\mathrm{V}$，与 $e^{-0.6/0.44}\\approx0.26$ 相符，故 $\\tau\\approx0.44\\,\\mathrm{s}$，选 C。A 是把 $t\\approx0.12\\,\\mathrm{s}$（此时 $V\\approx0.75\\,\\mathrm{V}$）误当成 $V=0.37\\,\\mathrm{V}$ 的读数；B 的 $0.32\\,\\mathrm{s}$ 是 $V$ 降到约 $0.5\\,\\mathrm{V}$ 的时间（半值时间），不是 $1/e$ 时间；D 的 $0.68\\,\\mathrm{s}$ 对应 $V\\approx0.2\\,\\mathrm{V}$，是把 $0.37\\,\\mathrm{V}$ 对应的横坐标读错了。",
+      "tags": [
+        "capacitor-discharge",
+        "time-constant",
+        "exponential-decay"
+      ],
+      "covers": [
+        "capacitance"
+      ],
+      "review_note": "自动裁图 q36-fig1.png 缺少坐标轴标题（V/V、t/s）且横轴刻度数字被切；题干已说明 V–t 图，整题截图更完整，故 figure 用整题截图 p1-2024n-q36-full.png。",
+      "diagnostics": {
+        "A": {
+          "gap": "capacitance",
+          "why": "把 $1/e\\approx0.37$ 误读/误记为约 0.75，或把 $t\\approx0.12\\,\\mathrm{s}$ 时 $V\\approx0.75\\,\\mathrm{V}$ 当成判据；$V=0.37\\,\\mathrm{V}$ 应在 $t\\approx0.44\\,\\mathrm{s}$ 处。"
+        },
+        "B": {
+          "gap": "capacitance",
+          "why": "把电压降到初值一半（$0.5\\,\\mathrm{V}$）所需的时间约 $0.32\\,\\mathrm{s}$ 当作时间常数；时间常数对应的是降到 $1/e\\approx0.37$ 倍，应更长，约 $0.44\\,\\mathrm{s}$。"
+        },
+        "D": {
+          "gap": "capacitance",
+          "why": "读图时把 $V=0.37\\,\\mathrm{V}$ 对应的横坐标读成约 $0.68\\,\\mathrm{s}$（如误取 $V\\approx0.2\\,\\mathrm{V}$ 处或看错刻度）；$e^{-0.68/0.44}\\approx0.21\\neq0.37$，正确读数约 $0.44\\,\\mathrm{s}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q37",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 37,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "电容串并联的等效电容",
+      "syllabus": "11.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Four $10\\,\\mu\\mathrm{F}$ capacitors are connected.\n\nWhat is the total capacitance between P and Q?",
+      "figure": {
+        "src": "figures/p1-2024n-q37-full.png",
+        "alt": "电路图：P 端经两个串联的 10 μF 电容器接到节点 A；节点 A 分成上下两条并联支路，每条各有一个 10 μF 电容器，两支路右端汇合于节点 B，再向下接到 Q 端。即 P–Q 间为：两个电容器串联后，再与另两个电容器的并联组合串联。",
+        "caption": "四个 10 μF 电容器的串并联电路"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$0.25\\,\\mu\\mathrm{F}$",
+        "B": "$4.0\\,\\mu\\mathrm{F}$",
+        "C": "$5.0\\,\\mu\\mathrm{F}$",
+        "D": "$25\\,\\mu\\mathrm{F}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "先看左边两只：它们首尾相接、只有一条通路，为串联，$C_{12}=\\left(\\frac{1}{10}+\\frac{1}{10}\\right)^{-1}=5.0\\,\\mu\\mathrm{F}$。右边两只电容两端分别接在同一节点 A、B 上，为并联，$C_{34}=10+10=20\\,\\mu\\mathrm{F}$。整体电流从 P 经左串至 A，再经右并至 B 到 Q，即 $5.0\\,\\mu\\mathrm{F}$ 与 $20\\,\\mu\\mathrm{F}$ 串联：$\\frac{1}{C_{\\text{总}}}=\\frac{1}{5.0}+\\frac{1}{20}=0.25\\,\\mu\\mathrm{F}^{-1}$，故 $C_{\\text{总}}=4.0\\,\\mu\\mathrm{F}$，选 B。A 是算完 4.0 后又取倒数（或把倒数和的数值 0.25 直接当电容）；C 只算了左边两只串联的 $5.0\\,\\mu\\mathrm{F}$ 就停下；D 把 $5.0\\,\\mu\\mathrm{F}$ 与 $20\\,\\mu\\mathrm{F}$ 两段当并联相加成 $25\\,\\mu\\mathrm{F}$。",
+      "tags": [
+        "capacitors",
+        "series-parallel",
+        "equivalent-capacitance"
+      ],
+      "covers": [
+        "capacitance"
+      ],
+      "review_note": "电路图未被自动裁出（draft 无 q37-fig*.png），故用整题截图 p1-2024n-q37-full.png 作 figure。",
+      "diagnostics": {
+        "A": {
+          "gap": "capacitance",
+          "why": "把串联合成公式与结果弄混：由 $\\frac{1}{C}=0.25\\,\\mu\\mathrm{F}^{-1}$ 应再取倒数得 $4.0\\,\\mu\\mathrm{F}$，却把 0.25 直接当总电容（或把 4.0 又取倒数）；四个电容全串联也还有 $2.5\\,\\mu\\mathrm{F}$，不可能只有 $0.25\\,\\mu\\mathrm{F}$。"
+        },
+        "C": {
+          "gap": "capacitance",
+          "why": "只把最左边两只 $10\\,\\mu\\mathrm{F}$ 串联算出 $5.0\\,\\mu\\mathrm{F}$ 就停下，漏掉右边两只并联电容以及它们与左段的串联。"
+        },
+        "D": {
+          "gap": "capacitance",
+          "why": "先算出左段 $5.0\\,\\mu\\mathrm{F}$、右段并联 $20\\,\\mu\\mathrm{F}$ 后，错把这两段当并联相加得 $25\\,\\mu\\mathrm{F}$；实际两段是串联，应满足 $\\frac1C=\\frac1{5.0}+\\frac1{20}$，得 $4.0\\,\\mu\\mathrm{F}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q38",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 38,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "电子衍射极大间距与加速电压",
+      "syllabus": "12.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Electrons are accelerated through a potential difference and are incident on a sample of crystal atoms causing a diffraction pattern.\n\nWhen the potential difference is increased, the maxima",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "are closer together.",
+        "B": "are farther apart.",
+        "C": "have a similar intensity.",
+        "D": "are unchanged."
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "电子经电压 $V$ 加速：$eV=\\frac{p^2}{2m}$，动量 $p=\\sqrt{2meV}$；德布罗意波长 $\\lambda=\\frac{h}{p}=\\frac{h}{\\sqrt{2meV}}\\propto\\frac{1}{\\sqrt V}$。电压增大时电子波长变短。晶体原子间距 $d$ 不变，衍射极大满足 $d\\sin\\theta=n\\lambda$，$\\lambda$ 减小则同一级极大的 $\\theta$ 减小，各极大向中央靠拢、间距变小，选 A。B 把“能量越高”误当成波长越长（或以为能量越大衍射散得越开）；C 谈的是强度，与极大位置无关——即使强度相近，极大位置仍会因 $\\lambda$ 变短而内移；D 忽略了电子具有波动性且波长随加速电压变化。",
+      "tags": [
+        "electron-diffraction",
+        "de-broglie-wavelength",
+        "matter-waves"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "particles",
+          "why": "误以为电子能量（速度）越大德布罗意波长越长、衍射越显著；实际 $\\lambda=\\frac{h}{p}=\\frac{h}{\\sqrt{2meV}}$，电压升高使 $\\lambda$ 变短，极大反而向中央靠拢。"
+        },
+        "C": {
+          "gap": "particles",
+          "why": "把“图样变化”只理解成强度：加速电压升高确实可能改变电子流强度，但决定极大位置的是波长 $\\lambda$；$\\lambda$ 变短会使极大间距变小，强度相近不代表位置不变。"
+        },
+        "D": {
+          "gap": "particles",
+          "why": "把电子衍射当成只由晶体结构决定、与电子波长无关的固定图样；忽略了 $\\lambda=\\frac{h}{\\sqrt{2meV}}$ 随加速电压增大而减小，极大位置会改变。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q39",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 39,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "不确定原理估算能级宽度",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An electron exists in an excited state for about $10^{-10}\\,\\mathrm{s}$.\n\nWhat is an estimate of the minimum uncertainty in the electron's energy?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$10^{5}\\,\\mathrm{J}$",
+        "B": "$10^{-5}\\,\\mathrm{J}$",
+        "C": "$10^{5}\\,\\mathrm{eV}$",
+        "D": "$10^{-5}\\,\\mathrm{eV}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "由能量–时间不确定关系 $\\Delta E\\,\\Delta t\\gtrsim\\frac{h}{4\\pi}$（数量级估算取 $\\Delta E\\approx\\frac{h}{\\Delta t}$）。$\\Delta t\\approx10^{-10}\\,\\mathrm{s}$，故 $\\Delta E\\approx\\frac{6.63\\times10^{-34}}{10^{-10}}\\approx6.6\\times10^{-24}\\,\\mathrm{J}$。换算成电子伏：$\\Delta E\\approx\\frac{6.6\\times10^{-24}}{1.6\\times10^{-19}}\\approx4\\times10^{-5}\\,\\mathrm{eV}$，与 $10^{-5}\\,\\mathrm{eV}$ 同数量级，选 D（若用 $\\frac{h}{4\\pi}$ 得 $\\approx3\\times10^{-6}\\,\\mathrm{eV}$，仍是四个选项中最接近的 $10^{-5}\\,\\mathrm{eV}$ 量级）。A、C 的数量级 $10^{5}$ 与结果相差 $10^{10}$ 倍以上；B 数量级 $10^{-5}$ 对但单位是 J——若误用 $h=4.14\\times10^{-15}\\,\\mathrm{eV\\,s}$ 算得约 $4\\times10^{-5}$，其单位是 eV 而不是 J。",
+      "tags": [
+        "uncertainty-principle",
+        "energy-time",
+        "excited-state"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "particles",
+          "why": "数量级与单位都错：把 $h/\\Delta t$ 中的指数算成 $+5$（如把 $10^{-34}/10^{-10}$ 误算成 $10^{34}/10^{-10}$ 或漏掉负指数），且直接用 J，没有换算成电子能级常用的 eV。"
+        },
+        "B": {
+          "gap": "particles",
+          "why": "数量级 $10^{-5}$ 对但单位错：用 $h=4.14\\times10^{-15}\\,\\mathrm{eV\\,s}$ 算出约 $4\\times10^{-5}$ 后把单位写成 J；若用 SI 的 $h=6.63\\times10^{-34}\\,\\mathrm{J\\,s}$ 应得 $6.6\\times10^{-24}\\,\\mathrm{J}$，换算后才是 $10^{-5}\\,\\mathrm{eV}$。"
+        },
+        "C": {
+          "gap": "particles",
+          "why": "单位换成 eV 但数量级写成 $10^{5}$：把 $h/\\Delta t\\approx10^{-24}\\,\\mathrm{J}$ 的指数弄反（或把 $h$ 误记成 $10^{-24}$ 量级），得 $10^{5}\\,\\mathrm{eV}$，比电子能级（eV 量级）大得离谱。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q40",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 40,
+        "page": 23,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "核半径与核子数的关系",
+      "syllabus": "7.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The radius of a nucleus of a particular nuclide X is $4.8\\,\\mathrm{fm}$.\n\nWhat is the nucleon number of X?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "48",
+        "B": "64",
+        "C": "128",
+        "D": "148"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "原子核半径与核子数 $A$ 的关系为 $R=R_0 A^{1/3}$，其中 $R_0\\approx1.2\\,\\mathrm{fm}$。于是 $A=\\left(\\frac{R}{R_0}\\right)^3=\\left(\\frac{4.8}{1.2}\\right)^3=4^3=64$，选 B。A 把 $R\\propto A^{1/3}$ 当成线性/平方关系，只算出 $4.8/1.2=4$ 后凑出 48，没有做立方；C 在得到 64 后又多乘 2（如把半径误当直径或把系数记成 2）；D 是错用 $R_0\\approx0.9\\,\\mathrm{fm}$ 或对 $4.8^3$ 估算失误得到的（$(4.8/0.9)^3\\approx150$），用标准 $R_0=1.2\\,\\mathrm{fm}$ 应为 64。",
+      "tags": [
+        "nuclear-radius",
+        "nucleon-number",
+        "rutherford-scattering"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "把 $R=R_0A^{1/3}$ 误当成线性或平方关系：只算 $4.8/1.2=4$ 后凑成 48，没有计算 $4^3=64$；核半径随 $A^{1/3}$ 增长，必须取立方。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "得到 $4^3=64$ 后又多乘 2（如把 4.8 fm 误当直径、用 2.4 fm 代入，或把 $A$ 与半径关系记成 $A=2(R/R_0)^3$），得 128。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "用错常数或估算失误：若取 $R_0\\approx0.9\\,\\mathrm{fm}$ 则 $(4.8/0.9)^3\\approx150$，接近 148；核半径常数应为 $R_0\\approx1.2\\,\\mathrm{fm}$，$(4.8/1.2)^3=64$。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [
+    21,
+    25,
+    29,
+    30,
+    34,
+    35
+  ],
+  "note": "2024 November Paper 1 (HL)，q21–q40（part B）。答案以官方 mark scheme 为准（answer_source=official，q21→q40 与官方答案串 DBDDBBCCDBCCCBDCBADB 逐题一致）。q21 选项为费曼图、q25 选项为两列表格、q29/q30/q34/q35 选项为图像，均以整题截图作选项图；q32、q34、q35、q36、q37 自动裁图缺失或不完整，figure 改用整题截图（见各题 review_note）。q21 原卷选项 B 与 D 的粒子及箭头方向疑似重复，已按官方 key 记 D 并标 needs_review，建议人工复核。"
+}

@@ -1,0 +1,942 @@
+{
+  "questions": [
+    {
+      "id": "p1a-2025n-tz3-q21",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 21,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "临界角与介质中的光速",
+      "syllabus": "4.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The critical angle for light passing from a medium into air is $30^\\circ$.\n\nWhat is the approximate value for the speed of light in the medium?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$0.5\\times10^{8}\\,\\mathrm{m\\,s^{-1}}$",
+        "B": "$1.5\\times10^{8}\\,\\mathrm{m\\,s^{-1}}$",
+        "C": "$2.0\\times10^{8}\\,\\mathrm{m\\,s^{-1}}$",
+        "D": "$2.6\\times10^{8}\\,\\mathrm{m\\,s^{-1}}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "临界角满足 $\\sin\\theta_c=\\frac{n_{\\mathrm{air}}}{n}=\\frac{1}{n}$，故介质折射率 $n=\\frac{1}{\\sin30^\\circ}=\\frac{1}{0.5}=2$。介质中光速 $v=\\frac{c}{n}=\\frac{3.0\\times10^8}{2}=1.5\\times10^8\\,\\mathrm{m\\,s^{-1}}$，选 B。",
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "把 $n=\\frac{1}{\\sin30^\\circ}$ 误算成 $n=6$（由 $\\sin30^\\circ=0.5$ 错拼出 $3\\times2$），得 $v=\\frac{3.0\\times10^8}{6}=0.5\\times10^8\\,\\mathrm{m\\,s^{-1}}$；正确 $n=2$。"
+        },
+        "C": {
+          "gap": "wave-basics",
+          "why": "把折射率记成常见玻璃的 $n=1.5$ 而忽略题给临界角，$v=\\frac{c}{1.5}=2.0\\times10^8\\,\\mathrm{m\\,s^{-1}}$；由 $\\sin\\theta_c=\\frac{1}{n}$ 应得 $n=2$。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "把临界角处的几何关系误用成 $v=c\\cos\\theta_c=3.0\\times10^8\\times\\cos30^\\circ\\approx2.6\\times10^8\\,\\mathrm{m\\,s^{-1}}$，把正弦关系换成了余弦。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q22",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 22,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "双缝干涉光程差与暗纹级次",
+      "syllabus": "4.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "In a double-slit experiment using coherent light of wavelength $\\lambda$, the central bright fringe is observed on a screen at point P. A point of destructive interference occurs at point Q. Only one point of constructive interference is observed between P and Q.\n\nWhat is the path difference at Q?",
+      "figure": {
+        "src": "p1a-2025n-tz3-q22-full.png",
+        "alt": "题干与配图（原卷）：双缝、屏及屏上 P、Q 两点位置示意图（P 为中央亮纹；Q 在 P 上方，未按比例）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{\\lambda}{2}$",
+        "B": "$\\lambda$",
+        "C": "$\\frac{3\\lambda}{2}$",
+        "D": "$2\\lambda$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "P 是中央亮纹，光程差为 0；双缝干涉中亮纹的光程差为 $n\\lambda$，暗纹为 $\\left(n+\\frac12\\right)\\lambda$。从 P 到 Q 只经过一个亮纹（$n=1$，光程差 $\\lambda$），所以 Q 是紧接其后的第一条暗纹，光程差为 $\\frac{3\\lambda}{2}$，选 C。",
+      "covers": [
+        "superposition-interference"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "superposition-interference",
+          "why": "把 Q 当成紧邻中央亮纹的第一条暗纹，忽略了 P、Q 之间还有一个亮纹（光程差 $\\lambda$），于是取 $\\frac{\\lambda}{2}$。"
+        },
+        "B": {
+          "gap": "superposition-interference",
+          "why": "把“Q 是暗纹”与亮纹条件混淆，把 P、Q 之间那个亮纹的光程差 $\\lambda$ 当成 Q 的光程差。"
+        },
+        "D": {
+          "gap": "superposition-interference",
+          "why": "认为 P、Q 之间只隔一个亮纹就数成两级，从中央亮纹直接取 $2\\lambda$；实际上 $2\\lambda$ 之前还有 $\\frac{3\\lambda}{2}$ 的暗纹 Q。"
+        }
+      },
+      "review_note": "配图（双缝与屏上 P、Q 位置示意图）未被自动裁出（draft 无 q22-fig*.png），暂用整题截图作 figure；图中 Q 在 P 上方（离中央亮纹更远），不影响作答，官方 key C 与推导一致。"
+    },
+    {
+      "id": "p1a-2025n-tz3-q23",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 23,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "光栅缝密度加倍对极大影响",
+      "syllabus": "4.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Monochromatic coherent light is directed normally at a diffraction grating with $N$ slits per unit length. Nine maxima in intensity are produced on a screen far away.\n\nWhat change will occur to the angle between successive maxima and the number of observable maxima when the number of slits per unit length is $2N$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Angle between successive maxima: increase; number of observable maxima: decrease",
+        "B": "Angle between successive maxima: increase; number of observable maxima: increase",
+        "C": "Angle between successive maxima: decrease; number of observable maxima: decrease",
+        "D": "Angle between successive maxima: decrease; number of observable maxima: increase"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "光栅方程 $d\\sin\\theta=n\\lambda$，其中 $d=\\frac{1}{N}$。缝密度由 $N$ 变为 $2N$ 时 $d$ 减半为 $\\frac{d}{2}$，相邻极大角间隔 $\\Delta\\theta\\approx\\frac{\\lambda}{d}$ 增大。原来 9 个极大对应 $n=0,\\pm1,\\pm2,\\pm3,\\pm4$，即 $4\\le\\frac{d}{\\lambda}<5$；$d$ 减半后 $2\\le\\frac{d'}{\\lambda}<2.5$，可观测级次只剩 $n=0,\\pm1,\\pm2$ 共 5 个极大，数目减少。选 A。",
+      "covers": [
+        "diffraction-grating"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "diffraction-grating",
+          "why": "只判断出 $d$ 减半使相邻极大夹角增大，却误以为缝越密可观测的级次越多；实际上最大级次 $n_{\\max}\\approx\\frac{d}{\\lambda}$ 随 $d$ 减半而减小，极大数减少。"
+        },
+        "C": {
+          "gap": "diffraction-grating",
+          "why": "把 $d=\\frac{1}{N}$ 记反成 $d\\propto N$，以为缝变密相当于 $d$ 变大、角间隔 $\\frac{\\lambda}{d}$ 减小；同时“极大数减少”的结论只是碰巧正确。"
+        },
+        "D": {
+          "gap": "diffraction-grating",
+          "why": "既把 $d$ 与 $N$ 的关系记反（认为 $N\\to2N$ 使 $d$ 加倍、夹角减小），又把 $n_{\\max}\\approx\\frac{d}{\\lambda}$ 误判为随 $d$ 增大而增加。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q24",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 24,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "两端固定弦的谐波频率序列",
+      "syllabus": "4.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A string that is fixed at both ends oscillates in the second harmonic with frequency $100\\,\\mathrm{Hz}$.\n\nWhat other harmonic frequencies, in Hz, can this string oscillate at?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "25 and 50",
+        "B": "25 and 75",
+        "C": "50 and 150",
+        "D": "75 and 150"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "两端固定弦的谐频为 $f_n=nf_1$（$n=1,2,3,\\dots$）。第二谐波 $f_2=2f_1=100\\,\\mathrm{Hz}$，故基频 $f_1=50\\,\\mathrm{Hz}$，可能的谐频为 $50,100,150,200,\\dots\\,\\mathrm{Hz}$。除 100 Hz 外，选项中的 50 Hz 与 150 Hz 都是允许的谐频，选 C。",
+      "covers": [
+        "standing-waves"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "standing-waves",
+          "why": "把 100 Hz 当成基频后再折半得 25 Hz，并取它的两倍 50 Hz；实际上第二谐波是 $2f_1$，$f_1=50\\,\\mathrm{Hz}$，谐频只能是 50 的整数倍。"
+        },
+        "B": {
+          "gap": "standing-waves",
+          "why": "套用“一端闭口管只有奇次谐波”的结论并误取 $f_1=25\\,\\mathrm{Hz}$，得到 25、75；两端固定弦包含全部整数次谐波，$f_1=50\\,\\mathrm{Hz}$。"
+        },
+        "D": {
+          "gap": "standing-waves",
+          "why": "把 150 Hz（$=3f_1$）取得正确，却又把 75 Hz 误当成“1.5 倍基频”的谐频一并选入；两端固定弦只允许 $f=nf_1$ 的整数倍。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q25",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 25,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "光源远离的多普勒红移图像",
+      "syllabus": "9.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A source moving with speed $v$ away from a stationary observer emits light of wavelength $\\lambda$. The wavelength received by the observer is $\\lambda+\\Delta\\lambda$. The speed $v$ is much less than the speed of light.\n\nWhich graph gives the variation of $\\Delta\\lambda$ with $v$?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "p1a-2025n-tz3-q25-options.png",
+        "alt": "选项图（A–D，取自整题截图）：四幅 $\\Delta\\lambda$–$v$ 图像。A 为不随 $v$ 变化的水平线；B 为过原点、斜率渐减的曲线；C 为递减曲线；D 为过原点、斜率恒定的直线。"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "光源远离时发生红移，$v\\ll c$ 时 $\\frac{\\Delta\\lambda}{\\lambda}\\approx\\frac{v}{c}$，即 $\\Delta\\lambda=\\frac{\\lambda}{c}v$：$\\Delta\\lambda$ 与 $v$ 成正比，图像是过原点、斜率恒定的直线（$v=0$ 时 $\\Delta\\lambda=0$），选 D。A 为不随 $v$ 变化的水平线；B 为斜率渐减的曲线；C 为递减曲线，均不符合线性关系。",
+      "covers": [
+        "doppler"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "doppler",
+          "why": "误以为波长偏移与光源速度无关（把多普勒红移当成常数），画成水平线；实际上 $v=0$ 时应有 $\\Delta\\lambda=0$。"
+        },
+        "B": {
+          "gap": "doppler",
+          "why": "知道 $\\Delta\\lambda$ 随 $v$ 增大且过原点，但把 $v\\ll c$ 的红移误当成非线性饱和曲线（斜率渐减）；线性近似下应为过原点的直线。"
+        },
+        "C": {
+          "gap": "doppler",
+          "why": "把红移关系写反成 $\\Delta\\lambda\\propto\\frac{1}{v}$ 或认为速度越大红移越小，得到递减曲线；$v$ 越大波长偏移应越大。"
+        }
+      },
+      "review_note": "选项 A–D 均为 $\\Delta\\lambda$–$v$ 图像，故 option_mode=image、options_image 采用整题截图；自动裁出的 q25-fig1/fig2 只覆盖 C、D 两幅，不完整，未单独使用。官方 key D 与推导（$\\Delta\\lambda=\\frac{\\lambda}{c}v$，过原点直线）一致。"
+    },
+    {
+      "id": "p1a-2025n-tz3-q26",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 26,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "开普勒行星运动三定律",
+      "syllabus": "6.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Which is a statement of one of Kepler’s laws of orbital motion?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "The square of the planet’s orbital period is proportional to the cube of the length of the semi-major axis of its orbit.",
+        "B": "A line segment joining a planet and the Sun sweeps out equal arc lengths during equal intervals of time.",
+        "C": "A planet’s orbital period is proportional to the cube of the length of the semi-major axis of its orbit.",
+        "D": "The orbit of a planet is an ellipse with the Sun positioned at the centre."
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "开普勒第三定律为 $T^2\\propto r^3$（$r$ 为半长轴），A 正确。B 把第二定律的“相等时间扫过相等面积”误成“相等弧长”；C 漏掉了周期的平方，应为 $T\\propto r^{3/2}$；D 中太阳位于椭圆的一个焦点而不是中心，故选 A。",
+      "covers": [
+        "orbital-motion"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "orbital-motion",
+          "why": "把开普勒第二定律（面积定律）记成“相等时间扫过相等弧长”；近日点快、远日点慢，相等时间扫过的是相等面积而非相等弧长。"
+        },
+        "C": {
+          "gap": "orbital-motion",
+          "why": "漏掉第三定律中的平方：应为 $T^2\\propto r^3$，即 $T\\propto r^{3/2}$，不是 $T\\propto r^3$。"
+        },
+        "D": {
+          "gap": "orbital-motion",
+          "why": "把开普勒第一定律的“焦点”记成“中心”；太阳位于椭圆的一个焦点上，不在中心。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q27",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 27,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "引力场零点与双星质量比",
+      "syllabus": "6.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Isolated planets X and Y have masses $M_X$ and $M_Y$ respectively and are separated by a distance $R$. A point P is located at a distance $\\frac{R}{3}$ from planet X, as shown. The gravitational field strength at P is zero.\n\nWhat is $\\frac{M_Y}{M_X}$?",
+      "figure": {
+        "src": "p1a-2025n-tz3-q27-full.png",
+        "alt": "题干与配图（原卷）：星球 X、Y 相距 $R$，点 P 位于 X、Y 连线上、X 右侧 $\\frac{R}{3}$ 处（距 Y 为 $\\frac{2R}{3}$）的示意图"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$4$",
+        "D": "$9$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "P 点引力场强为零，说明 X、Y 在 P 产生的场强大小相等、方向相反：$\\frac{GM_X}{(R/3)^2}=\\frac{GM_Y}{(2R/3)^2}$。化简得 $\\frac{M_X}{1}=\\frac{M_Y}{4}$，即 $\\frac{M_Y}{M_X}=4$，选 C。",
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "gravitational-field",
+          "why": "把场强按距离的一次方反比（$g\\propto \\frac{M}{r}$）列式，得 $\\frac{M_Y}{M_X}=\\frac{2}{1}=2$；实际上 $g=\\frac{GM}{r^2}$ 是平方反比。"
+        },
+        "B": {
+          "gap": "gravitational-field",
+          "why": "误把质量比直接取为两段距离之比 $\\frac{R}{R/3}=3$（或把距离关系用反），没有用平方反比并正确代入 P 到 Y 的距离 $\\frac{2R}{3}$。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "把 P 到 Y 的距离误当成 $R$（而非 $R-\\frac{R}{3}=\\frac{2R}{3}$），于是 $\\frac{M_Y}{M_X}=\\left(\\frac{R}{R/3}\\right)^2=9$。"
+        }
+      },
+      "review_note": "配图（X、P、Y 位置与距离标注示意图）未被自动裁出（draft 无 q27-fig*.png），暂用整题截图作 figure；图中标注与题干一致，不影响作答。"
+    },
+    {
+      "id": "p1a-2025n-tz3-q28",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 28,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "引力等势线与初始加速度",
+      "syllabus": "6.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A point mass of $5\\,\\mathrm{kg}$ is placed at point P located on one of three gravitational equipotential lines, each separated by a distance of $100\\,\\mathrm{km}$, as shown.\n\nWhat is the initial acceleration of the point mass?",
+      "figure": {
+        "src": "p1a-2025n-tz3-q28-full.png",
+        "alt": "题干与配图（原卷）：三条竖直等势线，从左到右电势分别为 $-5\\,\\mathrm{MJ\\,kg^{-1}}$、$-3\\,\\mathrm{MJ\\,kg^{-1}}$、$-1\\,\\mathrm{MJ\\,kg^{-1}}$；相邻等势线间距 $100\\,\\mathrm{km}$，P 点位于中间（$-3\\,\\mathrm{MJ\\,kg^{-1}}$）等势线上"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$4\\,\\mathrm{m\\,s^{-2}}$ to the left",
+        "B": "$4\\,\\mathrm{m\\,s^{-2}}$ to the right",
+        "C": "$20\\,\\mathrm{m\\,s^{-2}}$ to the left",
+        "D": "$20\\,\\mathrm{m\\,s^{-2}}$ to the right"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "引力场强等于引力势的负梯度，大小 $g=\\frac{|\\Delta V|}{\\Delta d}=\\frac{2.0\\times10^6\\,\\mathrm{J\\,kg^{-1}}}{1.0\\times10^5\\,\\mathrm{m}}=20\\,\\mathrm{N\\,kg^{-1}}$，方向指向电势降低的一侧（从 $-1$ 到 $-5\\,\\mathrm{MJ\\,kg^{-1}}$），即向左。$a=\\frac{F}{m}=\\frac{mg}{m}=g=20\\,\\mathrm{m\\,s^{-2}}$，质量 5 kg 不影响加速度，选 C。",
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "gravitational-field",
+          "why": "方向判断正确，但把加速度错误地算成 $a=\\frac{20}{5}=4\\,\\mathrm{m\\,s^{-2}}$（把质量当成额外除数）；实际上 $a=\\frac{F}{m}=\\frac{mg}{m}=g=20\\,\\mathrm{m\\,s^{-2}}$。"
+        },
+        "B": {
+          "gap": "gravitational-field",
+          "why": "既把 20 除以 5 得 $4\\,\\mathrm{m\\,s^{-2}}$，又把场强方向弄反；引力场指向电势降低的一侧，应向左。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "大小 20 正确，但方向判反：认为质点向电势较高（$-1\\,\\mathrm{MJ\\,kg^{-1}}$）的右侧加速；引力场方向是电势降低的方向（向左）。"
+        }
+      },
+      "review_note": "配图（三条等势线及其电势值、间距 100 km 与 P 点位置）未被自动裁出（draft 无 q28-fig*.png），暂用整题截图作 figure；图中数值与题干一致，不影响作答。"
+    },
+    {
+      "id": "p1a-2025n-tz3-q29",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 29,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "逃逸速度与质量、半径的比例",
+      "syllabus": "6.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Four planets have masses $M$ or $2M$ and radii $R$ or $2R$ as shown.\n\nWhich planet has the largest escape speed?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "p1a-2025n-tz3-q29-options.png",
+        "alt": "选项图（A–D，取自整题截图）：四个星球圆示意图。A：$M,R$（小圆）；B：$2M,R$（小圆）；C：$M,2R$（大圆）；D：$2M,2R$（大圆）。"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "逃逸速度 $v_{\\mathrm{esc}}=\\sqrt{\\frac{2GM}{R}}\\propto\\sqrt{\\frac{M}{R}}$。A：$\\sqrt{\\frac{2GM}{R}}$；B：$\\sqrt{\\frac{2G(2M)}{R}}=2\\sqrt{\\frac{GM}{R}}$；C：$\\sqrt{\\frac{2GM}{2R}}=\\sqrt{\\frac{GM}{R}}$；D：$\\sqrt{\\frac{2G(2M)}{2R}}=\\sqrt{\\frac{2GM}{R}}$（与 A 相同）。B 质量最大而半径最小，$\\frac{M}{R}$ 最大，逃逸速度最大，选 B。",
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "gravitational-field",
+          "why": "只看到 A 的半径 $R$ 较小、误以为半径小就逃逸速度大，而忽略了 $v_{\\mathrm{esc}}\\propto\\sqrt{M/R}$ 随 $M$ 增大而增大；A 的 $\\sqrt{M/R}$ 只有 B 的一半。"
+        },
+        "C": {
+          "gap": "gravitational-field",
+          "why": "只注意到 C 的半径最大（$2R$），误以为半径大则逃逸速度大；$v_{\\mathrm{esc}}\\propto\\frac{1}{\\sqrt{R}}$，大半径反而使逃逸速度变小，C 只有 A 的 $\\frac{1}{\\sqrt{2}}$。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "认为质量加倍与半径加倍的效应相互抵消（或只看到 $2M$ 最大而忽略 $2R$ 在分母），得 $v_{\\mathrm{esc}}=\\sqrt{\\frac{2GM}{R}}$（与 A 相同），小于 B。"
+        }
+      },
+      "review_note": "选项 A–D 为四个带质量/半径标注的星球示意图，故 option_mode=image、options_image 采用整题截图；自动裁出的 q29-fig1/fig2 只覆盖 C、D 两个选项，不完整，未单独使用。"
+    },
+    {
+      "id": "p1a-2025n-tz3-q30",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 30,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "静电感应与接地金属板的电荷",
+      "syllabus": "5.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A positively charged rod is near a metal plate that is grounded as shown.\n\nThe grounding wire and then the rod are removed. What is correct about the overall charge on the plate before and after grounding is removed?",
+      "figure": {
+        "src": "p1a-2025n-tz3-q30-full.png",
+        "alt": "题干与配图（原卷）：带正电的棒靠近一块接地金属板，金属板经导线与接地符号相连"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Before grounding is removed: neutral; after grounding is removed: neutral",
+        "B": "Before grounding is removed: neutral; after grounding is removed: negative",
+        "C": "Before grounding is removed: negative; after grounding is removed: neutral",
+        "D": "Before grounding is removed: negative; after grounding is removed: negative"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "带正电的棒靠近金属板时发生静电感应，板上自由电子被吸向近端；由于金属板接地，大地中的电子流向板以中和远端多余的正电荷，使金属板整体带负电（此时接地线未断）。先断开接地线，板上多余的负电荷失去回流大地的通路；再移走带电棒，金属板整体仍带负电，选 D。",
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "以为接地只是把板“中和”而板始终电中性，忽略了接地线让大地电子流向金属板、板整体带负电；移走棒后负电荷仍留在板上。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "知道接地时板整体带负电（电子从大地流入），但误以为撤去带电棒后负电荷会自动回到大地、恢复中性；接地线已先断开，电荷无法返回。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "知道接地时板带负电，但误以为断开接地线后电荷会立即恢复中性；断开后负电荷无处可去，板仍带负电。"
+        }
+      },
+      "review_note": "配图（带正电的棒、接地金属板与接地线示意图）未被自动裁出（draft 无 q30-fig*.png），暂用整题截图作 figure；选项为文字表格，官方 key D 与推导一致。"
+    },
+    {
+      "id": "p1a-2025n-tz3-q31",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 31,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "平行板间电子加速与动能定理",
+      "syllabus": "5.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "An electron with speed $v$ enters the region between two charged parallel plates midway between the plates, as shown. The potential difference between the plates is $V$.\n\nWhat is the speed of the electron on impact with the plate?",
+      "figure": {
+        "src": "p1a-2025n-tz3-q31-full.png",
+        "alt": "题干与配图（原卷）：上下两块平行带电极板（上板带负电、下板带正电），电子以水平速度 $v$ 从两板正中间射入，向下偏转打在下板上"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\sqrt{v^2+\\frac{eV}{2m_e}}$",
+        "B": "$\\sqrt{v^2+\\left(\\frac{eV}{2m_e}\\right)^2}$",
+        "C": "$\\sqrt{v^2+\\frac{eV}{m_e}}$",
+        "D": "$\\sqrt{v^2+\\left(\\frac{eV}{m_e}\\right)^2}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "电子从两板正中间射入，到达极板只经历半个板间电势差，电场力做功 $W=e\\cdot\\frac{V}{2}$。由动能定理 $\\frac12m_ev'^2-\\frac12m_ev^2=e\\frac{V}{2}$，得 $v'^2=v^2+\\frac{eV}{m_e}$，即 $v'=\\sqrt{v^2+\\frac{eV}{m_e}}$，选 C。",
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "漏了“从中点射入”：误用整个电势差 $V$ 做功，却只除以 $2m_e$ 写成 $\\frac{eV}{2m_e}$；实际做功为 $e\\cdot\\frac{V}{2}$，动能项应为 $\\frac{eV}{m_e}$。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "既只取半个电势差，又把动能项错平方成 $\\left(\\frac{eV}{2m_e}\\right)^2$；$\\frac{eV}{m_e}$ 与速度平方同量纲，不应再平方。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "把 $\\frac{eV}{m_e}$ 当成速度后再平方（误把能量/质量项直接写成速度项），量纲不符；由 $\\frac12m_ev'^2=\\frac12m_ev^2+\\frac{eV}{2}$ 得 $v'^2=v^2+\\frac{eV}{m_e}$。"
+        }
+      },
+      "review_note": "配图（平行板与电子从中点射入、偏转打在下板的示意图）未被自动裁出（draft 无 q31-fig*.png），暂用整题截图作 figure；图中电子从两板正中间水平射入，与题干一致。"
+    },
+    {
+      "id": "p1a-2025n-tz3-q32",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 32,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "通电导线磁场与洛伦兹力方向",
+      "syllabus": "5.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A positively charged particle is moving towards a current-carrying wire as shown.\n\nWhat is the direction of the magnetic force acting on the charged particle?",
+      "figure": {
+        "src": "p1a-2025n-tz3-q32-full.png",
+        "alt": "题干与配图（原卷）：水平通电直导线，电流方向向右；带正电粒子位于导线上方，沿竖直向下方向朝导线运动"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "To the right",
+        "B": "To the left",
+        "C": "Into the page",
+        "D": "Out of the page"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "由安培定则（右手螺旋定则），电流向右的直导线在其上方产生的磁场垂直纸面向外。粒子带正电、速度竖直向下，由 $\\mathbf{F}=q\\mathbf{v}\\times\\mathbf{B}$（或左手定则）：$\\mathbf{v}$ 向下、$\\mathbf{B}$ 向外，$\\mathbf{v}\\times\\mathbf{B}$ 指向左，故磁力向左，选 B。",
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "把电流方向与受力方向混为一谈（以为电流向右、粒子受力也向右），或叉乘方向判反；应先由安培定则得导线上方磁场向外，再判 $\\mathbf{v}\\times\\mathbf{B}$ 向左。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "把洛伦兹力方向当成与磁场方向相同（向里）；$\\mathbf{F}=q\\mathbf{v}\\times\\mathbf{B}$ 垂直于 $\\mathbf{v}$ 和 $\\mathbf{B}$，不可能沿磁场方向。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "把磁场方向（向外）当成受力方向；力与 $\\mathbf{v}$、$\\mathbf{B}$ 均垂直，应沿 $\\mathbf{v}\\times\\mathbf{B}$ 即向左，而不是沿磁场向外。"
+        }
+      },
+      "review_note": "配图（通电直导线与上方带正电粒子运动方向示意图）未被自动裁出（draft 无 q32-fig*.png），暂用整题截图作 figure；图中电流箭头向右、粒子速度箭头竖直向下，与题干一致。"
+    },
+    {
+      "id": "p1a-2025n-tz3-q33",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 33,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "发射谱与吸收谱的成因及用途",
+      "syllabus": "7.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Three statements are made about emission and absorption spectra.\n\nI. They provide information on the chemical composition of substances.\nII. They provide evidence for mass–energy equivalence.\nIII. They arise from transitioning electrons between energy levels.\n\nWhich of the statements are correct?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "发射谱与吸收谱的谱线对应原子内部能级差，由电子在能级间跃迁产生，III 正确；每种元素有特征谱线，可用于鉴定化学成分，I 正确。谱线并不直接提供质量亏损与 $E=mc^2$ 的证据，质能等价由核反应中的质量亏损等现象证实，II 错误。故选 B。",
+      "covers": [
+        "energy-levels"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-levels",
+          "why": "把“谱线能量对应能级差”误当成质能等价的证据（II 对），漏掉了最直接的 III；谱线由电子跃迁产生，涉及 $hf=\\Delta E$，但不涉及质量亏损 $\\Delta m$。"
+        },
+        "C": {
+          "gap": "energy-levels",
+          "why": "既误选 II 又漏选 I；发射/吸收谱线是识别元素成分的“指纹”，这是光谱最基本的应用之一。"
+        },
+        "D": {
+          "gap": "energy-levels",
+          "why": "I、III 都选对，但把 III 的“能级跃迁”与质能等价混淆，多选了 II；$E=mc^2$ 的证据来自核反应质量亏损，而非原子光谱。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q34",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 34,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "类氢离子与玻尔模型的适用",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "For which of the following atoms would the Bohr model apply, if one electron was removed from the atom?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$^{22}_{11}\\mathrm{Na}$",
+        "B": "$^{5}_{3}\\mathrm{Li}$",
+        "C": "$^{235}_{92}\\mathrm{U}$",
+        "D": "$^{4}_{2}\\mathrm{He}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "玻尔模型只适用于核外只有一个电子的“类氢”体系。氦原子（$Z=2$）原有 2 个电子，去掉一个后成为 $\\mathrm{He}^+$，核外仅剩 1 个电子，符合条件，选 D。Na（$Z=11$）、Li（$Z=3$）、U（$Z=92$）各去掉一个电子后仍分别有 10、2、91 个电子，属于多电子体系，简单玻尔模型不适用。",
+      "covers": [
+        "energy-levels"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-levels",
+          "why": "只看到钠易失去一个电子便以为可用玻尔模型；Na（$Z=11$）去掉一个电子为 $\\mathrm{Na}^+$，仍有 10 个电子，不是单电子体系。"
+        },
+        "B": {
+          "gap": "energy-levels",
+          "why": "忽略电子数：Li（$Z=3$）失去一个电子后还有 2 个电子（类氦），多电子体系不适用简单玻尔模型。"
+        },
+        "C": {
+          "gap": "energy-levels",
+          "why": "把重核铀（$Z=92$）误认为电子少或近似单电子；U 去掉一个电子后仍有 91 个电子，玻尔模型完全不适用。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q35",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 35,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "康普顿散射的波长偏移与散射角",
+      "syllabus": "12.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A photon scatters off an electron at an angle $\\theta$, as shown. The shift in the photon wavelength after scattering is $\\frac{h}{2m_ec}$.\n\nWhat is correct about the frequency of the photon after scattering and $\\theta$?",
+      "figure": {
+        "src": "p1a-2025n-tz3-q35-full.png",
+        "alt": "题干与配图（原卷）：康普顿散射示意图，入射光子沿水平方向射向电子，散射光子与入射方向成 $\\theta$ 角斜向下出射"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Frequency: increases; $\\theta=30^\\circ$",
+        "B": "Frequency: increases; $\\theta=60^\\circ$",
+        "C": "Frequency: decreases; $\\theta=30^\\circ$",
+        "D": "Frequency: decreases; $\\theta=60^\\circ$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "康普顿散射公式 $\\Delta\\lambda=\\frac{h}{m_ec}(1-\\cos\\theta)$。题给 $\\Delta\\lambda=\\frac{h}{2m_ec}$，故 $1-\\cos\\theta=\\frac12$，$\\cos\\theta=\\frac12$，$\\theta=60^\\circ$。散射后波长增大（$\\Delta\\lambda>0$），由 $c=f\\lambda$ 知频率减小，选 D。",
+      "covers": [
+        "photoelectric-effect",
+        "particles"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "photoelectric-effect",
+          "why": "把 $f=c/\\lambda$ 的反比关系用反，误以为波长偏移使频率增大；又把散射公式记成含 $\\sin\\theta$，由 $\\sin\\theta=\\frac12$ 得 $\\theta=30^\\circ$。"
+        },
+        "B": {
+          "gap": "photoelectric-effect",
+          "why": "角度 $60^\\circ$ 对，但把“波长增加”误判为“频率增加”；由 $c=f\\lambda$，波长增大对应频率减小。"
+        },
+        "C": {
+          "gap": "photoelectric-effect",
+          "why": "频率减小判断正确，但把 $1-\\cos\\theta=\\frac12$ 误当成 $\\sin\\theta=\\frac12$ 得 $\\theta=30^\\circ$；实际 $\\cos\\theta=\\frac12$，$\\theta=60^\\circ$。"
+        }
+      },
+      "review_note": "自动裁图 q35-fig1.png 只保留了散射光子、电子与 $\\theta$ 部分，缺少入射光子，属裁图不完整，暂用整题截图作 figure；选项为文字表格，官方 key D 与推导一致。"
+    },
+    {
+      "id": "p1a-2025n-tz3-q36",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 36,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "光电效应图线与逸出功比较",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Light is incident on two different metal surfaces L and H. The minimum photon energy required to emit electrons from surface H is less than that from surface L.\n\nWhich graph shows the variation with light frequency $f$ of the maximum kinetic energy $E_{\\max}$ of photoelectrons emitted from both surfaces?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "p1a-2025n-tz3-q36-options.png",
+        "alt": "选项图（A–D，取自整题截图）：四幅 $E_{\\max}$–$f$ 图。A：H 在左且斜率比 L 大；B：L 在左且斜率比 H 大；C：L 在左、H 在右，两线平行；D：H 在左、L 在右，两线平行。"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "光电效应方程 $E_{\\max}=hf-\\Phi$，$E_{\\max}$–$f$ 图线的斜率均为普朗克常量 $h$，两线应平行；横轴截距为截止频率 $f_0=\\frac{\\Phi}{h}$。H 所需的最小光子能量（逸出功 $\\Phi_H$）较小，所以 H 的截止频率较低、图线在左侧，L 在右侧且两线平行，选 D。",
+      "covers": [
+        "photoelectric-effect"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "photoelectric-effect",
+          "why": "H 在左（截止频率小）判断对，但把两线画成斜率不同（H 更陡）；由 $E_{\\max}=hf-\\Phi$ 知斜率恒为 $h$，两线应平行。"
+        },
+        "B": {
+          "gap": "photoelectric-effect",
+          "why": "把 L、H 的逸出功大小关系弄反：H 所需最小光子能量小、截止频率低，应在左侧；同时误画成斜率不同。"
+        },
+        "C": {
+          "gap": "photoelectric-effect",
+          "why": "两线平行画对，但把 L 画在 H 左侧（误以为所需能量小的 H 截止频率高）；逸出功越小截止频率越低，H 应在左。"
+        }
+      },
+      "review_note": "选项 A–D 均为 $E_{\\max}$–$f$ 图像，故 option_mode=image、options_image 采用整题截图；自动裁出的 q36-fig1/fig2 只覆盖其中两幅选项图，不完整，未单独使用。官方 key D 与推导一致。"
+    },
+    {
+      "id": "p1a-2025n-tz3-q37",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 37,
+        "page": 20,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "由比结合能曲线估算核的结合能",
+      "syllabus": "7.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A graph of the variation with nucleon number $A$ of the binding energy per nucleon is shown.\n\nWhat is the approximate total energy, in MeV, needed to completely separate the nucleons of a $^{180}_{72}\\mathrm{Hf}$ nucleus?",
+      "figure": {
+        "src": "p1a-2025n-tz3-q37-full.png",
+        "alt": "题干与配图（原卷）：比结合能随核子数 $A$ 变化的曲线图，横轴 nucleon number $A$（0–240），纵轴 binding energy per nucleon / MeV（0–9）；曲线在 $A\\approx60$ 处约 8.8 MeV 达峰，$A=180$ 处约 7.9 MeV"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "580",
+        "B": "620",
+        "C": "1440",
+        "D": "2020"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "完全拆散核子所需能量等于该核的结合能：$E=A\\times(\\text{比结合能})$。由图中 $A=180$ 处读出比结合能约为 $7.9\\,\\mathrm{MeV}$，故 $E\\approx180\\times7.9\\approx1420\\,\\mathrm{MeV}$（$180\\times8.0=1440\\,\\mathrm{MeV}$），最接近 $1440\\,\\mathrm{MeV}$，选 C。",
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "把质子数 72 误当成核子数乘以比结合能（$72\\times8\\approx580$）；结合能应按核子数 $A=180$ 计算。"
+        },
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "用质子数 72 乘以略高于 8 的比结合能（约 8.6 MeV）得约 620；应使用总核子数 $A=180$，$180\\times8.0=1440\\,\\mathrm{MeV}$。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "把 $A=180$ 处的比结合能误读成约 $11\\,\\mathrm{MeV}$（或错把曲线峰值 8.8 再放大），$180\\times11\\approx2020$；图中 $A=180$ 处只有约 $7.9\\,\\mathrm{MeV}$ 每核子。"
+        }
+      },
+      "review_note": "自动裁图 q37-fig1.png 只保留了曲线网格，切掉了纵轴名称“binding energy per nucleon / MeV”和横轴名称“nucleon number A”，属裁图不完整，暂用整题截图作 figure；图中 $A=180$ 处比结合能约 7.9 MeV，$180\\times7.9\\approx1420\\approx1440$ MeV，与官方 key C 一致。"
+    },
+    {
+      "id": "p1a-2025n-tz3-q38",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 38,
+        "page": 20,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "反应堆慢化剂与控制棒的作用",
+      "syllabus": "7.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Which two components of a nuclear power station are primarily responsible for ensuring that a controlled chain reaction is maintained?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Control rods and heat exchangers",
+        "B": "Moderators and shielding",
+        "C": "Shielding and heat exchangers",
+        "D": "Moderators and control rods"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "慢化剂（moderator）使裂变产生的快中子减速为热中子，提高其被 $^{235}\\mathrm{U}$ 俘获引发裂变的概率；控制棒（control rods）吸收多余中子，调节中子数目使反应维持在临界状态。两者共同保证链式反应可控，选 D。热交换器只把堆芯热量传给蒸汽，屏蔽层用于阻挡辐射，均不调节反应速率。",
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "把控制棒与热交换器并列：热交换器只是把堆芯热量传给蒸汽做功，不调节中子数；维持链式反应还需要慢化剂降低中子动能。"
+        },
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "把控制棒换成了屏蔽层：屏蔽层吸收/阻挡向外泄漏的辐射以保护人员，不参与堆芯中子平衡的调节。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "屏蔽层和热交换器都不改变堆芯内的中子数目与能量分布，无法控制链式反应；应为慢化剂加控制棒。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz3-q39",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 39,
+        "page": 21,
+        "marks": 1
+      },
+      "topic": "astrophysics",
+      "subtopic": "赫罗图与白矮星的判认",
+      "syllabus": "D.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The Sun and positions of four stars A, B, C and D are plotted on the grid of a Hertzsprung–Russell (HR) diagram. Which star is a white dwarf?",
+      "figure": {
+        "src": "p1a-2025n-tz3-q39-full.png",
+        "alt": "题干与配图（原卷）：赫罗图，横轴 surface temperature / K 从 40000（左）到 2500（右），纵轴 luminosity relative to the Sun 从 $10^{-4}$ 到 $10^{4}$。B 位于约 18000 K、约 $10^{3}$；C 位于约 3000 K、约 $10^{2}$；Sun 位于约 5800 K、1；A 位于约 18000 K、约 $4\\times10^{-3}$；D 位于约 2500 K、约 $1.5\\times10^{-3}$"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Star A",
+        "B": "Star B",
+        "C": "Star C",
+        "D": "Star D"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "白矮星是表面温度高（约 $10^4\\,\\mathrm{K}$ 量级甚至更高，在 HR 图左侧）、光度低（约 $10^{-2}$ 太阳光度或更低，图下方）的恒星。图中 A 位于约 $18\\,000\\,\\mathrm{K}$、光度约 $4\\times10^{-3}$，符合白矮星特征，选 A。B 高温高光度（主序星）、C 低温高光度（巨星/超巨星）、D 低温低光度（红矮星），均不是白矮星。",
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "astro-stars",
+          "why": "只看到 B 的温度最高（约 $18\\,000\\,\\mathrm{K}$）就选 B，忽略了它的光度高达约 $10^3$ 太阳光度，属于高温高光度的大质量主序星而非白矮星。"
+        },
+        "C": {
+          "gap": "astro-stars",
+          "why": "误以为“温度低、光度高”就是白矮星；C 位于 HR 图右上方，是巨星/超巨星，白矮星应在左下方（高温低光度）。"
+        },
+        "D": {
+          "gap": "astro-stars",
+          "why": "只关注 D 的光度低（约 $10^{-3}$ 太阳光度），却忽略其表面温度仅约 $2500\\,\\mathrm{K}$；低温低光度的是红矮星，白矮星必须同时高温。"
+        }
+      },
+      "review_note": "自动裁图 q39-fig1.png 只保留图内网格与点，切掉了横轴温度刻度、横纵轴名称，属裁图不完整，暂用整题截图作 figure。另：原卷本题没有单独印出 A–D 选项文字，答案即图中恒星标签；options 写作 Star A–D。A 在约 18000 K、光度约 $4\\times10^{-3}$ 太阳光度，位于 HR 图左下方，是白矮星，与官方 key A 一致。"
+    },
+    {
+      "id": "p1a-2025n-tz3-q40",
+      "source": {
+        "session": "p1a-2025n-tz3",
+        "paper": "Paper 1A (HL)",
+        "question": 40,
+        "page": 21,
+        "marks": 1
+      },
+      "topic": "astrophysics",
+      "subtopic": "周年视差与恒星距离计算",
+      "syllabus": "D.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A star is found to have a parallax angle of $0.25$ arc-seconds. What is the distance to the star in light years?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "4.0",
+        "B": "13",
+        "C": "$6.0\\times10^{11}$",
+        "D": "$38\\times10^{15}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "恒星距离（pc）$d=\\frac{1}{p}$，$p$ 以角秒为单位：$d=\\frac{1}{0.25}=4.0\\,\\mathrm{pc}$。换算为光年：$4.0\\times3.26\\approx13\\,\\mathrm{ly}$，选 B。A 的 4.0 是秒差距数而非光年；C、D 数量级对应米或天文单位等其他单位，未做 pc→ly 换算。",
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "astro-stars",
+          "why": "算得 $d=\\frac{1}{p}=4.0$ 后直接当成光年，只做了“秒差距数”这一步；$4.0\\,\\mathrm{pc}\\times3.26\\approx13\\,\\mathrm{ly}$。"
+        },
+        "C": {
+          "gap": "astro-stars",
+          "why": "把 $d=\\frac{1}{p}=4$ 误当成 4 个天文单位并换成米（$4\\times1.50\\times10^{11}\\approx6.0\\times10^{11}\\,\\mathrm{m}$）；$d=\\frac{1}{p}$ 的单位是秒差距（pc）。"
+        },
+        "D": {
+          "gap": "astro-stars",
+          "why": "把 4.0 pc 误当成 4.0 ly 后，又把这个长度用米表示（$4.0\\times9.46\\times10^{15}\\approx38\\times10^{15}\\,\\mathrm{m}$），既没换算成光年、单位也错；正确 4 pc $\\approx$ 13 ly。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [
+    25,
+    29,
+    36
+  ],
+  "note": "Paper 1A (HL) 2025 November TZ3, q21–q40. Answers taken from official IB mark scheme (answer_source=official); independently checked, no conflicts. Figures: q22/q27/q28/q30/q31/q32/q35/q37/q39 use full question screenshots because auto-crops were missing or incomplete; q25/q29/q36 are image-option questions using full question screenshots; see each review_note."
+}

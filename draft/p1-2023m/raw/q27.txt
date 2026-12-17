@@ -1,0 +1,26 @@
+PAGE 20
+
+The intensity pattern of monochromatic light of wavelength λ, is projected onto a screen.
+27.
+intensity
+θ / rad
+−0.3
+0
+0.3
+What combination produces this pattern?
+Number of slits
+Width of slits
+smaller than λ
+1
+A.
+greater than λ
+1
+B.
+smaller than λ
+2
+C.
+greater than λ
+2
+D.
+
+FIGURES: [q27-fig1.png]

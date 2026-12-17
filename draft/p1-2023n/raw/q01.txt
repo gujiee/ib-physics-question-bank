@@ -1,0 +1,17 @@
+PAGE 3
+
+1.
+The resistive force F that acts on an object moving through a fluid at speed v is given
+by F = kv where k is a constant. What is the unit of k ?
+N s-1
+A.
+N m s-1
+B.
+kg m2 s-3
+C.
+kg s-1
+D.
+2.
+The graph shows the variation of the acceleration a with time t  of an object moving in a
+
+FIGURES: []

@@ -1,0 +1,194 @@
+{
+  "questions": [
+    {
+      "id": "p1b-2025m-tz1-q01",
+      "source": {
+        "session": "p1b-2025m-tz1",
+        "paper": "Paper 1B (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 6
+      },
+      "topic": "measurement",
+      "subtopic": "水样密度测量与纯度判断",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "A student is analysing a sample of water. To determine its density, the student measures the volume with a measuring cylinder and the mass w",
+      "summary": "测水样密度及绝对不确定度并换算单位定精度，再由密度-温度图判断水样是否纯净。",
+      "pages": [
+        {
+          "src": "figures/p1b-2025m-tz1-q01-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz1-q01-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p1b-2025m-tz1-q01-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "密度测量",
+        "不确定度",
+        "有效数字",
+        "密度-温度图像"
+      ],
+      "covers": [
+        "uncertainty",
+        "sig-figs",
+        "graph-analysis"
+      ],
+      "diagnostics": {},
+      "raw_text": "1. A student is analysing a sample of water. To determine its density, the student measures the volume with a measuring cylinder and the mass with an electronic balance. (a) Identify one way to ensure that the volume is read accurately. [1] The following data are collected: Volume = (10.6 ± 0.2) cm3 Mass = (10.82 ± 0.01) g (b) (i) Calculate the density of the sample and its absolute uncertainty. [2] (ii) State your answers in kg m-3 and with correct precision. [1] (This question continues on the following page) 3 2225 6708 (Question 1 continued) When the density was measured, the sample was at 35 °C. The student has a graph that shows the variation with temperature of the density of pure water. 1000 990 980 10 20 30 40 50 density of pure water / kg m−3 temperature / °C (c) Suggest whether the water sample can be considered pure. [2] 4 2225 6708"
+    },
+    {
+      "id": "p1b-2025m-tz1-q02",
+      "source": {
+        "session": "p1b-2025m-tz1",
+        "paper": "Paper 1B (HL)",
+        "question": 2,
+        "page": 5,
+        "marks": 8
+      },
+      "topic": "waves",
+      "subtopic": "半圆玻璃砖折射率测量",
+      "syllabus": "4.4",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A group of students is investigating refraction in a semi-circular glass block. Light from a ray box enters the curved side of the block. Th",
+      "summary": "半圆玻璃砖折射：垂直弧面入射、读角补正弦表，由斜率及最大斜率求折射率与不确定度。",
+      "pages": [
+        {
+          "src": "figures/p1b-2025m-tz1-q02-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz1-q02-p2.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz1-q02-p3.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz1-q02-p4.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz1-q02-p5.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p1b-2025m-tz1-q02-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 5
+        }
+      ],
+      "tags": [
+        "折射",
+        "斯涅尔定律",
+        "正弦图像",
+        "不确定度",
+        "半圆玻璃砖"
+      ],
+      "covers": [
+        "wave-basics",
+        "graph-analysis",
+        "uncertainty"
+      ],
+      "diagnostics": {},
+      "raw_text": "2. A group of students is investigating refraction in a semi-circular glass block. Light from a ray box enters the curved side of the block. The light passes through the block and leaves, refracted, at P. (a) Outline how the students can ensure that the light is not deflected at the curved surface. [1] The students vary the position of the ray box to obtain data to determine the refractive index of the glass. They use a protractor to collect values for the angles of incidence θi and refraction θr at P and record them on a table. semi-circular glass block air P ray box (This question continues on the following page) 5 2225 6708 (Question 2 continued) (b) (i) One of their measurements is shown. State θr for this measurement. [1] 90 0 180 0 180 10 170 20 160 30 150 40 140 50 130 60 120 70 110 80 100 100 80 110 70 120 60 130 50 140 40 150 30 160 20 170 10 P (ii) Complete the table. [1] θi θr sin θi sin θr 10 15 0.174 0.259 20 31 0.342 0.515 25 39 0.423 0.629 30 49 0.500 35 60 0.574 0.866 40 75 0.643 0.966 (This question continues on page 7) Please do not write on this page. Answers written on this page will not be marked. 6 2225 6708 7 2225 6708 (Question 2 continued) They plot a graph of the variation with the sine of θi of the sine of θr . They add uncertainty bars for sin θr for the first and last data point and draw the best-fit line. sinθr sinθi 0 0 0.2 0.2 0.4 0.4 0.6 0.6 0.8 0.8 1.0 1.0 (c) (i) Determine the gradient of the students’ best-fit line. [2] (ii) Draw on the stu"
+    },
+    {
+      "id": "p1b-2025m-tz1-q03",
+      "source": {
+        "session": "p1b-2025m-tz1",
+        "paper": "Paper 1B (HL)",
+        "question": 3,
+        "page": 10,
+        "marks": 6
+      },
+      "topic": "electricity",
+      "subtopic": "地球磁场水平分量测定",
+      "syllabus": "5.4",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "A group of students wants to determine the horizontal component BH of the Earth’s magnetic field. They place a magnet (in the form of a magn",
+      "summary": "磁针偏转测地磁场水平分量：据图选线圈间距并解释东西朝向，由24°偏角求B_H。",
+      "pages": [
+        {
+          "src": "figures/p1b-2025m-tz1-q03-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz1-q03-p2.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz1-q03-p3.png"
+        },
+        {
+          "src": "figures/p1b-2025m-tz1-q03-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p1b-2025m-tz1-q03-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "地磁场",
+        "磁针偏转",
+        "磁场叠加",
+        "线圈",
+        "图像分析"
+      ],
+      "covers": [
+        "graph-analysis",
+        "electric-field"
+      ],
+      "diagnostics": {},
+      "raw_text": "3. A group of students wants to determine the horizontal component BH of the Earth’s magnetic field. They place a magnet (in the form of a magnetic needle) midway between two coils. When there is no current through the coils, the magnet aligns itself in the north-south direction. When there is an identical current established in the coils, the magnetic field produced deflects the magnet. diagram not to scale XX′ r 0.25r coil 1 coil 2 Each coil has a radius r. The length of the magnet is 0.25r. (This question continues on the following page) 10 2225 6708 (Question 3 continued) The students have to decide on the horizontal separation of the two coils. Their choices are separations of 2r, r and 0.5r. The variation with distance of the magnetic field strength due to each coil and the resultant magnetic field strength for both coils are shown for each of these separations. The dotted line represents the magnetic field from each coil, while the solid line shows the resultant magnetic field. magnetic field due to coils / T × 10−5 position 0 5 10 2r separation magnetic field due to coils / T × 10−5 position 0 5 10 r separation magnetic field due to coils / T × 10−5 position 0 5 10 0.5r separation (a) State and explain which coil separation the students should choose for this experiment. [2] (This question continues on the following page) 11 2225 6708 (Question 3 continued) (b) Explain why the students place axis XX′ of the coils in the east-west direction. [2] (c) The deflection of t"
+    }
+  ]
+}

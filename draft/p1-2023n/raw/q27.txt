@@ -1,0 +1,22 @@
+PAGE 15
+
+An isolated point charge q is located at point X. Two other points Y and Z are such that YZ = 2 XY.
+27.
+Z
+q
+Y
+X
+What is electric field at Y
+electric field at Z ?
+1
+A.
+9
+1
+B.
+3
+C.
+3
+D.
+9
+
+FIGURES: [q27-fig1.png]

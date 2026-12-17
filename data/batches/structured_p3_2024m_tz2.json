@@ -1,0 +1,1227 @@
+{
+  "questions": [
+    {
+      "id": "p3-2024m-tz2-q01",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 7
+      },
+      "topic": "measurement",
+      "subtopic": "悬杆摆动周期与图像分析",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "A student performs an experiment with a rod that is free to oscillate in a horizontal plane. Two identical small spheres, each of mass m, ar",
+      "summary": "探究摆杆周期与球间距的关系，检验T∝d假设，求常数A的单位并画T随m变化图。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q01-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q01-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q01-p3.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q01-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q01-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "摆动周期",
+        "图像分析",
+        "控制变量",
+        "单位量纲"
+      ],
+      "covers": [
+        "graph-analysis",
+        "units-si"
+      ],
+      "diagnostics": {},
+      "raw_text": "1. A student performs an experiment with a rod that is free to oscillate in a horizontal plane. Two identical small spheres, each of mass m, are placed at equal distances from the centre of the rod. The student records values of the period of oscillation of the rod T in seconds for different values of the distance of separation of the spheres d, in metres. seen from above d cable rod m m m m The student plots the variation with d of T, keeping m constant. 00 T / s d / m (This question continues on the following page) 3 2224 6709 (Question 1 continued) (a) (i) Explain why m was kept constant. [1] (ii) The student proposes the hypothesis that T is directly proportional to d. Outline whether the graph supports this model. [1] (iii) State one other feature of the experiment that the student should keep constant. [1] (b) The student proposes a new hypothesis such that T 2 = Amd 2 + B where A and B are constants. After analysing the data for spheres of individual mass 40.0 g, the student proposes that T 2 = 3.4d 2 + 1.5. Calculate A. State your answer with its fundamental SI unit. [2] (This question continues on page 5) Please do not write on this page. Answers written on this page will not be marked. 4 2224 6709 5 2224 6709 (Question 1 continued) (c) The student goes on to investigate the relationship proposed in (b) between T and m, keeping d constant. Sketch the graph expected for this experiment on the axes provided. [2] T m 6 2224 6709"
+    },
+    {
+      "id": "p3-2024m-tz2-q02",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 2,
+        "page": 7,
+        "marks": 8
+      },
+      "topic": "measurement",
+      "subtopic": "冰熔化潜热测量与误差分析",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "In a series of trials to determine the specific latent heat of fusion of water Lwater, crushed ice is added to an insulated container of neg",
+      "summary": "由冰水混合量热数据求水的熔化潜热及绝对不确定度，并分析忽略容器质量的影响。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q02-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q02-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q02-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q02-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 4
+        }
+      ],
+      "tags": [
+        "熔化潜热",
+        "不确定度传递",
+        "有效数字",
+        "系统误差"
+      ],
+      "covers": [
+        "uncertainty",
+        "sig-figs",
+        "specific-heat-latent"
+      ],
+      "diagnostics": {},
+      "raw_text": "2. In a series of trials to determine the specific latent heat of fusion of water Lwater, crushed ice is added to an insulated container of negligible mass that contains water. The equilibrium temperature of the water is determined when all the ice has melted. The following data are available: Mass of water mwater = 0.095 kg Mass of ice mice = 0.025 kg Specific heat capacity of water cwater = 4200 J kg-1 K-1 Initial temperature of ice = 0.0 °C Initial temperature of water = 45.0 °C Average final equilibrium temperature of water = 20 ± 1 °C (a) Suggest why some values of the experiment are stated without uncertainties in their measurements. [1] (b) Calculate the percentage uncertainty in the temperature change of the water, ∆Twater. [1] (This question continues on the following page) 7 2224 6709 (Question 2 continued) The thermal energy exchanged is represented by the equation: mwater cwater ∆Twater = mice (Lwater + cwater ∆Tice). (c) Show that the value of Lwater for this experiment is 3.2 × 105 J kg-1. [2] (d) The propagated percentage uncertainty in Lwater is 6.4 %. Calculate its absolute uncertainty. State the value with an appropriate number of significant figures. [2] (e) Discuss the effect of ignoring the mass of the container on the final calculated value of Lwater. [2] 8 2224 6709 Section B Answer all of the questions from one of the options. Answers must be written within the answer boxes provided. Option A — Relativity"
+    },
+    {
+      "id": "p3-2024m-tz2-q03",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 3,
+        "page": 9,
+        "marks": 6
+      },
+      "topic": "relativity",
+      "subtopic": "参考系变换与速度合成",
+      "syllabus": "A.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "A",
+      "stem": "An electron is moving towards a laboratory on Earth, where there is an observer X and a magnetic field. The observer X and the magnetic fiel",
+      "summary": "在电子参考系中解释磁场偏转，用相对论速度合成求第二电子相对速度，并说明范式转变。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q03-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q03-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q03-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "相对论速度合成",
+        "电磁场变换",
+        "惯性参考系",
+        "范式转变"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {},
+      "raw_text": "3. An electron is moving towards a laboratory on Earth, where there is an observer X and a magnetic field. The observer X and the magnetic field are at rest with respect to the laboratory. The path of the electron is deflected by the interaction with the magnetic field. A second observer Y moves at the same velocity as the electron. (a) Explain why observer Y is at rest in the reference frame of the electron. [1] (b) Outline how observer Y accounts for the deflection of the electron. [2] The electron approaches observer X at a speed of 1.80 × 108 m s-1. A second electron is approaching observer X from the same direction at a speed of 1.50 × 108 m s-1. (c) (i) Calculate, in terms of c, the approaching speed of the second electron as measured by observer Y. [2] (ii) State one example of the paradigm shift resulting from the Lorentz transformations. [1] (Option A continues on the following page) 9 2224 6709 (Option A continued)"
+    },
+    {
+      "id": "p3-2024m-tz2-q04",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 4,
+        "page": 10,
+        "marks": 6
+      },
+      "topic": "relativity",
+      "subtopic": "长度收缩与信号追及时间",
+      "syllabus": "A.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "A",
+      "stem": "A spaceship travels from Earth to the orbit of Mars, at a constant velocity of $0.4c$. The distance travelled by the spaceship is $2.0 \\times 10^{8}\\,\\mathrm{km}$.",
+      "summary": "飞船以0.4c飞往火星，求飞船参考系中的距离，并求无线电信号追上飞船所需的时间。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q04-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q04-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q04-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 4
+        }
+      ],
+      "tags": [
+        "长度收缩",
+        "信号追及",
+        "相对论运动学",
+        "时间膨胀"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {},
+      "raw_text": "4. A spaceship travels from Earth to the orbit of Mars, at a constant velocity of 0.4c. The distance travelled by the spaceship is 2.0 × 108 km, as determined by an observer on Earth. (a) Calculate, in km, the distance travelled as measured by an observer in the spaceship. [2] (b) While the spaceship is travelling, a radio signal is sent from Earth to the spaceship when it is at 3.0 × 106 km, as measured from Earth. (i) Show that, according to an Earth observer, the time taken for the signal to reach the spaceship is about 17 s. [2] (ii) Determine, according to an observer in the spaceship, the time taken for the signal to reach the spaceship. [2] (Option A continues on the following page) 10 2224 6709 (Option A continued)"
+    },
+    {
+      "id": "p3-2024m-tz2-q05",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 5,
+        "page": 11,
+        "marks": 8
+      },
+      "topic": "relativity",
+      "subtopic": "时空间图与同时性的相对性",
+      "syllabus": "A.3",
+      "difficulty": 5,
+      "type": "structured",
+      "option": "A",
+      "stem": "Four events, A, B, C and D are plotted on the spacetime diagram. The ct - x axes are drawn in the reference frame of observer P. Observer Q ",
+      "summary": "时空间图上求Q速度、补画x′轴，判断事件先后与同时性，并解释A、D光同时到达Q。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q05-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q05-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q05-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q05-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "时空间图",
+        "洛伦兹变换",
+        "同时性",
+        "光信号"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {},
+      "raw_text": "5. Four events, A, B, C and D are plotted on the spacetime diagram. The ct - x axes are drawn in the reference frame of observer P. Observer Q is moving with respect to P. The ct ′ axis for observer Q and the path of a beam of light L are shown. The scale on both axes is the same. ct A ct ′ L B C D x (a) (i) Determine the speed of observer Q with respect to observer P. [2] (ii) Draw and label the x ′ axis for observer Q. [1] (Option A continues on the following page) 11 2224 6709 (Option A, question 5 continued) (b) List the events that occur simultaneously, according to observer P. [1] (c) Identify, by annotating the diagram, which event occurs first according to Q. [2] (d) Explain, using the diagram, why light from events A and D is received simultaneously by observer Q. [2] (Option A continues on the following page) 12 2224 6709 (Option A continued)"
+    },
+    {
+      "id": "p3-2024m-tz2-q06",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 6,
+        "page": 13,
+        "marks": 7
+      },
+      "topic": "relativity",
+      "subtopic": "相对论能量动量与守恒",
+      "syllabus": "A.4",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "A",
+      "stem": "A kaon decays into two pions, pion A and pion B, that can be used to determine the rest mass of the kaon. After the decay, pion A has a kine",
+      "summary": "由两π介子的动能与静能求总能量和总动量，再用能量动量守恒计算K介子的静质量。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q06-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q06-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q06-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "相对论能量",
+        "能量-动量关系",
+        "动量守恒",
+        "静质量"
+      ],
+      "covers": [
+        "relativity-energy"
+      ],
+      "diagnostics": {},
+      "raw_text": "6. A kaon decays into two pions, pion A and pion B, that can be used to determine the rest mass of the kaon. After the decay, pion A has a kinetic energy of 210 MeV and pion B moves in the opposite direction to that of pion A with a kinetic energy of 48 MeV. The following data are available: Rest energy of pion A = 140 MeV Rest energy of pion B = 135 MeV (a) In the energy - momentum relation, E 2 = (pc)2 + (m0c 2)2 identify the term E. [1] (b) Show that the total momentum of the system is about 200 MeVc-1. [3] (Option A continues on the following page) 13 2224 6709 (Option A, question 6 continued) (c) Calculate, in kg, the rest mass of the kaon. [3]"
+    },
+    {
+      "id": "p3-2024m-tz2-q07",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 7,
+        "page": 14,
+        "marks": 3
+      },
+      "topic": "relativity",
+      "subtopic": "等效原理与GPS时钟修正",
+      "syllabus": "A.5",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "A",
+      "stem": "Global positioning systems (GPS) rely on the accuracy of clocks on satellites that orbit the Earth.",
+      "summary": "陈述等效原理，并从广义相对论角度解释GPS卫星时钟为何需要相对论修正。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q07-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q07-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q07-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "等效原理",
+        "广义相对论",
+        "引力时间膨胀",
+        "GPS"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {},
+      "raw_text": "7. Global positioning systems (GPS) rely on the accuracy of clocks on satellites that orbit the Earth. (a) State the equivalence principle. [1] (b) Special and general relativistic effects must be considered when correcting signals from these clocks for GPS applications. Explain, in relation to general relativity, why these corrections need to be applied. [2] End of Option A 14 2224 6709 Option B — Engineering physics 1"
+    },
+    {
+      "id": "p3-2024m-tz2-q08",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 8,
+        "page": 15,
+        "marks": 10
+      },
+      "topic": "engineering",
+      "subtopic": "转动惯量与定轴转动动力学",
+      "syllabus": "B.1",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "B",
+      "stem": "A uniform cylinder, of mass M and length L, has a moment of inertia of 1 12 2 M L when rotated about an axis through its centre. L",
+      "summary": "求双叶片螺旋桨的转动惯量，并由恒力矩求达到额定角速度的时间、转数与制动力矩。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q08-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q08-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q08-p3.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q08-p4.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q08-p5.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q08-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 0
+        },
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 4
+        },
+        {
+          "label": "(d)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "转动惯量",
+        "平行轴定理",
+        "力矩",
+        "角加速度",
+        "转动运动学"
+      ],
+      "covers": [
+        "eng-rotation"
+      ],
+      "diagnostics": {},
+      "raw_text": "8. A uniform cylinder, of mass M and length L, has a moment of inertia of 1 12 2 M L when rotated about an axis through its centre. L (a) (i) Outline what is meant by moment of inertia. [1] (ii) State the condition for rotational equilibrium. [1] (iii) Two identical cylinders, each of mass M and length L, are connected end to end. Show that the moment of inertia when these cylinders are rotated about their combined centre is 2 3 2 M L . [1] (Option B continues on the following page) 15 2224 6709 (Option B, question 8 continued) L L (b) A two-blade propeller can be modelled using the two-cylinder arrangement in (a)(iii). The following data for the two-blade propeller are available: Length of each blade: 0.60 m Mass of each blade: 2.2 kg Show that the moment of inertia of the two-blade propeller is about 0.5 kg m2. [1] (Option B continues on page 17) Please do not write on this page. Answers written on this page will not be marked. 16 2224 6709 17 2224 6709 (Option B, question 8 continued) (c) The two-blade propeller is initially at rest. When a constant torque of 140 N m acts on the two-blade propeller it reaches an angular speed of 750 rad s-1. Ignore any frictional torque. (i) Calculate the time taken for the two-blade propeller to reach the angular speed of 750 rad s-1. [2] (ii) Calculate the number of revolutions of the two-blade propeller to reach the angular speed of 750 rad s-1. [2] (d) The propeller is brought to rest in 5.0 s. Determine the average value of the extern"
+    },
+    {
+      "id": "p3-2024m-tz2-q09",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 9,
+        "page": 19,
+        "marks": 10
+      },
+      "topic": "engineering",
+      "subtopic": "热力学循环与熵变分析",
+      "syllabus": "B.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "B",
+      "stem": "A closed system contains 0.0070 mol of an ideal monatomic gas. The gas undergoes a cycle of four steps, represented below, consisting of two",
+      "summary": "单原子理想气体两等压两绝热循环：求状态参量，判断各步Q、ΔU、W符号并分析熵变。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q09-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q09-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q09-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q09-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 6
+        }
+      ],
+      "tags": [
+        "热力学循环",
+        "绝热过程",
+        "等压过程",
+        "热力学第一定律",
+        "熵"
+      ],
+      "covers": [
+        "eng-thermo"
+      ],
+      "diagnostics": {},
+      "raw_text": "9. A closed system contains 0.0070 mol of an ideal monatomic gas. The gas undergoes a cycle of four steps, represented below, consisting of two isobaric and two adiabatic processes. V B C P D A Initially, at A, the gas is at a pressure of 120 kPa and a temperature of 200 K. (a) Show that the volume of the system at A is about 1.0 × 10-4 m3. [1] (b) The gas undergoes an isobaric process from A to B reaching a volume of 1.3 × 10-4 m3. Show that the temperature of the gas at B is about 270 K. [1] (c) The gas now undergoes an adiabatic compression from B to C. For this compression, the ratio of the pressures is Pressure at C Pressure at B = 5 0 . . Determine the volume of the gas at C. [2] (Option B continues on the following page) 19 2224 6709 (Option B, question 9 continued) (d) (i) Identify the nature of the thermal energy transferred, Q, the change in internal energy of the gas, ∆U, and the work done, W, for each step of the cycle. Insert, in the table below, “+” to identify a positive value, “−” to identify a negative value or “0” when the quantity does not change. Three values are given. [4] Change in Q Change in U W A–B + B–C 0 C–D D–A - (ii) Deduce, without performing any calculation, that during the cycle ABCDA there is a net output of thermal energy. [1] (e) Discuss, in terms of entropy changes, the impact of this cycle on the surroundings. [1] (Option B continues on the following page) 20 2224 6709 (Option B continued)"
+    },
+    {
+      "id": "p3-2024m-tz2-q10",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 10,
+        "page": 21,
+        "marks": 6
+      },
+      "topic": "engineering",
+      "subtopic": "斯托克斯阻力与层流判据",
+      "syllabus": "B.3",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "B",
+      "stem": "A bubble of gas is rising at constant speed in a container filled with a liquid.",
+      "summary": "由气泡匀速上升证明v=2ρgR²/9η，求液体黏度并用雷诺数判断是否层流。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q10-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q10-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q10-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "斯托克斯定律",
+        "黏度",
+        "雷诺数",
+        "层流"
+      ],
+      "covers": [
+        "eng-fluids"
+      ],
+      "diagnostics": {},
+      "raw_text": "10. A bubble of gas is rising at constant speed in a container filled with a liquid. (a) Show that the speed v of the bubble can be estimated as v R g O 2 9 2£ ì where R is the radius of the bubble, ρ is the density of the liquid and η is the viscosity of the liquid. Assume the weight of the bubble is negligible. [2] (b) The velocity of the bubble is measured to be 18 cm s-1. The radius of the bubble is 0.45 mm and the density of the liquid is 1300 kg m-3. Calculate, in Pa s, the viscosity of the liquid. [2] (c) Justify, with a calculation, that laminar flow applies in this situation. [2] (Option B continues on the following page) 21 2224 6709 (Option B continued)"
+    },
+    {
+      "id": "p3-2024m-tz2-q11",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 11,
+        "page": 22,
+        "marks": 4
+      },
+      "topic": "engineering",
+      "subtopic": "阻尼振动与品质因数Q",
+      "syllabus": "B.4",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "B",
+      "stem": "A child is on a swing. The child is displaced to one side through a vertical height h of 1.0 m above the rest position of the swing. The swi",
+      "summary": "由秋千一次全振动后的高度衰减求Q因子，画前两次振动h–t图并估算15 s时高度。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q11-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q11-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q11-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "阻尼振动",
+        "品质因数",
+        "振幅衰减",
+        "振动图像"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {},
+      "raw_text": "11. A child is on a swing. The child is displaced to one side through a vertical height h of 1.0 m above the rest position of the swing. The swing is released and reaches h = 0.70 m after a complete oscillation. 1.0 m 0.7 m initial final (a) Determine the Q factor. [1] (b) The period of the swing is 3.0 s. (i) Draw the variation with time t of the height h for the first two complete oscillations. [2] 0 3 6 9 t / s h / m 1 0.5 0 (ii) Estimate the height h reached by the swing after 15.0 s from start. [1] End of Option B 22 2224 6709 Option C — Imaging"
+    },
+    {
+      "id": "p3-2024m-tz2-q12",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 12,
+        "page": 23,
+        "marks": 11
+      },
+      "topic": "imaging",
+      "subtopic": "凸凹透镜成像与组合光路",
+      "syllabus": "C.1",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "C",
+      "stem": "In one arrangement an image that is half the height of a real object is produced by a lens of focal length f .",
+      "summary": "求凸、凹透镜成半高像时的物距并作光路图，再补画光线说明组合透镜所成虚像正立。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q12-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q12-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q12-p3.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q12-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q12-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "凸透镜",
+        "凹透镜",
+        "光路图",
+        "放大率",
+        "组合透镜"
+      ],
+      "covers": [
+        "imaging-optics"
+      ],
+      "diagnostics": {},
+      "raw_text": "12. In one arrangement an image that is half the height of a real object is produced by a lens of focal length f . (a) (i) Deduce, by calculation and in terms of f , the position of the object when a converging lens is used. [2] (ii) Draw a ray diagram to show the arrangement described in (a)(i). [2] converging lens f f (Option C continues on the following page) 23 2224 6709 (Option C, question 12 continued) (b) A diverging lens of focal length 5.0 cm is now used to produce an image that is half the height of the object. (i) State the nature of all images formed by a diverging lens. [1] (ii) Show that the position of the object is at the focus of the lens. [2] (iii) Construct a scaled ray diagram to show the situation described in (b)(ii). [2] diverging lens f f (Option C continues on the following page) 24 2224 6709 (Option C, question 12 continued) (c) A converging lens and a diverging lens are combined to form a virtual image of a distant object. The focal point of the converging lens and the focal point of the diverging lens coincide. The diagram shows two rays from the distant object and the formation of the intermediate image I ′ by the converging lens. Construct two other rays to show that the final image is upright (erect). [2] converging lens diverging lens fe I′ fe fo (Option C continues on the following page) 25 2224 6709 (Option C continued)"
+    },
+    {
+      "id": "p3-2024m-tz2-q13",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 13,
+        "page": 26,
+        "marks": 5
+      },
+      "topic": "imaging",
+      "subtopic": "望远镜放大率与反射镜结构",
+      "syllabus": "C.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "C",
+      "stem": "",
+      "summary": "由物镜焦距与月球张角求目镜焦距，并说明反射望远镜色差小及牛顿、卡塞格林光路差异。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q13-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q13-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q13-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q13-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "折射望远镜",
+        "角放大率",
+        "反射望远镜",
+        "色差",
+        "卡塞格林光路"
+      ],
+      "covers": [
+        "imaging-instruments"
+      ],
+      "diagnostics": {},
+      "raw_text": "13. (a) The focal length of the objective lens of a refracting telescope is 1.1 m. The telescope is used to observe the Moon. The image observed subtends an angle of 0.34 rad. The following data are available: Distance to the Moon: 380 000 km Diameter of the Moon: 3500 km Calculate, in mm, the focal length of the eye piece. [2] (b) Large optical telescopes are usually reflecting telescopes. (i) State one example of how large reflecting telescopes have led to scientific discoveries. [1] (ii) Outline why chromatic aberration is less significant in reflecting telescopes than in refracting telescopes. [1] (iii) Distinguish between the paths of the light rays in Newtonian mounting and Cassegrain mounting telescopes. [1] (Option C continues on page 27) Please do not write on this page. Answers written on this page will not be marked. 26 2224 6709 27 2224 6709 (Option C continued)"
+    },
+    {
+      "id": "p3-2024m-tz2-q14",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 14,
+        "page": 28,
+        "marks": 4
+      },
+      "topic": "imaging",
+      "subtopic": "光纤色散与脉冲展宽",
+      "syllabus": "C.3",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "C",
+      "stem": "",
+      "summary": "说明色散对光纤中光传输的影响，并由折射率差异与光纤长度求最短接收脉冲宽度。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q14-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q14-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q14-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "光纤",
+        "色散",
+        "脉冲展宽",
+        "折射率"
+      ],
+      "covers": [
+        "imaging-optics"
+      ],
+      "diagnostics": {},
+      "raw_text": "14. (a) Outline how dispersion affects the transmission of light in an optic fibre. [1] (b) The glass in a 10 km optic fibre has a refractive index that varies between 1.45298 to 1.45264. A pulse of duration 1.0 ns is transmitted through this optic fibre. Determine the minimum received pulse duration. [3] (Option C continues on the following page) 28 2224 6709 (Option C continued)"
+    },
+    {
+      "id": "p3-2024m-tz2-q15",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 15,
+        "page": 29,
+        "marks": 6
+      },
+      "topic": "imaging",
+      "subtopic": "X射线衰减与图像对比度",
+      "syllabus": "C.4",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "C",
+      "stem": "The linear absorption coefficients μ20 and μ100 for bone and muscle are shown for two incident X-ray energies of 20 keV and 100 keV. μ20 / c",
+      "summary": "比较20与100 keV X射线对比度，求1mm骨及双层肌骨强度比并作衰减图。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q15-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q15-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q15-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q15-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "X射线衰减",
+        "对比度",
+        "半价层",
+        "吸收系数",
+        "指数衰减"
+      ],
+      "covers": [
+        "imaging-techniques"
+      ],
+      "diagnostics": {},
+      "raw_text": "15. The linear absorption coefficients μ20 and μ100 for bone and muscle are shown for two incident X-ray energies of 20 keV and 100 keV. μ20 / cm-1 μ100 / cm-1 bone 7.2 0.24 muscle 0.96 0.21 (a) Discuss, with reference to the contrast in the final image, the difference between the use of 20 keV or 100 keV X-rays. [2] (b) Show that the intensity of the 20 keV X-rays is halved when travelling through 1 mm of bone. [1] (Option C continues on the following page) 29 2224 6709 (Option C, question 15 continued) (c) A 100 keV X-ray beam goes through 2 cm of muscle and then 2 cm of bone. The intensity after passing through both layers is I. (i) Calculate the intensity ratio I I0 . [2] 2 cm 2 cm I0 I (ii) Draw the variation in intensity of the beam with layer depth. [1] I0 muscle layer bone layer intensity depth (Option C continues on the following page) 30 2224 6709 (Option C continued)"
+    },
+    {
+      "id": "p3-2024m-tz2-q16",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 16,
+        "page": 31,
+        "marks": 4
+      },
+      "topic": "imaging",
+      "subtopic": "超声成像频率选择与耦合",
+      "syllabus": "C.4",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "C",
+      "stem": "Ultrasound imaging is usually performed at frequencies in the range of 2–20 MHz.",
+      "summary": "解释深部选2.5 MHz、浅表选15 MHz原因，并说明耦合剂匹配声阻抗的作用。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q16-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q16-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q16-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "超声成像",
+        "分辨率",
+        "衰减",
+        "声阻抗匹配",
+        "耦合剂"
+      ],
+      "covers": [
+        "imaging-techniques"
+      ],
+      "diagnostics": {},
+      "raw_text": "16. Ultrasound imaging is usually performed at frequencies in the range of 2–20 MHz. (a) Outline why frequencies of 2.5 MHz are used to image structures deep in the body while frequencies of 15 MHz are used for structures close to the skin. [2] (b) Explain the use of gel in ultrasound imaging. [2] End of Option C 31 2224 6709 Option D — Astrophysics"
+    },
+    {
+      "id": "p3-2024m-tz2-q17",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 17,
+        "page": 32,
+        "marks": 6
+      },
+      "topic": "astrophysics",
+      "subtopic": "太阳光谱、行星轨道与核合成",
+      "syllabus": "D.1/D.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "D",
+      "stem": "Over 60 elements, apart from hydrogen, have been identified in the composition of the Sun.",
+      "summary": "说明太阳元素光谱鉴定，用维恩定律求峰值波长，比较行星与彗星轨道并概述重元素形成。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q17-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q17-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q17-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 1
+        },
+        {
+          "label": "(d)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "太阳光谱",
+        "维恩位移定律",
+        "行星与彗星",
+        "核合成",
+        "重元素"
+      ],
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {},
+      "raw_text": "17. Over 60 elements, apart from hydrogen, have been identified in the composition of the Sun. (a) Explain how elements present in the Sun are identified. [2] (b) The temperature of the surface of the Sun is 5780 K. Calculate, in nm, λmax for the spectrum of the Sun. [1] (c) Planets and comets orbit the Sun. Distinguish, with reference to their orbits, between planets and comets. [1] (d) Elements heavier than hydrogen and helium exist in the universe. Outline how these heavier elements were formed. [2] (Option D continues on the following page) 32 2224 6709 (Option D continued)"
+    },
+    {
+      "id": "p3-2024m-tz2-q18",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 18,
+        "page": 33,
+        "marks": 13
+      },
+      "topic": "astrophysics",
+      "subtopic": "双星、赫罗图与Ia型超新星",
+      "syllabus": "D.1/D.2/D.3",
+      "difficulty": 5,
+      "type": "structured",
+      "option": "D",
+      "stem": "Alpha Centauri A and B form the closest binary star system to the Earth. This binary star system is the third brightest stellar object in th",
+      "summary": "求半人马αA的距离、亮度与质量，画赫罗图演化路径，比较主序寿命并联系Ia超新星。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q18-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q18-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q18-p3.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q18-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q18-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 5
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        },
+        {
+          "label": "(d)",
+          "marks": 4
+        }
+      ],
+      "tags": [
+        "视差",
+        "视亮度",
+        "质光关系",
+        "赫罗图",
+        "Ia型超新星"
+      ],
+      "covers": [
+        "astro-stars",
+        "astro-cosmology"
+      ],
+      "diagnostics": {},
+      "raw_text": "18. Alpha Centauri A and B form the closest binary star system to the Earth. This binary star system is the third brightest stellar object in the night sky. (a) Arcturus is the fourth brightest star in the night sky. Its apparent brightness is slightly greater than that of the star Alpha Centauri A. Outline why the binary star system Alpha Centauri appears brighter than Arcturus. [1] (b) Alpha Centauri A is a main sequence star. The following data are available: Parallax angle of Alpha Centauri A = 0.76 arcsec Luminosity of Alpha Centauri A = 5.7 × 1026 W Luminosity of the Sun L = 3.8 × 1026 W (i) Show that the distance from Alpha Centauri A to our solar system is about 4 × 1016 m. [2] (ii) Calculate the apparent brightness of Alpha Centauri A. [1] (iii) Show that the mass of Alpha Centauri A is 1.1 M, where M is the mass of the Sun. [2] (Option D continues on the following page) 33 2224 6709 (Option D, question 18 continued) (c) On the Hertzsprung-Russell (HR) diagram, (i) plot, with an X, the position of Alpha Centauri A; [1] (ii) draw the most likely future evolutionary path of Alpha Centauri A, labelling the two main regions of this path. [2] 40 000 106 104 102 100 10−2 10−4 20 000 10 000 5000 2500 L L star  temperature / K Sun (d) Proxima Centauri is a main sequence star with a mass of 0.12 M. Compare the times for which Proxima Centauri and Alpha Centauri A are main sequence stars. [2] (Option D continues on the following page) 34 2224 6709 (Option D, question 18 c"
+    },
+    {
+      "id": "p3-2024m-tz2-q19",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 19,
+        "page": 36,
+        "marks": 5
+      },
+      "topic": "astrophysics",
+      "subtopic": "宇宙微波背景与大爆炸证据",
+      "syllabus": "D.3",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "D",
+      "stem": "Cosmic microwave background (CMB) radiation was discovered more than 50 years ago.",
+      "summary": "说明CMB辐射的特征及其对大爆炸模型的意义，再举出并解释另一条大爆炸证据。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q19-p1.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q19-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "宇宙微波背景",
+        "大爆炸",
+        "红移",
+        "轻元素丰度"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ],
+      "diagnostics": {},
+      "raw_text": "19. Cosmic microwave background (CMB) radiation was discovered more than 50 years ago. (a) State one characteristic of CMB radiation. [1] (b) Outline the significance of CMB radiation in relation to the Big Bang model. [2] (c) State and explain one additional piece of evidence for the Big Bang model. [2]"
+    },
+    {
+      "id": "p3-2024m-tz2-q20",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 20,
+        "page": 36,
+        "marks": 0
+      },
+      "topic": "astrophysics",
+      "subtopic": "红移与宇宙尺度因子",
+      "syllabus": "D.3",
+      "difficulty": 2,
+      "type": "structured",
+      "option": "D",
+      "stem": "Quasars are bright celestial objects which show very large red-shifts. Show that the light from a quasar with a red-shift of 7.5 was emitted",
+      "summary": "利用红移与尺度因子的关系，证明红移7.5的类星体发光时宇宙约为当前大小的12%。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q20-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz2-q20-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q20-ms-p1.png"
+        }
+      ],
+      "parts": [],
+      "tags": [
+        "红移",
+        "尺度因子",
+        "类星体",
+        "宇宙膨胀"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ],
+      "diagnostics": {},
+      "raw_text": "20. Quasars are bright celestial objects which show very large red-shifts. Show that the light from a quasar with a red-shift of 7.5 was emitted when the universe was about 12 % of its current size. [2] (Option D continues on the following page) 36 2224 6709 (Option D continued)"
+    },
+    {
+      "id": "p3-2024m-tz2-q21",
+      "source": {
+        "session": "p3-2024m-tz2",
+        "paper": "Paper 3 (HL)",
+        "question": 21,
+        "page": 37,
+        "marks": 4
+      },
+      "topic": "astrophysics",
+      "subtopic": "宇宙命运模型与暗能量",
+      "syllabus": "D.3",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "D",
+      "stem": "The graph shows possible models for the fate of the universe. D C B A cosmic scale factor (R) time now",
+      "summary": "由宇宙尺度因子演化图判断B线对应临界密度，并指出暗能量对应加速膨胀的D线。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q21-p1.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz2-q21-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "临界密度",
+        "暗能量",
+        "宇宙命运",
+        "加速膨胀"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ],
+      "diagnostics": {},
+      "raw_text": "21. The graph shows possible models for the fate of the universe. D C B A cosmic scale factor (R) time now (a) Comment on the value of the density of the universe for line B. [2] (b) State and explain which line is related to the concept of dark energy. [2] End of Option D Disclaimer: Content used in IB assessments is taken from authentic, third-party sources. The views expressed within them belong to their individual authors and/or publishers and do not necessarily reflect the views of the IB. References: 21. NASA/WMAP Science Team. Available at: https://map.gsfc.nasa.gov/media/990350/990350b.jpg. Source adapted. All other texts, graphics and illustrations © International Baccalaureate Organization 2024"
+    }
+  ]
+}

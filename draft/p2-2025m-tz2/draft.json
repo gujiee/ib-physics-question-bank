@@ -1,0 +1,420 @@
+{
+ "source_pdf": "HL202505(2)-TZ2.pdf",
+ "ms_pdf": "2025m-p2-TZ2.pdf",
+ "session": "p2-2025m-tz2",
+ "label": "2025 年 5 月 · Paper 2 HL · TZ2",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 3,
+   "end_page": 5,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q01-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q01-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q01-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 8,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 6
+    }
+   ],
+   "stem": "1. A cart X of mass 3.0 kg moving at 6.0 m s-1 collides with a stationary cart Y of mass 6.0 kg. A spring is attached to X as shown. spring 6.0 m s−1 Y X The graph shows the velocities of X and Y before, during and after the collision. 0 2 −2 4 6 10 20 30 40 50 60 v / m s−1 duration of collision t / ms The collision lasted for 40 ms.",
+   "raw_text": "1.\nA cart X of mass 3.0 kg moving at 6.0 m s-1 collides with a stationary cart Y of mass 6.0 kg.\nA spring is attached to X as shown.\nspring\n6.0 m s−1\nY\nX\nThe graph shows the velocities of X and Y before, during and after the collision.\n0\n2\n−2\n4\n6\n10\n20\n30\n40\n50\n60\nv / m s−1\nduration of collision\nt / ms\nThe collision lasted for 40 ms.\n(a)\nShow that the collision is elastic.\n[2]\n(This question continues on the following page)\n3\n2225   6715\n(Question 1 continued)\n(b)\nDetermine\n(i)\nthe magnitude of the average force exerted on Y,\n[2]\n(ii)\nthe average power delivered to Y,\n[2]\n(iii)\nthe elastic energy stored in the spring at t = 30 ms.\n[2]\n4\n2225   6715"
+  },
+  {
+   "number": 2,
+   "page": 5,
+   "end_page": 9,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q02-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q02-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q02-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q02-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q02-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 10,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 4
+    },
+    {
+     "label": "(d)",
+     "marks": 2
+    }
+   ],
+   "stem": "2.",
+   "raw_text": "2.\n(a)\nDescribe the mechanism of heat transfer by conduction.\n[2]\nThe diagram shows a wall separating the inside of a room from the outside. The temperature\nof the room is kept constant by a heater.\nwall area 18 m2\nwall\noutside\n13 °C\ninside\n22 °C\n0.25 m\nThe following data are available:\nThickness of wall = 0.25 m\nArea of wall = 18 m2\nThermal conductivity of wall = 1.3 W m-1 K-1\nConstant room temperature = 22 °C\nConstant outside temperature = 13 °C\n(This question continues on the following page)\n5\n2225   6715\n(Question 2 continued)\n(b)\nEstimate the rate at which thermal energy leaves the room through the wall giving the\nanswer with an appropriate unit.\n[2]\n(This question continues on the following page)\n6\n2225   6715\n(Question 2 continued)\n(c)\nAt night the outside temperature falls below 13 °C. The heater is turned off at time t = 0.\nThe graph shows the variation with time t of the temperature T of the room.\n0\n20\n40\n60\n80\n100\n120\n0\n5\n10\n15\n20\n25\nT / °C\nt / min\n(i)\nOutline why the magnitude of the gradient of the graph decreases.\n[1]\n(ii)\nThe pressure and volume of the air in the room remain constant but the number\nof molecules has increased. Determine the percentage increase in the number of\nmolecules of air in the room between t = 0 and t = 120 min.\n[3]\n(This question continues on the following page)\n7\n2225   6715\n(Question 2 continued)\n(d)\nDiscuss how the second law of thermodynamics applies to the situation of the room\ncooling down.\n[2]\n8\n2225   6715"
+  },
+  {
+   "number": 3,
+   "page": 9,
+   "end_page": 11,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q03-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q03-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q03-ms-p1.png",
+     "w": 1721,
+     "h": 985
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 0
+    },
+    {
+     "label": "(c)",
+     "marks": 1
+    }
+   ],
+   "stem": "3. Two oppositely charged parallel plates are a distance 8.0 cm apart. The potential difference between the plates is 120 V. An alpha particle is placed on the positively charged plate and released from rest. Gravity is ignored. 120 V 8.0 cm",
+   "raw_text": "3.\nTwo oppositely charged parallel plates are a distance 8.0 cm apart. The potential difference\nbetween the plates is 120 V. An alpha particle is placed on the positively charged plate and\nreleased from rest. Gravity is ignored.\n120 V\n8.0 cm\n(a)\nCalculate the electric field between the plates.\n[1]\n(b)\n(i)\nShow that the acceleration of the alpha particle is about 7 × 1010 m s-2.\n[2]\n(ii)\nCalculate the time taken for the alpha particle to reach the negative plate.\n[2]\n(iii)\nState, in eV, the kinetic energy of the alpha particle when it arrives at the\nnegative plate.\n[1]\n(This question continues on the following page)\n9\n2225   6715\n(Question 3 continued)\n(c)\nA magnetic field directed into the plane of the page is now established between the\nplates. An alpha particle enters the region between the plates with a horizontal speed\nof 5.0 × 105 m s-1. The particle is not deflected.\nCalculate the magnitude of the magnetic field.\n[2]\n(d)\nThe alpha particle in (c) is replaced by an electron. The electron enters the region\nbetween the plates with the same velocity as the alpha particle.\nDraw, on the diagram, the path of the electron.\n[1]\nelectron\n10\n2225   6715"
+  },
+  {
+   "number": 4,
+   "page": 11,
+   "end_page": 13,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q04-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q04-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q04-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 1
+    },
+    {
+     "label": "(d)",
+     "marks": 3
+    }
+   ],
+   "stem": "4. Two sources of light produce an interference pattern on a screen.",
+   "raw_text": "4.\nTwo sources of light produce an interference pattern on a screen.\n(a)\nExplain why the two sources need to be coherent for the interference pattern to\nbe observed.\n[2]\n(b)\nLight of wavelength 720 nm is incident on two narrow slits that are separated by\n0.12 mm. An interference pattern is observed on a screen. P1 and P2 are the points of\ndestructive interference closest to the central maximum M.\nlight\nscreen\nP1\nP2\nM\n(i)\nCalculate, in radians, the angular separation ϕ  of P1 and P2.\n[2]\n(ii)\nSuggest how energy conservation is consistent with the fact that the energy at\nP1 and P2 is zero.\n[1]\n(This question continues on the following page)\n11\n2225   6715\n(Question 4 continued)\nA beam of light containing all wavelengths in the range [550 nm, 650 nm] is incident normally\non a diffraction grating. The grating has 580 lines per mm. A diffraction pattern is observed on\na screen as shown.\nlight\ndiffraction\ngrating\nscreen\nM\n(c)\nOutline why the interference at M is constructive.\n[1]\n(d)\nDetermine the largest order of the diffraction pattern in which all the wavelengths in the\nincident beam are present.\n[3]\n12\n2225   6715"
+  },
+  {
+   "number": 5,
+   "page": 13,
+   "end_page": 15,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q05-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q05-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q05-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 8,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 4
+    }
+   ],
+   "stem": "5.",
+   "raw_text": "5.\n(a)\nOutline why Compton scattering offers better evidence for the particle nature of light\nthan the photoelectric effect.\n[2]\nA photon of wavelength 6.40 × 10-12 m and energy 0.194 MeV is incident on an\nelectron at rest. The photon scatters at an angle θ  with wavelength 7.47 × 10-12 m.\nThe electron recoils.\nincident photon\nelectron at rest\nscattered photon\nrecoiling electron\nθ\n(b)\nOutline why the wavelength of the scattered photon is longer than that of the\nincident photon.\n[2]\n(c)\n(i)\nShow that the energy of the scattered photon is about 0.17 MeV.\n[1]\n(This question continues on the following page)\n13\n2225   6715\n(Question 5 continued)\n(ii)\nCalculate the kinetic energy of the recoiling electron.\n[1]\n(iii)\nFor an electron, h\nm c\ne\nO\n3\n2 43\n10 12\n.\nm. Determine θ.\n[2]\n14\n2225   6715"
+  },
+  {
+   "number": 6,
+   "page": 15,
+   "end_page": 17,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q06-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q06-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q06-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    }
+   ],
+   "stem": "6. Spacecraft S leaves Earth with speed 0.60c on the way to a planet P. As measured by Earth, P is at a distance of 30 ly from Earth. The diagram shows the spacetime axes of Earth (x, ct) and of S (x', ct' ). 20 0 0 40 60 80 100 120 140 x / ly 20 40 60 80 100 120 140 ct / ly ct  x (This question continues on the following page) 15 2225 6715 (Question 6 continued)",
+   "raw_text": "6.\nSpacecraft S leaves Earth with speed 0.60c on the way to a planet P. As measured by Earth,\nP is at a distance of 30 ly from Earth. The diagram shows the spacetime axes of Earth (x, ct)\nand of S (x', ct' ).\n20\n0\n0\n40\n60\n80\n100\n120\n140\nx / ly\n20\n40\n60\n80\n100\n120\n140\nct / ly\nct \nx\n(This question continues on the following page)\n15\n2225   6715\n(Question 6 continued)\n(a)\nS arrives at P after 50 years according to Earth. Calculate the time at which S arrives at\nP according to S clocks.\n[2]\n(b)\nWhen S arrives at P, S sends a radio signal back to Earth.\n(i)\nDraw, on the spacetime diagram, the world line of the signal from when it is\nemitted until it is received on Earth.\n[1]\n(ii)\nDetermine, using the spacetime diagram or otherwise, the time of travel of the\nsignal according to S.\n[3]\n16\n2225   6715"
+  },
+  {
+   "number": 7,
+   "page": 17,
+   "end_page": 21,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q07-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q07-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q07-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q07-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q07-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 20,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 5
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 0
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    },
+    {
+     "label": "(d)",
+     "marks": 7
+    }
+   ],
+   "stem": "7. The following data are available for the Sun when it entered the main sequence. Mass = 2.0 × 1030 kg Radius = 7.0 × 108 m Surface temperature = 5800 K Core temperature = 1.5 × 107 K Core density = 1.6 × 105 kg m-3",
+   "raw_text": "7.\nThe following data are available for the Sun when it entered the main sequence.\nMass = 2.0 × 1030 kg\nRadius = 7.0 × 108 m\nSurface temperature = 5800 K\nCore temperature = 1.5 × 107 K\nCore density = 1.6 × 105 kg m-3\n(a)\n(i)\nState and explain which of the above features make nuclear fusion in the\nSun possible.\n[3]\n(ii)\nOutline how the Sun maintains its equilibrium state.\n[2]\n(This question continues on the following page)\n17\n2225   6715\n(Question 7 continued)\n(b)\nThe following sequence of nuclear fusion reactions takes place in the Sun.\nStage\nH\nH\nH\ne\nStage\nH\nH\nHe\nStage\n1\n2\n3\n1\n1\n1\n1\n1\n2\n1\n0\n0\n0\n1\n1\n1\n2\n2\n3\n0\n0\n2\n:\n:\n:\n1\n1\n1\n1\n1\n1\nü\ní\n3\n2\n3\n2\n4\n1\n1\nHe\nHe\nHe\n2\nH\n1\n1\nThe nuclear mass of 1\n1H is 1.007276 u and that of 1\n2H is 2.013550 u. Estimate the\nenergy released in stage 1 of these reactions.\n[2]\n(This question continues on the following page)\n18\n2225   6715\n(Question 7 continued)\n(c)\nThe Sun will leave the main sequence when it has converted 10 % of its hydrogen\nmass into helium. The total energy released in the reactions in (b) is 4.3 × 10-12 J.\nThe current luminosity of the Sun is 3.8 × 1026 W. When the Sun entered the main\nsequence its hydrogen mass was 1.5 × 1030 kg.\n(i)\nShow that the Sun will stay on the main sequence for about 8 × 109 years.\n[3]\n(ii)\nState one assumption that was made in getting the answer to (c)(i).\n[1]\n(iii)\nEstimate the total mass lost by the Sun in this time.\n[2]\n(d)\nThe surface temperature of the Sun is 5800 K. Determine the peak wavelength in the\nSun’s spectrum.\n[2]\n(This question continues on the following page)\n19\n2225   6715\n(Question 7 continued)\n(e)\nThe Sun rotates about its axis. P is a point on the Sun’s equator.\nto Earth\nP\nR\nA particular spectral line of hydrogen from a laboratory source has wavelength\n656.2797 nm. The same spectral line emitted from P has wavelength 656.2753 nm\nwhen measured on Earth.\n(i)\nExplain this observation.\n[2]\n(ii)\nCalculate the period of revolution of the Sun.\n[3]\n20\n2225   6715"
+  },
+  {
+   "number": 8,
+   "page": 21,
+   "end_page": 25,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q08-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q08-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q08-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q08-p4.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz2-q08-p5.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz2-q08-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 20,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(a)",
+     "marks": 0
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    },
+    {
+     "label": "(c)",
+     "marks": 6
+    },
+    {
+     "label": "(c)",
+     "marks": 0
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    },
+    {
+     "label": "(d)",
+     "marks": 2
+    }
+   ],
+   "stem": "8.",
+   "raw_text": "8.\n(a)\nA cylindrical spacecraft of cross-sectional area S moves with velocity v. The spacecraft\nenters a region of dust of density r. All the dust that comes into contact with the\nforward cross-sectional area of the spacecraft sticks to the spacecraft increasing its mass.\ndust\nspacecraft\nv\nS\n(i)\nShow that in time ∆t the mass of the spacecraft will increase by an amount rSv∆t.\n[1]\n(ii)\nDeduce that the spacecraft will experience a drag force rSv 2 opposite to its velocity. [2]\n(This question continues on the following page)\n21\n2225   6715\n(Question 8 continued)\n(b)\nA satellite of mass m is in a circular orbit of radius r around Earth. Earth has mass M.\n(i)\nShow that the total energy of the satellite is given by E\nGMm\nr\nT O 3\n2\n.\n[2]\n(ii)\nThe satellite experiences a drag force due to the atmosphere of Earth.\nWith reference to the results in (a) and (b)(i), state and explain the likely\nfate of this satellite.\n[4]\n(This question continues on the following page)\n22\n2225   6715\n(Question 8 continued)\n(c)\nThe graph shows the variation with time of the height of the International Space Station\n(ISS) during a 30-day period.\nheight / km\ntime / days\n416.0\n0\n5\n10\n15\n20\n25\n30\n416.5\n417.0\n417.5\n418.0\n418.5\n419.0\nThe following data are available:\nMass of Earth = 5.98 × 1024 kg\nMass of the ISS = 4.20 × 105 kg\nRadius of the Earth = 6.38 × 106 m\nFor the 30-day period indicated in the graph the loss of total energy of the ISS\nis 4.5 × 109 J.\n(i)\nCalculate the average rate at which the energy of the ISS is being dissipated.\n[2]\n(This question continues on the following page)\n23\n2225   6715\n(Question 8 continued)\n(ii)\nShow, using the average height during the 30-day period, that the speed of the\nISS is about 8 × 103 m s-1.\n[2]\n(iii)\nEstimate the increase in the temperature of the ISS assuming all the lost energy\nwent into thermal energy of the ISS. Take the specific heat capacity of the ISS to\nbe 500 J kg-1 K-1.\n[2]\n(iv)\nEstimate, using the answers to (c)(i) and (c)(ii), the average drag force that acted\non the ISS.\n[3]\n(This question continues on the following page)\n24\n2225   6715\n(Question 8 continued)\n(d)\nAt the end of the 30-day period, rockets are fired to bring the ISS back to its initial\nheight. The energy density of liquid hydrogen rocket fuel is 8.5 × 103 MJ m-3.\nEstimate the volume of fuel needed.\n[2]"
+  }
+ ]
+}

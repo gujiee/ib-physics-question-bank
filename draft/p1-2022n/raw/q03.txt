@@ -1,0 +1,14 @@
+PAGE 3
+
+3.
+Two forces, F and G, act on a system.
+G
+F
+F is reversed in direction and G is halved.
+Which vector correctly represents the new resultant force?
+A.
+B.
+C.
+D.
+
+FIGURES: [q03-fig1.png, q03-fig2.png, q03-fig3.png, q03-fig4.png, q03-fig5.png]

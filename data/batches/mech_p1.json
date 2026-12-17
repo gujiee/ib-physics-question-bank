@@ -1,0 +1,416 @@
+{
+  "note": "力学扩充批次：2023N / 2023M / 2022N / 2019N 四份 TZ1 Paper 1，答案均已与对应 markscheme 核对并与物理推导一致。questions 为新题，patches 为对已有题目的字段补充。",
+  "questions": [
+    {
+      "id": "p1-2022n-q01",
+      "source": { "session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 1, "page": 3, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "牛顿的定义与力的单位",
+      "syllabus": "2.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "What is the definition of the SI unit of force?",
+      "options": {
+        "A": "The force required to accelerate, in the direction of the force, a mass of $1\\,\\mathrm{kg}$ at $1\\,\\mathrm{m\\,s^{-2}}$",
+        "B": "The force required to accelerate, in the direction of the force, a mass at $1\\,\\mathrm{m\\,s^{-2}}$",
+        "C": "The weight of a mass of $0.1\\,\\mathrm{kg}$",
+        "D": "The change in momentum per second"
+      },
+      "answer": "A",
+      "explanation": "1 N 的定义是“使 1 kg 的质量沿力的方向产生 1 m s⁻² 加速度所需的力”。B 漏掉了“1 kg”这个关键条件；C 是巧合陷阱（0.1 kg 的重量约 0.98 N，接近但不等于 1 N）；D 是牛顿第二定律的表述 F = Δp/Δt，它描述的是规律，不是单位的定义。",
+      "covers": ["newton-laws"],
+      "diagnostics": {
+        "B": { "gap": "newton-laws", "why": "定义里必须同时指定质量 1 kg 和加速度 1 m s⁻²，漏掉质量就没有确定的力。" },
+        "C": { "why": "把“重量”当成了力的单位定义：0.1 kg 的重量约 0.98 N，只是接近 1 N。", "gap": "newton-laws" },
+        "D": { "gap": "momentum", "why": "Δp/Δt = F 是牛顿第二定律，说明合力等于动量变化率，不是对 1 N 的定义。" }
+      },
+      "tags": ["definition", "unit"]
+    },
+    {
+      "id": "p1-2023m-q03",
+      "source": { "session": "p1-2023m", "paper": "Paper 1 (HL)", "question": 3, "page": 4, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "圆周运动的位移与路程",
+      "syllabus": "6.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "A car travels on a circular track of radius $R$. It moves clockwise from the highest point X to the leftmost point Y. What is the magnitude of the displacement from X to Y?",
+      "options": {
+        "A": "$\\dfrac{3\\pi R}{2}$",
+        "B": "$\\dfrac{\\pi R}{2}$",
+        "C": "$R\\sqrt{2}$",
+        "D": "$R$"
+      },
+      "answer": "C",
+      "explanation": "位移只看起点和终点的直线距离。X 在最高点、Y 在最左点，两条半径互相垂直，所以弦长 XY = √(R² + R²) = √2 R。3πR/2 是走过的路程（3/4 个圆周），不是位移；πR/2 是 1/4 个圆周的路程。",
+      "covers": ["circular"],
+      "diagnostics": {
+        "A": { "gap": "circular", "why": "把位移当成了路程：从最高点到最左点确实走了 3/4 个圆周，但位移是直线距离。" },
+        "B": { "gap": "circular", "why": "把 1/4 个圆周的路程 πR/2 当成了位移。" },
+        "D": { "gap": "circular", "why": "把半径当成了两点间距离，忽略了弦长 √2 R。" }
+      },
+      "tags": ["displacement", "geometry"]
+    },
+    {
+      "id": "p1-2023n-q04",
+      "source": { "session": "p1-2023n", "paper": "Paper 1 (HL)", "question": 4, "page": 4, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "整体法与牛顿第三定律",
+      "syllabus": "2.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Two blocks of masses $m$ and $M$ are in contact on a frictionless horizontal surface. A horizontal force $F$ is applied to the block of mass $m$, and the two blocks move together with acceleration $a$. What is the magnitude of the force that the block of mass $M$ exerts on the block of mass $m$?",
+      "options": {
+        "A": "$ma$",
+        "B": "$Ma$",
+        "C": "$(M+m)a$",
+        "D": "$\\dfrac{m}{M+m}a$"
+      },
+      "answer": "B",
+      "explanation": "对 M 单独列牛顿第二定律：M 在水平方向只受 m 对它的推力 F′，所以 F′ = Ma。由牛顿第三定律，M 对 m 的力大小也是 Ma。A 的错误在于对 m 列式时漏掉了外力 F（m 受的是 F 与 F′ 的合力）。",
+      "covers": ["newton-laws"],
+      "diagnostics": {
+        "A": { "gap": "newton-laws", "why": "对 m 用 F=ma 时只用了 a，忘了 m 还受到外力 F，m 的合力不是 ma 这么简单。" },
+        "C": { "gap": "newton-laws", "why": "把施加的外力 F 直接当成了两木块之间的相互作用力。" },
+        "D": { "gap": "newton-laws", "why": "把加速度公式 a = F/(M+m) 里的系数误当成力的大小了。" }
+      },
+      "tags": ["newton-third-law", "system"]
+    },
+    {
+      "id": "p1-2019n2-q22",
+      "source": { "session": "p1-2019n2", "paper": "Paper 1 (HL)", "question": 22, "page": 13, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "匀变速公式的适用条件",
+      "syllabus": "2.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "The equations of motion for uniform acceleration",
+      "options": {
+        "A": "apply to all accelerations.",
+        "B": "cannot be proved mathematically.",
+        "C": "relate force to other quantities in mechanics.",
+        "D": "were developed through observing the natural world."
+      },
+      "answer": "D",
+      "explanation": "匀变速公式是伽利略等人从落体、斜面等实验观察中总结出来的经验规律（D）。A 错在这些公式只在加速度恒定时成立；B 错在它们可以由 a = Δv/Δt 与 v–t 图面积严格推导；C 描述的是牛顿第二定律（F=ma）而不是运动学公式。",
+      "covers": ["kin-equations"],
+      "diagnostics": {
+        "A": { "gap": "kin-equations", "why": "匀变速公式的前提是加速度恒定，加速度变化时必须改用图像或微积分方法。" },
+        "B": { "gap": "kin-equations", "why": "这些公式可以由加速度定义与 v–t 图面积推导出来，并非无法证明。" },
+        "C": { "gap": "newton-laws", "why": "把运动学公式与牛顿第二定律混淆了：联系力与运动的是 F=ma。" }
+      },
+      "tags": ["nature-of-science", "kinematics"]
+    },
+    {
+      "id": "p1-2019n2-q04",
+      "source": { "session": "p1-2019n2", "paper": "Paper 1 (HL)", "question": 4, "page": 4, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "抛体运动的求解条件",
+      "syllabus": "2.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "An object is thrown from a cliff at an angle to the horizontal. The ground below the cliff is horizontal. Three quantities are known about this motion: I. the horizontal component of the initial velocity; II. the initial angle between the velocity and the horizontal; III. the height of the cliff. Which quantities must be known in order to determine the horizontal distance from the point of projection to the point where the object hits the ground?",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "explanation": "水平距离 = 水平速度 × 飞行时间。I 直接给出水平速度；飞行时间由竖直方向的位移（III，峭壁高度）和竖直初速度共同决定，而竖直初速度需要由 I 和 II 一起算出（v竖直 = v水平 tanθ）。因此三个量都要用上。",
+      "covers": ["projectile"],
+      "diagnostics": {
+        "A": { "gap": "projectile", "why": "漏掉高度就算不出落地时间：竖直位移决定了物体要飞多久。" },
+        "B": { "gap": "projectile", "why": "只有水平分量和高度，得不到竖直初速度，飞行时间仍然无法确定。" },
+        "C": { "gap": "projectile", "why": "缺少水平分量，即使求出飞行时间也算不出水平距离。" }
+      },
+      "tags": ["projectile", "decomposition"]
+    },
+    {
+      "id": "p1-2023m-q04",
+      "source": { "session": "p1-2023m", "paper": "Paper 1 (HL)", "question": 4, "page": 5, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "动量变化的方向性",
+      "syllabus": "2.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A stone of mass $m$ is projected vertically upwards with speed $u$ from the top of a cliff. The speed of the stone when it is just about to hit the ground is $v$. What is the magnitude of the change in momentum of the stone?",
+      "options": {
+        "A": "$m\\dfrac{v+u}{2}$",
+        "B": "$m\\dfrac{v-u}{2}$",
+        "C": "$m(v+u)$",
+        "D": "$m(v-u)$"
+      },
+      "answer": "C",
+      "explanation": "动量是矢量。取向上为正：初动量 = +mu，末动量 = −mv，所以动量变化 = −mv − mu，大小是 m(v+u)。D 是只把速率相减、忘了方向相反；A、B 又额外除以 2，属于把“平均动量”当成了动量变化。",
+      "covers": ["momentum"],
+      "diagnostics": {
+        "A": { "gap": "momentum", "why": "把动量变化算成了平均动量，而且没有考虑初末方向相反。" },
+        "B": { "gap": "momentum", "why": "既除以 2，又用速率差代替了速度差。" },
+        "D": { "gap": "momentum", "why": "动量是矢量：抛出时向上、落地时向下，大小应当相加而不是相减。" }
+      },
+      "tags": ["momentum", "vector"]
+    },
+    {
+      "id": "p1-2023m-q06",
+      "source": { "session": "p1-2023m", "paper": "Paper 1 (HL)", "question": 6, "page": 7, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "圆周运动的受力分解",
+      "syllabus": "6.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A ball attached to a string rotates with constant speed in a horizontal circle. The string is attached to the ceiling and makes an angle $\\theta$ with the vertical. The tension in the string is $T$. What is correct about the horizontal component and the vertical component of the net force on the ball?",
+      "options": {
+        "A": "Horizontal $T\\cos\\theta$; vertical $T\\sin\\theta$",
+        "B": "Horizontal $T\\sin\\theta$; vertical $T\\cos\\theta$",
+        "C": "Horizontal $T\\cos\\theta$; vertical zero",
+        "D": "Horizontal $T\\sin\\theta$; vertical zero"
+      },
+      "answer": "D",
+      "explanation": "θ 是绳与竖直方向的夹角，所以张力的水平分量是 T sinθ、竖直分量是 T cosθ。球在同一水平面内做匀速圆周运动，竖直方向没有加速度，竖直合力为零（T cosθ 与重力平衡），全部水平分量提供向心力。",
+      "covers": ["circular"],
+      "diagnostics": {
+        "A": { "gap": "circular", "why": "θ 是与竖直方向的夹角，水平分量应为 T sinθ；竖直方向也不可能有净力。" },
+        "B": { "gap": "circular", "why": "分量方向弄反了：水平是 T sinθ；竖直方向 T cosθ 被重力平衡掉，合力为零。" },
+        "C": { "gap": "circular", "why": "只把 sin/cos 弄反，没注意到竖直合力必须为零。" }
+      },
+      "tags": ["circular-motion", "components"]
+    },
+    {
+      "id": "p1-2022n-q06",
+      "source": { "session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 6, "page": 5, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "动摩擦系数",
+      "syllabus": "2.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An object of mass $2.0\\,\\mathrm{kg}$ is on a horizontal surface. The object is pulled by a horizontal force of $12.0\\,\\mathrm{N}$ and accelerates at $2.0\\,\\mathrm{m\\,s^{-2}}$. What is the coefficient of dynamic friction between the object and the surface?",
+      "options": {
+        "A": "$0.3$",
+        "B": "$0.4$",
+        "C": "$0.6$",
+        "D": "$0.8$"
+      },
+      "answer": "B",
+      "explanation": "先求合力：F合 = ma = 2.0 × 2.0 = 4.0 N。摩擦力 = 12.0 − 4.0 = 8.0 N。由 f = μmg 得 μ = 8.0 / (2.0 × 9.81) ≈ 0.41，最接近 0.4。",
+      "covers": ["friction", "newton-laws"],
+      "diagnostics": {
+        "A": { "gap": "friction", "why": "合力算错了：应当是 12 − 8 = 4 N 得到加速度；0.3 对应摩擦力约 6 N。" },
+        "C": { "gap": "friction", "why": "把 12 N 直接当成摩擦力（μ = 12/(2×9.8) ≈ 0.6），忘了先减去产生加速度的那部分。" },
+        "D": { "gap": "newton-laws", "why": "把摩擦力和合力加反了，导致 f 偏大。" }
+      },
+      "tags": ["friction", "newton-second-law"]
+    },
+    {
+      "id": "p1-2022n-q05",
+      "source": { "session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 5, "page": 4, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "有空气阻力时的抛体加速度",
+      "syllabus": "2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A projectile moves through the air and air resistance acts on it. At a point P before the projectile reaches its highest point, its velocity is $v$ and its acceleration is $a$. What are the magnitudes of the horizontal component and the vertical component of $a$?",
+      "options": {
+        "A": "Horizontal zero; vertical greater than $9.8\\,\\mathrm{m\\,s^{-2}}$",
+        "B": "Horizontal non-zero; vertical greater than $9.8\\,\\mathrm{m}\\ \\mathrm{s^{-2}}$",
+        "C": "Horizontal zero; vertical equal to $9.8\\,\\mathrm{m\\,s^{-2}}$",
+        "D": "Horizontal non-zero; vertical equal to $9.8\\,\\mathrm{m\\,s^{-2}}$"
+      },
+      "answer": "B",
+      "explanation": "有空气阻力时水平方向也存在阻力，所以水平加速度不为零。上升阶段阻力向下，竖直方向的合力 = 重力 + 阻力分量 > 重力，因此竖直加速度大于 9.8 m s⁻²。C、D 描述的是忽略空气阻力的理想抛体。",
+      "covers": ["projectile"],
+      "diagnostics": {
+        "A": { "gap": "projectile", "why": "默认水平方向不受力（理想抛体），忽略了空气阻力在水平方向的分量。" },
+        "C": { "gap": "projectile", "why": "这是无空气阻力时的结论：那时水平加速度为零、竖直加速度恰为 g。" },
+        "D": { "gap": "projectile", "why": "只注意到水平有阻力，没意识到上升时阻力向下会让竖直加速度大于 g。" }
+      },
+      "tags": ["projectile", "air-resistance"]
+    },
+    {
+      "id": "p1-2019n2-q07",
+      "source": { "session": "p1-2019n2", "paper": "Paper 1 (HL)", "question": 7, "page": 5, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "弹簧储能与功",
+      "syllabus": "2.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The tension in a horizontal spring is directly proportional to its extension. The elastic potential energy stored in the spring at extension $x$ is $E$. What is the work done by the spring when its extension changes from $x$ to $\\dfrac{x}{4}$?",
+      "options": {
+        "A": "$\\dfrac{E}{16}$",
+        "B": "$\\dfrac{E}{4}$",
+        "C": "$\\dfrac{3E}{4}$",
+        "D": "$\\dfrac{15E}{16}$"
+      },
+      "answer": "D",
+      "explanation": "弹簧储能与伸长量的平方成正比（E = ½kx²）。伸长变为 x/4 时储能变为 E/16，所以弹簧释放的功 = E − E/16 = 15E/16。A 算的是剩余储能，C 是误把储能当成与伸长量成正比。",
+      "covers": ["energy-work"],
+      "diagnostics": {
+        "A": { "gap": "energy-work", "why": "E/16 是伸长到 x/4 时还存着的能量，题目问的是释放出来的那部分。" },
+        "B": { "gap": "energy-work", "why": "把储能当成与伸长量成正比（像力那样），忽略了平方关系。" },
+        "C": { "gap": "energy-work", "why": "按线性关系算出的 3E/4，漏掉了平方带来的差异。" }
+      },
+      "tags": ["elastic-energy", "hooke"]
+    },
+    {
+      "id": "p1-2023n-q05",
+      "source": { "session": "p1-2023n", "paper": "Paper 1 (HL)", "question": 5, "page": 5, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "斜面上的摩擦平衡",
+      "syllabus": "2.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A block of mass $m$ slides down an inclined plane at constant speed. The plane makes an angle $\\theta$ with the horizontal. The coefficient of dynamic friction between the block and the plane is $\\mu_D$ and the magnitude of the normal reaction force on the block is $N$. What is $\\theta$?",
+      "options": {
+        "A": "$\\cos^{-1}\\left(\\dfrac{mg}{\\mu_D N}\\right)$",
+        "B": "$\\cos^{-1}\\left(\\dfrac{\\mu_D N}{mg}\\right)$",
+        "C": "$\\sin^{-1}\\left(\\dfrac{mg}{\\mu_D N}\\right)$",
+        "D": "$\\sin^{-1}\\left(\\dfrac{\\mu_D N}{mg}\\right)$"
+      },
+      "answer": "D",
+      "explanation": "匀速下滑意味着沿斜面方向合力为零：mg sinθ = μ_D N，所以 sinθ = μ_D N / (mg)，θ = sin⁻¹(μ_D N / mg)。这里 N 已经等于 mg cosθ，不需要再展开。",
+      "covers": ["friction", "newton-laws"],
+      "diagnostics": {
+        "A": { "gap": "friction", "why": "沿斜面方向用的是 sinθ 而不是 cosθ，而且比值写反了。" },
+        "B": { "gap": "friction", "why": "用的是 cos⁻¹：把重力沿斜面的分量当成了 mg cosθ。" },
+        "C": { "gap": "friction", "why": "比值写反了：μN 小于 mg，所以 sinθ = μN/mg 而不是 mg/(μN)。" }
+      },
+      "tags": ["incline", "friction", "inverse-trig"]
+    },
+    {
+      "id": "p1-2023m-q05",
+      "source": { "session": "p1-2023m", "paper": "Paper 1 (HL)", "question": 5, "page": 6, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "匀变速公式的选择与验证",
+      "syllabus": "2.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A car accelerates uniformly. It passes point X at time $t_1$ with velocity $v_1$ and point Y at time $t_2$ with velocity $v_2$. The distance XY is $s$. Three expressions are proposed for the magnitude of its acceleration: I. $a=\\dfrac{2s}{(t_2-t_1)^2}$; II. $a=\\dfrac{v_2^2-v_1^2}{2s}$; III. $a=\\dfrac{v_2-v_1}{t_2-t_1}$. Which is correct?",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "C",
+      "explanation": "III 是加速度的定义式；II 由 v₂² = v₁² + 2as 变形而来，成立。I 只在“从静止开始、初速度为 0”时成立：一般情形下 s = (v₁+v₂)(t₂−t₁)/2，与 2s/(t₂−t₁)² 并不相等。",
+      "covers": ["kin-equations"],
+      "diagnostics": {
+        "A": { "gap": "kin-equations", "why": "式 I 要求初速度为 0，而这里 X 点的速度是 v₁ ≠ 0，所以 I 不成立。" },
+        "B": { "gap": "kin-equations", "why": "带上了错误表达式 I，同时又排除了正确的 II。" },
+        "D": { "gap": "kin-equations", "why": "式 I 用错了平均速度：位移应由平均速度 (v₁+v₂)/2 乘以时间得到。" }
+      },
+      "tags": ["suvat", "formula-choice"]
+    },
+    {
+      "id": "p1-2022n-q08",
+      "source": { "session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 8, "page": 5, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "功率与阻力平衡",
+      "syllabus": "2.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "An engine exerts a horizontal force $F$ on an object that moves along a horizontal surface at constant velocity $v$. The mass of the object is $m$ and the coefficient of dynamic friction between the object and the surface is $\\mu$. What is the power of the engine?",
+      "options": {
+        "A": "$\\dfrac{Fv}{\\mu}$",
+        "B": "$\\mu Fv$",
+        "C": "$\\dfrac{mgv}{\\mu}$",
+        "D": "$\\mu mgv$"
+      },
+      "answer": "D",
+      "explanation": "匀速运动说明牵引力与摩擦力平衡：F = μmg。功率 P = Fv = μmgv。A、B 把 μ 多余地乘进或除进 F，C 把 μ 放错了位置。",
+      "covers": ["energy-work", "friction"],
+      "diagnostics": {
+        "A": { "gap": "energy-work", "why": "功率就是 Fv；多除了一个 μ，说明没把 F 与 μmg 的等量关系看清。" },
+        "B": { "gap": "energy-work", "why": "匀速时 F 本身已等于 μmg，再乘 μ 等于重复计算。" },
+        "C": { "gap": "energy-work", "why": "μ 应在分子：P = μmgv，而不是 mgv/μ。" }
+      },
+      "tags": ["power", "equilibrium"]
+    },
+    {
+      "id": "p1-2023m-q07",
+      "source": { "session": "p1-2023m", "paper": "Paper 1 (HL)", "question": 7, "page": 8, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "接触面上的摩擦与两体加速度",
+      "syllabus": "2.2",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "A block of mass $2.0\\,\\mathrm{kg}$ is placed on a trolley of mass $5.0\\,\\mathrm{kg}$ that can move horizontally. A horizontal force of $8.0\\,\\mathrm{N}$ is applied to the block, which slides on the surface of the trolley. There is no friction between the trolley and the ground. The trolley accelerates at $1.0\\,\\mathrm{m\\,s^{-2}}$. What is the coefficient of dynamic friction between the block and the trolley?",
+      "options": {
+        "A": "$0.05$",
+        "B": "$0.15$",
+        "C": "$0.25$",
+        "D": "$0.35$"
+      },
+      "answer": "C",
+      "explanation": "小车水平方向只受木块给它的摩擦力 f，所以 f = M a = 5.0 × 1.0 = 5.0 N。木块对车面的压力是 mg = 2.0 × 9.81 ≈ 19.6 N，故 μ = 5.0 / 19.6 ≈ 0.255，最接近 0.25。",
+      "covers": ["friction", "newton-laws"],
+      "diagnostics": {
+        "A": { "gap": "newton-laws", "why": "把作用在小车上的力算成了 1 N 左右：小车是被摩擦力带动的，f = Ma = 5 N。" },
+        "B": { "gap": "friction", "why": "摩擦系数算成了 f/mg 的一半左右，注意 N 是 2 kg 的重力而不是 8 N。" },
+        "D": { "gap": "friction", "why": "把摩擦力算得偏大（约 7 N），可能是把 8 N 牵引力混进了小车的受力。" }
+      },
+      "tags": ["friction", "two-body", "system"]
+    },
+    {
+      "id": "p1-2019n2-q18",
+      "source": { "session": "p1-2019n2", "paper": "Paper 1 (HL)", "question": 18, "page": 11, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "圆锥摆的受力分解",
+      "syllabus": "6.1",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "An object hangs from a light string and moves in a horizontal circle of radius $r$. The string makes an angle $\\theta$ with the vertical. The angular speed of the object is $\\omega$. What is $\\tan\\theta$?",
+      "options": {
+        "A": "$\\dfrac{\\omega^2 r}{g}$",
+        "B": "$\\dfrac{g}{\\omega^2 r}$",
+        "C": "$\\dfrac{\\omega r^2}{g}$",
+        "D": "$\\dfrac{g}{\\omega r^2}$"
+      },
+      "answer": "A",
+      "explanation": "竖直方向：T cosθ = mg；水平方向提供向心力：T sinθ = mω²r。两式相除得 tanθ = ω²r/g。",
+      "covers": ["circular", "newton-laws"],
+      "diagnostics": {
+        "B": { "gap": "circular", "why": "把两式相除的结果取成了倒数：tanθ = 向心加速度 / g，不是 g / 向心加速度。" },
+        "C": { "gap": "circular", "why": "向心加速度是 ω²r 而不是 ωr²，后者的量纲也不对。" },
+        "D": { "gap": "circular", "why": "既把 ω²r 写成了 ωr²，又取了倒数，两处错误叠加。" }
+      },
+      "tags": ["conical-pendulum", "circular-motion"]
+    },
+    {
+      "id": "p1-2022n-q19",
+      "source": { "session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 19, "page": 11, "marks": 1 },
+      "topic": "mechanics",
+      "subtopic": "向心力由悬挂重物提供",
+      "syllabus": "6.1",
+      "difficulty": 5,
+      "type": "mcq",
+      "stem": "Two masses $M$ and $m$ are connected by a light string that runs without friction through a stationary vertical tube. Mass $m$ rotates at constant speed in a horizontal circle of radius $0.25\\,\\mathrm{m}$ at the top of the tube, while $M$ hangs at rest below it. The weight of $M$ provides the centripetal force for the motion of $m$. The time period for the rotation of $m$ is $0.50\\,\\mathrm{s}$. What is the value of $\\dfrac{\\text{mass of }M}{\\text{mass of }m}$?",
+      "options": {
+        "A": "$1$",
+        "B": "$2$",
+        "C": "$4$",
+        "D": "$8$"
+      },
+      "answer": "C",
+      "explanation": "m 的线速度 v = 2πr/T = 2π(0.25)/0.50 ≈ 3.14 m s⁻¹。向心力由 M 的重力提供：Mg = mv²/r，所以 M/m = v²/(gr) = 3.14²/(9.81 × 0.25) ≈ 4.0。",
+      "covers": ["circular", "newton-laws"],
+      "diagnostics": {
+        "A": { "gap": "circular", "why": "没有把周期换成线速度，或把 v²/r 与 g 直接相等，量纲上就说不通。" },
+        "B": { "gap": "circular", "why": "把 v = 2πr/T 算错（如当成 2πrT），使 v² 偏小了一半。" },
+        "D": { "gap": "circular", "why": "在 v²/r 里把半径平方或把周期取成了 0.5 的一半，导致结果偏大一倍。" }
+      },
+      "tags": ["centripetal", "period", "multi-step"]
+    }
+  ],
+  "patches": [
+    {
+      "id": "p1-2023n-q07",
+      "covers": ["momentum", "energy-work"],
+      "diagnostics": {
+        "A": { "gap": "momentum", "why": "由 p = √(2mE) 得 √(2×4) = 2√2，√2 是无视了质量比 2。" },
+        "B": { "gap": "energy-work", "why": "只对动能比 4 开方得到 2，漏掉了质量也变为 2 倍这一步。" },
+        "D": { "gap": "momentum", "why": "把动量之比当成了动能之比（4），动量的比例关系是平方根关系。" }
+      }
+    }
+  ]
+}

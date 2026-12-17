@@ -1,0 +1,30 @@
+PAGE 9
+
+Unpolarized light of intensity  I0  is incident on a polarizer with a vertical axis of polarization.
+12.
+The transmitted intensity of this polarizer is  I1 . The light is then incident on a second polarizer with
+a vertical axis of polarization. The transmitted intensity of this polarizer is  I2 . What are  I1  and  I2 ?
+I1
+I2
+I0
+I0
+A.
+2
+4
+I0
+I0
+B.
+2
+2
+I0
+I0
+C.
+4
+I0
+I0
+D.
+2
+13.
+A wave is travelling from medium 1 to medium 2.
+
+FIGURES: []

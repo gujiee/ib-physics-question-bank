@@ -1,0 +1,22 @@
+PAGE 4
+
+3.
+A car travels clockwise around a circular track of radius R. What is the magnitude of displacement
+from X to Y?
+X
+Y
+R
+π
+R 3
+A.
+2
+R π
+B.
+2
+C.
+2
+R
+D.
+R
+
+FIGURES: [q03-fig1.png]

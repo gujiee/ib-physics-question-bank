@@ -1,0 +1,23 @@
+PAGE 17
+
+30.
+A satellite of mass m is in orbit around a planet of radius R and mass M. The total energy of the
+satellite is - GMm
+.
+4
+R
+What is the radius of the orbit?
+A.
+R
+4
+R
+B.
+3
+C.
+2R
+8
+R
+D.
+3
+
+FIGURES: []

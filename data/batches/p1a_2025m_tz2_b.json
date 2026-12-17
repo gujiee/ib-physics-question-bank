@@ -1,0 +1,1038 @@
+{
+  "questions": [
+    {
+      "id": "p1a-2025m-tz2-q21",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 21,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "圆轨道速度与半径的标度",
+      "syllabus": "6.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A planet of mass $m$ is in a circular orbit of radius $R$ around a star. The orbital speed of the planet is $v$. A second planet of mass $2m$ is in a circular orbit of radius $1.5R$ around the same star.\n\nWhat is the orbital speed of the second planet?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\sqrt{\\frac{2}{3}}\\,v$",
+        "B": "$\\sqrt{2}\\,v$",
+        "C": "$\\sqrt{3}\\,v$",
+        "D": "$2v$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "万有引力提供向心力：$\\frac{GMm'}{r^{2}}=\\frac{m'v^{2}}{r}$，得 $v=\\sqrt{\\frac{GM}{r}}$，与行星自身质量无关。轨道半径由 $R$ 变为 $1.5R$，所以 $v_2=v\\sqrt{\\frac{R}{1.5R}}=v\\sqrt{\\frac{2}{3}}$，选 A。B 把行星质量 $2m$ 误代入中心天体质量（或忘记半径变化）得 $\\sqrt{2}v$；C 误把半径比 1.5 当作 3 并套用 $v\\propto\\sqrt{r}$；D 误以为轨道速度与行星质量或半径成正比。",
+      "tags": [
+        "orbital-motion",
+        "circular-orbit",
+        "gravitational-force"
+      ],
+      "covers": [
+        "orbital-motion"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "orbital-motion",
+          "why": "误把行星质量 $2m$ 当作中心天体质量代入 $v=\\sqrt{GM/r}$（或忽略半径由 $R$ 增至 $1.5R$），得到 $\\sqrt{2}v$。"
+        },
+        "C": {
+          "gap": "orbital-motion",
+          "why": "把 $v\\propto\\sqrt{r}$（应为 $v\\propto 1/\\sqrt{r}$）用反，并把半径比 $1.5$ 错算成 $3$，得到 $\\sqrt{3}v$。"
+        },
+        "D": {
+          "gap": "orbital-motion",
+          "why": "把行星质量加倍误当作轨道速度加倍（$v\\propto m$），或误以为 $v\\propto r$，得到 $2v$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q22",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 22,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "同号点电荷电场的叠加",
+      "syllabus": "5.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A charge $+Q$ and a charge $+2Q$ are a distance $3x$ apart. Point P is on the line joining the charges, at a distance $x$ from one of the charges as shown.\n\nWhat is the electric field strength $E$ at P?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz2-q22-full.png",
+        "alt": "题干配图与选项表（原卷）：一条水平直线上从左到右依次为 $+Q$（实心点）、P 点（$\\times$）、$+2Q$（实心点）；$+Q$ 到 P 的距离标为 $x$，P 到 $+2Q$ 的距离标为 $2x$。下方选项表两列分别为“$E$ 的大小”和“$E$ 的方向”。",
+        "caption": "$+Q$ 与 $+2Q$ 连线上的 P 点（距离 $x$ 与 $2x$）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{kQ}{2x^{2}}$; left",
+        "B": "$\\frac{kQ}{2x^{2}}$; right",
+        "C": "$\\frac{kQ}{x^{2}}$; left",
+        "D": "$\\frac{kQ}{x^{2}}$; right"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "正电荷在 P 点产生的电场均背离自身：$+Q$ 在左侧产生 $E_1=\\frac{kQ}{x^{2}}$，方向向右；$+2Q$ 在右侧产生 $E_2=\\frac{k(2Q)}{(2x)^{2}}=\\frac{kQ}{2x^{2}}$，方向向左。两者反向，合场强 $E=E_1-E_2=\\frac{kQ}{x^{2}}-\\frac{kQ}{2x^{2}}=\\frac{kQ}{2x^{2}}$，方向向右（$+Q$ 的贡献更大），选 B。A 大小对但方向反；C、D 都没有把 $+2Q$ 的场按距离 $2x$ 的平方折算。",
+      "tags": [
+        "electric-field",
+        "superposition",
+        "point-charge"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "大小算对但方向判反：误以为合场强指向电荷量较大的 $+2Q$（或把 $+Q$ 在 P 点的场误当作向左）。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "把 $+2Q$ 在 P 点的场强错算成 $\\frac{k(2Q)}{x^{2}}$（用 $x$ 而不是 $2x$ 作距离），它向左且大于 $+Q$ 的场，合场强变为 $\\frac{kQ}{x^{2}}$ 向左。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "只算 $+Q$ 的场 $\\frac{kQ}{x^{2}}$ 向右，忽略 $+2Q$ 也在 P 点产生向左的场 $\\frac{kQ}{2x^{2}}$。"
+        }
+      },
+      "review_note": "配图（$+Q$、P、$+2Q$ 位置示意图与选项表）未被自动裁出（draft 无 q22-fig*.png），暂用整题截图作为 figure；图中距离标注 $x$、$2x$ 与题干一致，不影响作答。"
+    },
+    {
+      "id": "p1a-2025m-tz2-q23",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 23,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "同名磁极间磁感线方向",
+      "syllabus": "5.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Two bar magnets are held in place with the north poles facing each other.\n\nWhich diagram shows four correct magnetic field lines?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1a-2025m-tz2-q23-options.png",
+        "alt": "四个磁感线选项图：两个条形磁铁水平相对，左磁铁为 S–N、右磁铁为 N–S，中间为两个相对的 N 极。A 四条弧线均由左 N 连到右 N、箭头向右；B 上方两弧箭头向左、下方两弧箭头向右；C 四条线从两个 N 极分别向外弯开（左上、右上、左下、右下），箭头均背离 N 极；D 几何形状同 C，但箭头均指向 N 极。",
+        "caption": "两个相对的 N 极：A–D 四种磁感线画法"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "磁体外部磁感线从 N 极出发、回到 S 极；两个 N 极相对时，中间区域互相排斥，磁感线从两个 N 极各自向外弯开、互相避开，不会从一个 N 极连到另一个 N 极。C 中四条线都从 N 极出发向外弯（箭头背离 N 极），方向全部正确，选 C。A 的线从左 N 连到右 N 并终止于 N 极，方向错误；B 上方箭头向左 N、下方箭头向右 N，上下自相矛盾；D 的箭头指向 N 极，与“磁感线从 N 极出发”相反。",
+      "tags": [
+        "magnetic-field-lines",
+        "bar-magnet",
+        "north-pole"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "把磁感线当成从左 N 指向右 N（套用 N→S 的习惯），忽略了磁感线必须从 N 极出发、回到 S 极，不能终止于 N 极。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "只看上方两条箭头向左就认为正确，没有发现下方两条箭头向右、同一间隙内上下方向自相矛盾。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "把磁感线方向记反，以为磁感线指向 N 极，混淆了“从 N 极出发”与“指向 N 极”。"
+        }
+      },
+      "review_note": "选项 A–D 均为磁感线示意图，故 option_mode=image；整题截图同时包含题干与四个选项图，作为 options_image 使用。"
+    },
+    {
+      "id": "p1a-2025m-tz2-q24",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 24,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "平行板场强与动能变化",
+      "syllabus": "5.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A pair of parallel conducting plates are separated by $50\\ \\mathrm{cm}$. The electric potential of one plate is $+200\\ \\mathrm{V}$ and the electric potential of the other plate is $+450\\ \\mathrm{V}$. A proton travels from the $+200\\ \\mathrm{V}$ plate to the $+450\\ \\mathrm{V}$ plate.\n\nWhat is the electric field strength between the plates and the change in the kinetic energy of the proton?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$500$; positive",
+        "B": "$500$; negative",
+        "C": "$900$; positive",
+        "D": "$900$; negative"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "匀强电场中 $E=\\frac{\\Delta V}{d}=\\frac{450-200}{0.50}=500\\ \\mathrm{V\\,m^{-1}}$（即 $\\mathrm{N\\,C^{-1}}$）。两板中 $+450\\ \\mathrm{V}$ 板电势较高，电场方向由它指向 $+200\\ \\mathrm{V}$ 板；质子带正电，从 $+200\\ \\mathrm{V}$ 板到 $+450\\ \\mathrm{V}$ 板逆着电场方向运动，电场力做负功，电势能增加、动能减少，动能变化为负，选 B。C、D 用 $450\\ \\mathrm{V}$（而非电势差 $250\\ \\mathrm{V}$）算场强，得 $900$；A 场强对但把质子移向高电势误当作动能增加。",
+      "tags": [
+        "uniform-electric-field",
+        "potential-difference",
+        "work-energy"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "场强算对，但误以为质子从低电势板到高电势板时电场力做正功、动能增加（把电场方向与质子受力方向混淆）。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "用 $450\\ \\mathrm{V}$ 而非两板电势差 $250\\ \\mathrm{V}$ 算场强：$450/0.50=900$，同时误判动能增加。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "场强用 $450\\ \\mathrm{V}$ 直接除以 $0.50\\ \\mathrm{m}$ 得 $900$（未取电势差 $250\\ \\mathrm{V}$）；动能变化为负判断正确，但场强错误。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q25",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 25,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "磁场中带电粒子的偏转",
+      "syllabus": "5.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The diagram shows possible paths Q, R, and S of particles moving into a region of uniform magnetic field. The field is directed into the plane of the page.\n\nWhat particles are shown by each path?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz2-q25-full.png",
+        "alt": "题干配图与选项表（原卷）：磁场区域用多行“$\\times$”表示磁场垂直纸面向里；粒子从左侧沿水平方向射入后分成三条路径：Q 向上弯曲、R 沿直线前进、S 向下弯曲；下方选项表三列为 Q、R、S 对应的粒子。",
+        "caption": "向里的匀强磁场中三条粒子路径 Q、R、S"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "proton; neutron; electron",
+        "B": "neutron; electron; alpha particle",
+        "C": "electron; neutron; alpha particle",
+        "D": "proton; electron; neutron"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "粒子向右射入向里的匀强磁场，由洛伦兹力 $\\vec F=q\\vec v\\times\\vec B$：正电荷受力向上（$v$ 向右、$B$ 向里，右手定则得向上），故向上弯曲的 Q 带正电，为质子；负电荷受力向下，故向下弯曲的 S 为电子；不带电的中子不受磁场力，沿直线前进，对应 R。因此 Q 质子、R 中子、S 电子，选 A。",
+      "tags": [
+        "lorentz-force",
+        "magnetic-field",
+        "charged-particles"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "electric-field",
+          "why": "把 Q 向上偏转当作中子、R 直线当作电子、S 向下偏转当作 $\\alpha$ 粒子：既忽略了磁场只对运动电荷施力，又把正、负电荷的偏转方向弄反。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "把 Q、S 的电性判反：认为向上偏转的 Q 是电子、向下偏转的 S 是带正电的 $\\alpha$ 粒子（把磁场“向里”看反或把正、负电荷受力方向弄反）。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "把 R、S 的对应关系弄反：认为沿直线的 R 是电子（误以为电子不受洛伦兹力）、向下偏转的 S 是中子，对中子的电中性理解错误。"
+        }
+      },
+      "review_note": "配图（磁场区域与三条粒子路径 Q、R、S）未被自动裁出（draft 无 q25-fig*.png），暂用整题截图作为 figure；图中磁场方向（$\\times$，向里）与各路径偏转方向清晰，不影响作答。"
+    },
+    {
+      "id": "p1a-2025m-tz2-q26",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 26,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "通电金属棒的电流与安培力",
+      "syllabus": "5.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A circuit is created with a cell, two parallel conducting wires and a moveable metal rod of length $L$. When a uniform magnetic field $B$ is directed out of the page through the circuit, the metal rod moves to the right with velocity $v$. The initial current in the circuit is $I$.\n\nWhat is the direction of the current through the circuit and the initial force on the metal rod?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz2-q26-fig1.png",
+        "alt": "电路示意图：左侧为标注 Cell 的电池，两根平行导线水平向右延伸；右侧搭接一根竖直金属棒，棒长标为 $L$（双向箭头）；磁场用“$\\odot$”表示垂直纸面向外；金属棒有向右的速度箭头 $v$。",
+        "caption": "电池、平行导轨与可动金属棒（磁场垂直纸面向外）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "anti-clockwise; $BIL\\sin(90^\\circ)$",
+        "B": "clockwise; $BIL\\sin(90^\\circ)$",
+        "C": "anti-clockwise; $BIL\\sin(0^\\circ)$",
+        "D": "clockwise; $BIL\\sin(0^\\circ)$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "金属棒向右运动，说明它受到的安培力向右。磁场垂直纸面向外，由 $\\vec F=I\\vec L\\times\\vec B$（左手定则）可知棒中电流必须沿棒向上，回路电流为逆时针方向（棒中向上→上导线向左→电池→下导线向右）。棒中电流沿棒、与垂直纸面向外的磁场垂直，故 $F=BIL\\sin 90^\\circ=BIL$，选 A。B 把电流方向判反；C、D 误以为电流与磁场平行而用 $\\sin 0^\\circ=0$（实际二者互相垂直）。",
+      "tags": [
+        "magnetic-force",
+        "current-carrying-rod",
+        "ampere-force"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "electric-field",
+          "why": "把棒中电流判成向下（回路顺时针），此时安培力向左，与棒向右运动矛盾；只算对了 $F=BIL\\sin90^\\circ$。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "电流方向判对，但误以为棒中电流与磁场方向平行（把“磁场垂直纸面向外”误当作沿棒方向），用 $\\sin0^\\circ$ 得安培力为零。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "把顺时针的感应电流方向当作电池驱动的电流方向，同时误把电流与磁场当作平行，用 $\\sin0^\\circ$ 得零安培力。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q27",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 27,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "平行电流间作用力的标度",
+      "syllabus": "5.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two parallel wires X and Y carry the same current. There is a repulsive force per unit length $F$ on each wire. The direction of the current in each wire is reversed. The current in X is doubled and the current in Y stays the same. The separation of X and Y is also doubled.\n\nWhat is the magnitude and direction of the force per unit length on each wire?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$F$; repulsive",
+        "B": "$F$; attractive",
+        "C": "$\\frac{F}{2}$; repulsive",
+        "D": "$\\frac{F}{2}$; attractive"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "两平行通电导线间单位长度作用力 $F=\\frac{\\mu_0 I_X I_Y}{2\\pi d}\\propto\\frac{I_X I_Y}{d}$。原来互相排斥，说明两电流方向相反；两根导线中的电流同时反向，它们仍方向相反，所以仍互相排斥。电流 X 加倍、Y 不变、间距加倍：$F'=F\\times 2\\times 1\\times\\frac{1}{2}=F$，方向排斥，选 A。B 误以为两根都反向后变为同向；C、D 只按间距加倍得 $F/2$ 而漏掉电流加倍，D 还把方向判为吸引。",
+      "tags": [
+        "parallel-currents",
+        "ampere-force",
+        "magnetic-force"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "electric-field",
+          "why": "方向判错：误以为两导线电流同时反向后变成同向（只考虑了一根反向），从而判为吸引；大小 $F$ 算对。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "方向判对（仍排斥），但大小误用 $F\\propto 1/d^2$：距离加倍当作 $F/4$，再乘电流加倍的 2 倍得 $F/2$。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "方向判错（误以为反向即同向、判为吸引），大小又误按距离平方反比（或只看到间距加倍）算成 $F/2$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q28",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 28,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "线圈转动产生的平均电动势",
+      "syllabus": "11.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A horizontal conducting ring is perpendicular to a uniform vertical magnetic field. When the ring is rotated through $180^\\circ$ about the horizontal axis, an average emf of $2.0\\,\\mu\\mathrm{V}$ is induced in the ring. The area enclosed by the ring is $4.0\\,\\mathrm{cm}^{2}$ and the rotation takes $2.0\\,\\mathrm{s}$.\n\nWhat is the magnetic field?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$2.5\\,\\mathrm{mT}$",
+        "B": "$5.0\\,\\mathrm{mT}$",
+        "C": "$10.0\\,\\mathrm{mT}$",
+        "D": "$20.0\\,\\mathrm{mT}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "环面初始与磁场垂直，磁通 $\\Phi=BA$；绕水平轴转 $180^\\circ$ 后磁场反向穿过环面，磁通变为 $-BA$，故磁通变化量大小 $|\\Delta\\Phi|=2BA$。由法拉第定律 $|\\varepsilon|=\\frac{|\\Delta\\Phi|}{\\Delta t}$：$2.0\\times10^{-6}=\\frac{2B\\times4.0\\times10^{-4}}{2.0}$，解得 $B=5.0\\times10^{-3}\\ \\mathrm{T}=5.0\\ \\mathrm{mT}$，选 B。C 漏掉磁通反向的 2 倍变化；A、D 又把系数或面积/时间弄错。",
+      "tags": [
+        "faraday-law",
+        "magnetic-flux",
+        "average-emf"
+      ],
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "emf-internal-resistance",
+          "why": "额外多除了一个 2（例如把 $\\Delta\\Phi$ 误取为 $4BA$，或把面积误用为 $8.0\\ \\mathrm{cm}^2$），使结果再小一半，得 $2.5\\ \\mathrm{mT}$。"
+        },
+        "C": {
+          "gap": "emf-internal-resistance",
+          "why": "漏掉转动 $180^\\circ$ 时磁通由 $+BA$ 变为 $-BA$ 的 2 倍变化，直接用 $\\Delta\\Phi=BA$，得 $B=\\frac{\\varepsilon\\Delta t}{A}=10.0\\ \\mathrm{mT}$。"
+        },
+        "D": {
+          "gap": "emf-internal-resistance",
+          "why": "把 $180^\\circ$ 转动误当作磁通只变化一半（$\\Delta\\Phi=BA/2$），比正确的 $2BA$ 小了 4 倍，得 $20.0\\ \\mathrm{mT}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q29",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 29,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "旋转线圈的电动势图像",
+      "syllabus": "11.1",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "A rectangular coil rotates at a constant angular velocity. At the instant shown, the plane of the coil is at right angles to the line $ZZ'$. A uniform magnetic field acts in the direction $YY'$. The variation of emf with time $t$ is shown.\n\nWhat coil rotation about the axis specified produces this graph?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz2-q29-full.png",
+        "alt": "原卷整题截图：左侧为线圈平面示意图，矩形线圈竖直放置，轴 $YY'$ 竖直、$XX'$ 与 $ZZ'$ 为两条水平斜向虚线，线圈平面与 $ZZ'$ 垂直、磁场沿 $YY'$；右侧为 emf–$t$ 图像：$t=0$ 时 emf 为正向最大值，随后沿余弦曲线下降，在某一时刻减小到 0。",
+        "caption": "线圈取向（$B$ 沿 $YY'$）与 emf–$t$ 图像"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Through $\\frac{\\pi}{2}$ about $XX'$",
+        "B": "Through $\\pi$ about $XX'$",
+        "C": "Through $\\frac{\\pi}{2}$ about $YY'$",
+        "D": "Through $\\pi$ about $YY'$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "初始时线圈平面与 $ZZ'$ 垂直，法线沿 $ZZ'$，而 $B$ 沿 $YY'$，法线与 $B$ 垂直，磁通为 0 但磁通变化率最大，故 $t=0$ 时电动势为正向最大。绕 $XX'$ 转动时法线在垂直于 $XX'$ 的平面内转离 $ZZ'$ 转向 $YY'$，磁通按正弦变化，$\\varepsilon\\propto\\cos\\omega t$：由最大值逐渐减小到 0，与图中曲线一致。若转 $\\pi$，电动势过零后会反向变为负值，图像应穿过横轴；绕 $YY'$（磁场方向）转动时法线始终垂直于 $B$，磁通恒为 0、不产生电动势。故应为绕 $XX'$ 转 $\\frac{\\pi}{2}$，选 A。",
+      "tags": [
+        "electromagnetic-induction",
+        "rotating-coil",
+        "emf-graph"
+      ],
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "emf-internal-resistance",
+          "why": "误以为转 $\\pi$ 与转 $\\frac{\\pi}{2}$ 只是“转多转少”而不影响图像形状：转过 $\\pi$ 时磁通先增后减，电动势过零后会反向变为负值，图像应穿过横轴延伸。"
+        },
+        "C": {
+          "gap": "emf-internal-resistance",
+          "why": "误选绕 $YY'$（磁场方向）转动：法线始终垂直于 $B$，磁通恒为零，不产生感应电动势；且 $\\frac{\\pi}{2}$ 的转角与图中初始电动势最大也不符。"
+        },
+        "D": {
+          "gap": "emf-internal-resistance",
+          "why": "既选错转轴（绕 $YY'$ 转动磁通恒为零、无感应电动势），又把 $\\pi$ 当作半周期；绕磁场方向无论转多少度都得不到图示电动势。"
+        }
+      },
+      "review_note": "自动裁图 q29-fig1.png 只有左侧线圈示意图，缺少右侧的 emf–$t$ 图像；暂用整题截图作为 figure，题干与两幅图均完整，不影响作答。"
+    },
+    {
+      "id": "p1a-2025m-tz2-q30",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 30,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "振幅减小后的感应电流图像",
+      "syllabus": "11.1",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "A magnet attached to a spring oscillates above a coil as shown. The period of the oscillation is $T$.\n\nThe graph shows the variation with time $t$ of the current $I$ in the coil.\n\nThe amplitude of the magnet's oscillation is now decreased.\n\nWhat is the new variation of $I$ with $t$?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz2-q30-full.png",
+        "alt": "原卷整题截图（第 17 页题干部分）：弹簧上端固定、下端悬挂条形磁铁（上 N 下 S），磁铁下方为竖直螺线管线圈，线圈与电流表 A 和电阻构成回路；下方为 $I$–$t$ 图像：$t=0$ 时 $I=0$，随后升至 $+I_0$，$T/2$ 时过零，$3T/4$ 时达 $-I_0$，$t=T$ 回到 0。",
+        "caption": "弹簧磁铁—线圈装置与初始 $I$–$t$ 图像"
+      },
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1a-2025m-tz2-q30-options.png",
+        "alt": "四个 $I$–$t$ 图像选项：A 振幅 $I_0$、周期 $2T$（在 $T$ 处过零，到 $2T$ 达 $-I_0$）；B 振幅 $I_0$、周期 $T$；C 振幅约 $I_0/2$、周期 $2T$（在 $T$ 处过零后继续变负）；D 振幅约 $I_0/2$、周期 $T$。",
+        "caption": "四个 $I$–$t$ 图像选项 A–D"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "磁铁做简谐振动，穿过线圈的磁通量按同一周期变化；感应电动势 $\\varepsilon\\propto\\frac{\\Delta\\Phi}{\\Delta t}$，其振幅正比于磁铁振幅，周期仍等于振动周期 $T$，所以感应电流的振幅随磁铁振幅减小而减小，但周期保持 $T$ 不变、波形相位相同。原图 $I$ 在 $0\\sim T$ 内由 0 升至 $I_0$、过零、降至 $-I_0$、回到 0；新图应为同周期 $T$、振幅较小的正弦曲线，选 D。A 振幅未减且周期变长；B 振幅和周期都不变；C 振幅减半但周期变为 $2T$。",
+      "tags": [
+        "electromagnetic-induction",
+        "magnet-coil",
+        "induced-current"
+      ],
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "emf-internal-resistance",
+          "why": "以为振幅减小只改变周期（或把振幅与周期混淆），选了振幅仍为 $I_0$、周期变为 $2T$ 的图。"
+        },
+        "B": {
+          "gap": "emf-internal-resistance",
+          "why": "认为振幅减小对感应电流没有影响（忽略磁通变化幅度随振幅减小，$\\varepsilon\\propto\\Delta\\Phi/\\Delta t$ 减小），选了与原图相同的 $I_0$、周期 $T$ 的图。"
+        },
+        "C": {
+          "gap": "emf-internal-resistance",
+          "why": "振幅与周期的变化判断错：以为振幅减半会使周期加倍（频率减半），选了振幅减小但周期为 $2T$ 的图。"
+        }
+      },
+      "review_note": "draft 的 q30.png 仅含第 17 页题干、装置图与初始 $I$–$t$ 图像，末尾标注本题续下一页；四个 $I$–$t$ 图像选项位于原卷第 18 页、未被截入 draft。figure 用整题截图（第 17 页），options_image 由原 PDF 第 18 页裁出（p1a-2025m-tz2-q30-options.png），选项完整清晰。"
+    },
+    {
+      "id": "p1a-2025m-tz2-q31",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 31,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "同温同压同体积气体的质量",
+      "syllabus": "3.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Gases in the atmosphere are compounds of $^{12}_{6}\\mathrm{C}$, $^{1}_{1}\\mathrm{H}$, $^{16}_{8}\\mathrm{O}$ and $^{14}_{7}\\mathrm{N}$.\n\nFour of these gases are $\\mathrm{CO_2}$, $\\mathrm{N_2O}$, $\\mathrm{CH_4}$ and $\\mathrm{H_2O}$. A pure sample of each gas is produced. Each sample has the same volume, pressure, and temperature.\n\nWhich sample has the smallest mass?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\mathrm{CH_4}$",
+        "B": "$\\mathrm{N_2O}$",
+        "C": "$\\mathrm{CO_2}$",
+        "D": "$\\mathrm{H_2O}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "同温、同压、同体积时，由理想气体方程 $pV=nRT$ 可知四种气体的物质的量 $n$ 相同；质量 $m=nM$，故摩尔质量最小的质量最小。各气体的相对分子质量：$\\mathrm{CH_4}=12+4=16$，$\\mathrm{H_2O}=2+16=18$，$\\mathrm{N_2O}=28+16=44$，$\\mathrm{CO_2}=12+32=44$。所以 $\\mathrm{CH_4}$ 质量最小，选 A。B、C 相对分子质量最大；D 的 18 略大于 16。",
+      "tags": [
+        "ideal-gas",
+        "molar-mass",
+        "avogadro"
+      ],
+      "covers": [
+        "ideal-gas-law"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "ideal-gas-law",
+          "why": "误以为摩尔质量越大质量越小（把 $m=nM$ 反比化），或把 $\\mathrm{N_2O}$ 的相对分子质量错算小（如 $14+16=30$）。"
+        },
+        "C": {
+          "gap": "ideal-gas-law",
+          "why": "认为 $\\mathrm{CO_2}$ 结构简单、原子数少所以最轻，忽略其相对分子质量 44 最大（或把碳的相对原子质量当作 6）。"
+        },
+        "D": {
+          "gap": "ideal-gas-law",
+          "why": "只看到 $\\mathrm{H_2O}$ 中 H 原子数最多而误以为最轻，没有比较相对分子质量 $18>16$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q32",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 32,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "能级跃迁与光子波长比较",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Some transitions between the energy states of an atom are shown.\n\nWhich transition will emit a photon with the longest wavelength?",
+      "figure": {
+        "src": "figures/p1a-2025m-tz2-q32-full.png",
+        "alt": "能级跃迁示意图（原卷）：四条水平能级线自上而下为 $n=4$、$n=3$、$n=2$、$n=1$；四条向下箭头分别标注 $E_1$（$n=4\\to1$）、$E_2$（$n=4\\to2$）、$E_3$（$n=3\\to1$）、$E_4$（$n=3\\to2$）。",
+        "caption": "四个向下跃迁 $E_1$–$E_4$ 与能级 $n=1$–$4$"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$E_1$",
+        "B": "$E_2$",
+        "C": "$E_3$",
+        "D": "$E_4$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "跃迁发出光子的能量 $E=hf=\\frac{hc}{\\lambda}$，波长最长对应能级差最小。由图可知 $E_1$ 为 $n=4\\to1$、$E_2$ 为 $n=4\\to2$、$E_3$ 为 $n=3\\to1$、$E_4$ 为 $n=3\\to2$。相邻能级间隔随 $n$ 增大而减小，$n=3\\to2$ 的能级差最小，故 $E_4$ 发出光子的波长最长，选 D。A、C 都落到 $n=1$，能级差大、波长短；B 的 $n=4\\to2$ 能级差大于 $E_4$。",
+      "tags": [
+        "energy-levels",
+        "photon-wavelength",
+        "transition"
+      ],
+      "covers": [
+        "energy-levels"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-levels",
+          "why": "把 $E_1$ 误当作“第一能级、能量最小”，忽略它是 $n=4\\to1$ 的最大能级差；或误以为波长与光子能量成正比。"
+        },
+        "B": {
+          "gap": "energy-levels",
+          "why": "看到 $E_2$ 是落到 $n=2$ 的较短箭头就以为能级差最小，没有与 $E_4$（$n=3\\to2$）比较；或把 $E_2$、$E_4$ 的跃迁起点看反。"
+        },
+        "C": {
+          "gap": "energy-levels",
+          "why": "误以为 $n=3\\to1$ 的能级差较小，或把 $E_3$ 与 $E_4$ 的箭头混淆（$E_3$ 落到 $n=1$，能极差很大、波长很短）。"
+        }
+      },
+      "review_note": "能级跃迁示意图未被自动裁出（draft 无 q32-fig*.png），暂用整题截图作为 figure；图中 $E_1$: $n=4\\to1$、$E_2$: $n=4\\to2$、$E_3$: $n=3\\to1$、$E_4$: $n=3\\to2$ 清晰可辨，不影响作答。"
+    },
+    {
+      "id": "p1a-2025m-tz2-q33",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 33,
+        "page": 20,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "α粒子散射最近距离估算",
+      "syllabus": "7.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "In the Geiger–Marsden–Rutherford experiment, alpha particles were accelerated through a potential difference of $7.7\\ \\mathrm{MV}$ and incident on a thin foil of gold. The proton number of gold is 79.\n\nWhat is the distance of closest approach?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{158ke}{7.7\\times10^{6}}$",
+        "B": "$\\frac{158ke^{2}}{7.7\\times10^{6}}$",
+        "C": "$\\frac{79ke}{7.7\\times10^{6}}$",
+        "D": "$\\frac{79ke^{2}}{7.7\\times10^{6}}$"
+      },
+      "answer": "C",
+      "answer_source": "derived",
+      "explanation": "$\\alpha$ 粒子电荷为 $2e$，经 $7.7\\ \\mathrm{MV}$ 加速获得的动能 $E_k=2e\\times7.7\\ \\mathrm{MV}=2\\times7.7\\times10^{6}\\ \\mathrm{eV}$。到达最近距离时动能全部转化为与金核（电荷 $79e$）的库仑势能：$\\frac{k(2e)(79e)}{r}=2e\\times7.7\\times10^{6}$，解得 $r=\\frac{158ke^{2}}{2\\times7.7\\times10^{6}\\,e}=\\frac{79ke}{7.7\\times10^{6}}$，选 C（量纲为 m）。A 把 $\\alpha$ 粒子的电荷当作 $e$ 却保留 $158ke^{2}$ 的分子；B、D 未把动能中 $2e$ 与电荷的 $e$ 约掉，量纲不是长度。",
+      "tags": [
+        "rutherford-scattering",
+        "closest-approach",
+        "coulomb-potential"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "把 $\\alpha$ 粒子的电荷当作 $e$（动能按 $e\\times7.7\\times10^{6}\\ \\mathrm{eV}$ 计），势能却仍用 $k(2e)(79e)/r=158ke^{2}/r$，约去一个 $e$ 后得 $\\frac{158ke}{7.7\\times10^{6}}$。"
+        },
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "误把 $7.7\\ \\mathrm{MV}$ 的数值直接当作动能（$E_k=7.7\\times10^{6}\\ \\mathrm{eV}$，未乘 $\\alpha$ 粒子的 $2e$），又保留 $158ke^{2}$，得 $\\frac{158ke^{2}}{7.7\\times10^{6}}$，量纲也不是长度。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "把 $\\alpha$ 粒子的电荷当成 $e$（势能用 $\\frac{k(79e)(e)}{r}=79ke^{2}/r$），同时把动能按 $7.7\\times10^{6}\\ \\mathrm{eV}$ 计，得 $\\frac{79ke^{2}}{7.7\\times10^{6}}$，量纲不是长度。"
+        }
+      },
+      "review_note": "官方评分细则中该题答案未能自动解析（PDF 第 33 题行格式异常）；当前答案由推导得出，建议人工核对原卷。",
+      "needs_review": true
+    },
+    {
+      "id": "p1a-2025m-tz2-q34",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 34,
+        "page": 20,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "光电效应图线与逸出功",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "In two experiments X and Y measurements were made of the kinetic energies $E_k$ of photoelectrons emitted when light is incident on two different metal surfaces.\n\nThe graph shows the variation of $E_k$ with frequency $f$ of the incident photons for both surfaces.\n\nIt can be deduced that in experiment Y...",
+      "figure": {
+        "src": "figures/p1a-2025m-tz2-q34-fig1.png",
+        "alt": "$E_k$–$f$ 图像：纵轴为光电子动能 $E_k$，横轴为入射光频率 $f$；X 为虚线、Y 为实线，两条直线平行（斜率相同），Y 与 $f$ 轴的交点（截止频率）在 X 的右侧，均未标具体数值。",
+        "caption": "X、Y 两种金属表面的 $E_k$–$f$ 图线（Y 的横轴截距更大）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "the surface has a smaller work function than the surface in experiment X.",
+        "B": "the surface has a larger work function than the surface in experiment X.",
+        "C": "the intensity of the incident light is less than in experiment X.",
+        "D": "the intensity of the incident light is more than in experiment X."
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "由光电效应方程 $E_k=hf-\\Phi$，图线的斜率均为 $h$，与横轴交点（截止频率）$f_0=\\frac{\\Phi}{h}$。图中 Y 的横轴截距比 X 大，说明 Y 的截止频率更大，逸出功 $\\Phi=hf_0$ 也更大，选 B（A 反了）。光强只影响饱和光电流/单位时间逸出的光电子数，不改变 $E_k$–$f$ 图线的斜率或截距，故由该图不能比较 C、D 所述的光强大小。",
+      "tags": [
+        "photoelectric-effect",
+        "work-function",
+        "threshold-frequency"
+      ],
+      "covers": [
+        "photoelectric-effect"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "photoelectric-effect",
+          "why": "把横轴截距（截止频率）越大误判为逸出功越小，把 $\\Phi=hf_0$ 记反；或误以为图线越靠右逸出功越小。"
+        },
+        "C": {
+          "gap": "photoelectric-effect",
+          "why": "把 Y 图线靠右（或同一频率下 $E_k$ 较小）误认为光强较弱；光强不改变 $E_k$–$f$ 图线的斜率或截距。"
+        },
+        "D": {
+          "gap": "photoelectric-effect",
+          "why": "误以为 Y 图线靠右、截距更大代表光强更大；由 $E_k=hf-\\Phi$ 可知两线差别只反映逸出功不同，图中无法比较光强。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q35",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 35,
+        "page": 21,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "光子能量与辐射强度的标度",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The intensity of electromagnetic radiation incident on a surface is $I$. The wavelength of the radiation is doubled and the number of photons incident per unit time per unit area is doubled.\n\nWhat is the new intensity of radiation incident on the surface?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{I}{2}$",
+        "B": "$I$",
+        "C": "$2I$",
+        "D": "$4I$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "辐射强度等于单位时间、单位面积入射的光子数 $n$ 与每个光子能量 $\\frac{hc}{\\lambda}$ 的乘积：$I=n\\frac{hc}{\\lambda}$。波长加倍使每个光子能量减半（$\\frac{1}{2}$），光子数加倍使 $n$ 变为 $2$ 倍，故 $I'=2n\\cdot\\frac{hc}{2\\lambda}=n\\frac{hc}{\\lambda}=I$，选 B。A 只考虑了波长加倍使能量减半；C 只考虑了光子数加倍；D 把两个“加倍”都当成使强度加倍。",
+      "tags": [
+        "photon-energy",
+        "intensity",
+        "wavelength"
+      ],
+      "covers": [
+        "photoelectric-effect"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "photoelectric-effect",
+          "why": "只看到波长加倍使单光子能量 $\\frac{hc}{\\lambda}$ 减半，忘了光子数同时加倍，得 $\\frac{I}{2}$。"
+        },
+        "C": {
+          "gap": "photoelectric-effect",
+          "why": "只看到光子数加倍，忽略波长加倍使每个光子能量减半，得 $2I$。"
+        },
+        "D": {
+          "gap": "photoelectric-effect",
+          "why": "把两个“加倍”都当成使强度加倍，忽略波长加倍实际使单光子能量减半，得 $4I$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q36",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 36,
+        "page": 21,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "聚变与裂变单位质量放能比",
+      "syllabus": "7.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A fusion reaction of one nucleus of hydrogen-2 and one nucleus of hydrogen-3 converts a mass of $0.024\\ \\mathrm{u}$ into energy. A fission reaction of one nucleus of uranium-235 converts a mass of $0.48\\ \\mathrm{u}$ into energy.\n\nWhat is $\\dfrac{\\text{energy released per unit mass of hydrogen}}{\\text{energy released per unit mass of uranium}}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "0.050",
+        "B": "0.426",
+        "C": "2.35",
+        "D": "20.0"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "聚变每次消耗一个 $^{2}\\mathrm{H}$ 和一个 $^{3}\\mathrm{H}$，燃料总质量 $2u+3u=5u$，单位质量放能正比于 $\\frac{0.024}{5}=0.0048$（每 u 燃料对应的质量亏损）；裂变每次消耗一个 $^{235}\\mathrm{U}$，单位质量放能正比于 $\\frac{0.48}{235}\\approx0.002043$。两者之比 $\\frac{0.024/5}{0.48/235}=\\frac{0.024\\times235}{0.48\\times5}=2.35$，选 C。A、D 漏除以各自燃料核的质量数（$0.024/0.48=0.05$，$0.48/0.024=20$）；B 是比值的倒数。",
+      "tags": [
+        "fusion",
+        "fission",
+        "mass-defect",
+        "energy-per-unit-mass"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "直接取 $\\frac{0.024}{0.48}=0.050$，既把比值写反（应为氢/铀），又没有分别除以燃料核质量 $5u$ 与 $235u$。"
+        },
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "把比值上下颠倒（算成铀/氢）：$\\frac{0.48/235}{0.024/5}\\approx0.426$，方向反了。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "只把每次反应的质量亏损相除 $\\frac{0.48}{0.024}=20$，没有除以各自燃料核的质量（$5u$ 与 $235u$），把“每次反应”的放能比当成“单位质量”的放能比。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q37",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 37,
+        "page": 21,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "γ射线与β射线性质比较",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Three statements about gamma radiation are:\n\nI. It travels faster than beta radiation in a vacuum.\nII. It has a greater penetration ability than beta radiation.\nIII. It has a greater ionizing ability than beta radiation.\n\nWhich statements are correct?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "$\\gamma$ 射线是电磁波，在真空中以光速 $c$ 传播；$\\beta$ 粒子是电子、有静质量，速度小于 $c$，故 I 正确。$\\gamma$ 射线穿透能力比 $\\beta$ 射线强，II 正确。$\\gamma$ 射线不带电、电离本领比 $\\beta$ 粒子弱（$\\beta$ 粒子直接使物质电离），III 错误。正确的是 I 和 II only，选 A。",
+      "tags": [
+        "gamma-radiation",
+        "beta-radiation",
+        "penetration",
+        "ionization"
+      ],
+      "covers": [
+        "radioactive-decay"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "radioactive-decay",
+          "why": "误以为 $\\gamma$ 射线电离能力比 $\\beta$ 强（把穿透力强与电离能力强混为一谈），同时把穿透力大小判反（以为 $\\beta$ 更强），于是只选了 I、III。"
+        },
+        "C": {
+          "gap": "radioactive-decay",
+          "why": "误以为 $\\gamma$ 射线与 $\\beta$ 射线在真空中速度相同（都等于 $c$），把 I 判错；又把穿透力强等同于电离能力强，多选了 III。"
+        },
+        "D": {
+          "gap": "radioactive-decay",
+          "why": "三项全选：既认为 $\\gamma$ 速度不比 $\\beta$ 快，又把穿透力强等同于电离能力强，没有记住 $\\gamma$ 的电离能力最弱。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q38",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 38,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "由活度与质量求衰变常数",
+      "syllabus": "7.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A pure sample of $4.4\\ \\mathrm{g}$ of Radon-222 has an activity of $2.5\\times10^{16}\\ \\mathrm{Bq}$.\n\nWhat is the decay constant of Radon-222?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$2.1\\times10^{-10}\\ \\mathrm{s^{-1}}$",
+        "B": "$8.3\\times10^{-10}\\ \\mathrm{s^{-1}}$",
+        "C": "$2.1\\times10^{-6}\\ \\mathrm{s^{-1}}$",
+        "D": "$8.3\\times10^{-6}\\ \\mathrm{s^{-1}}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "氡-222 的摩尔质量 $M=222\\ \\mathrm{g\\,mol^{-1}}$，物质的量 $n=\\frac{m}{M}=\\frac{4.4}{222}=0.01982\\ \\mathrm{mol}$，核数 $N=nN_A=0.01982\\times6.02\\times10^{23}\\approx1.19\\times10^{22}$。由活度 $A=\\lambda N$ 得 $\\lambda=\\frac{A}{N}=\\frac{2.5\\times10^{16}}{1.19\\times10^{22}}\\approx2.1\\times10^{-6}\\ \\mathrm{s^{-1}}$，选 C。A、B 的数量级为 $10^{-10}$，是把核数多算了 $10^4$ 倍；D 是 $8.3\\times10^{-6}$，比正确值大 4 倍。",
+      "tags": [
+        "decay-constant",
+        "activity",
+        "radon"
+      ],
+      "covers": [
+        "radioactive-decay"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "radioactive-decay",
+          "why": "把核数 $N$ 多算了 $10^4$ 倍（例如把质量 $4.4\\ \\mathrm{g}$ 换算成 kg 时多除 $10^4$、或用错 $N_A$ 的数量级），使 $\\lambda=A/N$ 偏小为 $2.1\\times10^{-10}\\ \\mathrm{s^{-1}}$。"
+        },
+        "B": {
+          "gap": "radioactive-decay",
+          "why": "在核数偏大 $10^4$ 倍的数量级错误上，又把核数算成实际值的 $1/4$（例如把摩尔质量 222 错用成 $4\\times222$），得到 $8.3\\times10^{-10}\\ \\mathrm{s^{-1}}$。"
+        },
+        "D": {
+          "gap": "radioactive-decay",
+          "why": "把核数 $N=\\frac{m}{M}N_A$ 算成实际值的 $1/4$（例如把 $\\frac{4.4}{222}$ 错算成 $\\frac{4.4}{888}$），使 $\\lambda=A/N$ 偏大 4 倍，得 $8.3\\times10^{-6}\\ \\mathrm{s^{-1}}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q39",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 39,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "核反应堆中慢化剂的作用",
+      "syllabus": "7.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "The moderator in a nuclear power station...",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "increases the proportion of U-235 in the fuel source.",
+        "B": "transfers internal energy from the reactor to the turbines.",
+        "C": "allows operators to regulate the rate of power production.",
+        "D": "decreases the kinetic energy of neutrons in the reactor."
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "慢化剂（如石墨、重水）通过多次弹性碰撞使裂变产生的快中子减速为热中子，即降低中子在反应堆中的动能，以便 U-235 有效俘获中子维持链式反应，选 D。A 是铀浓缩（提高 U-235 比例）的作用；B 是冷却剂/传热工质把内能带到蒸汽发生器和涡轮；C 是控制棒（吸收中子）调节功率的作用。",
+      "tags": [
+        "nuclear-reactor",
+        "moderator",
+        "fission"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "把慢化剂与“铀浓缩/燃料富集”混淆，以为慢化剂提高 U-235 在燃料中的比例。"
+        },
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "把慢化剂与冷却剂（或传热工质）混淆，以为它把反应堆的内能输送到涡轮。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "把慢化剂与控制棒混淆，以为它吸收中子来调节功率；实际控制棒（如镉、硼）才是调节功率的。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz2-q40",
+      "source": {
+        "session": "p1a-2025m-tz2",
+        "paper": "Paper 1A (HL)",
+        "question": 40,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "astrophysics",
+      "subtopic": "视亮度与恒星半径的关系",
+      "syllabus": "D.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Stars X and Y have the same surface temperature. Star X has a radius $R$ and is a distance $d$ from Earth. The distance of star Y from Earth is $\\frac{d}{2}$. The apparent brightness of Y is double that of X.\n\nWhat is the radius of star Y?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{R}{2}$",
+        "B": "$\\frac{\\sqrt{2}}{2}R$",
+        "C": "$R$",
+        "D": "$2R$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "两星表面温度相同，由斯特藩–玻尔兹曼定律 $L=4\\pi R^{2}\\sigma T^{4}$ 得 $L\\propto R^{2}$；视亮度 $b=\\frac{L}{4\\pi d^{2}}\\propto\\frac{R^{2}}{d^{2}}$。Y 的 $d_Y=\\frac{d}{2}$、$b_Y=2b_X$：$2=\\frac{R_Y^{2}/(d/2)^{2}}{R^{2}/d^{2}}=4\\frac{R_Y^{2}}{R^{2}}$，故 $R_Y^{2}=\\frac{R^{2}}{2}$，$R_Y=\\frac{\\sqrt{2}}{2}R$，选 B。A 把 $\\frac{R}{\\sqrt{2}}$ 误写成 $\\frac{R}{2}$（把 $\\sqrt{2}$ 当作 2）；C 忽略距离变近；D 把亮度与半径当作正比。",
+      "tags": [
+        "apparent-brightness",
+        "luminosity",
+        "stellar-radius",
+        "inverse-square-law"
+      ],
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "astro-stars",
+          "why": "由 $R_Y^{2}=\\frac{R^{2}}{2}$ 误开方为 $R/2$（把 $\\sqrt{2}$ 当作 2），或只算距离变为 $d/2$ 使亮度变为 4 倍、再按线性折半半径。"
+        },
+        "C": {
+          "gap": "astro-stars",
+          "why": "忽略距离从 $d$ 变为 $d/2$ 会使视亮度变为 4 倍，误以为同亮度比、同温度时半径不变，取 $R_Y=R$。"
+        },
+        "D": {
+          "gap": "astro-stars",
+          "why": "把“视亮度是 X 的 2 倍”直接当作“半径是 2 倍”，没有用 $b\\propto R^{2}/d^{2}$ 同时考虑距离变化，或把平方关系当成线性。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [
+    23,
+    30
+  ],
+  "note": "2025 May Paper 1A (HL) TZ2，q21–q40（part B）；答案以官方 mark scheme 为准（answer_source=official），仅 q33 官方答案未能解析、由推导得出（C）并标 needs_review。q22、q25、q29、q32 配图未被自动裁出（q29 自动裁图缺 emf–t 图像），均以整题截图作 figure 并在 review_note 说明；q23 选项为磁感线图、q30 选项为四个 I–t 图像，option_mode=image，其中 q30 选项位于原卷第 18 页、draft 未截入，options_image 由原 PDF 第 18 页裁出。"
+}

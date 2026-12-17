@@ -1,0 +1,1036 @@
+{
+  "questions": [
+    {
+      "id": "p1-2024n-q01",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "measurement",
+      "subtopic": "球体体积的相对不确定度",
+      "syllabus": "1.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The radius of a sphere is $R$. The absolute uncertainty in $R$ is $\\Delta R$.\n\nWhat is the fractional uncertainty in the volume of the sphere?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{3\\Delta R}{R}$",
+        "B": "$\\left(\\dfrac{\\Delta R}{R}\\right)^3$",
+        "C": "$\\dfrac{4\\pi\\Delta R}{3R}$",
+        "D": "$4\\pi\\left(\\dfrac{\\Delta R}{R}\\right)^3$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "球体体积 $V=\\frac{4}{3}\\pi R^3\\propto R^3$。幂运算的相对不确定度等于指数乘以半径的相对不确定度：$\\frac{\\Delta V}{V}=3\\frac{\\Delta R}{R}$，选 A。B 把相对不确定度也立方，误把 $\\left(\\frac{\\Delta R}{R}\\right)^3$ 当成体积的相对不确定度；C 把常数 $\\frac{4\\pi}{3}$ 带进相对不确定度且只按一次方处理；D 既把常数带进来又把 $\\frac{\\Delta R}{R}$ 立方（体积的绝对不确定度应为 $\\Delta V=4\\pi R^2\\Delta R$）。",
+      "tags": [
+        "uncertainty",
+        "fractional-uncertainty",
+        "power-rule"
+      ],
+      "covers": [
+        "uncertainty"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "uncertainty",
+          "why": "把幂次规则误用成对相对不确定度再取三次方，以为 $\\frac{\\Delta V}{V}=\\left(\\frac{\\Delta R}{R}\\right)^3$；正确做法是相对不确定度乘以指数 3 而不加幂。"
+        },
+        "C": {
+          "gap": "uncertainty",
+          "why": "把体积公式前的常数 $\\frac{4\\pi}{3}$ 带进相对不确定度，并把半径的幂次按一次方处理，写成 $\\frac{4\\pi\\Delta R}{3R}$；相对不确定度只由 $V\\propto R^3$ 的指数 3 决定。"
+        },
+        "D": {
+          "gap": "uncertainty",
+          "why": "既把 $4\\pi$ 当作相对不确定度的因子，又把 $\\frac{\\Delta R}{R}$ 立方，混淆了绝对不确定度（$\\Delta V=4\\pi R^2\\Delta R$）与相对不确定度的传递规则。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q02",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 2,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "measurement",
+      "subtopic": "比较精度：相对不确定度",
+      "syllabus": "1.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Astronomers have measured that the magnetic fields of some stars are of order $10^{10}\\,\\mathrm{T}$. Physicists have measured the magnetic fields of some laboratory magnets to be $1\\,\\mathrm{T}$.\n\nThree types of uncertainty are:\n\nI. absolute uncertainty.\nII. fractional uncertainty.\nIII. percentage uncertainty.\n\nWhat types should the groups use to compare the precision of their measurements?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "两组磁场测量值相差 $10^{10}$ 倍，带单位的绝对不确定度数值悬殊，不能直接比较测量精度；应比较相对于各自测量值的 fractional uncertainty（II），它乘以 100 % 就是 percentage uncertainty（III），两者本质相同，故选 C。A、B 都把绝对不确定度 I 列入可比较的量，D 则把三种都当成可比较的精度指标，均错在未认识到绝对不确定度不能跨量级比较。",
+      "tags": [
+        "uncertainty",
+        "fractional-uncertainty",
+        "precision"
+      ],
+      "covers": [
+        "uncertainty"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "uncertainty",
+          "why": "把绝对不确定度 I 也当作可以比较精度的量：$10^{10}\\,\\mathrm{T}$ 与 $1\\,\\mathrm{T}$ 的绝对不确定度数值不可直接对比，只有相对量（II、III）能反映测量精度。"
+        },
+        "B": {
+          "gap": "uncertainty",
+          "why": "同样把绝对不确定度 I 列为可比较的量，只保留了百分比形式 III；绝对不确定度随测量值量级变化，不能用于跨量级比较。"
+        },
+        "D": {
+          "gap": "uncertainty",
+          "why": "把三种不确定度都当成精度指标，未排除带单位的绝对不确定度 I；比较精度只能用 fractional 或 percentage uncertainty。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q03",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 3,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "位移–时间图象：加速后匀速",
+      "syllabus": "2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A runner accelerates from rest and reaches a constant speed at time $T$.\n\nWhat is the variation of displacement with time?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024n-q03-options.png",
+        "alt": "四个位移–时间图象选项（纵轴 displacement，横轴 time，虚线标出 $t=T$）：A 过原点上凸（斜率渐减）后变为水平线；B 过原点上凸后变为斜率较小的上升直线；C 过原点下凹（斜率渐增）后变为水平线；D 过原点下凹后变为斜率恒定的上升直线"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "位移–时间图象的斜率表示速度。$0\\sim T$ 内跑者从静止匀加速，$s=\\frac12at^2$，图线为过原点、斜率逐渐增大的下凹曲线；$t>T$ 后速度恒定，$s$ 随时间线性增大，图线变为斜率恒定的上升直线，故选 D。A 先上凸后水平，表示先减速后静止；B 先上凸后仍上升，表示加速度逐渐减小后匀速，与“从静止加速”不符；C 先下凹后水平，表示先加速后停止。",
+      "tags": [
+        "kinematics",
+        "displacement-time-graph",
+        "gradient"
+      ],
+      "covers": [
+        "kin-graph"
+      ],
+      "review_note": "选项为四个位移–时间图象；自动裁图只得到 3 张（q03-fig1/2/3 实为选项图，缺一个选项），故按 image 选项处理，用整题截图作为选项图（p1-2024n-q03-options.png）。",
+      "diagnostics": {
+        "A": {
+          "gap": "kin-graph",
+          "why": "把 $s$–$t$ 图当成 $v$–$t$ 图来画：上凸段像减速、水平段像静止；实际 $s$–$t$ 图上匀速运动应是斜率恒定的上升直线。"
+        },
+        "B": {
+          "gap": "kin-graph",
+          "why": "前段画成上凸（斜率递减），误以为速度先减小再达到恒定；从静止加速时斜率应递增，$s\\propto t^2$ 对应下凹曲线。"
+        },
+        "C": {
+          "gap": "kin-graph",
+          "why": "后段画成水平线，误把匀速运动理解为位移不变（混淆 $s$–$t$ 图与 $v$–$t$ 图的平台）；匀速时位移应随时间线性增加。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q04",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 4,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "气球释放物体的竖直上抛落地时间",
+      "syllabus": "2.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A balloon rises at a steady vertical velocity of $10\\,\\mathrm{m\\,s^{-1}}$. An object is released at rest relative to the balloon when the object is at a height $120\\,\\mathrm{m}$ above the ground. Air resistance is negligible.\n\nWhat time, to the nearest second, does the object take to hit the ground?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$4\\,\\mathrm{s}$",
+        "B": "$5\\,\\mathrm{s}$",
+        "C": "$6\\,\\mathrm{s}$",
+        "D": "$12\\,\\mathrm{s}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "物体释放时相对气球静止，故初速度与气球相同：$u=10\\,\\mathrm{m\\,s^{-1}}$ 向上。取向上为正、$g=9.8\\,\\mathrm{m\\,s^{-2}}$：$-120=10t-\\frac12(9.8)t^2$，即 $4.9t^2-10t-120=0$，解得 $t=\\frac{10+\\sqrt{100+4\\times4.9\\times120}}{9.8}\\approx6.0\\,\\mathrm{s}$（取 $g=10\\,\\mathrm{m\\,s^{-2}}$ 时 $5t^2-10t-120=0\\Rightarrow t=6\\,\\mathrm{s}$），选 C。B 忽略初速度、按自由落体 $\\sqrt{2h/g}\\approx5\\,\\mathrm{s}$；A 把初速度误当向下，解 $4.9t^2+10t-120=0$ 得约 4 s；D 误按 $120/10=12\\,\\mathrm{s}$ 匀速计算。",
+      "tags": [
+        "kinematics",
+        "free-fall",
+        "quadratic"
+      ],
+      "covers": [
+        "kin-equations"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kin-equations",
+          "why": "把释放瞬间的初速度方向当成向下（$u=-10\\,\\mathrm{m\\,s^{-1}}$），解 $4.9t^2+10t-120=0$ 得约 4 s；物体实际先随气球向上运动再下落。"
+        },
+        "B": {
+          "gap": "kin-equations",
+          "why": "忽略物体的初速度 $10\\,\\mathrm{m\\,s^{-1}}$，直接按自由落体 $h=\\frac12gt^2$ 得 $\\sqrt{2\\times120/9.8}\\approx5\\,\\mathrm{s}$。"
+        },
+        "D": {
+          "gap": "kin-equations",
+          "why": "忽略重力、把下落当成 $120\\,\\mathrm{m}\\div10\\,\\mathrm{m\\,s^{-1}}=12\\,\\mathrm{s}$ 的匀速运动。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q05",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 5,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "弹簧储能与平均力",
+      "syllabus": "2.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "When a horizontal spring is extended by a distance $x$, the force acting on the spring is $F$. The extension of the spring is directly proportional to the force.\n\nWhat is the energy stored in the spring?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{F}{2x}$",
+        "B": "$Fx$",
+        "C": "$\\dfrac{Fx}{2}$",
+        "D": "$\\dfrac{Fx^2}{2}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "弹簧伸长与力成正比（$F=kx$），$F$–$x$ 图线是过原点的直线，储能为图线下三角形面积：$E=\\frac12Fx=\\frac12kx^2$，选 C。B 把弹簧力当作恒定、直接用 $W=Fx$；A 把 $E=\\frac12Fx$ 变形错误，把 $x$ 写到分母得 $\\frac{F}{2x}$（量纲也不是能量）；D 把 $F=kx$ 中的劲度系数 $k$ 误当成 $F$，写成 $\\frac12Fx^2$（量纲为 $\\mathrm{N\\,m^2}$）。",
+      "tags": [
+        "spring",
+        "elastic-potential-energy",
+        "work"
+      ],
+      "covers": [
+        "energy-work"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-work",
+          "why": "由 $E=\\frac12Fx$ 变形出错，把 $x$ 写到分母得 $\\frac{F}{2x}$；没有用 $F$–$x$ 图线下面积（或平均力 $\\frac F2$ 乘位移）来求储能，量纲也不是 J。"
+        },
+        "B": {
+          "gap": "energy-work",
+          "why": "误以为弹簧力恒定，用 $W=Fx$；弹簧力从 0 线性增至 $F$，应取平均力 $\\frac F2$，故 $E=\\frac12Fx$。"
+        },
+        "D": {
+          "gap": "energy-work",
+          "why": "把 $F=kx$ 中的劲度系数 $k$ 与力 $F$ 混同，把 $\\frac12kx^2$ 写成 $\\frac12Fx^2$，量纲错误。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q06",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 6,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "完全非弹性碰撞：动量与动能",
+      "syllabus": "2.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A toy car collides with an identical toy car at rest. The cars stick together. The surface is frictionless.\n\nThree statements about this collision are:\n\nI. The speed of one car decreases and the speed of the other car increases.\nII. Total momentum is conserved.\nIII. Kinetic energy is conserved.\n\nWhich statements are true?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "两车完全相同，碰后粘在一起以 $v/2$ 运动：原来运动的车速度由 $v$ 减为 $v/2$，静止的车由 0 增为 $v/2$，I 对；水平面光滑、碰撞时间极短，系统动量守恒，II 对；碰后动能 $\\frac12(2m)(v/2)^2=\\frac14mv^2$，只有碰前 $\\frac12mv^2$ 的一半，动能不守恒（完全非弹性碰撞），III 错，故选 A。B、C、D 都误以为动能守恒。",
+      "tags": [
+        "collisions",
+        "momentum-conservation",
+        "inelastic"
+      ],
+      "covers": [
+        "momentum"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "momentum",
+          "why": "误以为粘在一起的碰撞仍守恒动能（套用弹性碰撞结论），同时误判动量不守恒；实际上动量守恒而动能减半。"
+        },
+        "C": {
+          "gap": "momentum",
+          "why": "误把完全非弹性碰撞当作动能守恒，并否认“一车减速、另一车加速”这一由动量守恒直接得出的事实。"
+        },
+        "D": {
+          "gap": "momentum",
+          "why": "只记住“光滑面碰撞动量守恒”，把动能也误判为守恒；两车粘在一起有动能损失，属于完全非弹性碰撞。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q07",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 7,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "完全非弹性碰撞求载荷质量",
+      "syllabus": "2.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A trolley of mass $m$ is moving with speed $u$. A load is dropped onto the trolley so that it immediately attaches to the trolley. The speed of the trolley and the load becomes $v$.\n\nWhat is the mass of the load?",
+      "figure": {
+        "src": "figures/p1-2024n-q07-full.png",
+        "alt": "题干示意图：before 图中质量为 m 的小车以速度 u 向右运动；after 图中同一小车上载有标为 load 的载荷，整体以速度 v 向右运动（原卷整题截图；自动裁图 q07-fig1 只含 after 图，缺 before 图）",
+        "caption": "小车与载荷碰撞前后"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{m(u-v)}{v}$",
+        "B": "$\\dfrac{m(u+v)}{v}$",
+        "C": "$\\dfrac{mu}{v}$",
+        "D": "$\\dfrac{mv}{u}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "载荷水平方向初动量为零，由动量守恒 $mu=(m+M)v$，解得载荷质量 $M=\\frac{mu}{v}-m=\\frac{m(u-v)}{v}$，选 A。B 把 $(u-v)$ 写成 $(u+v)$，相当于移项时符号出错（或误认为载荷也带来同向初动量）；C 写成 $mu=Mv$，漏掉小车自身质量 $m$；D 把 $u$、$v$ 位置颠倒，得 $mv/u$，虽量纲为质量但与动量守恒不符。",
+      "tags": [
+        "collisions",
+        "momentum-conservation",
+        "inelastic"
+      ],
+      "covers": [
+        "momentum"
+      ],
+      "review_note": "自动裁图 q07-fig1 只含 after 图（载有 load 的小车），缺 before 图，暂用整题截图作为 figure（p1-2024n-q07-full.png）。",
+      "diagnostics": {
+        "B": {
+          "gap": "momentum",
+          "why": "由 $mu=(m+M)v$ 移项时把 $m(u-v)$ 误写成 $m(u+v)$，符号出错（误把载荷的初动量当作与小车同向）。"
+        },
+        "C": {
+          "gap": "momentum",
+          "why": "漏掉小车自身质量，把碰后动量写成 $Mv$，由 $mu=Mv$ 得 $mu/v$；碰后一起运动的质量应为 $m+M$。"
+        },
+        "D": {
+          "gap": "momentum",
+          "why": "解 $mu=(m+M)v$ 时把 $u$ 与 $v$ 位置颠倒或把 $m$、$M$ 混淆，写成 $M=mv/u$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q08",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 8,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "比热容与恒定功率升温速率",
+      "syllabus": "3.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An object of mass $m$ is being heated by a source of constant power $P$.\n\nThe rate of change of the temperature of the object is $S$.\n\nWhat is the specific heat capacity of the object?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{mS}{P}$",
+        "B": "$\\dfrac{mP}{S}$",
+        "C": "$\\dfrac{S}{mP}$",
+        "D": "$\\dfrac{P}{mS}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "功率 $P=\\frac{Q}{t}=mc\\frac{\\Delta T}{t}=mcS$，其中 $S=\\frac{\\Delta T}{t}$ 为升温速率，故 $c=\\frac{P}{mS}$，选 D。A 把 $c$ 写成 $\\frac{mS}{P}$，是解方程时把 $mS$ 与 $P$ 写反；B $\\frac{mP}{S}$ 把 $m$ 放到分子且 $S$ 放到分母；C $\\frac{S}{mP}$ 把 $S$ 与 $P$ 的位置对调。",
+      "tags": [
+        "specific-heat-capacity",
+        "power",
+        "thermal"
+      ],
+      "covers": [
+        "specific-heat-latent"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "specific-heat-latent",
+          "why": "由 $P=mcS$ 解 $c$ 时把 $mS$ 与 $P$ 写反，得到 $c=\\frac{mS}{P}$，没有把未知量 $c$ 单独留在等号一边。"
+        },
+        "B": {
+          "gap": "specific-heat-latent",
+          "why": "由 $P=mcS$ 解 $c$ 时把 $m$、$S$ 的位置写错，得 $\\frac{mP}{S}$；$c$ 应与 $m$、$S$ 成反比，$mP/S$ 量纲也不对。"
+        },
+        "C": {
+          "gap": "specific-heat-latent",
+          "why": "把 $c=\\frac{P}{mS}$ 的分子分母完全写反，得 $\\frac{S}{mP}$，相当于把升温速率与功率的角色对调。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q09",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 9,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "压缩升温的微观机制",
+      "syllabus": "3.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An ideal gas is in a container with a movable piston. The piston compresses the gas rapidly.\n\nThe temperature of the gas increases because",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "molecules bounce off the piston with increased speed.",
+        "B": "molecules collide with the piston more frequently.",
+        "C": "molecules exert a greater force on the piston.",
+        "D": "the number of molecules per cubic metre has increased."
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "温度是分子平均动能的量度。活塞快速压缩时对气体做功，分子与迎面运动的活塞碰撞后被反弹，反弹速率增大（相当于与运动壁的弹性碰撞），分子平均动能增大，故温度升高，选 A。B、C、D 都只说明压缩后碰撞更频繁、压强更大或数密度增大：数密度增大使碰撞更频繁、压强增大，但温度升高的直接原因是分子平均速率（平均动能）增大，而不是频繁或作用力本身。",
+      "tags": [
+        "kinetic-theory",
+        "temperature",
+        "compression"
+      ],
+      "covers": [
+        "kinetic-theory"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "kinetic-theory",
+          "why": "把“碰撞更频繁”当成升温原因；频率增大只能解释压强增大，温度由分子平均动能（速率）决定，速率不变时温度不会升高。"
+        },
+        "C": {
+          "gap": "kinetic-theory",
+          "why": "把分子对活塞的作用力更大当作升温原因，这只是压强的宏观表现/结果，而不是分子平均动能增大的原因。"
+        },
+        "D": {
+          "gap": "kinetic-theory",
+          "why": "数密度增大只使单位时间碰撞次数增多（压强增大），若分子平均速率不变，平均动能与温度不会升高。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q10",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 10,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "由波形图和周期求波速",
+      "syllabus": "4.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A travelling wave of time period $2.0\\,\\mathrm{s}$ is moving through a medium. The graph shows, for one instant, the variation with distance of the displacement of particles in the medium.\n\nWhat is the speed of the wave?",
+      "figure": {
+        "src": "figures/p1-2024n-q10-full.png",
+        "alt": "某时刻的位移–距离图象：纵轴 displacement of particles，横轴 distance / m，标出 0.0、0.75、1.50、2.25、3.0；曲线在 0.0 m、1.50 m、3.0 m 处为波峰，在 0.75 m、2.25 m 处为波谷（原卷整题截图；自动裁图 q10-fig1 底部横轴刻度与标注被截去）",
+        "caption": "位移–距离波形图"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$0.75\\,\\mathrm{m\\,s^{-1}}$",
+        "B": "$1.5\\,\\mathrm{m\\,s^{-1}}$",
+        "C": "$3.0\\,\\mathrm{m\\,s^{-1}}$",
+        "D": "$6.0\\,\\mathrm{m\\,s^{-1}}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "由波形图读出相邻两波峰间距即波长 $\\lambda=1.50\\,\\mathrm{m}-0.0\\,\\mathrm{m}=1.50\\,\\mathrm{m}$（0 到 3.0 m 含两个完整波长）。波速 $v=\\frac{\\lambda}{T}=\\frac{1.50}{2.0}=0.75\\,\\mathrm{m\\,s^{-1}}$，选 A。B 把波长 $1.5\\,\\mathrm{m}$ 直接当成波速；C 把周期 $2.0\\,\\mathrm{s}$ 当作频率 $2.0\\,\\mathrm{Hz}$，得 $v=f\\lambda=3.0$；D 既把 3.0 m 当作一个波长又把周期当频率，得 $3.0\\times2.0=6.0$。",
+      "tags": [
+        "wave-speed",
+        "wave-graph",
+        "wavelength"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "review_note": "自动裁图 q10-fig1 底部被截去（横轴刻度与 distance/m 标注不完整），暂用整题截图作为 figure（p1-2024n-q10-full.png）。",
+      "diagnostics": {
+        "B": {
+          "gap": "wave-basics",
+          "why": "只读出波长 $1.5\\,\\mathrm{m}$ 就当作速度，忘记再除以周期 $T=2.0\\,\\mathrm{s}$（或误用 $v=\\lambda$）。"
+        },
+        "C": {
+          "gap": "wave-basics",
+          "why": "把周期 $2.0\\,\\mathrm{s}$ 直接当作频率 $f=2.0\\,\\mathrm{Hz}$，代入 $v=f\\lambda$ 得 $3.0\\,\\mathrm{m\\,s^{-1}}$；应先用 $f=1/T=0.5\\,\\mathrm{Hz}$。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "误把整个 3.0 m 当成一个波长，同时又把周期当频率（$3.0\\times2.0=6.0$）；图中 0 到 3.0 m 包含两个完整波形。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q11",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 11,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "波程差与初相差的干涉叠加",
+      "syllabus": "4.4",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "Source X and source Y both emit waves of wavelength $0.40\\,\\mathrm{m}$. There is a constant phase difference of $\\pi\\,\\mathrm{rad}$ between the sources. Point P is $5.2\\,\\mathrm{m}$ from X and $4.6\\,\\mathrm{m}$ from Y. The amplitude of each wave at P is $A$.\n\nWhat is the amplitude of the resultant wave at P?",
+      "figure": {
+        "src": "figures/p1-2024n-q11-full.png",
+        "alt": "示意图（标注 diagram not to scale）：上方为波源 X，下方为波源 Y，右侧为点 P；X 到 P 的双箭头标注 5.2 m，Y 到 P 的双箭头标注 4.6 m（原卷整题截图；自动裁图 q11-fig1 底部“4.6 m”字样被截断）",
+        "caption": "波源 X、Y 与点 P 的位置关系"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$0$",
+        "B": "$A$",
+        "C": "$\\dfrac{3}{2}A$",
+        "D": "$2A$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "波程差 $\\Delta r=5.2-4.6=0.6\\,\\mathrm{m}=\\frac{0.6}{0.40}\\lambda=1.5\\lambda$，对应相位差 $2\\pi\\times1.5=3\\pi$；再加上两源固有的 $\\pi$ 相位差，总相差为 $3\\pi+\\pi=4\\pi$，是 $2\\pi$ 的整数倍，两列波在 P 点同相叠加，合振幅 $A+A=2A$，选 D。A 只由波程差 $1.5\\lambda$ 判为相消（漏掉初始 $\\pi$ 相差），或把总相差错算成奇数倍 $\\pi$；B 误把总相差当作 $\\pi$ 的奇数倍而判为部分相消，得到 $A$；C 误把总相差当作某个中间角度做矢量合成，得到 $\\frac32A$；实际两波完全同相。",
+      "tags": [
+        "interference",
+        "path-difference",
+        "phase-difference"
+      ],
+      "covers": [
+        "superposition-interference"
+      ],
+      "review_note": "自动裁图 q11-fig1 底部被截去（“4.6 m”标注不完整），暂用整题截图作为 figure（p1-2024n-q11-full.png）；题干已给出 5.2 m 与 4.6 m。",
+      "diagnostics": {
+        "A": {
+          "gap": "superposition-interference",
+          "why": "只由波程差 $1.5\\lambda$ 判定两波反相相消（漏掉两源固有的 $\\pi$ 相位差），或把总相差错算成 $3\\pi$ 的奇数倍；$3\\pi+\\pi=4\\pi$ 实际同相。"
+        },
+        "B": {
+          "gap": "superposition-interference",
+          "why": "把 $1.5\\lambda$ 的波程差只按 $\\lambda/2$ 的反相处理，再与初相差 $\\pi$ 抵消后判为部分相消，得合振幅 $A$；正确总相差为 $4\\pi$，应完全相长。"
+        },
+        "C": {
+          "gap": "superposition-interference",
+          "why": "把两波的总相差错算成某个中间角（如按非相干或任意角 $\\sqrt{A^2+A^2+2A^2\\cos\\phi}$ 代入），得到介于 $A$ 与 $2A$ 之间的 $\\frac32A$；两波实际同相，合振幅应达最大 $2A$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q12",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 12,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "介质中波长、波速与折射率",
+      "syllabus": "4.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An electromagnetic wave travels from medium 1 to medium 2. The wavelength of the wave in medium 1 is $\\lambda_1$. The wavelength of the wave in medium 2 is $\\lambda_2$. The refractive index of medium 1 is $n$.\n\nWhat is the refractive index of medium 2?",
+      "figure": {
+        "src": "figures/p1-2024n-q12-full.png",
+        "alt": "示意图：左侧 medium 1 中标有 n，相邻波前线间距标注为 $\\lambda_1$；右侧 medium 2 中相邻波前线间距标注为 $\\lambda_2$（图中 $\\lambda_2$ 明显小于 $\\lambda_1$）；原卷整题截图（配图未自动裁出）",
+        "caption": "电磁波从介质 1 进入介质 2 的波前间距"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{\\lambda_1 n}{\\lambda_2}$",
+        "B": "$\\dfrac{\\lambda_2 n}{\\lambda_1}$",
+        "C": "$\\dfrac{\\lambda_2}{\\lambda_1}$",
+        "D": "$\\dfrac{\\lambda_1}{\\lambda_2}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "波进入另一介质时频率 $f$ 不变，波速 $v=f\\lambda$，而折射率 $n=\\frac{c}{v}$，故 $v_1=\\frac{c}{n}=f\\lambda_1$、$v_2=f\\lambda_2$，得 $n_1\\lambda_1=n_2\\lambda_2$，所以 $n_2=\\frac{n\\lambda_1}{\\lambda_2}$，选 A。B 把波长比写反，得 $\\frac{\\lambda_2 n}{\\lambda_1}$；C 漏掉介质 1 的折射率 $n$ 且把比值写反；D 漏掉 $n$，相当于误认为 $n\\propto\\frac1\\lambda$ 且 $n_1=1$。",
+      "tags": [
+        "refraction",
+        "refractive-index",
+        "wavelength"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "review_note": "题干配图（两介质中的波前与 $\\lambda_1$、$\\lambda_2$ 标注）未自动裁出，暂用整题截图作为 figure（p1-2024n-q12-full.png）。",
+      "diagnostics": {
+        "B": {
+          "gap": "wave-basics",
+          "why": "把 $n_1\\lambda_1=n_2\\lambda_2$ 变形时把波长比写反，得 $n_2=\\frac{\\lambda_2 n}{\\lambda_1}$；波长越长对应的折射率应越小（$n\\propto1/\\lambda$）。"
+        },
+        "C": {
+          "gap": "wave-basics",
+          "why": "漏掉介质 1 的折射率 $n$，且把波长比写反得 $\\frac{\\lambda_2}{\\lambda_1}$；这相当于误认为 $n\\propto\\lambda$，与 $n=\\frac{c}{f\\lambda}$ 矛盾。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "漏乘介质 1 的折射率 $n$（只写了 $n_2=\\frac{\\lambda_1}{\\lambda_2}$，仅当 $n_1=1$ 时才成立），没有联立 $n_1\\lambda_1=n_2\\lambda_2$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q13",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 13,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "自由端反射脉冲的形状",
+      "syllabus": "4.4",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "A single pulse travels towards the free end of a hanging vertical string. The pulse is reflected.\n\nWhat is the shape of the reflected pulse?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024n-q13-options.png",
+        "alt": "整题截图（含题干、入射脉冲图与 A–D 四个选项图）：入射脉冲沿竖直悬挂的弦向下传播（底部标 free end），脉冲为向左凸出的折线形（上边斜、下边平）；A–D 均为反射脉冲形状（箭头向上，free end 在下）：A 向左凸、斜边在上、平边在下（与入射形状相同）；B 向左凸、上方为水平阶跃、下方为斜边；C 向右凸、斜边在上、平边在下；D 向右凸、上方为水平阶跃、下方为斜边"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "弦上的脉冲在自由端反射时不发生相位反转（位移方向不变，仍向左凸），但传播方向由向下变为向上；反射波在空间上关于自由端镜像，脉冲的前后沿要对调。入射脉冲的“陡沿”（水平阶跃）在下端、领先到达自由端，斜边在上端；反射后领先的陡沿位于上方，斜边拖在下方，故反射脉冲应为向左凸、上方水平阶跃、下方斜边回到原直线的形状，即 B。A 只是把入射脉冲原样平移（向左凸但陡沿仍在下方），没有对调前后沿；C 把脉冲左右翻转成向右凸但未对调上下沿，相当于误以为自由端反射也反相；D 既反相又对调前后沿，那是固定端反射的波形。",
+      "tags": [
+        "wave-reflection",
+        "free-end",
+        "pulse"
+      ],
+      "covers": [
+        "standing-waves"
+      ],
+      "review_note": "A–D 选项为脉冲形状图，且题干入射脉冲示意图与选项同在一张截图内（未自动裁出），故按 image 选项处理，用整题截图作为选项图（p1-2024n-q13-options.png）。",
+      "diagnostics": {
+        "A": {
+          "gap": "standing-waves",
+          "why": "知道自由端反射不反相（仍向左凸），但把入射脉冲形状直接照搬，没有沿弦方向镜像：反射波向上传播，领先的陡沿应在上方而不是下方。"
+        },
+        "C": {
+          "gap": "standing-waves",
+          "why": "误以为自由端反射像固定端那样反相，把脉冲左右翻成向右凸，却没有对调前后沿（斜边仍在上、平边仍在下）；自由端反射不反相，且前后沿需对调。"
+        },
+        "D": {
+          "gap": "standing-waves",
+          "why": "按固定端反射处理：既反相（向右凸）又把前后沿对调，得到的是固定端反射的波形；本题是自由端，位移不反转。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q14",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 14,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "电场线的性质",
+      "syllabus": "5.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Electric field lines",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "can cross each other.",
+        "B": "are parallel to equipotential surfaces.",
+        "C": "are directed from negative to positive charges.",
+        "D": "show field strength by their density."
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "电场线的疏密表示场强大小，越密场强越大，D 正确。电场线不相交（否则交点处场强方向不唯一），A 错；电场线垂直于等势面，B 错；电场线由正电荷指向负电荷（沿电势降低方向），C 方向说反。",
+      "tags": [
+        "electric-field-lines",
+        "equipotential",
+        "field-strength"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "误以为电场线可以相交；若两条电场线相交，交点处场强就有两个方向，与电场方向唯一矛盾。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "把电场线与等势面的关系记反：电场线应与等势面垂直，而不是平行。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "把电场线方向记反：电场线由正电荷指向负电荷（沿电势降低方向），不是由负到正。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q15",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 15,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "measurement",
+      "subtopic": "电阻率的国际单位制基本单位",
+      "syllabus": "1.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "What is the unit of resistivity in fundamental SI units?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\mathrm{kg\\,m\\,s^{-3}\\,A^{-1}}$",
+        "B": "$\\mathrm{kg\\,m^{2}\\,s^{-3}\\,A^{-2}}$",
+        "C": "$\\mathrm{kg\\,m^{3}\\,s^{-3}\\,A^{-2}}$",
+        "D": "$\\mathrm{kg\\,m^{3}\\,s^{-3}\\,A^{-1}}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "由 $R=\\rho\\frac{L}{A}$ 得 $\\rho=\\frac{RA}{L}$，单位为 $\\Omega\\,\\mathrm{m}$。由 $P=I^2R$ 得 $\\Omega=\\frac{\\mathrm{W}}{\\mathrm{A^2}}=\\frac{\\mathrm{kg\\,m^2\\,s^{-3}}}{\\mathrm{A^2}}=\\mathrm{kg\\,m^2\\,s^{-3}\\,A^{-2}}$，再乘 $\\mathrm{m}$ 得 $\\mathrm{kg\\,m^3\\,s^{-3}\\,A^{-2}}$，选 C。B 只写出 $\\Omega$（$\\mathrm{kg\\,m^2\\,s^{-3}\\,A^{-2}}$）而漏乘 $\\mathrm{m}$；A 少了 $\\mathrm{m^2}$ 且把 $\\mathrm{A}$ 的指数误作 $-1$；D 长度量纲正确但把 $\\mathrm{A^{-2}}$ 误写成 $\\mathrm{A^{-1}}$。",
+      "tags": [
+        "si-units",
+        "resistivity",
+        "dimensional-analysis"
+      ],
+      "covers": [
+        "units-si"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "units-si",
+          "why": "把 $\\Omega$ 写成 $\\mathrm{kg\\,m\\,s^{-3}\\,A^{-1}}$（漏掉 $\\mathrm{m^2}$ 且 $\\mathrm{A}$ 的指数错），再乘 $\\mathrm{m}$ 后长度量纲也不对。"
+        },
+        "B": {
+          "gap": "units-si",
+          "why": "只写出电阻 $\\Omega=\\mathrm{kg\\,m^2\\,s^{-3}\\,A^{-2}}$ 的单位，忘记电阻率还要乘长度 $\\mathrm{m}$（$\\rho=RA/L$）。"
+        },
+        "D": {
+          "gap": "units-si",
+          "why": "长度量纲 $\\mathrm{m^3}$ 正确，但把 $\\Omega$ 中 $\\mathrm{A^{-2}}$ 误记为 $\\mathrm{A^{-1}}$；由 $P=I^2R$ 可知应为 $\\mathrm{A^{-2}}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q16",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 16,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "并联外电路与电源内阻",
+      "syllabus": "5.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A cell has an emf of $17.0\\,\\mathrm{V}$ and internal resistance $r$. It is connected to two $10\\,\\Omega$ external resistors.\n\nThere is a current of $1.5\\,\\mathrm{A}$ in one of the external resistors.\n\nWhat is the value of $r$?",
+      "figure": {
+        "src": "figures/p1-2024n-q16-full.png",
+        "alt": "电路图：虚线框内为电池与内阻 r 串联，外电路为两个 10 Ω 电阻并联（上、下两条支路），接在虚线框两端（原卷整题截图；自动裁图 q16-fig1 顶部虚线框上边被截去）",
+        "caption": "含内阻的电池与两个并联的 10 Ω 电阻"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$0.34\\,\\Omega$",
+        "B": "$0.50\\,\\Omega$",
+        "C": "$0.67\\,\\Omega$",
+        "D": "$1.3\\,\\Omega$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "两 $10\\,\\Omega$ 电阻并联，等效电阻 $R=\\frac{10\\times10}{10+10}=5.0\\,\\Omega$，端电压 $U=IR=1.5\\times10=15.0\\,\\mathrm{V}$；每条支路电流 $1.5\\,\\mathrm{A}$，干路总电流 $I_{\\text{总}}=3.0\\,\\mathrm{A}$。由闭合电路欧姆定律 $\\varepsilon=U+I_{\\text{总}}r$ 得 $r=\\frac{17.0-15.0}{3.0}=0.67\\,\\Omega$，选 C。D 把干路电流误当作 $1.5\\,\\mathrm{A}$，得 $r=2.0/1.5=1.3\\,\\Omega$；A、B 是把干路电流算得过大或取错（如 6.0 A → 0.33 Ω、4.0 A → 0.50 Ω）所致。",
+      "tags": [
+        "circuits",
+        "internal-resistance",
+        "parallel"
+      ],
+      "covers": [
+        "circuit-analysis",
+        "emf-internal-resistance"
+      ],
+      "review_note": "自动裁图 q16-fig1 顶部被截去（虚线框上边不完整），暂用整题截图作为 figure（p1-2024n-q16-full.png）。",
+      "diagnostics": {
+        "A": {
+          "gap": "circuit-analysis",
+          "why": "把干路总电流误算得过大（如把两支路电流 $1.5+1.5=3.0\\,\\mathrm{A}$ 又翻倍成 $6.0\\,\\mathrm{A}$），得 $r=\\frac{2.0}{6.0}\\approx0.33\\,\\Omega$。"
+        },
+        "B": {
+          "gap": "emf-internal-resistance",
+          "why": "内阻分压 $17.0-15.0=2.0\\,\\mathrm{V}$ 算对，但代入 $r=\\frac{\\varepsilon-U}{I}$ 时把干路电流误取为 $4.0\\,\\mathrm{A}$，得 $0.50\\,\\Omega$；干路电流应为 $2\\times1.5=3.0\\,\\mathrm{A}$。"
+        },
+        "D": {
+          "gap": "emf-internal-resistance",
+          "why": "忘记并联支路分流，把干路电流当作 $1.5\\,\\mathrm{A}$，由 $r=\\frac{17.0-15.0}{1.5}\\approx1.3\\,\\Omega$；实际干路电流为两支路电流之和 $3.0\\,\\mathrm{A}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q17",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 17,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "两反向平行电流在等距点产生的磁场方向",
+      "syllabus": "5.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "P and Q are two parallel wires perpendicular to the page that carry currents of equal magnitude in opposite directions. The current in P is out of the page. R is a fixed point equidistant from P and Q.\n\nWhat is the direction of the magnetic field produced at R?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "figures/p1-2024n-q17-options.png",
+        "alt": "整题截图：导线 P 的截面在左（圆点，电流出纸面），导线 Q 的截面在 R 的正下方（叉号，电流入纸面），R 为两者等距点；以 R 为公共起点画有四个方向的箭头：A 向右上、B 向右下、C 向左下、D 向左上"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "由右手螺旋定则：P 中电流出纸面，其磁场在 P 右侧的 R 点竖直向上；Q 中电流入纸面，其磁场在 Q 正上方的 R 点水平向右。两导线到 R 距离相等、电流大小相等，故两磁场大小相等，合成方向为右上（$45^\\circ$），对应 A。B（右下）是把 P 的磁场方向判反；C（左下）是把 P、Q 的磁场方向都判反；D（左上）是把 Q 的磁场方向判反。",
+      "tags": [
+        "magnetic-field",
+        "right-hand-rule",
+        "current-carrying-wires"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "review_note": "A–D 选项以图中从 R 出发的四个方向箭头给出，且自动裁图 q17-fig1 左侧与底部被截去（导线 P、Q 与部分标注缺失），故按 image 选项处理，用整题截图作为选项图（p1-2024n-q17-options.png，题干示意图含在其中）。",
+      "diagnostics": {
+        "B": {
+          "gap": "electric-field",
+          "why": "把 P 的磁场方向判反：P 电流出纸面，由右手螺旋定则在 P 右侧的 R 点磁场应竖直向上而非向下；再与 Q 的水平向右磁场合成得右下。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "对 P、Q 都用错了右手螺旋定则，把两个磁场方向都判反（P 的向下、Q 的向左），合成得左下。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "把 Q 的磁场方向判反：Q 电流入纸面，其上方 R 点的磁场应水平向右；若误判为向左，与 P 的向上磁场合成得左上。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q18",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 18,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "向心力与质量、半径的比例关系",
+      "syllabus": "6.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An aircraft of mass $M$ turns in a horizontal circle. The net force on the aircraft is $F$.\n\nA second aircraft makes a horizontal turn with double the radius at the same speed. The mass of the second aircraft is $1.5\\,M$.\n\nWhat is the net force on the second aircraft?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{2}{3}F$",
+        "B": "$\\dfrac{3}{4}F$",
+        "C": "$\\dfrac{3}{2}F$",
+        "D": "$\\dfrac{4}{3}F$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "水平圆周运动的向心力即合力：$F=\\frac{mv^2}{r}$。速度不变时 $F\\propto\\frac{m}{r}$，第二架飞机质量 $1.5M$、半径 $2r$，故 $F'=F\\times\\frac{1.5}{2}=\\frac34F$，选 B。A 把质量按反比处理（$F/1.5=2F/3$）；C 只看到质量变为 1.5 倍而忽略半径加倍使力减半；D 把比例写成 $F\\propto\\frac{r}{m}$，得 $F\\times\\frac{2}{1.5}=\\frac43F$。",
+      "tags": [
+        "circular-motion",
+        "centripetal-force",
+        "proportionality"
+      ],
+      "covers": [
+        "circular"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "circular",
+          "why": "只把质量按反比 $F\\propto1/m$ 处理（$F/1.5=\\frac23F$），把向心力与质量的关系记反；$F=\\frac{mv^2}{r}$ 中 $F\\propto m$。"
+        },
+        "C": {
+          "gap": "circular",
+          "why": "只考虑质量变为 $1.5M$（$1.5F$），忽略半径变为 $2r$ 会使向心力减半；两者同时作用应为 $1.5/2=\\frac34$。"
+        },
+        "D": {
+          "gap": "circular",
+          "why": "把向心力的比例关系记成 $F\\propto\\frac{r}{m}$，得 $F\\times\\frac{2}{1.5}=\\frac43F$；应为 $F\\propto\\frac{m}{r}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q19",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 19,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "质子过多核素的衰变方式",
+      "syllabus": "7.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "An unstable nuclide has too many protons.\n\nWhat is the most likely decay of the nuclide?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Alpha",
+        "B": "Beta minus",
+        "C": "Beta plus",
+        "D": "Gamma"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "质子过多（中子相对不足）的核素，最可能通过 $\\beta^+$ 衰变使一个质子转变为中子（$p\\to n+e^++\\nu_e$），从而降低质子数、提高中子–质子比，选 C。A 的 $\\alpha$ 衰变主要发生在过重核，且同时放出 2 个质子和 2 个中子，不专门纠正质子过多；B 的 $\\beta^-$ 衰变是中子过多时 $n\\to p$，会使质子数再增 1；D 的 $\\gamma$ 衰变只释放激发能，不改变核素组成。",
+      "tags": [
+        "radioactive-decay",
+        "beta-plus",
+        "proton-neutron-ratio"
+      ],
+      "covers": [
+        "radioactive-decay"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "radioactive-decay",
+          "why": "以为质子多就放 $\\alpha$ 粒子；$\\alpha$ 衰变主要见于过重核，且 $\\alpha$ 含 2 个质子和 2 个中子，不能专门降低质子–中子比。"
+        },
+        "B": {
+          "gap": "radioactive-decay",
+          "why": "把 $\\beta^-$ 与 $\\beta^+$ 的适用条件记反：$\\beta^-$ 是中子过多时 $n\\to p+e^-+\\bar\\nu_e$，会使质子数增加 1，无法缓解质子过多。"
+        },
+        "D": {
+          "gap": "radioactive-decay",
+          "why": "误以为 $\\gamma$ 衰变能改变核素组成；$\\gamma$ 只带走激发能，质子数和中子数都不变。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024n-q20",
+      "source": {
+        "session": "p1-2024n",
+        "paper": "Paper 1 (HL)",
+        "question": 20,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "能级跃迁与最低吸收频率",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The four energy states for an atom are shown.\n\nWhat is the lowest frequency of radiation that can be absorbed by the atom?",
+      "figure": {
+        "src": "figures/p1-2024n-q20-full.png",
+        "alt": "能级示意图（energy increasing 箭头向上）：自上而下依次为 $E_4$、$E_3$（两者间距最小）、$E_2$、$E_1$（$E_1$ 最低，$E_2$ 与 $E_1$ 间距最大）；原卷整题截图（配图未自动裁出）",
+        "caption": "原子的四个能级 E1–E4"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{E_1-E_4}{h}$",
+        "B": "$\\dfrac{E_4-E_1}{h}$",
+        "C": "$\\dfrac{E_3-E_4}{h}$",
+        "D": "$\\dfrac{E_4-E_3}{h}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "吸收光子时原子从低能级跃迁到高能级，$hf=E_{\\text{高}}-E_{\\text{低}}>0$；频率最低对应能级差最小。由图可知相邻能级差最小的是 $E_4-E_3$（$E_1\\to E_2$ 的间隔最大），故 $f_{\\min}=\\frac{E_4-E_3}{h}$，选 D。B 用的是最大能级差 $E_4-E_1$，对应最高吸收频率；A、C 的分子为负（$E_1<E_4$、$E_3<E_4$），吸收跃迁的末态能量须高于初态，能量差应取正值。",
+      "tags": [
+        "energy-levels",
+        "photon-absorption",
+        "spectra"
+      ],
+      "covers": [
+        "energy-levels"
+      ],
+      "review_note": "题干能级图未自动裁出，暂用整题截图作为 figure（p1-2024n-q20-full.png）。",
+      "diagnostics": {
+        "A": {
+          "gap": "energy-levels",
+          "why": "把能级差减反（$E_1-E_4<0$）且取的是 $E_4$ 与 $E_1$ 之间的大间隔；吸收要求末态高于初态，$\\Delta E$ 必须为正值。"
+        },
+        "B": {
+          "gap": "energy-levels",
+          "why": "只想到 $E_4-E_1$，这是图中最大的能级差，对应最高吸收频率；最低频率应取最小能级差 $E_4-E_3$。"
+        },
+        "C": {
+          "gap": "energy-levels",
+          "why": "能级相减顺序写反，得 $E_3-E_4<0$；吸收光子的能量必须等于正的 $E_{\\text{高}}-E_{\\text{低}}$。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [
+    3,
+    13,
+    17
+  ],
+  "note": "2024 November Paper 1 (HL)，q01–q20（part A）；答案全部取自官方 mark scheme（answer_source=official），并逐题独立推导复核，20 题均与官方 key 一致。q03、q13、q17 选项为图象/方向图，按 image 选项处理；q07、q10、q11、q16 自动裁图不完整，q12、q20 配图未自动裁出，均暂用整题截图作 figure（见各题 review_note）。"
+}

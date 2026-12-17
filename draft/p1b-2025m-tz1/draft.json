@@ -1,0 +1,160 @@
+{
+ "source_pdf": "HL202505(1B)-TZ1.pdf",
+ "ms_pdf": "2025m-1b-TZ1.pdf",
+ "session": "p1b-2025m-tz1",
+ "label": "2025 年 5 月 · Paper 1B HL · TZ1",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 3,
+   "end_page": 5,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p1b-2025m-tz1-q01-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p1b-2025m-tz1-q01-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p1b-2025m-tz1-q01-ms-p1.png",
+     "w": 1721,
+     "h": 929
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "1. A student is analysing a sample of water. To determine its density, the student measures the volume with a measuring cylinder and the mass with an electronic balance.",
+   "raw_text": "1.\nA student is analysing a sample of water. To determine its density, the student measures\nthe volume with a measuring cylinder and the mass with an electronic balance.\n(a)\nIdentify one way to ensure that the volume is read accurately.\n[1]\nThe following data are collected:\nVolume\n= (10.6 ± 0.2) cm3\nMass\n= (10.82 ± 0.01) g\n(b)\n(i)\nCalculate the density of the sample and its absolute uncertainty.\n[2]\n(ii)\nState your answers in kg m-3 and with correct precision.\n[1]\n(This question continues on the following page)\n3\n2225   6708\n(Question 1 continued)\nWhen the density was measured, the sample was at 35 °C. The student has a graph that\nshows the variation with temperature of the density of pure water.\n1000\n990\n980\n10\n20\n30\n40\n50\ndensity of pure water / kg m−3\ntemperature / °C\n(c)\nSuggest whether the water sample can be considered pure.\n[2]\n4\n2225   6708"
+  },
+  {
+   "number": 2,
+   "page": 5,
+   "end_page": 10,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p1b-2025m-tz1-q02-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p1b-2025m-tz1-q02-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025m-tz1-q02-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025m-tz1-q02-p4.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025m-tz1-q02-p5.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p1b-2025m-tz1-q02-ms-p1.png",
+     "w": 1721,
+     "h": 985
+    }
+   ],
+   "total_marks": 8,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 5
+    }
+   ],
+   "stem": "2. A group of students is investigating refraction in a semi-circular glass block. Light from a ray box enters the curved side of the block. The light passes through the block and leaves, refracted, at P.",
+   "raw_text": "2.\nA group of students is investigating refraction in a semi-circular glass block.\nLight from a ray box enters the curved side of the block. The light passes through the block\nand leaves, refracted, at P.\n(a)\nOutline how the students can ensure that the light is not deflected at the curved surface. [1]\nThe students vary the position of the ray box to obtain data to determine the refractive\nindex of the glass. They use a protractor to collect values for the angles of incidence θi  and\nrefraction θr at P and record them on a table.\nsemi-circular\nglass block\nair\nP\nray box\n(This question continues on the following page)\n5\n2225   6708\n(Question 2 continued)\n(b)\n(i)\nOne of their measurements is shown. State θr for this measurement.\n[1]\n90\n0\n180\n0\n180\n10\n170\n20\n160\n30\n150\n40\n140\n50\n130\n60\n120\n70\n110\n80\n100\n100\n80\n110\n70\n120\n60\n130\n50\n140\n40\n150\n30\n160\n20\n170\n10\nP\n(ii)\nComplete the table.\n[1]\nθi\nθr\nsin θi\nsin θr\n10\n15\n0.174\n0.259\n20\n31\n0.342\n0.515\n25\n39\n0.423\n0.629\n30\n49\n0.500\n35\n60\n0.574\n0.866\n40\n75\n0.643\n0.966\n(This question continues on page 7)\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n6\n2225   6708\n7\n2225   6708\n(Question 2 continued)\nThey plot a graph of the variation with the sine of θi  of the sine of θr .\nThey add uncertainty bars for sin θr for the first and last data point and draw the best-fit line.\nsinθr\nsinθi\n0\n0\n0.2\n0.2\n0.4\n0.4\n0.6\n0.6\n0.8\n0.8\n1.0\n1.0\n(c)\n(i)\nDetermine the gradient of the students’ best-fit line.\n[2]\n(ii)\nDraw on the students’ graph the line of maximum gradient.\n[1]\n(iii)\nDetermine the value of the refractive index of the glass with its absolute uncertainty. [2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n8\n2225   6708\n9\n2225   6708"
+  },
+  {
+   "number": 3,
+   "page": 10,
+   "end_page": 13,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p1b-2025m-tz1-q03-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p1b-2025m-tz1-q03-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025m-tz1-q03-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025m-tz1-q03-p4.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p1b-2025m-tz1-q03-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "3. A group of students wants to determine the horizontal component BH of the Earth’s magnetic field. They place a magnet (in the form of a magnetic needle) midway between two coils. When there is no current through the coils, the magnet aligns itself in the north-south direction. When there is an identical current established in the coils, the magnetic field produced deflects the magnet. diagram not to scale XX′ r 0.25r coil 1 coil 2 Each coil has a radius r. The length of the magnet is 0.25r. (This question continues on the following page) 10 2225 6708 (Question 3 continued) The students have",
+   "raw_text": "3.\nA group of students wants to determine the horizontal component BH of the Earth’s\nmagnetic field.\nThey place a magnet (in the form of a magnetic needle) midway between two coils.\nWhen there is no current through the coils, the magnet aligns itself in the north-south\ndirection. When there is an identical current established in the coils, the magnetic field\nproduced deflects the magnet.\ndiagram not to scale\nXX′\nr\n0.25r\ncoil 1\ncoil 2\nEach coil has a radius r. The length of the magnet is 0.25r.\n(This question continues on the following page)\n10\n2225   6708\n(Question 3 continued)\nThe students have to decide on the horizontal separation of the two coils. Their choices are\nseparations of 2r, r and 0.5r.\nThe variation with distance of the magnetic field strength due to each coil and the resultant\nmagnetic field strength for both coils are shown for each of these separations. The dotted line\nrepresents the magnetic field from each coil, while the solid line shows the resultant magnetic field.\nmagnetic field due to coils / T × 10−5\nposition\n0\n5\n10\n2r separation\nmagnetic field due to coils / T × 10−5\nposition\n0\n5\n10\nr separation\nmagnetic field due to coils / T × 10−5\nposition\n0\n5\n10\n0.5r separation\n(a)\nState and explain which coil separation the students should choose for this experiment.\n[2]\n(This question continues on the following page)\n11\n2225   6708\n(Question 3 continued)\n(b)\nExplain why the students place axis XX′ of the coils in the east-west direction.\n[2]\n(c)\nThe deflection of the magnet is shown.\ndiagram not to scale\nupper view\ncoil 1\ncoil 2\nmagnet\nXX′\nmagnetic field\ndue to Earth\nmagnetic field\ndue to pair of coils\nThe magnet comes to rest when it makes an angle of 24° to XX′.\nDetermine, using the graphs, BH.\n[2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked."
+  }
+ ]
+}

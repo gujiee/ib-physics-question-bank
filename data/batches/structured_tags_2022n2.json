@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "session": "p2-2022n2",
+      "number": 1,
+      "topic": "mechanics",
+      "subtopic": "落体终极速度与阻力做功",
+      "syllabus": "2.2",
+      "difficulty": 3,
+      "tags": ["terminal-velocity", "drag", "work-energy", "gravitational-potential-energy"],
+      "summary": "雨滴下落：解释终极速度，再由势能损失求传给空气的能量。"
+    },
+    {
+      "session": "p2-2022n2",
+      "number": 2,
+      "topic": "energy",
+      "subtopic": "太阳能热水与辐射平衡",
+      "syllabus": "8.2",
+      "difficulty": 3,
+      "tags": ["specific-heat", "albedo", "emissivity", "stefan-boltzmann", "photovoltaic"],
+      "summary": "太阳能板：求所需面积与屋顶温度，并解释理想气体和光伏优点。"
+    },
+    {
+      "session": "p2-2022n2",
+      "number": 3,
+      "topic": "waves",
+      "subtopic": "弦上驻波与声波折射",
+      "syllabus": "4.5",
+      "difficulty": 3,
+      "tags": ["standing-wave", "wave-speed", "unit-analysis", "refraction", "critical-angle"],
+      "summary": "驻波：画Q点振动图、求波速，并判断声波斜射入水能否折射。"
+    },
+    {
+      "session": "p2-2022n2",
+      "number": 4,
+      "topic": "mechanics",
+      "subtopic": "竖直圆周运动的向心力",
+      "syllabus": "6.1",
+      "difficulty": 3,
+      "tags": ["circular-motion", "centripetal-force", "vector-diagram"],
+      "summary": "竖直圆周运动：作受力矢量图，解释杆对球的力随位置变化。"
+    },
+    {
+      "session": "p2-2022n2",
+      "number": 5,
+      "topic": "electricity",
+      "subtopic": "含内阻电池与安培力",
+      "syllabus": "5.3",
+      "difficulty": 3,
+      "tags": ["internal-resistance", "emf", "magnetic-force", "ideal-meter"],
+      "summary": "含内阻电池：求内阻与电动势，再判断磁场中导线的受力方向。"
+    },
+    {
+      "session": "p2-2022n2",
+      "number": 6,
+      "topic": "modern",
+      "subtopic": "结合能与α衰变能量",
+      "syllabus": "7.2",
+      "difficulty": 4,
+      "tags": ["binding-energy", "mass-defect", "alpha-decay", "momentum", "half-life"],
+      "summary": "α衰变：求释放能、论证α粒子动能更大，并算一年后铅的质量。"
+    },
+    {
+      "session": "p2-2022n2",
+      "number": 7,
+      "topic": "waves",
+      "subtopic": "单缝衍射与光栅分辨",
+      "syllabus": "9.2",
+      "difficulty": 4,
+      "tags": ["diffraction", "interference", "diffraction-grating", "resolution"],
+      "summary": "单缝衍射：画光强图、求暗纹间距，并判断光栅能否分辨双波长。"
+    },
+    {
+      "session": "p2-2022n2",
+      "number": 8,
+      "topic": "fields",
+      "subtopic": "电势比较与卫星轨道能量",
+      "syllabus": "6.2",
+      "difficulty": 3,
+      "tags": ["electric-potential", "field-lines", "gravitation", "orbital-energy"],
+      "summary": "由电场线比较电势；再求卫星轨道动能与从地面发射的最小能量。"
+    },
+    {
+      "session": "p2-2022n2",
+      "number": 9,
+      "topic": "electricity",
+      "subtopic": "电容器储能与RC放电",
+      "syllabus": "11.3",
+      "difficulty": 4,
+      "tags": ["capacitance", "energy-stored", "rc-circuit", "rectification"],
+      "summary": "电容器：求储能与板距增大时的功，画RC放电图并说明整流滤波。"
+    },
+    {
+      "session": "p2-2022n2",
+      "number": 10,
+      "topic": "modern",
+      "subtopic": "夸克组成与不确定原理",
+      "syllabus": "7.3",
+      "difficulty": 3,
+      "tags": ["quarks", "feynman-diagram", "conservation-laws", "uncertainty-principle"],
+      "summary": "Δ衰变：用夸克与守恒律判断X，再由不确定原理估算寿命。"
+    }
+  ]
+}

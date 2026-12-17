@@ -1,0 +1,25 @@
+PAGE 20
+
+34.
+A fully charged capacitor is connected to an ideal voltmeter.
+The capacitor is initially separated by air. Paper is inserted between the plates of the capacitor.
+What is the change in the charge on the capacitor plates and the change in the potential difference
+across the capacitor plates?
+Charge
+Potential difference
+A.
+stays the same
+stays the same
+B.
+stays the same
+decreases
+C.
+increases
+stays the same
+D.
+increases
+decreases
+A fully charged capacitor discharges through a resistor. The time constant of the circuit is t .
+35.
+
+FIGURES: [q34-fig1.png]

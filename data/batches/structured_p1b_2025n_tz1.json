@@ -1,0 +1,215 @@
+{
+  "questions": [
+    {
+      "id": "p1b-2025n-tz1-q01",
+      "source": {
+        "session": "p1b-2025n-tz1",
+        "paper": "Paper 1B (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 6
+      },
+      "topic": "measurement",
+      "subtopic": "数显卡尺测密度与误差",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "The density of a metal sphere is determined using a digital caliper and a mass balance. The digital caliper is used to measure the diameter ",
+      "summary": "数显卡尺测球直径并修正零点误差，求D与质量、密度的百分不确定度及绝对不确定度。",
+      "pages": [
+        {
+          "src": "figures/p1b-2025n-tz1-q01-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz1-q01-p2.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz1-q01-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p1b-2025n-tz1-q01-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "数显卡尺",
+        "零点误差",
+        "密度",
+        "不确定度",
+        "有效数字"
+      ],
+      "covers": [
+        "uncertainty",
+        "sig-figs"
+      ],
+      "diagnostics": {},
+      "raw_text": "1. The density of a metal sphere is determined using a digital caliper and a mass balance. The digital caliper is used to measure the diameter D of the sphere by placing the sphere in the jaws of the digital caliper. This reading is shown. The sphere is then removed and another reading is taken immediately afterwards with the jaws closed. 20.6 mm −00.3 mm metal sphere jaws (This question continues on the following page) 3 8825 6708 (Question 1 continued) (a) (i) Calculate D. [1] (ii) The manufacturer of the digital caliper states that the uncertainty in the device reading is ± 0.1 mm. Calculate the percentage uncertainty in D. [1] (b) State one way in which the procedure for the measurement of D can be improved using the same digital caliper. [1] (c) The mass M of the sphere is (54.0 ± 0.2) g. The density of the sphere ρ is calculated to be 11.3 × 103 kg m-3 , using £ O 6 3 M D ° . (i) Calculate the percentage uncertainty in ρ. [2] (ii) State the value of ρ, including the absolute uncertainty of ρ. [1] Please do not write on this page. Answers written on this page will not be marked. 4 8825 6708 5 8825 6708"
+    },
+    {
+      "id": "p1b-2025n-tz1-q02",
+      "source": {
+        "session": "p1b-2025n-tz1",
+        "paper": "Paper 1B (HL)",
+        "question": 2,
+        "page": 6,
+        "marks": 7
+      },
+      "topic": "mechanics",
+      "subtopic": "斜面小车加速度的测量",
+      "syllabus": "2.1",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "The acceleration of a dynamics cart is measured as the cart rolls from rest down an inclined ramp. A flexible metal strip is attached to the",
+      "summary": "6.3Hz振笔记录斜面小车：求M到N时间、加速度与单位，解释与g sinθ差异。",
+      "pages": [
+        {
+          "src": "figures/p1b-2025n-tz1-q02-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz1-q02-p2.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz1-q02-p3.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz1-q02-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p1b-2025n-tz1-q02-ms-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz1-q02-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 1
+        }
+      ],
+      "tags": [
+        "斜面",
+        "匀加速运动",
+        "简谐振动",
+        "频率",
+        "摩擦力"
+      ],
+      "covers": [
+        "kin-equations",
+        "newton-laws",
+        "shm"
+      ],
+      "diagnostics": {},
+      "raw_text": "2. The acceleration of a dynamics cart is measured as the cart rolls from rest down an inclined ramp. A flexible metal strip is attached to the ramp. The metal strip performs simple harmonic oscillations. A pen is attached to the metal strip and makes marks on paper that is fixed to the top surface of the cart. 8.0° metal strip pen dynamics cart direction of motion Side view metal strip pen line drawn by pen dynamics cart paper direction of motion View from above (This question continues on the following page) 6 8825 6708 (Question 2 continued) The pen is displaced from its equilibrium position. The pen and the cart are then released at the same time. As the cart accelerates down the ramp, the pen oscillates from side to side. The frequency of oscillation of the pen is 6.3 Hz. The pen moves from point M to point N on the paper. The paper is shown with a grid, and the scale of the grid is marked on the diagram. Air resistance is negligible in this experiment. N M 2.0 cm (This question continues on the following page) 7 8825 6708 (Question 2 continued) (a) Calculate the time the pen takes to move from M to N. [2] (b) Determine the acceleration of the cart. State an appropriate unit for your answer. [3] (c) The ramp is inclined at an angle of 8.0° to the horizontal. (i) Discuss how your value for the acceleration of the cart in (b) compares with the component of g that acts down the ramp. [1] (ii) Explain why the two values in (c)(i) are different. [1] Please do not write on thi"
+    },
+    {
+      "id": "p1b-2025n-tz1-q03",
+      "source": {
+        "session": "p1b-2025n-tz1",
+        "paper": "Paper 1B (HL)",
+        "question": 3,
+        "page": 10,
+        "marks": 7
+      },
+      "topic": "modern",
+      "subtopic": "泡沫体积衰减模拟放射性",
+      "syllabus": "7.1",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "A foam forms above a liquid when the liquid is stirred or poured. A student investigates the change in volume of a foam with time. At time t",
+      "summary": "泡沫体积衰减：外推V–t图求初始体积，用体积比检验指数模型，预测减少7/8时间。",
+      "pages": [
+        {
+          "src": "figures/p1b-2025n-tz1-q03-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz1-q03-p2.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz1-q03-p3.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz1-q03-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p1b-2025n-tz1-q03-ms-p1.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz1-q03-ms-p2.png"
+        },
+        {
+          "src": "figures/p1b-2025n-tz1-q03-ms-p3.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "泡沫",
+        "指数衰减",
+        "半衰期",
+        "放射性衰变",
+        "外推"
+      ],
+      "covers": [
+        "radioactive-decay",
+        "graph-analysis"
+      ],
+      "diagnostics": {},
+      "raw_text": "3. A foam forms above a liquid when the liquid is stirred or poured. A student investigates the change in volume of a foam with time. At time t = 0, the liquid is poured quickly into a measuring cylinder and a foam forms above the liquid. The student waits one minute for the foam to settle and then records the volume V of the foam and the time t. The student repeats the measurement every minute. measuring cylinder volume V foam liquid (This question continues on the following page) 10 8825 6708 (Question 3 continued) The student plots the data to show how V varies with t. Error bars are given for values of V ; errors in t are negligible. 0 100 200 300 400 500 600 5 0 10 15 20 25 30 35 40 45 50 t / s V / cm3 (a) (i) Draw the best-fit line for these data on the graph, extrapolating your line to the V-axis. [1] (ii) Estimate the initial volume of the foam. [1] (This question continues on the following page) 11 8825 6708 (Question 3 continued) (b) The student suggests that the foam experiment can model radioactive decay. For this to be true, the V–t graph must have similar properties to those of a graph of corrected count rate against time for the decay of a radioactive nuclide. (i) Explain how data from the V–t graph can be tested to decide whether the foam experiment can model radioactive decay. [1] (ii) Show, using data from the V–t graph and your test from (b)(i), that the student’s suggestion is correct. [2] (c) The student decides to stop the experiment when the volume of t"
+    }
+  ]
+}

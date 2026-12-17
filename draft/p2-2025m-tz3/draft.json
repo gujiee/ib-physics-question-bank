@@ -1,0 +1,500 @@
+{
+ "source_pdf": "HL202505(2)-TZ3.pdf",
+ "ms_pdf": "2025m-p2-TZ3.pdf",
+ "session": "p2-2025m-tz3",
+ "label": "2025 年 5 月 · Paper 2 HL · TZ3",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 3,
+   "end_page": 5,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q01-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q01-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q01-ms-p1.png",
+     "w": 1721,
+     "h": 928
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q01-ms-p2.png",
+     "w": 1721,
+     "h": 1065
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q01-ms-p3.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    },
+    {
+     "label": "(d)",
+     "marks": 3
+    }
+   ],
+   "stem": "1. A box of mass 1.2 kg is lying at rest on a surface. The coefficient of static friction between the box and the surface is 0.36 and the coefficient of dynamic friction between the box and the surface is 0.28.",
+   "raw_text": "1.\nA box of mass 1.2 kg is lying at rest on a surface. The coefficient of static friction between the\nbox and the surface is 0.36 and the coefficient of dynamic friction between the box and the\nsurface is 0.28.\n(a)\nOutline why the coefficients of friction have no units.\n[1]\n(b)\nShow that the minimum force needed to accelerate the box is about 4 N.\n[2]\nA force of 14.0 N acts on the box for 0.35 m as shown. The force is then removed and the box\ncontinues to move. The box comes to rest after a further displacement d.\ndiagram not to scale\n14.0 N\n0.35 m\nd\n(c)\nDetermine d.\n[3]\n(This question continues on the following page)\n3\n2225   6721\n(Question 1 continued)\nThe box is now standing up. The height of the box is 15.0 cm and its base is 6.0 cm. A person\npushes the box with an increasing force F at the top until the box tips about the corner V\nwithout sliding, as shown.\ndiagram not to scale\nF\nV\n6.0 cm\n15.0 cm\n(d)\n(i)\nDetermine F.\n[2]\n(ii)\nOutline why the box does not slide.\n[1]\n4\n2225   6721"
+  },
+  {
+   "number": 2,
+   "page": 5,
+   "end_page": 7,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q02-p1.png",
+     "w": 1178,
+     "h": 1589
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q02-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q02-ms-p1.png",
+     "w": 1721,
+     "h": 983
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q02-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 1
+    }
+   ],
+   "stem": "2. The spacetime diagram shows the x, ct axes for an observer on the ground. The ct ′ axis for a passenger on a train moving relative to the observer and world lines for the back (B) and front (F) of the moving train are also shown. The observer on the ground and the passenger are opposite each other at the origin of the spacetime diagram. The train is travelling at 0.5c. 5 0 5 10 x / m ct / m ct′ / m 10 F E B Event E is the lighting of a match by the passenger in the train, with coordinates x = 2 m and ct = 4 m. The light from the match reaches two mirrors at the back and front of the train.",
+   "raw_text": "2.\nThe spacetime diagram shows the x, ct axes for an observer on the ground. The ct ′ axis for\na passenger on a train moving relative to the observer and world lines for the back (B) and\nfront (F) of the moving train are also shown. The observer on the ground and the passenger\nare opposite each other at the origin of the spacetime diagram.\nThe train is travelling at 0.5c.\n5\n0\n5\n10\nx / m\nct / m\nct′ / m\n10\nF\nE\nB\nEvent E is the lighting of a match by the passenger in the train, with coordinates x = 2 m and\nct = 4 m. The light from the match reaches two mirrors at the back and front of the train.\n(a)\nDraw, on the graph, the x ′ axis for the passenger on the train.\n[1]\n(b)\nDraw, on the graph, the path of the light emitted from the match to show the events\nwhere the light strikes both mirrors. Label the events TB and TF.\n[1]\n(This question continues on the following page)\n5\n2225   6721\n(Question 2 continued)\n(c)\nExplain, with reference to TB and TF, which person concludes that the light reached\nboth mirrors simultaneously.\n[2]\n(d)\nState the length of the train for the observer on the ground.\n[1]\n6\n2225   6721"
+  },
+  {
+   "number": 3,
+   "page": 7,
+   "end_page": 9,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q03-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q03-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q03-ms-p1.png",
+     "w": 1721,
+     "h": 983
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q03-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 1
+    }
+   ],
+   "stem": "3. The pressure–volume diagram shows a 3-stage cyclic process of 0.20 moles of an ideal gas in a closed container. A–B is an isothermal process. C–A is an adiabatic process. 5 0 10 15 20 0.005 0.01 volume / m3 pressure / 105 Pa A B C The following data are available: Pressure at A = 2.0 × 106 Pa Volume at A = 1.0 × 10-3 m3 Pressure at B = 2.0 × 105 Pa Volume at B = 1.0 × 10-2 m3",
+   "raw_text": "3.\nThe pressure–volume diagram shows a 3-stage cyclic process of 0.20 moles of an ideal gas\nin a closed container. A–B is an isothermal process. C–A is an adiabatic process.\n5\n0\n10\n15\n20\n0.005\n0.01\nvolume / m3\npressure / 105 Pa\nA\nB\nC\nThe following data are available:\nPressure at A = 2.0 × 106 Pa\nVolume at A = 1.0 × 10-3 m3\nPressure at B = 2.0 × 105 Pa\nVolume at B = 1.0 × 10-2 m3\n(a)\nShow that the temperature at C is about 260 K.\n[2]\n(This question continues on the following page)\n7\n2225   6721\n(Question 3 continued)\n(b)\nDetermine the work done by the gas in C–A.\n[2]\n(c)\nOutline why this cycle can be used for a heat engine.\n[1]\n8\n2225   6721"
+  },
+  {
+   "number": 4,
+   "page": 9,
+   "end_page": 14,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q04-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q04-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q04-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q04-p4.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q04-p5.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q04-ms-p1.png",
+     "w": 1721,
+     "h": 983
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q04-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 11,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 6
+    }
+   ],
+   "stem": "4.",
+   "raw_text": "4.\n(a)\nIdentify two differences between sound waves in air and light waves.\n[2]\nGraph 1 shows the variation of particle displacement d with position x for a travelling sound wave.\nGraph 1\nd / mm\nx / m\n0.001\n−0.001\n0\n0.5\n1\n1.5\n2\n2.5\n3\n3.5\n4\nGraph 2 shows the variation of particle displacement d with time t for the same travelling\nsound wave.\nGraph 2\nd / mm\nt / s\n0.001\n−0.001\n0\n0.001\n0.002\n0.003\n0.004\n0.005\n0.006\n(This question continues on the following page)\n9\n2225   6721\n(Question 4 continued)\n(b)\n(i)\nState the wavelength and the period of the sound wave.\n[2]\n(ii)\nCalculate the speed of the sound wave.\n[1]\n(This question continues on the following page)\n10\n2225   6721\n(Question 4 continued)\nThe Doppler effect applies to both sound and light waves.\n(c)\n(i)\nExplain the Doppler effect.\n[2]\n(ii)\nA car is moving at constant velocity v between two sources of sound as shown in\nthe diagram. The sources emit sound at 440 Hz and at 540 Hz. The driver hears\nboth sounds at the same frequency. The speed of sound is 340 m s-1.\ndiagram not to scale\nv\nsource A\nsource B\nDetermine v.\n[2]\n(This question continues on the following page)\n11\n2225   6721\n(Question 4 continued)\n(iii)\nThe spectrum of light received from a galaxy shows a peak at a wavelength of\n659.0 nm. The peak corresponds to an atomic transition in the hydrogen atom\nthat emits a wavelength of 656.1 nm when observed in a laboratory on Earth.\nCalculate the velocity of the galaxy with respect to Earth.\n[2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n12\n2225   6721\n13\n2225   6721"
+  },
+  {
+   "number": 5,
+   "page": 14,
+   "end_page": 17,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q05-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q05-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q05-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q05-ms-p1.png",
+     "w": 1721,
+     "h": 948
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q05-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 14,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 5
+    },
+    {
+     "label": "(b)",
+     "marks": 9
+    }
+   ],
+   "stem": "5.",
+   "raw_text": "5.\n(a)\nA stationary isotope of 88Ra (Radium) decays into Rn (Radon) and an alpha particle.\n(i)\nIdentify the proton number of Rn.\n[1]\nThe following data are available:\nAtomic mass of Ra = 226.02540 u\nAtomic mass of Rn = 222.01757 u\nMass of α = 4.00260 u\n(ii)\nShow that the energy released in this decay is about 5 MeV.\n[2]\n(iii)\nShow that about 98 % of the energy released is carried by the alpha particle.\n[2]\n(This question continues on the following page)\n14\n2225   6721\n(Question 5 continued)\n(b)\nIn an experiment performed by Geiger, Marsden and Rutherford to investigate the\natomic structure, alpha particles were directed into a thin metal foil.\n(i)\nDescribe two observations of this experiment.\n[2]\n(ii)\nOutline how the experiment was interpreted.\n[2]\n(iii)\nIn this experiment, 79\n197Au (gold) foil was used.\nCalculate the distance of closest approach for alpha particles of 4.8 MeV in\nhead-on scattering.\n[3]\n(This question continues on the following page)\n15\n2225   6721\n(Question 5 continued)\n(iv)\nCalculate\nradius of\nAu nucleus\nradius of\nAl aluminium nu\n79\n197\n13\n27\ncleus\n.\n[2]\n16\n2225   6721"
+  },
+  {
+   "number": 6,
+   "page": 17,
+   "end_page": 19,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q06-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q06-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q06-ms-p1.png",
+     "w": 1721,
+     "h": 983
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q06-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "6. An electric circuit is used to investigate the photoelectric effect. A beam of light from a laser of variable wavelength λ and constant intensity I is used to illuminate a curved metallic electrode E. Another electrode, C, is near E. Both electrodes are in vacuum. For each λ tuned in the laser, the voltage across CE is raised. The minimum voltage Vs that shows no current in the ammeter is recorded. diagram not to scale A C E beam of light The graph shows the variation of Vs with λ. Vs wavelength / 10−7 m 0 1 2 3 4 5 (This question continues on the following page) 17 2225 6721 (Question 6 co",
+   "raw_text": "6.\nAn electric circuit is used to investigate the photoelectric effect.\nA beam of light from a laser of variable wavelength λ and constant intensity I is used to\nilluminate a curved metallic electrode E. Another electrode, C, is near E. Both electrodes\nare in vacuum. For each λ tuned in the laser, the voltage across CE is raised. The minimum\nvoltage Vs that shows no current in the ammeter is recorded.\ndiagram not to scale\nA\nC\nE\nbeam of light\nThe graph shows the variation of Vs with λ.\nVs\nwavelength / 10−7 m\n0\n1\n2\n3\n4\n5\n(This question continues on the following page)\n17\n2225   6721\n(Question 6 continued)\n(a)\nShow that the work function of the metal used in C is about 2.5 eV.\n[2]\n(b)\nCalculate Vs when λ is 4.0 × 10-7 m.\n[2]\nThe laser is now replaced by a monochromatic laser of red light and variable intensity.\nAlthough the intensity of the laser is increased significantly, no current is read in the ammeter.\n(c)\nExplain how this observation is consistent with the particle nature of light.\n[2]\n18\n2225   6721"
+  },
+  {
+   "number": 7,
+   "page": 19,
+   "end_page": 27,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q07-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q07-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q07-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q07-p4.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q07-p5.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q07-p6.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q07-p7.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q07-p8.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q07-ms-p1.png",
+     "w": 1721,
+     "h": 953
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q07-ms-p2.png",
+     "w": 1721,
+     "h": 1065
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q07-ms-p3.png",
+     "w": 1721,
+     "h": 1065
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q07-ms-p4.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 20,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 1
+    },
+    {
+     "label": "(d)",
+     "marks": 12
+    }
+   ],
+   "stem": "7. A cylindrical cork of height H and cross-sectional area A is floating stationary in water. Its depth below the water surface is D. diagram not to scale A D H",
+   "raw_text": "7.\nA cylindrical cork of height H and cross-sectional area A is floating stationary in water. Its\ndepth below the water surface is D.\ndiagram not to scale\nA\nD\nH\n(a)\n(i)\nDraw and label the forces acting on the cork.\n[1]\n(ii)\nShow that\nD\nH\nc\nw\nwhere ρc is the density of the cork and ρw is the density of water.\n[2]\n(This question continues on the following page)\n19\n2225   6721\n(Question 7 continued)\nThe cork is displaced downward by a force. It is then released and it oscillates.\n(b)\nOutline why the cork undergoes simple harmonic motion.\n[2]\n(This question continues on the following page)\n20\n2225   6721\n(Question 7 continued)\n(c)\n(i)\nExplain why the density of most substances in a solid state is larger than its\ndensity in a liquid state.\n[2]\nWater shows an anomaly with respect to what is stated in (c)(i).\nGraph 1 shows the variation with temperature of the density of water between -100 °C\nand 100 °C. Graph 2 shows the same graph enlarged for the range 0 to 10 °C.\n(ii)\nIdentify the temperature at which water has its maximum density.\n[1]\nGraph 1\n920\n100\n50\n0\n−50\n−100\n940\n960\n980\n1000\ndensity / kg m−3\ntemperature / °C\n(This question continues on the following page)\n21\n2225   6721\n(Question 7 continued)\nGraph 2\ntemperature / °C\ndensity / kg m−3\n999.7\n999.8\n999.9\n1000\n0\n2\n4\n6\n8\n10\n(This question continues on page 23)\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n22\n2225   6721\n23\n2225   6721\n(Question 7 continued)\n(d)\nAn icebreaking ship is designed to withstand a collision with an iceberg, a large partially\nsubmerged body of ice freely floating in water. The designers model the shape of the\niceberg as a cylinder with an approximate cross-sectional area of 4200 m2 and height\nabove sea level of 32 m.\nThe following data are available:\nρice = 920 kg m−3\nρseawater = 1030 kg m−3\n(i)\nShow that the mass of the iceberg is about 1.2 × 109 kg.\n[2]\nThe designers assume that the mass of the ship is about 1\n40 the mass of the iceberg\nand is moving at 12 m s-1 when it collides with the iceberg. They stick together after the\ncollision.\n(ii)\nCalculate the speed of the ship after the collision.\n[2]\n(This question continues on the following page)\n24\n2225   6721\n(Question 7 continued)\nIce in a still lake will usually form in a single layer on the surface.\n(e)\nOn a winter day, the surface of a lake is frozen. The temperature of the air above the\nlake is -6.0 °C. The layer of ice frozen on the surface of the lake has a thickness of 1.9 cm.\n(i)\nThe thermal conductivity of ice is 2.3 W m-1 K-1. Calculate the rate per unit area at\nwhich thermal energy leaves the lake by conduction through the ice layer.\n[2]\n(ii)\nThe depth of water below the ice is 22 m and its average initial temperature is\n2.0 °C. Estimate the minimum thermal energy per unit area that must be removed\nto freeze all the water in the lake.\n[3]\nThe following data are available:\nSpecific heat capacity of water = 4.2 × 103 J kg-1 K-1\nLatent heat of fusion of water = 3.3 × 105 J kg-1\nρwater = 1000 kg m-3\n(This question continues on the following page)\n25\n2225   6721\n(Question 7 continued)\nLayers of ice on lakes do not grow thicker than a small percentage of the lake’s depth\neven when the exterior temperature remains constant below the freezing point for some time.\n(iii)\nExplain how the rate calculated in (e)(i) changes as the layer of ice grows thicker.\n[1]\n(iv)\nDiscuss why the anomaly in the value of the density of water supports life in\nwater on Earth.\n[2]\n26\n2225   6721"
+  },
+  {
+   "number": 8,
+   "page": 27,
+   "end_page": 33,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q08-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q08-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q08-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q08-p4.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q08-p5.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q08-p6.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q08-p7.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz3-q08-ms-p1.png",
+     "w": 1721,
+     "h": 1009
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q08-ms-p2.png",
+     "w": 1721,
+     "h": 1065
+    },
+    {
+     "src": "figures/p2-2025m-tz3-q08-ms-p3.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 20,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 5
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 7
+    }
+   ],
+   "stem": "8. A rod, R, lies perpendicular to a uniform magnetic field B of strength 0.50 T directed into the plane of the page. R is connected to a circuit and the electric current IR is 2.0 A.",
+   "raw_text": "8.\nA rod, R, lies perpendicular to a uniform magnetic field B of strength 0.50 T directed into the\nplane of the page. R is connected to a circuit and the electric current IR is 2.0 A.\n(a)\n(i)\nCalculate the magnitude of the force per unit length on R.\n[2]\n(ii)\nIdentify on the diagram the direction of the force on R.\n[1]\nIR\nR\n(This question continues on the following page)\n27\n2225   6721\n(Question 8 continued)\n(b)\nB is removed and a wire Z, carrying a current IZ, is placed parallel to R.\nIR\nR\nIZ\nZ\n(i)\nShow that the magnetic field strength BR due to R at a point on Z is\nB\nI\nr\nR\nR\nO û0\n2°\nwhere r is the distance between R and Z.\n[2]\n(ii)\nDerive the units of μ0 in SI fundamental units.\n[1]\n(This question continues on the following page)\n28\n2225   6721\n(Question 8 continued)\n(c)\nA small coil of wire of radius 2.0 cm and 20 turns is now located with its centre 10.0 cm\nfrom R. The current in R is kept constant at 2.0 A.\ndiagram not to scale\nIR\nR\ncoil\n(i)\nExplain why there is no current induced in the coil.\n[2]\n(ii)\nThe current in R increases at a constant rate from 2.0 A to 10.0 A in 0.5 seconds.\nCalculate the emf induced in the coil.\n[3]\n(This question continues on the following page)\n29\n2225   6721\n(Question 8 continued)\n(iii)\nDeduce the direction of the current induced in (c)(ii).\n[2]\n(This question continues on the following page)\n30\n2225   6721\n(Question 8 continued)\n(d)\nThe coil is made to rotate such that an emf is induced. The graph shows the variation\nwith time of the emf induced in the coil.\nemf\ntime\nThe frequency of rotation is doubled. Draw on the graph the variation with time of the\nnew emf induced.\n[2]\n(This question continues on the following page)\n31\n2225   6721\n(Question 8 continued)\n(e)\nAn electron is moving at constant velocity v = 9.0 × 105 m s-1 parallel to a rod T, at a\nperpendicular distance d. T is connected to a cell via a switch. When the switch is\nclosed the electron’s path curves with initial radius r. The magnetic field strength at the\nposition of the electron at d is 4.0 × 10-6 T.\n(i)\nCalculate the initial radius of the electron’s path.\n[3]\n(ii)\nExplain the subsequent change in the radius of the electron’s path.\n[2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked."
+  }
+ ]
+}

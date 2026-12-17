@@ -1,0 +1,284 @@
+{
+  "items": [
+    {
+      "session": "p2-2019n2",
+      "number": 1,
+      "topic": "mechanics",
+      "subtopic": "冲量-动量定理与平均力",
+      "syllabus": "2.4",
+      "difficulty": 4,
+      "tags": ["impulse", "momentum", "work-energy"],
+      "summary": "给出球拍对网球的力-时间图，求离拍速度、平均力、接触距离并画速度图。"
+    },
+    {
+      "session": "p2-2019n2",
+      "number": 2,
+      "topic": "thermal",
+      "subtopic": "理想气体状态方程与等容降温",
+      "syllabus": "3.2",
+      "difficulty": 3,
+      "tags": ["ideal-gas", "pressure", "molecules"],
+      "summary": "冰箱容积0.36 m³，由厨房气压温度求分子数，再求降温后压强与开门力。"
+    },
+    {
+      "session": "p2-2019n2",
+      "number": 3,
+      "topic": "waves",
+      "subtopic": "行波图像读数与弦上驻波",
+      "syllabus": "4.2",
+      "difficulty": 3,
+      "tags": ["wave-speed", "frequency", "standing-wave"],
+      "summary": "由波形图与0.20 ms后的波形求波速、频率、加速度大小，并画120 Hz驻波。"
+    },
+    {
+      "session": "p2-2019n2",
+      "number": 4,
+      "topic": "fields",
+      "subtopic": "带电粒子在磁场中的圆周运动",
+      "syllabus": "5.4",
+      "difficulty": 3,
+      "tags": ["magnetic-force", "circular-motion", "proton"],
+      "summary": "质子在0.35 T磁场中做圆周运动，证明半径约6 cm并求周期、解释动能不变。"
+    },
+    {
+      "session": "p2-2019n2",
+      "number": 5,
+      "topic": "fields",
+      "subtopic": "点电荷电场与电子加速度",
+      "syllabus": "5.1",
+      "difficulty": 3,
+      "tags": ["electric-field", "point-charge", "acceleration"],
+      "summary": "电子置于−6.0 mC点电荷0.40 m处，求场强、初始加速度并描述后续运动。"
+    },
+    {
+      "session": "p2-2019n2",
+      "number": 6,
+      "topic": "energy",
+      "subtopic": "风力机最大功率的估算",
+      "syllabus": "8.1",
+      "difficulty": 2,
+      "tags": ["wind-power", "kinetic-energy", "power"],
+      "summary": "已知风力机叶片半径及前后气流密度与风速，求可提取的最大功率并说明理由。"
+    },
+    {
+      "session": "p2-2019n2",
+      "number": 7,
+      "topic": "modern",
+      "subtopic": "结合能计算与α衰变能分配",
+      "syllabus": "7.2",
+      "difficulty": 3,
+      "tags": ["radioactive-decay", "binding-energy", "alpha-decay"],
+      "summary": "铀-238 α衰变为钍-234，求铀的每核子结合能及α粒子与钍核动能比。"
+    },
+    {
+      "session": "p2-2019n2",
+      "number": 8,
+      "topic": "modern",
+      "subtopic": "玻尔模型与德布罗意波长",
+      "syllabus": "12.1",
+      "difficulty": 4,
+      "tags": ["bohr-model", "de-broglie", "energy-levels"],
+      "summary": "单电离氦的经典与玻尔模型：推导轨道速度与总能量，求n=3德布罗意波长。"
+    },
+    {
+      "session": "p2-2019n2",
+      "number": 9,
+      "topic": "electricity",
+      "subtopic": "电容器的电荷分配与能量损失",
+      "syllabus": "11.3",
+      "difficulty": 4,
+      "tags": ["capacitance", "charge-sharing", "energy"],
+      "summary": "18 µF电容充电后与12 µF电容相连，求初末储能、最终电荷及能量损失原因。"
+    },
+    {
+      "session": "p2-2019n2",
+      "number": 10,
+      "topic": "waves",
+      "subtopic": "薄膜干涉与圆孔分辨本领",
+      "syllabus": "4.4",
+      "difficulty": 4,
+      "tags": ["thin-film", "interference", "resolution"],
+      "summary": "氟化镁薄膜与瞳孔衍射：判断半波损失、求最小膜厚，估算眼睛分辨角。"
+    },
+    {
+      "session": "p2-2019n2",
+      "number": 11,
+      "topic": "modern",
+      "subtopic": "光电效应与逸出功的测定",
+      "syllabus": "12.1",
+      "difficulty": 4,
+      "tags": ["photoelectric-effect", "work-function", "photon"],
+      "summary": "低强度光瞬时打出电子，说明波的困难；由截止电压求逸出功并画减半光强图。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 1,
+      "topic": "measurement",
+      "subtopic": "图像线性化与不确定度",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "tags": ["uncertainty", "graphing", "linearization"],
+      "summary": "单摆周期随最大速度变化的图像，求v的相对不确定度、斜率b及截距a的不确定度。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 2,
+      "topic": "measurement",
+      "subtopic": "电阻率测量与图像斜率",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "tags": ["resistivity", "gradient", "power-dissipation"],
+      "summary": "由R-L图像斜率求电阻率，说明串联定值电阻的功率优势，并画更粗导线的图线。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 3,
+      "topic": "relativity",
+      "subtopic": "相对论磁力与速度叠加",
+      "syllabus": "A.2",
+      "difficulty": 3,
+      "tags": ["postulates", "velocity-addition", "magnetic-force"],
+      "summary": "相对论两假设、运动电荷磁力的相对论解释，及0.30c与0.80c的速度合成。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 4,
+      "topic": "relativity",
+      "subtopic": "长度收缩与时空间图判读",
+      "syllabus": "A.3",
+      "difficulty": 5,
+      "tags": ["length-contraction", "spacetime-diagram", "simultaneity"],
+      "summary": "列车以0.40c过2.0 km桥，求长度收缩与过桥时间，用时空间图判断两灯先后。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 5,
+      "topic": "relativity",
+      "subtopic": "相对论衰变的能量与动量",
+      "syllabus": "A.4",
+      "difficulty": 3,
+      "tags": ["relativistic-energy", "momentum", "decay"],
+      "summary": "Σ+静止衰变为中子和X，由中子动量求其总能量、速度及X的静质量。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 6,
+      "topic": "relativity",
+      "subtopic": "黑洞引力红移与时间膨胀",
+      "syllabus": "A.5",
+      "difficulty": 2,
+      "tags": ["schwarzschild-radius", "gravitational-redshift", "time-dilation"],
+      "summary": "黑洞史瓦西半径R，探针在视界外0.5R发无线电波，解释红移并求脉冲间隔。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 7,
+      "topic": "engineering",
+      "subtopic": "转动惯量与角动量定理",
+      "syllabus": "B.1",
+      "difficulty": 4,
+      "tags": ["torque", "moment-of-inertia", "angular-momentum"],
+      "summary": "飞轮受变力矩，求角冲量、5 s时角速度与最大张力，并求摩擦阻力矩。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 8,
+      "topic": "engineering",
+      "subtopic": "绝热等温过程与熵变",
+      "syllabus": "B.2",
+      "difficulty": 4,
+      "tags": ["thermodynamics", "adiabatic", "entropy"],
+      "summary": "0.300 mol理想气体经绝热膨胀、等温与等压压缩，求压强、放热与熵变。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 9,
+      "topic": "engineering",
+      "subtopic": "皮托管测流速与伯努利方程",
+      "syllabus": "B.3",
+      "difficulty": 3,
+      "tags": ["bernoulli", "pitot-tube", "fluid-flow"],
+      "summary": "皮托管的液面高度差，解释成因并用伯努利方程求风洞中空气流速。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 10,
+      "topic": "engineering",
+      "subtopic": "阻尼振动与共振Q因子",
+      "syllabus": "B.4",
+      "difficulty": 2,
+      "tags": ["damping", "resonance", "q-factor"],
+      "summary": "轻阻尼摆从30 mm降至28 mm，求Q因子，并在共振时求驱动力平均功率。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 11,
+      "topic": "imaging",
+      "subtopic": "球面镜成像与色差校正",
+      "syllabus": "C.1",
+      "difficulty": 4,
+      "tags": ["ray-diagram", "magnification", "chromatic-aberration"],
+      "summary": "凹面镜成像作图与放大率，并用波前图解释色差及消色差双合透镜。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 12,
+      "topic": "imaging",
+      "subtopic": "复式显微镜的放大与焦距",
+      "syllabus": "C.2",
+      "difficulty": 3,
+      "tags": ["microscope", "magnification", "focal-length"],
+      "summary": "复式显微镜正常调节，由总放大率与目镜焦距求镜筒间隔及物镜焦距。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 13,
+      "topic": "imaging",
+      "subtopic": "光纤衰减与中继距离",
+      "syllabus": "C.3",
+      "difficulty": 2,
+      "tags": ["optical-fibre", "attenuation", "decibel"],
+      "summary": "光纤通信：说明其数据率优势，并由0.40 dB/km衰减求需中继的距离。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 14,
+      "topic": "imaging",
+      "subtopic": "X射线吸收与NMR成像",
+      "syllabus": "C.4",
+      "difficulty": 4,
+      "tags": ["x-ray", "absorption", "nmr"],
+      "summary": "X射线透射血液与软组织，证明强度比近1、说明需造影剂，并解释NMR机制。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 15,
+      "topic": "astrophysics",
+      "subtopic": "双星温度光度与赫罗图",
+      "syllabus": "D.1",
+      "difficulty": 5,
+      "tags": ["binary-star", "wien-law", "hr-diagram"],
+      "summary": "双星Eta Cas：由视亮度与峰值波长求温度、半径比、光度与演化结局。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 16,
+      "topic": "astrophysics",
+      "subtopic": "宇宙学红移与临界密度",
+      "syllabus": "D.3",
+      "difficulty": 4,
+      "tags": ["redshift", "critical-density", "dark-matter"],
+      "summary": "由星系光谱红移定宇宙尺度比，用临界密度与哈勃常数求物质密度并讨论暗物质。"
+    },
+    {
+      "session": "p3-2019n2",
+      "number": 17,
+      "topic": "astrophysics",
+      "subtopic": "主序寿命与重元素合成",
+      "syllabus": "D.4",
+      "difficulty": 3,
+      "tags": ["stellar-evolution", "nucleosynthesis", "main-sequence"],
+      "summary": "由质光关系估比邻星主序寿命比，解释铁的聚变终点与重元素来源。"
+    }
+  ]
+}

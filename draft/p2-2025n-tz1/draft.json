@@ -1,0 +1,436 @@
+{
+ "source_pdf": "HL202511(2)-TZ1.pdf",
+ "ms_pdf": "2025n-p2-TZ1.pdf",
+ "session": "p2-2025n-tz1",
+ "label": "2025 年 11 月 · Paper 2 HL · TZ1",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 3,
+   "end_page": 5,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q01-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q01-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q01-ms-p1.png",
+     "w": 1721,
+     "h": 1005
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q01-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 10,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 4
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 4
+    }
+   ],
+   "stem": "1. A spherical oil droplet is released from rest at the bottom of a column of water. The graph shows the variation with time t of the vertical velocity of the oil droplet. 0 1 2 3 4 5 vertical velocity t / s",
+   "raw_text": "1.\nA spherical oil droplet is released from rest at the bottom of a column of water.\nThe graph shows the variation with time t of the vertical velocity of the oil droplet.\n0\n1\n2\n3\n4\n5\nvertical\nvelocity\nt / s\n(a)\nThe following data are available:\nradius of the oil droplet = 3.5 mm\nweight of the oil droplet = 1.6 × 10-3 N\ndensity of the water = 1000 kg m-3\nviscosity of the water = 1.1 × 10-3 Pa s\n(i)\nShow that the volume of the oil droplet is about 2 × 10-7 m3.\n[1]\n(ii)\nCalculate the initial acceleration of the oil droplet.\n[3]\n(This question continues on the following page)\n3\n8825   6709\n(Question 1 continued)\n(b)\nDescribe why the acceleration of the oil droplet changes.\n[2]\n(c)\n(i)\nExplain why the velocity of the oil droplet is constant for t > 3 s.\n[2]\n(ii)\nDeduce the velocity of the oil droplet for t > 3 s.\n[2]\n4\n8825   6709"
+  },
+  {
+   "number": 2,
+   "page": 5,
+   "end_page": 8,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q02-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q02-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q02-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q02-ms-p1.png",
+     "w": 1721,
+     "h": 1005
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q02-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 3
+    }
+   ],
+   "stem": "2. A student is investigating the emf and internal resistance of a cell, using the circuit shown. The ammeter and the voltmeter are ideal. V A The graph shows the variation of the voltmeter reading V with the ammeter reading I. 2 4 6 8 10 24 22 20 18 V / V I / A",
+   "raw_text": "2.\nA student is investigating the emf and internal resistance of a cell, using the circuit shown.\nThe ammeter and the voltmeter are ideal.\nV\nA\nThe graph shows the variation of the voltmeter reading V with the ammeter reading I.\n2\n4\n6\n8\n10\n24\n22\n20\n18\nV / V\nI / A\n(a)\nExplain why V changes when the resistance of the variable resistor is changed.\n[2]\n(b)\nShow that the internal resistance of the cell is about 0.8 Ω.\n[2]\n(This question continues on the following page)\n5\n8825   6709\n(Question 2 continued)\n(c)\nDetermine the emf of the cell.\n[2]\n(d)\nThe student then replaces the variable resistor with an electric heating element in order\nto investigate the thermal output of the system. The heating element is used to raise\nthe temperature of the water to the boiling point.\nheating element\nwater\nAfter the boiling point is reached, 12 g of the water are vaporized. The specific latent\nheat of vaporization of water is 2.3 × 106 J kg-1.\n(i)\nCalculate the change in entropy of the vaporized water.\n[2]\n(ii)\nExplain why this entropy change is positive.\n[1]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n6\n8825   6709\n7\n8825   6709"
+  },
+  {
+   "number": 3,
+   "page": 8,
+   "end_page": 9,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q03-p1.png",
+     "w": 1178,
+     "h": 1590
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q03-ms-p1.png",
+     "w": 1721,
+     "h": 938
+    }
+   ],
+   "total_marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "3. A mass–spring system oscillates on a frictionless horizontal surface with simple harmonic motion. The mass m oscillates with angular frequency ω. The total energy is E m T O 1 2 2 0 2 Æ x , where x0 is the maximum displacement.",
+   "raw_text": "3.\nA mass–spring system oscillates on a frictionless horizontal surface with simple harmonic\nmotion. The mass m oscillates with angular frequency ω.\nThe total energy is E\nm\nT O 1\n2\n2\n0\n2\nÆ x\n, where  x0 is the maximum displacement.\n(a)\nShow that ET can be written as E\nk\nT = 1\n2\n0\n2\nx\n, where k is the spring constant.\n[2]\nIn a first trial, the spring is compressed by 0.15 m, and the mass is released from rest.\n(b)\nCalculate the maximum elastic potential energy of this system.\nk = 24.5 N m-1\n[1]\n(c)\nIn a second trial, the mass is doubled, and the spring is compressed by the same\namount as before.\nDetermine\nmaximum speed of the mass in the first trial\nmaximum speed of the mass in the second trial .\n[2]\n8\n8825   6709"
+  },
+  {
+   "number": 4,
+   "page": 9,
+   "end_page": 11,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q04-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q04-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q04-ms-p1.png",
+     "w": 1721,
+     "h": 838
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q04-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 10,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 7
+    },
+    {
+     "label": "(b)",
+     "marks": 0
+    },
+    {
+     "label": "(a)",
+     "marks": 3
+    }
+   ],
+   "stem": "4. A metal rod is pulled along two horizontal conducting rails X and Y so that it rolls to the right at a constant speed. The two rails are connected by a straight conducting wire of Length L = 0.60 m. The system is in a region of uniform magnetic field of magnitude B = 1.2 T directed into the page. L X Y metal rod",
+   "raw_text": "4.\nA metal rod is pulled along two horizontal conducting rails X and Y so that it rolls to the right\nat a constant speed. The two rails are connected by a straight conducting wire of Length\nL = 0.60 m. The system is in a region of uniform magnetic field of magnitude B = 1.2 T\ndirected into the page.\nL\nX\nY\nmetal rod\n(a)\nAs a result of the motion, the metal rod experiences a magnetic force of 0.084 N.\n(i)\nShow that the current in the metal rod is about 0.1 A.\n[1]\n(ii)\nState the direction of the magnetic force on an electron in the metal rod.\n[1]\n(iii)\nThe magnitude of the magnetic field on the right-hand side of the rod is different\nfrom that on the left-hand side. Explain why.\n[3]\n(This question continues on the following page)\n9\n8825   6709\n(Question 4 continued)\n(iv)\nOutline how Lenz’s law applies to this system.\n[2]\n(b)\nDetermine, using your answer from (a)(i), the force per unit length between rails\nX and Y. State the fundamental SI units for your answer.\n[3]\n10\n8825   6709"
+  },
+  {
+   "number": 5,
+   "page": 11,
+   "end_page": 13,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q05-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q05-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q05-ms-p1.png",
+     "w": 1721,
+     "h": 981
+    }
+   ],
+   "total_marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "5. A moon M orbits a planet P. The graph shows the variation of the gravitational potential Vg with distance r. The graph is drawn between the surface of M and the surface of P. 2 0 4 6 8 10 12 14 16 18 20 −25 0 −50 −75 −100 potential / MJ kg−1 r / Mm",
+   "raw_text": "5.\nA moon M orbits a planet P. The graph shows the variation of the gravitational potential Vg\nwith distance r. The graph is drawn between the surface of M and the surface of P.\n2\n0\n4\n6\n8\n10\n12\n14\n16\n18\n20\n−25\n0\n−50\n−75\n−100\npotential / MJ kg−1\nr / Mm\n(a)\nDetermine the gravitational field strength at r = 15 Mm.\n[2]\n(This question continues on the following page)\n11\n8825   6709\n(Question 5 continued)\n(b)\nThe distance between the centres of M and P is 19.6 Mm.\n(i)\nDetermine the radius of P.\n[1]\n(ii)\nA spacecraft travels from the surface of P to the surface of M. The work done by\nthe gravitational force on the spacecraft to reach M is -8.1 × 1010 J.\nCalculate the mass of the spacecraft.\n[2]\n12\n8825   6709"
+  },
+  {
+   "number": 6,
+   "page": 13,
+   "end_page": 15,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q06-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q06-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q06-ms-p1.png",
+     "w": 1721,
+     "h": 1005
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q06-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 11,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 5
+    }
+   ],
+   "stem": "6. A short-range attractive force operates between nucleons.",
+   "raw_text": "6.\nA short-range attractive force operates between nucleons.\n(a)\n(i)\nState the name of this force.\n[1]\n(ii)\nState and explain one piece of evidence that suggests the presence of this force.\n[2]\n(b)\nRadioactive potassium-40 ( 19\n40K) undergoes β - decay to form a nuclide of calcium (Ca).\n(i)\nWrite down the complete equation for this radioactive decay.\n[2]\n19\n40K →\n(ii)\nIn one decay, a negative beta particle is emitted at a speed of 580 m s-1.\nCalculate the de Broglie wavelength of the beta particle.\n[1]\n(This question continues on the following page)\n13\n8825   6709\n(Question 6 continued)\n(c)\nA sample of potassium has a mass of 5.00 g. The sample contains 0.012 % of\npotassium-40 by mass. The remainder of the sample is a stable nuclide of potassium.\nThe half-life of potassium-40 is 1.28 × 109 years.\n(i)\nShow that the decay constant of potassium-40 is about 1.7 × 10-17 s-1.\n[1]\n(ii)\nThe mass of one mole of potassium is 39.1 g mol-1.\nDetermine the initial activity of the sample.\n[2]\n(iii)\nEstimate the time taken for the potassium-40 to decrease to 98 % of the\ninitial amount.\n[2]\n14\n8825   6709"
+  },
+  {
+   "number": 7,
+   "page": 15,
+   "end_page": 19,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q07-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q07-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q07-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q07-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q07-ms-p1.png",
+     "w": 1721,
+     "h": 1005
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q07-ms-p2.png",
+     "w": 1721,
+     "h": 1065
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q07-ms-p3.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 20,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 5
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 4
+    },
+    {
+     "label": "(d)",
+     "marks": 3
+    }
+   ],
+   "stem": "7. Star A is a main sequence star. The data for Star A and the Sun are given in a table. Value Surface temperature of Star A 5200 K Surface temperature of the Sun 5800 K Parallax angle 0.74 arcsec Radius of Star A 0.9 R Radius of the Sun R Luminosity of the Sun L",
+   "raw_text": "7.\nStar A is a main sequence star.\nThe data for Star A and the Sun are given in a table.\nValue\nSurface temperature of Star A\n5200 K\nSurface temperature of the Sun\n5800 K\nParallax angle\n0.74 arcsec\nRadius of Star A\n0.9 R\nRadius of the Sun\nR\nLuminosity of the Sun\nL\n(a)\n(i)\nState how physical stability is maintained in main sequence stars.\n[1]\n(ii)\nExplain why nuclear fusion in the core of the star occurs when the temperature\nand density exceed threshold values.\n[2]\n(iii)\nOutline why regions of convection form in Star A.\n[2]\n(This question continues on the following page)\n15\n8825   6709\n(Question 7 continued)\n(b)\n(i)\nCalculate, in m, the distance to Star A from Earth.\n[1]\n(ii)\nShow that the luminosity of Star A is about half that of the Sun.\n[1]\n(iii)\nDeduce the apparent brightness of Star A compared to the apparent brightness of\nthe Sun.\n[3]\n(This question continues on the following page)\n16\n8825   6709\n(Question 7 continued)\n(c)\n(i)\nShow that the peak wavelength emitted from Star A is about 560 nm.\n[1]\n(ii)\nCalculate the energy of a photon of light emitted at this peak wavelength.\n[2]\n(iii)\nThe peak wavelength of the radiation from Star A is measured by an observer on\nEarth. The observed wavelength is 0.007 % less than the value in (c)(i).\nOutline how this difference arises.\n[2]\n(iv)\nDetermine the speed, in km s-1, of Star A relative to Earth.\n[2]\n(This question continues on the following page)\n17\n8825   6709\n(Question 7 continued)\n(d)\nDescribe how the light from stars is studied to determine their composition.\n[3]\n18\n8825   6709"
+  },
+  {
+   "number": 8,
+   "page": 19,
+   "end_page": 25,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q08-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q08-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q08-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q08-p4.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q08-p5.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q08-p6.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q08-p7.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz1-q08-ms-p1.png",
+     "w": 1721,
+     "h": 1005
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q08-ms-p2.png",
+     "w": 1721,
+     "h": 1065
+    },
+    {
+     "src": "figures/p2-2025n-tz1-q08-ms-p3.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 20,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(a)",
+     "marks": 6
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    },
+    {
+     "label": "(d)",
+     "marks": 4
+    }
+   ],
+   "stem": "8. A boat is moved from land to water by rolling it across a set of cylindrical airbags. 4° boat side view top view airbag",
+   "raw_text": "8.\nA boat is moved from land to water by rolling it across a set of cylindrical airbags.\n4°\nboat\nside view\ntop view\nairbag\n(a)\nWhen fully inflated, an unloaded airbag has a diameter of 1.80 m and a length of\n24.0 m. At a temperature of 15 °C, an airbag can hold 4200 mol of gas.\n(i)\nShow that the pressure in an airbag is about 0.2 MPa.\n[2]\nWhen the boat is placed on the airbags, the airbags are compressed so that the\neffective contact area is as shown in the diagram.\n24 m\n1.8 m\ncontact area\nIn this arrangement, the maximum safe pressure before an airbag bursts is four times\nthe value calculated in (a)(i). The boat is supported by airbags on a slope that is at an\nangle of 4.0° to the horizontal. There are fifteen airbags supporting the boat at all times.\n(This question continues on the following page)\n19\n8825   6709\n(Question 8 continued)\n(ii)\nEstimate the maximum safe mass that this arrangement can hold.\n[3]\n(iii)\nIdentify an assumption used in this estimation.\n[1]\nThe boat is then released to roll down across the airbags. When the boat loses contact\nwith an airbag at the top of the slope, the airbag expands adiabatically.\n(iv)\nOutline the change in internal energy of the gas in the airbag.\n[2]\n(This question continues on the following page)\n20\n8825   6709\n(Question 8 continued)\n(b)\nA boat is released from rest down the slope, and it travels 14 m in 8.0 s. The mass of\nthe boat is 4.5 × 106 kg.\n(i)\nCalculate the average acceleration of the boat.\n[1]\n(ii)\nShow that the net resistive forces on the boat are about 1.1 MN.\n[2]\n(iii)\nDraw a free-body diagram for the boat while it is moving.\n[2]\n(This question continues on the following page)\n21\n8825   6709\n(Question 8 continued)\n(c)\nAnother way to move a boat down a ramp is to place it on rigid rods. Assume that the\nsame boat is now moved on rods of diameter 1.80 m with the same boat acceleration\nas before.\n(i)\nShow that the angular displacement of a rod during the first 8.0 s of the motion is\nabout 8 rad.\n[1]\n(ii)\nOutline how two frictional forces lead to the angular acceleration of the rod.\n[2]\n(This question continues on the following page)\n22\n8825   6709\n(Question 8 continued)\n(d)\nDuring the testing of the rod, it is rotated about its central axis. Point P is on the surface\nof the rod. At time t = 0, P is at a point 45° above the horizontal. The linear speed of P\nis 2.0 m s-1.\n45°\nv = 2.0 m s−1\nD = 1.80 m\nP\nThe vertical displacement  x  of P can be modelled with an equation  x = x0 sin (ω t + φ).\n(i)\nCalculate the angular velocity ω  of P.\n[1]\n(ii)\nCalculate the time it will take for P to reach the top of the circle.\n[1]\n(iii)\nDetermine the vertical velocity of P at t = 3.0 s.\n[2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked."
+  }
+ ]
+}

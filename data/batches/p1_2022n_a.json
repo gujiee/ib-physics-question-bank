@@ -1,0 +1,399 @@
+{
+  "questions": [
+    {
+      "id": "p1-2022n-q02",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 2,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "measurement",
+      "subtopic": "周长不确定度的百分数",
+      "syllabus": "1.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A rectangular sheet of paper has dimensions of $(30.0\\pm 0.5)\\ \\mathrm{cm}$ and $(20.0\\pm 0.5)\\ \\mathrm{cm}$. What is the percentage uncertainty of the perimeter of the paper?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "1 %",
+        "B": "2 %",
+        "C": "2.5 %",
+        "D": "4 %"
+      },
+      "answer": "B",
+      "explanation": "周长 $P=2(L+W)=2(30.0+20.0)=100\\ \\mathrm{cm}$。加减运算要先合成绝对不确定度：$\\Delta P=2(\\Delta L+\\Delta W)=2(0.5+0.5)=2.0\\ \\mathrm{cm}$，故百分比不确定度为 $\\frac{2.0}{100}\\times 100=2$，即 2 %。不能把两侧的百分比不确定度（1.7 % 与 2.5 %）直接相加或取平均，因为 $L$ 与 $W$ 在周长中的权重相同、都乘了 2。",
+      "tags": [
+        "uncertainty",
+        "percentage-uncertainty",
+        "perimeter"
+      ],
+      "covers": [
+        "uncertainty"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "uncertainty",
+          "why": "用 $\\frac{0.5+0.5}{100}=0.01$ 得 1 %，忘了周长是 $2(L+W)$，漏掉因子 2。"
+        },
+        "C": {
+          "gap": "uncertainty",
+          "why": "只按较窄的边算 $\\frac{0.5}{20}=2.5$ %（单边最大百分比不确定度），没有按绝对不确定度合成。"
+        },
+        "D": {
+          "gap": "uncertainty",
+          "why": "把 2 cm 折成 2 % 之后，又因为 $P=2(L+W)$ 再乘一次 2，重复计入因子 2 得 4 %。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q03",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 3,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "力的矢量合成与分解",
+      "syllabus": "1.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Two forces, $F$ and $G$, act on a system. $F$ is reversed in direction and $G$ is halved. Which vector correctly represents the new resultant force?",
+      "figure": {
+        "src": "figures/p1-2022n-q03-fig1.png",
+        "alt": "方格纸上同一点受到两个力：F 水平向右 5 格，G 向右 4 格、向上 2 格",
+        "caption": ""
+      },
+      "option_mode": "image",
+      "options": {},
+      "options_image": {
+        "src": "figures/p1-2022n-q03-options.png",
+        "alt": "四个选项均为方格纸上的单个矢量箭头：A 指向左下，B 指向右上，C 指向左上且较陡，D 指向左上且较平缓"
+      },
+      "answer": "D",
+      "explanation": "以格为单位，$F$ 为 5 格水平向右，$G$ 为 4 格向右、2 格向上。$F$ 反向后变为 5 格向左，$G$ 减半后为 2 格向右、1 格向上，合成为 $(-5+2,\\,1)=(-3,\\,1)$，即指向左上、倾角较小的矢量，故选 D。A 的水平分量算对（$-5+2=-3$）但竖直分量取了向下，把 $G$ 的方向弄反；B 根本没有把 $F$ 反向；C 只把 $F$ 反了却忘了把 $G$ 减半，合成 $(-5+4,\\,2)=(-1,\\,2)$，箭头偏陡。",
+      "tags": [
+        "vector-addition",
+        "resultant-force",
+        "scale-diagram"
+      ],
+      "covers": [
+        "newton-laws"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "newton-laws",
+          "why": "水平分量算对（$-5+2=-3$），但把减半后的 $G$ 竖直分量画成向下，方向取反。"
+        },
+        "B": {
+          "gap": "newton-laws",
+          "why": "忘了把 $F$ 反向，合矢量仍指向右上方。"
+        },
+        "C": {
+          "gap": "newton-laws",
+          "why": "只把 $F$ 反向，忘记把 $G$ 减半，合矢量仍含完整的 $G$，箭头偏向左上且过陡。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q04",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 4,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "自由落体与竖直上抛相遇",
+      "syllabus": "2.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Ball 1 is dropped from rest from an initial height $h$. At the same instant, ball 2 is launched vertically upwards at an initial velocity $u$. At what time are both balls at the same distance above the ground?",
+      "figure": {
+        "src": "figures/p1-2022n-q04-fig1.png",
+        "alt": "高度随时间变化的图象：实线为从高度 h 由静止释放的球 1，向下弯曲；虚线为以初速 u 竖直上抛的球 2，先升后降；两线在 t 处等高",
+        "caption": ""
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{h}{4u}$",
+        "B": "$\\frac{h}{2u}$",
+        "C": "$\\frac{h}{u}$",
+        "D": "$\\frac{2h}{u}$"
+      },
+      "answer": "C",
+      "explanation": "取向上为正。球 1 的高度 $h_1=h-\\frac{1}{2}gt^2$，球 2 的高度 $h_2=ut-\\frac{1}{2}gt^2$。两球等高即 $h_1=h_2$，两式的 $-\\frac{1}{2}gt^2$ 完全相同、直接相消，得 $h=ut$，所以 $t=\\frac{h}{u}$，与 $g$ 无关。这也说明两球的相对速度恒为 $u$，相对位移为 $h$。",
+      "tags": [
+        "free-fall",
+        "vertical-throw",
+        "relative-motion"
+      ],
+      "covers": [
+        "kin-equations"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kin-equations",
+          "why": "把相对速度当成 $4u$（以为要先把球 1 落地速度与球 2 初速叠加），或把相遇距离取成 $\\frac{h}{2}$ 又用 $2u$ 作相对速度。"
+        },
+        "B": {
+          "gap": "kin-equations",
+          "why": "以为两球一定在中点 $\\frac{h}{2}$ 相遇且相对速度为 $u$，得 $\\frac{h}{2u}$；或把平均速度取成 $\\frac{u}{2}$。"
+        },
+        "D": {
+          "gap": "kin-equations",
+          "why": "忘记两球加速度相同可以相消，列式时把两个 $\\frac{1}{2}gt^2$ 相加而不是相减，解出 $t=\\frac{2h}{u}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q07",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 7,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "重力做功与提升次数",
+      "syllabus": "2.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A person lifts a total mass of $20\\ \\mathrm{kg}$ through a vertical distance of $0.60\\ \\mathrm{m}$. The person repeats the lift $n$ times to transfer a total energy of $6.0\\times 10^{4}\\ \\mathrm{J}$. What is $n$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "5",
+        "B": "50",
+        "C": "500",
+        "D": "5000"
+      },
+      "answer": "C",
+      "explanation": "每次提升克服重力做功 $W=mgh=20\\times 9.81\\times 0.60\\approx 1.2\\times 10^{2}\\ \\mathrm{J}$。因此 $n=\\frac{E}{W}=\\frac{6.0\\times 10^{4}}{1.2\\times 10^{2}}\\approx 5\\times 10^{2}=500$。",
+      "tags": [
+        "work",
+        "gravitational-potential-energy",
+        "energy-transfer"
+      ],
+      "covers": [
+        "energy-work"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-work",
+          "why": "把总能量 $6.0\\times 10^{4}\\ \\mathrm{J}$ 的指数少看两位（当成 $6.0\\times 10^{2}\\ \\mathrm{J}$），算得 5 次。"
+        },
+        "B": {
+          "gap": "energy-work",
+          "why": "把指数少看一位（当成 $6.0\\times 10^{3}\\ \\mathrm{J}$），算得约 50 次。"
+        },
+        "D": {
+          "gap": "energy-work",
+          "why": "计算每次做功时漏乘 $g$，用 $mh=20\\times 0.60=12\\ \\mathrm{J}$ 去除，得 5000 次。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q09",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 9,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "变力冲量与动量定理",
+      "syllabus": "2.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A model rocket is launched from rest. The graph shows the variation with time $t$ of the net force $F$ applied on the rocket. The average mass of the rocket is $0.20\\ \\mathrm{kg}$. What is the maximum velocity reached by the rocket?",
+      "figure": {
+        "src": "figures/p1-2022n-q09-fig1.png",
+        "alt": "F–t 图象：0 到 0.50 s 力由 0 线性增大到 20.0 N，随后从 0.50 s 到 1.50 s 保持 10.0 N 不变",
+        "caption": "两个转折点分别对应 t = 0.50 s 与 t = 1.50 s"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$3.0\\ \\mathrm{m\\,s^{-1}}$",
+        "B": "$25\\ \\mathrm{m\\,s^{-1}}$",
+        "C": "$75\\ \\mathrm{m\\,s^{-1}}$",
+        "D": "$150\\ \\mathrm{m\\,s^{-1}}$"
+      },
+      "answer": "C",
+      "explanation": "速度在力作用结束（$t=1.50\\ \\mathrm{s}$）时最大，因为整个过程中力始终沿运动方向做正功。$F-t$ 图线下的面积就是冲量：$I=\\frac{1}{2}(0.50)(20.0)+(1.00)(10.0)=5.0+10=15\\ \\mathrm{N\\,s}$。由动量定理 $I=m\\Delta v$，得 $v=\\frac{15}{0.20}=75\\ \\mathrm{m\\,s^{-1}}$。",
+      "tags": [
+        "impulse",
+        "force-time-graph",
+        "momentum-theorem"
+      ],
+      "covers": [
+        "momentum"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "momentum",
+          "why": "把 $I=m\\Delta v$ 写反成 $v=Im$，用乘法得 $15\\times 0.20=3.0\\ \\mathrm{m\\,s^{-1}}$。"
+        },
+        "B": {
+          "gap": "momentum",
+          "why": "只算了 0–0.50 s 的三角形面积 $5.0\\ \\mathrm{N\\,s}$，漏掉 10 N 恒定段的矩形面积。"
+        },
+        "D": {
+          "gap": "momentum",
+          "why": "用最大力 $20\\ \\mathrm{N}$ 乘总时间 $1.50\\ \\mathrm{s}$ 当作冲量 $30\\ \\mathrm{N\\,s}$，没有按图线取面积。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q10",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 10,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "混合液体平衡温度计算",
+      "syllabus": "3.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Three samples of the same liquid are mixed in an insulated container. The masses and initial temperatures of the samples are: $\\begin{array}{c|c|c} & \\text{Mass} & \\text{Initial temperature}/^{\\circ}\\mathrm{C} \\\\ \\hline \\text{Sample 1} & 2M & 60 \\\\ \\text{Sample 2} & 2M & 30 \\\\ \\text{Sample 3} & M & 0 \\end{array}$. What is the equilibrium temperature of the mixture?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$45\\,^{\\circ}\\mathrm{C}$",
+        "B": "$36\\,^{\\circ}\\mathrm{C}$",
+        "C": "$30\\,^{\\circ}\\mathrm{C}$",
+        "D": "$24\\,^{\\circ}\\mathrm{C}$"
+      },
+      "answer": "B",
+      "explanation": "同种液体比热 $c$ 相同，设平衡温度为 $\\theta$，绝热容器中放热等于吸热：$2Mc(60-\\theta)=2Mc(\\theta-30)+Mc(\\theta-0)$。约去 $Mc$ 得 $120-2\\theta=2\\theta-60+\\theta$，即 $180=5\\theta$，所以 $\\theta=36\\,^{\\circ}\\mathrm{C}$。",
+      "tags": [
+        "specific-heat-capacity",
+        "thermal-equilibrium",
+        "mixture"
+      ],
+      "covers": [
+        "specific-heat-latent"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "specific-heat-latent",
+          "why": "只把 60 与 30 两个等质量样品混合得 45，漏掉 $0\\,^{\\circ}\\mathrm{C}$ 的第 3 个样品（质量 $M$ 也要吸热）。"
+        },
+        "C": {
+          "gap": "specific-heat-latent",
+          "why": "把三份温度直接平均 $\\frac{60+30+0}{3}=30$，忽略质量比 $2M:2M:M$ 的权重。"
+        },
+        "D": {
+          "gap": "specific-heat-latent",
+          "why": "只用高温样品的 $2Mc\\times 60$ 除以总热容 $5Mc$ 得 24，漏掉另外两个样品的初始热量。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q11",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 11,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "等质量气体的分子数比较",
+      "syllabus": "3.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Gases in the atmosphere are compounds of ${}^{12}_{6}\\mathrm{C}$, ${}^{1}_{1}\\mathrm{H}$, ${}^{16}_{8}\\mathrm{O}$ and ${}^{14}_{7}\\mathrm{N}$. Four of these gases are $\\mathrm{CO_2}$, $\\mathrm{N_2O}$, $\\mathrm{CH_4}$ and $\\mathrm{H_2O}$. A pure sample of each gas is produced. Each sample has the same mass. Which sample contains the greatest number of molecules?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\mathrm{N_2O}$",
+        "B": "$\\mathrm{H_2O}$",
+        "C": "$\\mathrm{CO_2}$",
+        "D": "$\\mathrm{CH_4}$"
+      },
+      "answer": "D",
+      "explanation": "质量相同时分子数 $N=\\frac{m}{M}N_A$，只取决于摩尔质量 $M$，$M$ 越小分子数越多。四种气体的摩尔质量：$\\mathrm{CH_4}=16$、$\\mathrm{H_2O}=18$、$\\mathrm{CO_2}=44$、$\\mathrm{N_2O}=44\\ \\mathrm{g\\,mol^{-1}}$，所以 $\\mathrm{CH_4}$ 的分子数最多。",
+      "tags": [
+        "mole",
+        "molar-mass",
+        "number-of-molecules"
+      ],
+      "covers": [
+        "ideal-gas-law"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "ideal-gas-law",
+          "why": "以为分子里原子数最多（或含氧最多）的分子数就最多，其实 $\\mathrm{N_2O}$ 摩尔质量 44 最大、分子数最少。"
+        },
+        "B": {
+          "gap": "ideal-gas-law",
+          "why": "认为 $\\mathrm{H_2O}$ 分子最小、含氢最多，所以分子数最多，忽略了它的摩尔质量 18 仍略大于 16。"
+        },
+        "C": {
+          "gap": "ideal-gas-law",
+          "why": "把 $\\mathrm{CO_2}$ 与 $\\mathrm{N_2O}$ 的摩尔质量都当成 44 后随意选了含碳的那个，没有真正比较 16、18、44 的大小。"
+        }
+      }
+    },
+    {
+      "id": "p1-2022n-q12",
+      "source": {
+        "session": "p1-2022n",
+        "paper": "Paper 1 (HL)",
+        "question": 12,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "玻尔兹曼常量与气体常量",
+      "syllabus": "3.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Three statements about Boltzmann's constant $k_B$ are: I. $k_B$ has a unit of $\\mathrm{J\\,K^{-1}}$; II. $k_B=\\frac{\\text{gas constant}}{\\text{Avogadro's constant}}$; III. $k_B=\\frac{\\text{the average kinetic energy of particles}}{\\text{temperature of the gas}}$. Which statements are correct?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "explanation": "I 正确：$k_B$ 是每个分子的“气体常量”，单位为 $\\mathrm{J\\,K^{-1}}$。II 正确：由 $R=N_Ak_B$ 得 $k_B=\\frac{R}{N_A}$，即气体常量除以阿伏伽德罗常量。III 错误：每个分子的平均平动动能 $\\overline{E_k}=\\frac{3}{2}k_BT$，故 $k_B=\\frac{2}{3}\\frac{\\overline{E_k}}{T}$，题述比值少了 $\\frac{2}{3}$ 这个系数，因此只有 I、II 正确。",
+      "tags": [
+        "boltzmann-constant",
+        "gas-constant",
+        "kinetic-theory"
+      ],
+      "covers": [
+        "kinetic-theory"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "kinetic-theory",
+          "why": "把 $R=N_Ak_B$ 记成 $R=\\frac{k_B}{N_A}$，误判 II 错、III 对，忽略了 $\\frac{3}{2}$ 因子。"
+        },
+        "C": {
+          "gap": "kinetic-theory",
+          "why": "认为 $k_B$ 的单位应是 $\\mathrm{J\\,K^{-1}\\,mol^{-1}}$（那是 $R$ 的单位），同时误以为平均动能除以温度就等于 $k_B$。"
+        },
+        "D": {
+          "gap": "kinetic-theory",
+          "why": "三条全盘接受，没注意平均动能与温度之间还有 $\\frac{3}{2}$ 的比例系数。"
+        }
+      }
+    }
+  ]
+}

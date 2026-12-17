@@ -1,0 +1,10 @@
+{
+  // 把静态站点作为 Cloudflare Worker 的静态资源发布，
+  // 这样可以用 Cloudflare Access（邮箱一次性验证码）挡在前面。
+  "name": "ib-physics-hl",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "../publish",
+    "not_found_handling": "404-page"
+  }
+}

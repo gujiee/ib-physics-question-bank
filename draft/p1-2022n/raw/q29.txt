@@ -1,0 +1,52 @@
+PAGE 16
+
+An ambulance emitting a sound of frequency  f  is moving towards a point X at a velocity of
+29.
++ 40 m s-1. A car is moving away from X at a velocity of + 20 m s-1.
+40 m s−1
+20 m s−1
+X
+The speed of sound is v.
+What is the frequency detected in the car?
+(
+)
+20
+−
+f v
+A.
+(
+)
+40
+−
+v
+v
+f
+B.
+20
+(
+)
+v −
+(
+)
+20
++
+f v
+C.
+40
+(
+)
++
+v
+(
+)
+20
++
+f v
+D.
+40
+(
+)
+−
+v
+
+FIGURES: [q29-fig1.png]

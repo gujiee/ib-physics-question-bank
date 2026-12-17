@@ -1,0 +1,223 @@
+{
+  "items": [
+    {
+      "session": "p2-2024n",
+      "number": 1,
+      "topic": "mechanics",
+      "subtopic": "列车速度图像与匀变速运动",
+      "syllabus": "2.1",
+      "difficulty": 3,
+      "summary": "列车由静止匀加速至B再匀减速到C，由速度图像求B点速度并求总时间T。",
+      "tags": [
+        "速度-时间图像",
+        "图线面积",
+        "匀变速直线运动",
+        "加速度"
+      ],
+      "covers": [
+        "kin-graph",
+        "kin-equations"
+      ]
+    },
+    {
+      "session": "p2-2024n",
+      "number": 2,
+      "topic": "mechanics",
+      "subtopic": "竖直圆环、碰撞与摩擦",
+      "syllabus": "2.4",
+      "difficulty": 5,
+      "summary": "小车沿光滑圆环运动：求环顶速度与支持力，再算碰前速度、动量变化率与摩擦因数。",
+      "tags": [
+        "机械能守恒",
+        "竖直圆周运动",
+        "完全非弹性碰撞",
+        "动量定理",
+        "摩擦因数"
+      ],
+      "covers": [
+        "momentum",
+        "energy-work",
+        "circular"
+      ]
+    },
+    {
+      "session": "p2-2024n",
+      "number": 3,
+      "topic": "thermal",
+      "subtopic": "气体动理论与等温混合",
+      "syllabus": "3.2",
+      "difficulty": 3,
+      "summary": "用牛顿第三定律解释气体压强，比较理想与真实气体，并求开阀后等温混合的新压强。",
+      "tags": [
+        "气体压强",
+        "牛顿第三定律",
+        "理想气体",
+        "等温混合",
+        "pV守恒"
+      ],
+      "covers": [
+        "kinetic-theory",
+        "ideal-gas-law"
+      ]
+    },
+    {
+      "session": "p2-2024n",
+      "number": 4,
+      "topic": "waves",
+      "subtopic": "横波图像、驻波与简谐运动",
+      "syllabus": "4.2",
+      "difficulty": 4,
+      "summary": "由横波图像比较P、Q加速度，求周期与P的平均速率，并画出180 Hz时的驻波图。",
+      "tags": [
+        "横波图像",
+        "加速度比较",
+        "驻波",
+        "简谐运动",
+        "有效数字"
+      ],
+      "covers": [
+        "wave-basics",
+        "standing-waves",
+        "shm"
+      ]
+    },
+    {
+      "session": "p2-2024n",
+      "number": 5,
+      "topic": "electricity",
+      "subtopic": "电阻功率比较与伏安特性",
+      "syllabus": "5.2",
+      "difficulty": 4,
+      "summary": "比较串并联时电阻功率大小，由I-V图分析灯Z电阻变化，并用图解法求其串联功率。",
+      "tags": [
+        "串并联电路",
+        "电功率",
+        "伏安特性曲线",
+        "非线性电阻",
+        "图解法"
+      ],
+      "covers": [
+        "circuit-analysis",
+        "resistance-resistivity"
+      ]
+    },
+    {
+      "session": "p2-2024n",
+      "number": 6,
+      "topic": "modern",
+      "subtopic": "结合能、同位素与放射性衰变",
+      "syllabus": "7.2",
+      "difficulty": 4,
+      "summary": "求Xe-131核质量，说明同位素并比较比结合能，数上夸克并由图求半衰期和活度比。",
+      "tags": [
+        "结合能",
+        "质能方程",
+        "同位素",
+        "半衰期",
+        "上夸克"
+      ],
+      "covers": [
+        "nuclear-energy",
+        "radioactive-decay",
+        "particles"
+      ]
+    },
+    {
+      "session": "p2-2024n",
+      "number": 7,
+      "topic": "energy",
+      "subtopic": "风力发电机的能量转化与功率",
+      "syllabus": "8.1",
+      "difficulty": 3,
+      "summary": "说明风力发电机能量转化与最大功率公式假设，由半径和进、出口风速求最大功率与单位。",
+      "tags": [
+        "风力发电",
+        "能量转化",
+        "最大功率",
+        "单位"
+      ],
+      "covers": [
+        "energy-sources",
+        "power-efficiency"
+      ]
+    },
+    {
+      "session": "p2-2024n",
+      "number": 8,
+      "topic": "waves",
+      "subtopic": "双缝干涉包络与光栅分辨",
+      "syllabus": "9.3",
+      "difficulty": 4,
+      "summary": "由双缝干涉图估算缝宽，解释中央极大为何为4I0，并判断光栅二级能否分辨钠双线。",
+      "tags": [
+        "双缝干涉",
+        "单缝衍射包络",
+        "中央极大",
+        "光栅分辨",
+        "瑞利判据"
+      ],
+      "covers": [
+        "superposition-interference",
+        "diffraction-grating"
+      ]
+    },
+    {
+      "session": "p2-2024n",
+      "number": 9,
+      "topic": "fields",
+      "subtopic": "引力势、逃逸速度与最大高度",
+      "syllabus": "6.2",
+      "difficulty": 3,
+      "summary": "解释引力势为何为负，定义逃逸速度，并求以0.9倍逃逸速度发射探测器的最大高度。",
+      "tags": [
+        "引力势",
+        "引力势能",
+        "逃逸速度",
+        "能量守恒"
+      ],
+      "covers": [
+        "gravitational-field",
+        "energy-work"
+      ]
+    },
+    {
+      "session": "p2-2024n",
+      "number": 10,
+      "topic": "electricity",
+      "subtopic": "理想变压器与交流电功率",
+      "syllabus": "11.2",
+      "difficulty": 4,
+      "summary": "说明铁芯作用与法拉第定律感应机理，由电压图求次级匝数、频率、R中电流与阻值。",
+      "tags": [
+        "理想变压器",
+        "法拉第定律",
+        "匝数比",
+        "有效值",
+        "交流电功率"
+      ],
+      "covers": [
+        "emf-internal-resistance",
+        "circuit-analysis"
+      ]
+    },
+    {
+      "session": "p2-2024n",
+      "number": 11,
+      "topic": "modern",
+      "subtopic": "光电效应、逸出功与遏止电压",
+      "syllabus": "12.1",
+      "difficulty": 4,
+      "summary": "用光子模型解释光电效应无延迟，求逸出功及0.60 V减速后电子到达极板的速率。",
+      "tags": [
+        "光电效应",
+        "光子模型",
+        "逸出功",
+        "遏止电压",
+        "电子动能"
+      ],
+      "covers": [
+        "photoelectric-effect"
+      ]
+    }
+  ]
+}

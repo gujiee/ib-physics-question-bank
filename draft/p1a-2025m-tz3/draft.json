@@ -1,0 +1,577 @@
+{
+  "source_pdf": "D:\\Education\\IB Studio\\Physic\\Test paper\\HL\\HL202505(1A)-TZ3.pdf",
+  "page_count": 18,
+  "zoom": 2.6,
+  "questions": [
+    {
+      "number": 1,
+      "page": 3,
+      "bbox": [
+        30.0,
+        72.3,
+        565.3,
+        262.5
+      ],
+      "crop": "q01.png",
+      "figures": [],
+      "raw_text": "1.\t\nA car decelerates uniformly to rest. From an initial velocity v to a velocity v\n2 , it covers a distance d. \nHow much further does it travel before coming to rest?\nA.\t\nd\n4\nB.\t\nd\n3\nC.\t\nd\n2\nD.\t\nd\n"
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "bbox": [
+        30.0,
+        257.5,
+        565.3,
+        478.9
+      ],
+      "crop": "q02.png",
+      "figures": [],
+      "raw_text": "2.\t\nTwo balls, P and Q, are projected from the edge of a cliff. P is projected horizontally at speed v and \nQ is projected vertically upwards at the same speed. The time taken for P to reach the ground is t P \nand the speed at impact with the ground is vP . Air resistance is negligible. \nWhat is the time taken to reach the ground and the speed at impact with the ground for Q?\nTime taken\nSpeed at impact\nA.\nt P\nvP\nB.\nt P\nGreater than vP\nC.\nGreater than t P\nvP\nD.\nGreater than t P\nGreater than vP\n"
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "bbox": [
+        30.0,
+        473.9,
+        565.3,
+        774.0
+      ],
+      "crop": "q03.png",
+      "figures": [],
+      "raw_text": "3.\t\nTwo identical blocks, X and Y, each of mass 2.0 kg are connected by a string. They move on the \nsame surface. \nA force F accelerates the blocks at 0.5 m s-2. The frictional force on block X is 4.0 N.\nY\nX\nF\nWhat is the tension in the string?\nA.\t\n1 N\nB.\t\n2 N\nC.\t\n5 N\nD.\t\n10 N\n"
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        426.7
+      ],
+      "crop": "q04.png",
+      "figures": [],
+      "raw_text": "4.\t\nA raindrop falls from rest through air with velocity v and acceleration a.\nWhich graph best represents the variation of a with v ?\nA.\na\nv\n0\n0\nB.\na\nv\n0\n0\nC.\na\nv\n0\n0\nD.\na\nv\n0\n0\n"
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "bbox": [
+        30.0,
+        421.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q05.png",
+      "figures": [],
+      "raw_text": "5.\t\nA ball of mass m collides with a stationary ball of mass 3m. After colliding, the two balls \nmove together. \nWhat is the percentage loss in kinetic energy of the system?\nA.\t\n0 %\nB.\t\n25 %\nC.\t\n50 %\nD.\t\n75 %\n"
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        395.2
+      ],
+      "crop": "q06.png",
+      "figures": [
+        {
+          "file": "q06-fig1.png",
+          "bbox": [
+            238.3,
+            108.6,
+            356.9,
+            232.9
+          ]
+        }
+      ],
+      "raw_text": "6.\t\nA ball of mass 0.4 kg is attached to a string of length 0.8 m. The ball is rotated in a vertical circle \nsuch that the speed at the lowest position is 6.0 m s-1.\n0.8 m\nWhat is the tension in the string when the ball is at the lowest position?\nA.\t\n4.0 N\nB.\t\n14 N\nC.\t\n18 N\nD.\t\n22 N\n"
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "bbox": [
+        30.0,
+        390.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q07.png",
+      "figures": [
+        {
+          "file": "q07-fig1.png",
+          "bbox": [
+            226.5,
+            483.2,
+            368.8,
+            540.5
+          ]
+        }
+      ],
+      "raw_text": "7.\t\nA solid cylinder of mass m and radius r is released from rest on an inclined plane. The cylinder rolls \nwithout slipping. \nThe moment of inertia of the cylinder is 1\n2\n2\nmr . The speed when it reaches the bottom of the \ninclined plane is v.\nWhat is the vertical height from which the cylinder was released?\nA.\t\nv\ng\n2\nB.\t\n3\n4\n2\nv\ng\nC.\t\nv\ng\n2\n2\nD.\t\nv\ng\n2\n4\n"
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        302.9
+      ],
+      "crop": "q08.png",
+      "figures": [],
+      "raw_text": "8.\t\nTwo spheres, X and Y, are spinning with the same rotational kinetic energy. The moment of inertia \nof X is IX and that of Y is IY.\nWhat is angular momentum of X\nangular momentum of Y ?\nA.\t\nI\nI\nX\nY\nB.\t\nI\nI\nY\nX\nC.\t\nI\nI\nX\nY\nD.\t\nI\nI\nY\nX\n"
+    },
+    {
+      "number": 9,
+      "page": 6,
+      "bbox": [
+        30.0,
+        297.9,
+        565.3,
+        486.6
+      ],
+      "crop": "q09.png",
+      "figures": [],
+      "raw_text": "9.\t\nA pendulum has a period of 3.0 s as measured in its inertial frame of reference. An observer is \nmoving with a speed of 0.80 c with respect to the pendulum’s frame. \nWhat is the period of the pendulum measured by the observer?\nA.\t\n8.3 s\nB.\t\n5.0 s\nC.\t\n1.8 s\nD.\t\n1.1 s\n"
+    },
+    {
+      "number": 10,
+      "page": 6,
+      "bbox": [
+        30.0,
+        481.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q10.png",
+      "figures": [],
+      "raw_text": "10.\t\nA liquid is heated at a constant rate in an open container. The temperature of the liquid rises by \n0.50 °C per second until it boils. In a period of 10 minutes after reaching boiling point, half the mass \nof the liquid has vaporized.\nWhat is \nspecific heat capacity of the liquid\nspecific latent heat of vaporization of the liquid ?\nA.\t\n1\n600\nB.\t\n1\n300\nC.\t\n1\n10\nD.\t\n1\n5\n"
+    },
+    {
+      "number": 11,
+      "page": 7,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        294.4
+      ],
+      "crop": "q11.png",
+      "figures": [],
+      "raw_text": "11.\t\nStar X has a surface temperature T, luminosity L and radius R.\nThe luminosity of star Y is 4L and the surface temperature is 2T.\nWhat is the radius of star Y?\nA.\t\nR\n2\nB.\t\nR\n2\nC.\t\n2R\nD.\t\n4R\n"
+    },
+    {
+      "number": 12,
+      "page": 7,
+      "bbox": [
+        30.0,
+        289.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q12.png",
+      "figures": [
+        {
+          "file": "q12-fig1.png",
+          "bbox": [
+            155.0,
+            325.3,
+            448.4,
+            555.3
+          ]
+        }
+      ],
+      "raw_text": "12.\t\nThe black-body radiation curves for two objects A and B are shown. \n10\n100 200\n300\n400\n500\nwavelength / nm\nintensity / arbitrary units\n600\n700 800\n20\n30\n40\n50\n60\n70\nA\nB\nWhat is temperature of A\ntemperature of B ?\nA.\t\n1\n3\nB.\t\n3\n4\nC.\t\n4\n3\nD.\t\n3\n"
+    },
+    {
+      "number": 13,
+      "page": 8,
+      "bbox": [
+        30.0,
+        62.6,
+        565.3,
+        238.0
+      ],
+      "crop": "q13.png",
+      "figures": [],
+      "raw_text": "13.\t\nThe albedo of a planet with no atmosphere is 0.25. The reflected intensity is 240 W m-2. \nWhat is the outgoing radiated intensity?\nA.\t\n180 W m-2\nB.\t\n300 W m-2\nC.\t\n720 W m-2\nD.\t\n960 W m-2\n"
+    },
+    {
+      "number": 14,
+      "page": 8,
+      "bbox": [
+        30.0,
+        233.0,
+        565.3,
+        598.8
+      ],
+      "crop": "q14.png",
+      "figures": [],
+      "raw_text": "14.\t\nThe graph shows the variation of the internal energy U with temperature T for a sample of an ideal \nmonatomic gas. R is the gas constant.\nU / J\nT / °C\n4500\n27\nHow many moles of the gas are in the sample? \nA.\t\n500\n3R\nB.\t\n15\nR\nC.\t\n1000\n9R\nD.\t\n10\nR\n"
+    },
+    {
+      "number": 15,
+      "page": 8,
+      "bbox": [
+        30.0,
+        593.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q15.png",
+      "figures": [],
+      "raw_text": "15.\t\n75 J of thermal energy is transferred to an ideal monatomic gas at a constant pressure of \n1.0 × 105 Pa. The volume of the gas increases from 2.7 × 10-3 m3 to 3.0 × 10-3 m3.\nWhat is the change in the internal energy of the gas?\nA.\t\n45 J\nB.\t\n105 J\nC.\t\n-45 J\nD.\t\n-105 J\n"
+    },
+    {
+      "number": 16,
+      "page": 9,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        257.2
+      ],
+      "crop": "q16.png",
+      "figures": [],
+      "raw_text": "16.\t\nA gas is compressed at constant temperature. \nWhat are the changes in entropy of the gas and its surroundings during the compression?\nEntropy of the gas\nEntropy of surroundings\nA.\nIncreases\nIncreases\nB.\nIncreases\nDecreases\nC.\nDecreases\nIncreases\nD.\nDecreases\nDecreases\n"
+    },
+    {
+      "number": 17,
+      "page": 9,
+      "bbox": [
+        30.0,
+        252.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q17.png",
+      "figures": [
+        {
+          "file": "q17-fig1.png",
+          "bbox": [
+            223.2,
+            312.9,
+            380.2,
+            433.7
+          ]
+        }
+      ],
+      "raw_text": "17.\t\nThree identical resistors, R1, R2 and R3, each of resistance 2 Ω, are connected to a cell of negligible \ninternal resistance as shown. When switch S is open, the power dissipated by R1 is 18 W.\nS\nR1\nR3\nR2\nWhat is the power dissipated by R1 when S is closed?\nA.\t\n8 W\nB.\t\n16 W\nC.\t\n18 W\nD.\t\n36 W\n"
+    },
+    {
+      "number": 18,
+      "page": 10,
+      "bbox": [
+        30.0,
+        62.6,
+        565.3,
+        308.1
+      ],
+      "crop": "q18.png",
+      "figures": [],
+      "raw_text": "18.\t\nThree identical resistors of 6 Ω are arranged as shown. \nX\nY\n6 Ω\n6 Ω\n6 Ω\nWhat is the resistance between X and Y?\nA.\t\n2 Ω\nB.\t\n4 Ω\nC.\t\n9 Ω\nD.\t\n18 Ω\n"
+    },
+    {
+      "number": 19,
+      "page": 10,
+      "bbox": [
+        30.0,
+        303.1,
+        565.3,
+        518.8
+      ],
+      "crop": "q19.png",
+      "figures": [],
+      "raw_text": "19.\t\nA simple pendulum oscillates with period T on Earth. The mass of the pendulum is doubled and \noscillates on the Moon where the acceleration due to gravity is 1\n6 that of Earth. The length of the \npendulum stays the same.\nWhat is the period of the pendulum on the Moon? \nA.\t\n12 T\nB.\t\n6 T\nC.\t\n3 T\nD.\t\n2 T\n"
+    },
+    {
+      "number": 20,
+      "page": 10,
+      "bbox": [
+        30.0,
+        513.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q20.png",
+      "figures": [],
+      "raw_text": "20.\t\nA body of mass 2.0 kg undergoes simple harmonic motion with a maximum displacement of 0.5 m. \nThe period of oscillation of the body is π\n4  s.\nWhat is the total energy of the body?\nA.\t\n2 J\nB.\t\n8 J\nC.\t\n16 J\nD.\t\n32 J\n"
+    },
+    {
+      "number": 21,
+      "page": 11,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        336.0
+      ],
+      "crop": "q21.png",
+      "figures": [],
+      "raw_text": "21.\t\nThe diagram below shows a snapshot of a transverse wave on a rope. Points P and Q are two \npoints on the rope at a position shown in the diagram. The subsequent motion of P is upwards.\nQ\nP\nWhat is the direction of motion of Q and the direction of travel of the wave?\nDirection of motion of Q\nDirection of travel of the wave\nA.\nUpwards\nLeft to right\nB.\nDownwards\nLeft to right\nC.\nUpwards\nRight to left\nD.\nDownwards\nRight to left\n"
+    },
+    {
+      "number": 22,
+      "page": 11,
+      "bbox": [
+        30.0,
+        331.0,
+        565.3,
+        774.0
+      ],
+      "crop": "q22.png",
+      "figures": [],
+      "raw_text": "22.\t\nThe diagram shows wavefronts of light incident on an air–glass boundary. \nThe angle between the incident wavefront and the normal, N, is θ. \nN\nair\nglass\nθ\nWhich of the following gives the correct expression for the refractive index of the glass, where r is \nthe angle of refraction?\nA.\t\nsin\nsin\nθ\nr\nB.\t\nsin\nsin\n90 3\n.\n/\n¢\nr\nC.\t\nsin\nsin\nr\nθ\nD.\t\nsin\nsin\nr\n90 3\n.\n/\n¢\n"
+    },
+    {
+      "number": 23,
+      "page": 12,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        264.1
+      ],
+      "crop": "q23.png",
+      "figures": [],
+      "raw_text": "23.\t\nS1 and S2 are two coherent sound sources with no phase difference. The wavelength of both \nwaves is 0.20 m. P is a point 6.0 m away from S1 and 6.5 m away from S2 respectively. At P the \namplitude of the wave from S1 is x0 and from S2 is 2 x0.\nWhat is the resultant amplitude at P?\nA.\t\n0\nB.\t\nx0\nC.\t\n2 x0\nD.\t\n3 x0\n"
+    },
+    {
+      "number": 24,
+      "page": 12,
+      "bbox": [
+        30.0,
+        259.1,
+        565.3,
+        475.8
+      ],
+      "crop": "q24.png",
+      "figures": [],
+      "raw_text": "24.\t\nA parallel beam of monochromatic light of wavelength λ passes through a rectangular slit of width \nb and is incident on a screen at a distance x from the slit. \nWhat is the width of the central maximum of the diffraction pattern on the screen?\nA.\t\nλ\nb\nB.\t\n2λ\nb\nC.\t\nλx\nb\nD.\t\n2λx\nb\n"
+    },
+    {
+      "number": 25,
+      "page": 12,
+      "bbox": [
+        30.0,
+        470.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q25.png",
+      "figures": [],
+      "raw_text": "25.\t\nThe frequency of the first harmonic for a pipe open at both ends is f. The length of the pipe is \n0.4 m. A second pipe, open at one end and closed at the other, produces a first harmonic of the \nsame frequency f. \nWhat is the length of the second pipe?\nA.\t\n0.1 m\nB.\t\n0.2 m\nC.\t\n0.4 m\nD.\t\n0.8 m\n"
+    },
+    {
+      "number": 26,
+      "page": 13,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        270.4
+      ],
+      "crop": "q26.png",
+      "figures": [],
+      "raw_text": "26.\t\nThe relationship between the period of a planet’s orbit T and the distance to the Sun R can be \nexpressed as T n ∝ R m where n and m are constants. \nWhat is a possible pair of values for n and m?\nn\nm\nA.\n1.0\n3.0\nB.\n1.0\n1.5\nC.\n2.0\n1.5\nD.\n2.0\n1.0\n"
+    },
+    {
+      "number": 27,
+      "page": 13,
+      "bbox": [
+        30.0,
+        265.4,
+        565.3,
+        482.1
+      ],
+      "crop": "q27.png",
+      "figures": [],
+      "raw_text": "27.\t\nPoint X is at a distance d from the centre of Earth. d is larger than the radius of Earth. The \ngravitational field strength at X is gX. Point Y is at a distance 3d from the centre of Earth.\nWhat is the difference in the magnitude of gravitational field strengths between X and Y?\nA.\t\n8\n9\ngX\nB.\t\n3\n4\ngX\nC.\t\ngX\n4\nD.\t\ngX\n9\n"
+    },
+    {
+      "number": 28,
+      "page": 13,
+      "bbox": [
+        30.0,
+        477.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q28.png",
+      "figures": [],
+      "raw_text": "28.\t\nThe work done per unit mass to move a body from infinity to a point P in a gravitational field is the\nA.\t\ngravitational field strength at P.\nB.\t\ngravitational force at P.\nC.\t\ngravitational potential energy at P.\nD.\t\ngravitational potential at P.\n"
+    },
+    {
+      "number": 29,
+      "page": 14,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        264.1
+      ],
+      "crop": "q29.png",
+      "figures": [],
+      "raw_text": "29.\t\nIn a Millikan’s experiment, an oil drop is stationary between two parallel plates. A second oil drop of \nthe same density, between the same plates, has twice the charge and twice the radius of the first \noil drop. \nThe second oil drop will initially\nA.\t\nbe stationary.\nB.\t\nmove with constant velocity downwards.\nC.\t\naccelerate upwards.\nD.\t\naccelerate downwards.\n"
+    },
+    {
+      "number": 30,
+      "page": 14,
+      "bbox": [
+        30.0,
+        259.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q30.png",
+      "figures": [],
+      "raw_text": "30.\t\nTwo isolated point charges, X of charge +Q and Y of charge +2Q, are separated by a distance 3d. \nP is a point d from X and 2d from Y respectively.\nX\nP\nY\nd\n2d\nWhat is the net electric field strength at P?\nA.\t\n0\nB.\t\nkQ\nd\n2\n2\nC.\t\n3\n4\n2\nkQ\nd\nD.\t\n3\n2\n2\nkQ\nd\n"
+    },
+    {
+      "number": 31,
+      "page": 15,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        384.1
+      ],
+      "crop": "q31.png",
+      "figures": [],
+      "raw_text": "31.\t\nTwo isolated positive point charges Q1 and Q2 are equidistant from a third charge Q3 as shown. The \nforce on Q3 due to Q1 is F. The force on Q3 due to Q2 is 2F.\nQ1\nQ3\nQ2\nWhat is the resultant force on Q3?\nA.\t\nF\nB.\t\n3F\nC.\t\n5F\nD.\t\n3F\n"
+    },
+    {
+      "number": 32,
+      "page": 15,
+      "bbox": [
+        30.0,
+        379.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q32.png",
+      "figures": [],
+      "raw_text": "32.\t\nThe energy levels of an atom in which an electron transitions from E1 to E4 are shown. E1 is the \nground state.\ndiagram to scale\nE3\nE2\nE1\nE5 E4\nHow many different wavelengths can be emitted when electrons return to the ground state \nfrom E4?\nA.\t\n1\nB.\t\n3\nC.\t\n6\nD.\t\n8\n"
+    },
+    {
+      "number": 33,
+      "page": 16,
+      "bbox": [
+        30.0,
+        62.6,
+        565.3,
+        285.0
+      ],
+      "crop": "q33.png",
+      "figures": [],
+      "raw_text": "33.\t\nThe nucleus of an element X has radius R and density ρ. \nThe nucleon number of an element Y is 8 times that of X. \nWhat is the radius and density of the nucleus of Y?\nRadius of nucleus of Y\nDensity of nucleus of Y\nA.\n8R\n8ρ\nB.\n2R\n8ρ\nC.\n8R\nρ\nD.\n2R\nρ\n"
+    },
+    {
+      "number": 34,
+      "page": 16,
+      "bbox": [
+        30.0,
+        280.0,
+        565.3,
+        477.5
+      ],
+      "crop": "q34.png",
+      "figures": [],
+      "raw_text": "34.\t\nWhich of the following expressions gives the de Broglie wavelength, in metres, of a tennis ball of \nmass 0.06 kg and kinetic energy 3 J?\nA.\t\nh\n3\nB.\t\nh\n0 6\n.\nC.\t\nh\n0 6\n2\n.\n.\n/\nD.\t\nh\n0 06\n.\n"
+    },
+    {
+      "number": 35,
+      "page": 16,
+      "bbox": [
+        30.0,
+        472.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q35.png",
+      "figures": [],
+      "raw_text": "35.\t\nThorium-232 (\n90\n232Th) is an unstable nuclide. It decays by emitting an alpha particle followed by a \nbeta minus (β−) particle.\nWhat is the number of protons and neutrons in the final nuclide?\nNumber of protons\nNumber of neutrons\nA.\n87\n139\nB.\n87\n141\nC.\n89\n139\nD.\n89\n141\n"
+    },
+    {
+      "number": 36,
+      "page": 17,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        264.1
+      ],
+      "crop": "q36.png",
+      "figures": [],
+      "raw_text": "36.\t\nA pure sample of radon-222 decays into polonium with a half-life of 4 days. A measurement is \nmade of its radioactivity. The initial count rate is 420 counts per second. The measured background \ncount is 20 counts per second.\nWhat is the measured count rate after 8 days?\nA.\t\n85 \nB.\t\n100 \nC.\t\n105 \nD.\t\n120 \n"
+    },
+    {
+      "number": 37,
+      "page": 17,
+      "bbox": [
+        30.0,
+        259.1,
+        565.3,
+        421.5
+      ],
+      "crop": "q37.png",
+      "figures": [],
+      "raw_text": "37.\t\nWhich component is responsible for slowing down neutrons in a nuclear reactor to increase the \nlikelihood of nuclear fission?\nA.\t\nModerator\nB.\t\nControl rods\nC.\t\nFuel rods\nD.\t\nHeat exchanger\n"
+    },
+    {
+      "number": 38,
+      "page": 17,
+      "bbox": [
+        30.0,
+        416.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q38.png",
+      "figures": [],
+      "raw_text": "38.\t\nWhich of the following temperature and density conditions are necessary for fusion to occur in \na star? \nTemperature of the star\nDensity of the star\nA.\nHigh \nHigh\nB.\nHigh\nLow\nC.\nLow\nHigh \nD.\nLow\nLow\n"
+    },
+    {
+      "number": 39,
+      "page": 18,
+      "bbox": [
+        30.0,
+        62.3,
+        565.3,
+        530.6
+      ],
+      "crop": "q39.png",
+      "figures": [
+        {
+          "file": "q39-fig1.png",
+          "bbox": [
+            215.3,
+            97.6,
+            399.8,
+            259.4
+          ]
+        }
+      ],
+      "raw_text": "39.\t\nThe HR diagram shows two stars, X and Y.\nsurface temperature\nluminosity \nX\nY\nThree statements are made about star X and star Y.\nI.\t\nStar X is hotter than star Y.\nII.\t\nStar X has a larger radius than star Y.\nIII.\t\nStar X is more luminous than star Y.\nWhich of the statements are correct?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 40,
+      "page": 18,
+      "bbox": [
+        30.0,
+        525.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q40.png",
+      "figures": [],
+      "raw_text": "40.\t\nX is a star of luminosity L and apparent brightness b. Y is a star of luminosity L and apparent \nbrightness 2b.\nAs viewed from Earth, what is parallax angle subtended by X\nparallax angle subtended by Y ?\nA.\t\n1\n2\nB.\t\n1\n2\nC.\t\n2\nD.\t\n2\n\b\n"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+PAGE 16
+
+20.
+A stuntman rides a motorcycle on the inside surface of a cylinder.
+Which is the correct free-body diagram showing all the forces acting on the cyclist at that position?
+B.
+A.
+cylinder wall
+cylinder wall
+C.
+D.
+cylinder wall
+cylinder wall
+
+FIGURES: [q20-fig1.png, q20-fig2.png, q20-fig3.png, q20-fig4.png, q20-fig5.png]

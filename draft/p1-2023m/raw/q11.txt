@@ -1,0 +1,27 @@
+PAGE 9
+
+11.
+Which graph represents the variation with displacement of the potential energy P and the total
+energy T of a system undergoing simple harmonic motion (SHM)?
+B.
+A.
+energy
+energy
+T
+T
+P
+P
+displacement
+displacement
+C.
+D.
+energy
+energy
+P
+T
+T
+P
+displacement
+displacement
+
+FIGURES: [q11-fig1.png, q11-fig2.png, q11-fig3.png, q11-fig4.png]

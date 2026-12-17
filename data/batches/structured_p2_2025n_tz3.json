@@ -1,0 +1,617 @@
+{
+  "questions": [
+    {
+      "id": "p2-2025n-tz3-q01",
+      "source": {
+        "session": "p2-2025n-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 1,
+        "page": 4,
+        "marks": 4
+      },
+      "topic": "modern",
+      "subtopic": "氢原子能级跃迁与最长波长",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "type": "structured",
+      "option": null,
+      "stem": "The diagram shows the three lowest energy levels of the hydrogen atom. The energy of each level is indicated. diagram not to scale −13.6 eV ",
+      "summary": "氢原子最低三条能级：判断能发射光子的跃迁数目，并由最小能级差求最大光子波长。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q01-p1.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q01-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "能级跃迁",
+        "光子能量",
+        "波长",
+        "氢原子"
+      ],
+      "covers": [
+        "energy-levels"
+      ],
+      "diagnostics": {},
+      "raw_text": "1. The diagram shows the three lowest energy levels of the hydrogen atom. The energy of each level is indicated. diagram not to scale −13.6 eV −3.40 eV −1.51 eV (a) State the number of transitions between these levels that result in the emission of photons. [1] (b) Calculate the largest photon wavelength for these transitions. [3] 4 8825 6721"
+    },
+    {
+      "id": "p2-2025n-tz3-q02",
+      "source": {
+        "session": "p2-2025n-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 2,
+        "page": 5,
+        "marks": 11
+      },
+      "topic": "mechanics",
+      "subtopic": "加速车厢摆球与半圆弯道",
+      "syllabus": "2.2/6.1",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A ball is connected to a string that is attached to the ceiling of a truck. The truck accelerates to the right on a horizontal road. The str",
+      "summary": "加速卡车摆球：画受力图求加速度，判上坡偏角，求弯道最大速度及熄火后能否到站。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q02-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q02-p2.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q02-p3.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q02-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q02-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q02-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 4
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "牛顿第二定律",
+        "圆周运动",
+        "静摩擦",
+        "动能定理",
+        "受力分析"
+      ],
+      "covers": [
+        "newton-laws",
+        "circular",
+        "energy-work"
+      ],
+      "diagnostics": {},
+      "raw_text": "2. A ball is connected to a string that is attached to the ceiling of a truck. The truck accelerates to the right on a horizontal road. The string makes an angle of 30° with the vertical. 30 acceleration (a) (i) Draw a labelled free-body diagram of the forces on the ball. [2] (This question continues on the following page) 5 8825 6721 (Question 2 continued) (ii) Determine the acceleration of the truck. [2] (b) The truck now moves at constant speed up an incline that makes an angle of 10° to the horizontal. State and explain the angle between the string and the vertical. [2] (This question continues on page 7) Please do not write on this page. Answers written on this page will not be marked. 6 8825 6721 7 8825 6721 (Question 2 continued) On another occasion, the truck enters a horizontal semicircular road of radius of 75 m. The coefficient of static friction between the road and the tyres is 0.60. velocity 75 m truck service station (c) Calculate the maximum speed at which the truck can travel on this road. [2] (d) The truck runs out of fuel just as it enters the semicircle with speed 15 m s−1. The resultant force opposing the motion has magnitude 520 N. The mass of the truck is 1400 kg. A service station is at the other end of the semicircle. Determine whether the truck will be able to reach the service station. [3] 8 8825 6721"
+    },
+    {
+      "id": "p2-2025n-tz3-q03",
+      "source": {
+        "session": "p2-2025n-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 3,
+        "page": 9,
+        "marks": 6
+      },
+      "topic": "fields",
+      "subtopic": "点电荷场强叠加与洛伦兹力",
+      "syllabus": "5.1/5.4",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "",
+      "summary": "带电球在R点合场强：求电荷量Q；由洛伦兹力推圆周半径及空气中螺旋轨迹。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q03-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q03-p2.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q03-p3.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q03-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q03-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "点电荷电场",
+        "场强叠加",
+        "洛伦兹力",
+        "圆周运动",
+        "螺旋轨迹"
+      ],
+      "covers": [
+        "electric-field",
+        "circular",
+        "energy-work"
+      ],
+      "diagnostics": {},
+      "raw_text": "3. (a) Two identical conducting spheres X and Y that carry positive charges are separated by a centre-to-centre distance of 24.0 cm in a vacuum. The charge on X is 9Q and the charge on Y is Q. Point R is 6.0 cm from the centre of Y, as shown. R Y X Q 9Q 6.0 cm 24.0 cm The resultant electric field at R is 32.6 MN C−1. Determine Q, giving an appropriate unit. [2] (This question continues on the following page) 9 8825 6721 (Question 3 continued) (b) A particle of mass m and positive charge q moves on a circular path with speed v in a vacuum. A uniform magnetic field B is directed into the plane of the page. v B (i) Show that the radius R of the circular path is given by R mv qB = . [1] (ii) Suggest why the speed of the particle stays constant, even though a force acts on the particle. [1] (This question continues on page 11) Please do not write on this page. Answers written on this page will not be marked. 10 8825 6721 11 8825 6721 (Question 3 continued) (c) The particle in (b), now moving in a region of magnetic field in air, follows the path shown. v Explain the shape of this path. [2] 12 8825 6721"
+    },
+    {
+      "id": "p2-2025n-tz3-q04",
+      "source": {
+        "session": "p2-2025n-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 4,
+        "page": 13,
+        "marks": 9
+      },
+      "topic": "modern",
+      "subtopic": "β+衰变、半衰期与结合能",
+      "syllabus": "7.1/7.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "",
+      "summary": "Bi-204的β+衰变：扣本底估半衰期，比较结合能，说明α源距离并求释放能。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q04-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q04-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q04-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 7
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "β+衰变",
+        "半衰期",
+        "本底计数",
+        "结合能",
+        "质量亏损"
+      ],
+      "covers": [
+        "radioactive-decay",
+        "nuclear-energy",
+        "graph-analysis"
+      ],
+      "diagnostics": {},
+      "raw_text": "4. (a) A pure radioactive sample of bismuth-204 ( 83 204Bi ) is placed near a detector, which is connected to a counter. bismuth-204 sample detector to counter Bismuth-204 decays into lead ( 82 204Pb ) by beta-plus decay according to the equation 83 204 82 204 Bi Pb 1 1 1 e ü . The graph shows the variation with time t of the count rate R. 0 0 500 1000 1500 2000 2500 3000 5 10 15 20 25 30 35 40 45 50 55 60 65 70 75 80 85 90 100 95 R / hour −1 t / hour (i) State the background count rate. [1] (This question continues on the following page) 13 8825 6721 (Question 4 continued) (ii) Estimate the half-life of 83 204Bi . [3] (iii) State and explain how the binding energy per nucleon of 83 204Bi compares with that of 82 204Pb . [2] (iv) The distance between the sample and the detector is 20 cm. State why this would be an inappropriate distance for a sample that decayed by alpha decay. [1] (b) The following data are available for nuclear masses: bismuth = 203.932254 u lead = 203.928034 u Calculate the energy released in the decay of one nucleus of bismuth-204. [2] 14 8825 6721"
+    },
+    {
+      "id": "p2-2025n-tz3-q05",
+      "source": {
+        "session": "p2-2025n-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 5,
+        "page": 15,
+        "marks": 6
+      },
+      "topic": "engineering",
+      "subtopic": "热机循环吸放热与效率",
+      "syllabus": "B.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "The graph shows the cycle of a heat engine operating with an ideal monatomic gas. It consists of three stages: an isothermal A → B, an isoba",
+      "summary": "单原子理想气体热机循环：由P-V图求B→C过程放热，并结合等温过程功求热机效率。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q05-p1.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q05-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "热机循环",
+        "等压过程",
+        "等温过程",
+        "绝热过程",
+        "效率"
+      ],
+      "covers": [
+        "eng-thermo",
+        "ideal-gas-law"
+      ],
+      "diagnostics": {},
+      "raw_text": "5. The graph shows the cycle of a heat engine operating with an ideal monatomic gas. It consists of three stages: an isothermal A → B, an isobaric B → C and an adiabatic C → A. The temperature at A is 560 K. 10 20 30 40 50 60 2.0 2.5 3.0 3.5 4.0 4.5 5.0 P / kPa V / 10−2 m3 A C B (a) Show that the thermal energy transferred from the gas along B → C is about 700 J. [3] (b) The work done along A → B is 840 J. Calculate the efficiency of the engine. [3] 15 8825 6721"
+    },
+    {
+      "id": "p2-2025n-tz3-q06",
+      "source": {
+        "session": "p2-2025n-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 6,
+        "page": 16,
+        "marks": 4
+      },
+      "topic": "engineering",
+      "subtopic": "滑轮转动惯量与角动量守恒",
+      "syllabus": "B.1",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "Two blocks of mass m and 2m are connected with a string that goes over a pulley of mass m. diagram not to scale m m 2m axle pulley When the ",
+      "summary": "有质量滑轮连接两物块：联立牛顿定律与转动定律证a=2g/7，并判断角动量守恒。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q06-p1.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q06-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        }
+      ],
+      "tags": [
+        "滑轮",
+        "转动惯量",
+        "牛顿第二定律",
+        "角动量守恒",
+        "力矩"
+      ],
+      "covers": [
+        "eng-rotation",
+        "newton-laws"
+      ],
+      "diagnostics": {},
+      "raw_text": "6. Two blocks of mass m and 2m are connected with a string that goes over a pulley of mass m. diagram not to scale m m 2m axle pulley When the blocks are released, the pulley turns about the axle as the blocks move. The string does not slip relative to the pulley. The radius of the pulley is r and its moment of inertia about the axle is mr 2 2 . (a) Show that the acceleration a of the blocks is given by a g = 2 7 . [3] (b) Suggest whether the angular momentum of the pulley–blocks system is conserved. [1] 16 8825 6721"
+    },
+    {
+      "id": "p2-2025n-tz3-q07",
+      "source": {
+        "session": "p2-2025n-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 7,
+        "page": 17,
+        "marks": 4
+      },
+      "topic": "waves",
+      "subtopic": "单缝衍射中央极大与波长",
+      "syllabus": "9.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "A monochromatic light beam is incident on a single slit. M is the point on a screen far from the slit, directly across from the mid-point of",
+      "summary": "单缝衍射：用对称光线程差解释中央极大，并由光强-衍射角图的首极小角求光波长。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q07-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q07-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q07-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "单缝衍射",
+        "中央极大",
+        "光程差",
+        "衍射角",
+        "波长"
+      ],
+      "covers": [
+        "superposition-interference",
+        "diffraction-grating",
+        "graph-analysis"
+      ],
+      "diagnostics": {},
+      "raw_text": "7. A monochromatic light beam is incident on a single slit. M is the point on a screen far from the slit, directly across from the mid-point of the slit. The diagram shows two of the incident rays that reach M after they have diffracted at the slit. These rays are symmetrical with respect to the dotted line. diagram not to scale light beam slit screen M (a) Outline, by considering pairs of rays arriving at M such as the ones shown, why a maximum in intensity will be observed at M. [2] (This question continues on the following page) 17 8825 6721 (Question 7 continued) (b) The graph shows the variation with diffraction angle θ of the intensity I on the screen. 0.00 0.05 0.05 20 40 60 80 I / W m 2 θ / rad The slit width is 1.3 × 10−5 m. Calculate the wavelength of the light. [2] 18 8825 6721"
+    },
+    {
+      "id": "p2-2025n-tz3-q08",
+      "source": {
+        "session": "p2-2025n-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 8,
+        "page": 19,
+        "marks": 6
+      },
+      "topic": "fields",
+      "subtopic": "电磁阻尼与电动机终极速度",
+      "syllabus": "11.1",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "",
+      "summary": "导轨金属棒：解释运动棒受安培力阻碍而停下，并分析接通电池后棒的运动与终极速度。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q08-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q08-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q08-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "电磁感应",
+        "楞次定律",
+        "安培力",
+        "动生电动势",
+        "终极速度"
+      ],
+      "covers": [
+        "emf-internal-resistance",
+        "newton-laws"
+      ],
+      "diagnostics": {},
+      "raw_text": "8. (a) A conducting rod is placed on horizontal, conducting, frictionless rails. rod view from above rails A uniform magnetic field is directed into the plane of the page. The rod begins to move to the right after it is given a short push. Explain why the rod will quickly stop moving. [3] (This question continues on the following page) 19 8825 6721 (Question 8 continued) (b) In another experiment, the rod is at rest on the rails. A cell and a switch are inserted as shown. switch The switch is closed. (i) Suggest what happens to the rod. [1] (ii) Explain why the rod will eventually reach terminal speed. [2] 20 8825 6721"
+    },
+    {
+      "id": "p2-2025n-tz3-q09",
+      "source": {
+        "session": "p2-2025n-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 9,
+        "page": 21,
+        "marks": 20
+      },
+      "topic": "waves",
+      "subtopic": "铜棒纵驻波、昆特管与声速",
+      "syllabus": "4.5/3.1",
+      "difficulty": 5,
+      "type": "structured",
+      "option": null,
+      "stem": "",
+      "summary": "铜棒驻波：估原子质量与间距、熔化热及固液内能，画振动图，借空气柱求铜中声速。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q09-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q09-p2.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q09-p3.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q09-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q09-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q09-ms-p2.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q09-ms-p3.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 5
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        },
+        {
+          "label": "(d)",
+          "marks": 11
+        }
+      ],
+      "tags": [
+        "纵驻波",
+        "昆特管",
+        "比潜热",
+        "内能",
+        "声速"
+      ],
+      "covers": [
+        "standing-waves",
+        "specific-heat-latent",
+        "wave-basics"
+      ],
+      "diagnostics": {},
+      "raw_text": "9. (a) A copper rod has mass 0.400 kg. The density of solid copper is 8.94 × 103 kg m−3. The molar mass (the mass of a mole) of copper is 63.5 g mol−1. Estimate (i) the mass of a copper atom; [2] (ii) the volume corresponding to each atom, given by volume of copper number of copper atoms ; [2] (iii) the average separation of two neighbouring copper atoms, assuming that the volume corresponding to each atom is a cube. [1] (b) The specific latent heat of fusion of copper is 206 kJ kg−1. Calculate the energy needed to completely melt 0.400 kg of solid copper at its melting point. [1] (This question continues on the following page) 21 8825 6721 (Question 9 continued) (c) Copper atoms in the solid and liquid phase coexist at the melting point. Comparing equal numbers of atoms in the solid and liquid phase at the melting point, state and explain which atoms have the greater internal energy. [3] (d) A copper rod is suspended at its centre, as shown. P and Q are the equilibrium positions of two copper atoms in the rod. When a hammer taps the left-hand end of the rod, the first harmonic sound standing wave is formed in the rod. The longitudinal standing wave in this rod is identical to a standing wave in a pipe with both ends open. diagram not to scale P Q hammer copper rod (i) Explain, by reference to the principle of superposition, why a standing wave is set up in the pipe. [2] (This question continues on the following page) 22 8825 6721 (Question 9 continued) (ii) Draw, on the diag"
+    },
+    {
+      "id": "p2-2025n-tz3-q10",
+      "source": {
+        "session": "p2-2025n-tz3",
+        "paper": "Paper 2 (HL)",
+        "question": 10,
+        "page": 25,
+        "marks": 20
+      },
+      "topic": "modern",
+      "subtopic": "光子动量、辐射压与木星轨道",
+      "syllabus": "12.1/6.2",
+      "difficulty": 5,
+      "type": "structured",
+      "option": null,
+      "stem": "",
+      "summary": "光子动量证据与太阳帆：推辐射压、估算加速度与赴木星时间，由环绕轨道求木星密度。",
+      "pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q10-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q10-p2.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q10-p3.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q10-p4.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q10-p5.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2025n-tz3-q10-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q10-ms-p2.png"
+        },
+        {
+          "src": "figures/p2-2025n-tz3-q10-ms-p3.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 5
+        },
+        {
+          "label": "(c)",
+          "marks": 5
+        },
+        {
+          "label": "(d)",
+          "marks": 1
+        },
+        {
+          "label": "(d)",
+          "marks": 7
+        }
+      ],
+      "tags": [
+        "光子动量",
+        "辐射压",
+        "太阳帆",
+        "椭圆轨道",
+        "木星密度"
+      ],
+      "covers": [
+        "photoelectric-effect",
+        "orbital-motion",
+        "kin-equations"
+      ],
+      "diagnostics": {},
+      "raw_text": "10. (a) Outline one experimental piece of evidence that shows that photons have momentum. [2] (b) Photons of wavelength λ are incident normally on a flat surface of area A. The photons are reflected without change in wavelength. area A photons There are N photons incident per second. (i) Show that the intensity I that is incident on the surface is given by I O N A hc ó . [2] (This question continues on the following page) 25 8825 6721 (Question 10 continued) (ii) Deduce that the pressure P exerted on the surface is given by P c = 2I . [3] (This question continues on the following page) 26 8825 6721 (Question 10 continued) (c) It is proposed to send a spacecraft to Jupiter. The spacecraft would be launched to a point Q far from Earth and would then be accelerated by the pressure of the Sun’s radiation on a sail attached to the spacecraft. The following data are available: total mass of spacecraft = 1400 kg sail area = 1600 m2 solar radiation intensity at Q = 420 W m−2 (i) Show that the acceleration of the spacecraft at Q due to solar radiation alone is about 3 × 10−6 m s−2. [2] (ii) The distance between Q and Jupiter is 6.1 × 1011 m. Estimate the time, in years, it would take the spacecraft to reach Jupiter, assuming that the spacecraft moves with the acceleration in (i). [2] (iii) State one reason why the acceleration of the spacecraft will not be constant. [1] (This question continues on the following page) 27 8825 6721 (Question 10 continued) (d) The spacecraft enters an el"
+    }
+  ]
+}

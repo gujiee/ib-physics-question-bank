@@ -1,0 +1,950 @@
+{
+ "source_pdf": "HL202405(3)-TZ2.pdf",
+ "ms_pdf": "2024m-TZ2-p3.pdf",
+ "session": "p3-2024m-tz2",
+ "label": "2024 年 5 月 · Paper 3 HL · TZ2",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 3,
+   "end_page": 7,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q01-p1.png",
+     "w": 1178,
+     "h": 1471
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q01-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q01-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q01-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q01-ms-p1.png",
+     "w": 1721,
+     "h": 923
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 0
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "1. A student performs an experiment with a rod that is free to oscillate in a horizontal plane. Two identical small spheres, each of mass m, are placed at equal distances from the centre of the rod. The student records values of the period of oscillation of the rod T in seconds for different values of the distance of separation of the spheres d, in metres. seen from above d cable rod m m m m The student plots the variation with d of T, keeping m constant. 00 T / s d / m (This question continues on the following page) 3 2224 6709 (Question 1 continued)",
+   "raw_text": "1.\nA student performs an experiment with a rod that is free to oscillate in a horizontal plane.\nTwo identical small spheres, each of mass m, are placed at equal distances from the centre\nof the rod. The student records values of the period of oscillation of the rod T in seconds for\ndifferent values of the distance of separation of the spheres d, in metres.\nseen from above\nd\ncable\nrod\nm\nm\nm\nm\nThe student plots the variation with d of T, keeping m constant.\n00\nT / s\nd / m\n(This question continues on the following page)\n3\n2224   6709\n(Question 1 continued)\n(a)\n(i)\nExplain why m was kept constant.\n[1]\n(ii)\nThe student proposes the hypothesis that T is directly proportional to d.\nOutline whether the graph supports this model.\n[1]\n(iii)\nState one other feature of the experiment that the student should keep constant.\n[1]\n(b)\nThe student proposes a new hypothesis such that\nT 2 = Amd 2 + B\nwhere A and B are constants.\nAfter analysing the data for spheres of individual mass 40.0 g, the student proposes that\nT 2 = 3.4d 2 + 1.5.\nCalculate A. State your answer with its fundamental SI unit.\n[2]\n(This question continues on page 5)\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n4\n2224   6709\n5\n2224   6709\n(Question 1 continued)\n(c)\nThe student goes on to investigate the relationship proposed in (b) between T and m,\nkeeping d constant.\nSketch the graph expected for this experiment on the axes provided.\n[2]\nT\nm\n6\n2224   6709"
+  },
+  {
+   "number": 2,
+   "page": 7,
+   "end_page": 9,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q02-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q02-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q02-p3.png",
+     "w": 1178,
+     "h": 241
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q02-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 8,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 4
+    }
+   ],
+   "stem": "2. In a series of trials to determine the specific latent heat of fusion of water Lwater, crushed ice is added to an insulated container of negligible mass that contains water. The equilibrium temperature of the water is determined when all the ice has melted. The following data are available: Mass of water mwater = 0.095 kg Mass of ice mice = 0.025 kg Specific heat capacity of water cwater = 4200 J kg-1 K-1 Initial temperature of ice = 0.0 °C Initial temperature of water = 45.0 °C Average final equilibrium temperature of water = 20 ± 1 °C",
+   "raw_text": "2.\nIn a series of trials to determine the specific latent heat of fusion of water Lwater, crushed ice\nis added to an insulated container of negligible mass that contains water. The equilibrium\ntemperature of the water is determined when all the ice has melted.\nThe following data are available:\nMass of water mwater = 0.095 kg\nMass of ice mice = 0.025 kg\nSpecific heat capacity of water cwater = 4200 J kg-1 K-1\nInitial temperature of ice = 0.0 °C\nInitial temperature of water = 45.0 °C\nAverage final equilibrium temperature of water = 20 ± 1 °C\n(a)\nSuggest why some values of the experiment are stated without uncertainties in their\nmeasurements.\n[1]\n(b)\nCalculate the percentage uncertainty in the temperature change of the water, ∆Twater.\n[1]\n(This question continues on the following page)\n7\n2224   6709\n(Question 2 continued)\nThe thermal energy exchanged is represented by the equation:\nmwater cwater ∆Twater = mice (Lwater + cwater ∆Tice).\n(c)\nShow that the value of Lwater for this experiment is 3.2 × 105 J kg-1.\n[2]\n(d)\nThe propagated percentage uncertainty in Lwater is 6.4 %.\nCalculate its absolute uncertainty. State the value with an appropriate number of\nsignificant figures.\n[2]\n(e)\nDiscuss the effect of ignoring the mass of the container on the final calculated value\nof Lwater.\n[2]\n8\n2224   6709\nSection B\nAnswer all of the questions from one of the options. Answers must be written within the answer boxes\nprovided.\nOption A — Relativity"
+  },
+  {
+   "number": 3,
+   "page": 9,
+   "end_page": 10,
+   "option": "A",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q03-p1.png",
+     "w": 1178,
+     "h": 1384
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q03-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q03-ms-p1.png",
+     "w": 1721,
+     "h": 894
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    }
+   ],
+   "stem": "3. An electron is moving towards a laboratory on Earth, where there is an observer X and a magnetic field. The observer X and the magnetic field are at rest with respect to the laboratory. The path of the electron is deflected by the interaction with the magnetic field. A second observer Y moves at the same velocity as the electron.",
+   "raw_text": "3.\nAn electron is moving towards a laboratory on Earth, where there is an observer X and\na magnetic field. The observer X and the magnetic field are at rest with respect to the\nlaboratory. The path of the electron is deflected by the interaction with the magnetic field.\nA second observer Y moves at the same velocity as the electron.\n(a)\nExplain why observer Y is at rest in the reference frame of the electron.\n[1]\n(b)\nOutline how observer Y accounts for the deflection of the electron.\n[2]\nThe electron approaches observer X at a speed of 1.80 × 108 m s-1. A second electron is\napproaching observer X from the same direction at a speed of 1.50 × 108 m s-1.\n(c)\n(i)\nCalculate, in terms of c, the approaching speed of the second electron as\nmeasured by observer Y.\n[2]\n(ii)\nState one example of the paradigm shift resulting from the Lorentz transformations. [1]\n(Option A continues on the following page)\n9\n2224   6709\n(Option A continued)"
+  },
+  {
+   "number": 4,
+   "page": 10,
+   "end_page": 11,
+   "option": "A",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q04-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q04-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q04-ms-p1.png",
+     "w": 1721,
+     "h": 891
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    }
+   ],
+   "stem": "4. A spaceship travels from Earth to the orbit of Mars, at a constant velocity of 0.4c. The distance travelled by the spaceship is 2.0 × 108 km, as determined by an observer on Earth.",
+   "raw_text": "4.\nA spaceship travels from Earth to the orbit of Mars, at a constant velocity of 0.4c. The distance\ntravelled by the spaceship is 2.0 × 108 km, as determined by an observer on Earth.\n(a)\nCalculate, in km, the distance travelled as measured by an observer in the spaceship.\n[2]\n(b)\nWhile the spaceship is travelling, a radio signal is sent from Earth to the spaceship\nwhen it is at 3.0 × 106 km, as measured from Earth.\n(i)\nShow that, according to an Earth observer, the time taken for the signal to reach\nthe spaceship is about 17 s.\n[2]\n(ii)\nDetermine, according to an observer in the spaceship, the time taken for the\nsignal to reach the spaceship.\n[2]\n(Option A continues on the following page)\n10\n2224   6709\n(Option A continued)"
+  },
+  {
+   "number": 5,
+   "page": 11,
+   "end_page": 13,
+   "option": "A",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q05-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q05-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q05-p3.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q05-ms-p1.png",
+     "w": 1721,
+     "h": 185
+    }
+   ],
+   "total_marks": 8,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 2
+    }
+   ],
+   "stem": "5. Four events, A, B, C and D are plotted on the spacetime diagram. The ct - x axes are drawn in the reference frame of observer P. Observer Q is moving with respect to P. The ct ′ axis for observer Q and the path of a beam of light L are shown. The scale on both axes is the same. ct A ct ′ L B C D x",
+   "raw_text": "5.\nFour events, A, B, C and D are plotted on the spacetime diagram. The ct - x  axes are drawn\nin the reference frame of observer P. Observer Q is moving with respect to P. The ct ′ axis for\nobserver Q and the path of a beam of light L are shown. The scale on both axes is the same.\nct\nA\nct ′\nL\nB\nC\nD\nx\n(a)\n(i)\nDetermine the speed of observer Q with respect to observer P.\n[2]\n(ii)\nDraw and label the  x ′ axis for observer Q.\n[1]\n(Option A continues on the following page)\n11\n2224   6709\n(Option A, question 5 continued)\n(b)\nList the events that occur simultaneously, according to observer P.\n[1]\n(c)\nIdentify, by annotating the diagram, which event occurs first according to Q.\n[2]\n(d)\nExplain, using the diagram, why light from events A and D is received simultaneously\nby observer Q.\n[2]\n(Option A continues on the following page)\n12\n2224   6709\n(Option A continued)"
+  },
+  {
+   "number": 6,
+   "page": 13,
+   "end_page": 14,
+   "option": "A",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q06-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q06-p2.png",
+     "w": 1178,
+     "h": 584
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q06-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    }
+   ],
+   "stem": "6. A kaon decays into two pions, pion A and pion B, that can be used to determine the rest mass of the kaon. After the decay, pion A has a kinetic energy of 210 MeV and pion B moves in the opposite direction to that of pion A with a kinetic energy of 48 MeV. The following data are available: Rest energy of pion A = 140 MeV Rest energy of pion B = 135 MeV",
+   "raw_text": "6.\nA kaon decays into two pions, pion A and pion B, that can be used to determine the rest\nmass of the kaon. After the decay, pion A has a kinetic energy of 210 MeV and pion B\nmoves in the opposite direction to that of pion A with a kinetic energy of 48 MeV.\nThe following data are available:\nRest energy of pion A = 140 MeV\nRest energy of pion B = 135 MeV\n(a)\nIn the energy - momentum relation,\nE 2 = (pc)2 + (m0c 2)2\nidentify the term E.\n[1]\n(b)\nShow that the total momentum of the system is about 200 MeVc-1.\n[3]\n(Option A continues on the following page)\n13\n2224   6709\n(Option A, question 6 continued)\n(c)\nCalculate, in kg, the rest mass of the kaon.\n[3]"
+  },
+  {
+   "number": 7,
+   "page": 14,
+   "end_page": 15,
+   "option": "A",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q07-p1.png",
+     "w": 1178,
+     "h": 1041
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q07-p2.png",
+     "w": 1178,
+     "h": 102
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q07-ms-p1.png",
+     "w": 1721,
+     "h": 899
+    }
+   ],
+   "total_marks": 3,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "7. Global positioning systems (GPS) rely on the accuracy of clocks on satellites that orbit the Earth.",
+   "raw_text": "7.\nGlobal positioning systems (GPS) rely on the accuracy of clocks on satellites that orbit the Earth.\n(a)\nState the equivalence principle.\n[1]\n(b)\nSpecial and general relativistic effects must be considered when correcting signals\nfrom these clocks for GPS applications. Explain, in relation to general relativity, why\nthese corrections need to be applied.\n[2]\nEnd of Option A\n14\n2224   6709\nOption B — Engineering physics\n1"
+  },
+  {
+   "number": 8,
+   "page": 15,
+   "end_page": 19,
+   "option": "B",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q08-p1.png",
+     "w": 1178,
+     "h": 1523
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q08-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q08-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q08-p4.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q08-p5.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q08-ms-p1.png",
+     "w": 1721,
+     "h": 956
+    }
+   ],
+   "total_marks": 10,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 0
+    },
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 4
+    },
+    {
+     "label": "(d)",
+     "marks": 2
+    }
+   ],
+   "stem": "8. A uniform cylinder, of mass M and length L, has a moment of inertia of 1 12 2 M L when rotated about an axis through its centre. L",
+   "raw_text": "8.\nA uniform cylinder, of mass M and length L, has a moment of inertia of 1\n12\n2\nM L when rotated\nabout an axis through its centre.\nL\n(a)\n(i)\nOutline what is meant by moment of inertia.\n[1]\n(ii)\nState the condition for rotational equilibrium.\n[1]\n(iii)\nTwo identical cylinders, each of mass M and length L, are connected end to end.\nShow that the moment of inertia when these cylinders are rotated about their\ncombined centre is 2\n3\n2\nM L .\n[1]\n(Option B continues on the following page)\n15\n2224   6709\n(Option B, question 8 continued)\nL\nL\n(b)\nA two-blade propeller can be modelled using the two-cylinder arrangement in (a)(iii).\nThe following data for the two-blade propeller are available:\nLength of each blade: 0.60 m\nMass of each blade: 2.2 kg\nShow that the moment of inertia of the two-blade propeller is about 0.5 kg m2.\n[1]\n(Option B continues on page 17)\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n16\n2224   6709\n17\n2224   6709\n(Option B, question 8 continued)\n(c)\nThe two-blade propeller is initially at rest. When a constant torque of 140 N m acts\non the two-blade propeller it reaches an angular speed of 750 rad s-1. Ignore any\nfrictional torque.\n(i)\nCalculate the time taken for the two-blade propeller to reach the angular speed\nof 750 rad s-1.\n[2]\n(ii)\nCalculate the number of revolutions of the two-blade propeller to reach the\nangular speed of 750 rad s-1.\n[2]\n(d)\nThe propeller is brought to rest in 5.0 s. Determine the average value of the external\ntorque applied.\n[2]\n(Option B continues on the following page)\n18\n2224   6709\n(Option B continued)"
+  },
+  {
+   "number": 9,
+   "page": 19,
+   "end_page": 21,
+   "option": "B",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q09-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q09-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q09-p3.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q09-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 10,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 6
+    }
+   ],
+   "stem": "9. A closed system contains 0.0070 mol of an ideal monatomic gas. The gas undergoes a cycle of four steps, represented below, consisting of two isobaric and two adiabatic processes. V B C P D A Initially, at A, the gas is at a pressure of 120 kPa and a temperature of 200 K.",
+   "raw_text": "9.\nA closed system contains 0.0070 mol of an ideal monatomic gas. The gas undergoes a cycle\nof four steps, represented below, consisting of two isobaric and two adiabatic processes.\nV\nB\nC\nP\nD\nA\nInitially, at A, the gas is at a pressure of 120 kPa and a temperature of 200 K.\n(a)\nShow that the volume of the system at A is about 1.0 × 10-4 m3.\n[1]\n(b)\nThe gas undergoes an isobaric process from A to B reaching a volume of 1.3 × 10-4 m3.\nShow that the temperature of the gas at B is about 270 K.\n[1]\n(c)\nThe gas now undergoes an adiabatic compression from B to C.\nFor this compression, the ratio of the pressures is\nPressure at C\nPressure at B = 5 0\n. .\nDetermine the volume of the gas at C.\n[2]\n(Option B continues on the following page)\n19\n2224   6709\n(Option B, question 9 continued)\n(d)\n(i)\nIdentify the nature of the thermal energy transferred, Q, the change in internal\nenergy of the gas, ∆U, and the work done, W, for each step of the cycle. Insert, in\nthe table below, “+” to identify a positive value, “−” to identify a negative value or\n“0” when the quantity does not change. Three values are given.\n[4]\nChange in Q\nChange in U\nW\nA–B\n+\nB–C\n0\nC–D\nD–A\n-\n(ii)\nDeduce, without performing any calculation, that during the cycle ABCDA there is\na net output of thermal energy.\n[1]\n(e)\nDiscuss, in terms of entropy changes, the impact of this cycle on the surroundings.\n[1]\n(Option B continues on the following page)\n20\n2224   6709\n(Option B continued)"
+  },
+  {
+   "number": 10,
+   "page": 21,
+   "end_page": 22,
+   "option": "B",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q10-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q10-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q10-ms-p1.png",
+     "w": 1721,
+     "h": 717
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "10. A bubble of gas is rising at constant speed in a container filled with a liquid.",
+   "raw_text": "10.\nA bubble of gas is rising at constant speed in a container filled with a liquid.\n(a)\nShow that the speed v of the bubble can be estimated as\nv\nR\ng\nO 2\n9\n2£\nì\nwhere R is the radius of the bubble, ρ is the density of the liquid and η is the viscosity\nof the liquid. Assume the weight of the bubble is negligible.\n[2]\n(b)\nThe velocity of the bubble is measured to be 18 cm s-1. The radius of the bubble is\n0.45 mm and the density of the liquid is 1300 kg m-3.\nCalculate, in Pa s, the viscosity of the liquid.\n[2]\n(c)\nJustify, with a calculation, that laminar flow applies in this situation.\n[2]\n(Option B continues on the following page)\n21\n2224   6709\n(Option B continued)"
+  },
+  {
+   "number": 11,
+   "page": 22,
+   "end_page": 23,
+   "option": "B",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q11-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q11-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q11-ms-p1.png",
+     "w": 1721,
+     "h": 359
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "11. A child is on a swing. The child is displaced to one side through a vertical height h of 1.0 m above the rest position of the swing. The swing is released and reaches h = 0.70 m after a complete oscillation. 1.0 m 0.7 m initial final",
+   "raw_text": "11.\nA child is on a swing. The child is displaced to one side through a vertical height h of 1.0 m\nabove the rest position of the swing.\nThe swing is released and reaches h = 0.70 m after a complete oscillation.\n1.0 m\n0.7 m\ninitial\nfinal\n(a)\nDetermine the Q factor.\n[1]\n(b)\nThe period of the swing is 3.0 s.\n(i)\nDraw the variation with time t of the height h for the first two complete oscillations.\n[2]\n0\n3\n6\n9\nt / s\nh / m\n1\n0.5\n0\n(ii)\nEstimate the height h reached by the swing after 15.0 s from start.\n[1]\nEnd of Option B\n22\n2224   6709\nOption C — Imaging"
+  },
+  {
+   "number": 12,
+   "page": 23,
+   "end_page": 26,
+   "option": "C",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q12-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q12-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q12-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q12-p4.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q12-ms-p1.png",
+     "w": 1721,
+     "h": 956
+    }
+   ],
+   "total_marks": 11,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "12. In one arrangement an image that is half the height of a real object is produced by a lens of focal length f .",
+   "raw_text": "12.\nIn one arrangement an image that is half the height of a real object is produced by a lens of\nfocal length  f .\n(a)\n(i)\nDeduce, by calculation and in terms of  f , the position of the object when a\nconverging lens is used.\n[2]\n(ii)\nDraw a ray diagram to show the arrangement described in (a)(i).\n[2]\nconverging lens\nf\nf\n(Option C continues on the following page)\n23\n2224   6709\n(Option C, question 12 continued)\n(b)\nA diverging lens of focal length 5.0 cm is now used to produce an image that is half\nthe height of the object.\n(i)\nState the nature of all images formed by a diverging lens.\n[1]\n(ii)\nShow that the position of the object is at the focus of the lens.\n[2]\n(iii)\nConstruct a scaled ray diagram to show the situation described in (b)(ii).\n[2]\ndiverging lens\nf\nf\n(Option C continues on the following page)\n24\n2224   6709\n(Option C, question 12 continued)\n(c)\nA converging lens and a diverging lens are combined to form a virtual image of a\ndistant object. The focal point of the converging lens and the focal point of the diverging\nlens coincide. The diagram shows two rays from the distant object and the formation of\nthe intermediate image I ′ by the converging lens. Construct two other rays to show that\nthe final image is upright (erect).\n[2]\nconverging lens\ndiverging lens\nfe\nI′\nfe fo\n(Option C continues on the following page)\n25\n2224   6709\n(Option C continued)"
+  },
+  {
+   "number": 13,
+   "page": 26,
+   "end_page": 28,
+   "option": "C",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q13-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q13-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q13-p3.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q13-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "13.",
+   "raw_text": "13.\n(a)\nThe focal length of the objective lens of a refracting telescope is 1.1 m. The telescope is\nused to observe the Moon. The image observed subtends an angle of 0.34 rad.\nThe following data are available:\nDistance to the Moon: 380 000 km\nDiameter of the Moon: 3500 km\nCalculate, in mm, the focal length of the eye piece.\n[2]\n(b)\nLarge optical telescopes are usually reflecting telescopes.\n(i)\nState one example of how large reflecting telescopes have led to scientific\ndiscoveries.\n[1]\n(ii)\nOutline why chromatic aberration is less significant in reflecting telescopes\nthan in refracting telescopes.\n[1]\n(iii)\nDistinguish between the paths of the light rays in Newtonian mounting and\nCassegrain mounting telescopes.\n[1]\n(Option C continues on page 27)\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n26\n2224   6709\n27\n2224   6709\n(Option C continued)"
+  },
+  {
+   "number": 14,
+   "page": 28,
+   "end_page": 29,
+   "option": "C",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q14-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q14-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q14-ms-p1.png",
+     "w": 1721,
+     "h": 741
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "14.",
+   "raw_text": "14.\n(a)\nOutline how dispersion affects the transmission of light in an optic fibre.\n[1]\n(b)\nThe glass in a 10 km optic fibre has a refractive index that varies between 1.45298 to\n1.45264. A pulse of duration 1.0 ns is transmitted through this optic fibre. Determine the\nminimum received pulse duration.\n[3]\n(Option C continues on the following page)\n28\n2224   6709\n(Option C continued)"
+  },
+  {
+   "number": 15,
+   "page": 29,
+   "end_page": 31,
+   "option": "C",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q15-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q15-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q15-p3.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q15-ms-p1.png",
+     "w": 1721,
+     "h": 335
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    }
+   ],
+   "stem": "15. The linear absorption coefficients μ20 and μ100 for bone and muscle are shown for two incident X-ray energies of 20 keV and 100 keV. μ20 / cm-1 μ100 / cm-1 bone 7.2 0.24 muscle 0.96 0.21",
+   "raw_text": "15.\nThe linear absorption coefficients μ20 and μ100 for bone and muscle are shown for two\nincident X-ray energies of 20 keV and 100 keV.\nμ20 / cm-1\nμ100 / cm-1\nbone\n7.2\n0.24\nmuscle\n0.96\n0.21\n(a)\nDiscuss, with reference to the contrast in the final image, the difference between the\nuse of 20 keV or 100 keV X-rays.\n[2]\n(b)\nShow that the intensity of the 20 keV X-rays is halved when travelling through 1 mm\nof bone.\n[1]\n(Option C continues on the following page)\n29\n2224   6709\n(Option C, question 15 continued)\n(c)\nA 100 keV X-ray beam goes through 2 cm of muscle and then 2 cm of bone. The\nintensity after passing through both layers is I.\n(i)\nCalculate the intensity ratio I\nI0\n.\n[2]\n2 cm\n2 cm\nI0\nI\n(ii)\nDraw the variation in intensity of the beam with layer depth.\n[1]\nI0\nmuscle layer\nbone layer\nintensity\ndepth\n(Option C continues on the following page)\n30\n2224   6709\n(Option C continued)"
+  },
+  {
+   "number": 16,
+   "page": 31,
+   "end_page": 32,
+   "option": "C",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q16-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q16-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q16-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "16. Ultrasound imaging is usually performed at frequencies in the range of 2–20 MHz.",
+   "raw_text": "16.\nUltrasound imaging is usually performed at frequencies in the range of 2–20 MHz.\n(a)\nOutline why frequencies of 2.5 MHz are used to image structures deep in the body\nwhile frequencies of 15 MHz are used for structures close to the skin.\n[2]\n(b)\nExplain the use of gel in ultrasound imaging.\n[2]\nEnd of Option C\n31\n2224   6709\nOption D — Astrophysics"
+  },
+  {
+   "number": 17,
+   "page": 32,
+   "end_page": 33,
+   "option": "D",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q17-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q17-p2.png",
+     "w": 1178,
+     "h": 92
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q17-ms-p1.png",
+     "w": 1721,
+     "h": 956
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 1
+    },
+    {
+     "label": "(d)",
+     "marks": 2
+    }
+   ],
+   "stem": "17. Over 60 elements, apart from hydrogen, have been identified in the composition of the Sun.",
+   "raw_text": "17.\nOver 60 elements, apart from hydrogen, have been identified in the composition of the Sun.\n(a)\nExplain how elements present in the Sun are identified.\n[2]\n(b)\nThe temperature of the surface of the Sun is 5780 K. Calculate, in nm, λmax for the\nspectrum of the Sun.\n[1]\n(c)\nPlanets and comets orbit the Sun. Distinguish, with reference to their orbits, between\nplanets and comets.\n[1]\n(d)\nElements heavier than hydrogen and helium exist in the universe. Outline how these\nheavier elements were formed.\n[2]\n(Option D continues on the following page)\n32\n2224   6709\n(Option D continued)"
+  },
+  {
+   "number": 18,
+   "page": 33,
+   "end_page": 36,
+   "option": "D",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q18-p1.png",
+     "w": 1178,
+     "h": 1533
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q18-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q18-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q18-p4.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q18-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 13,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    },
+    {
+     "label": "(d)",
+     "marks": 4
+    }
+   ],
+   "stem": "18. Alpha Centauri A and B form the closest binary star system to the Earth. This binary star system is the third brightest stellar object in the night sky.",
+   "raw_text": "18.\nAlpha Centauri A and B form the closest binary star system to the Earth. This binary star\nsystem is the third brightest stellar object in the night sky.\n(a)\nArcturus is the fourth brightest star in the night sky. Its apparent brightness is slightly\ngreater than that of the star Alpha Centauri A.\nOutline why the binary star system Alpha Centauri appears brighter than Arcturus.\n[1]\n(b)\nAlpha Centauri A is a main sequence star.\nThe following data are available:\nParallax angle of Alpha Centauri A = 0.76 arcsec\nLuminosity of Alpha Centauri A = 5.7 × 1026 W\nLuminosity of the Sun L = 3.8 × 1026 W\n(i)\nShow that the distance from Alpha Centauri A to our solar system is\nabout 4 × 1016 m.\n[2]\n(ii)\nCalculate the apparent brightness of Alpha Centauri A.\n[1]\n(iii)\nShow that the mass of Alpha Centauri A is 1.1 M, where M is the mass of\nthe Sun.\n[2]\n(Option D continues on the following page)\n33\n2224   6709\n(Option D, question 18 continued)\n(c)\nOn the Hertzsprung-Russell (HR) diagram,\n(i)\nplot, with an X, the position of Alpha Centauri A;\n[1]\n(ii)\ndraw the most likely future evolutionary path of Alpha Centauri A, labelling the two\nmain regions of this path.\n[2]\n40 000\n106\n104\n102\n100\n10−2\n10−4\n20 000\n10 000\n5000\n2500\nL\nL\nstar\n\ntemperature / K\nSun\n(d)\nProxima Centauri is a main sequence star with a mass of 0.12 M.\nCompare the times for which Proxima Centauri and Alpha Centauri A are main\nsequence stars.\n[2]\n(Option D continues on the following page)\n34\n2224   6709\n(Option D, question 18 continued)\n(e)\nExplain the relationship between binary star systems and type I a supernovae.\n[1]\n(f)\nOutline how type I a supernovae can be used to measure very large astronomical\ndistances.\n[1]\n(Option D continues on the following page)\n35\n2224   6709\n(Option D continued)"
+  },
+  {
+   "number": 19,
+   "page": 36,
+   "end_page": 36,
+   "option": "D",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q19-p1.png",
+     "w": 1178,
+     "h": 952
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q19-ms-p1.png",
+     "w": 1721,
+     "h": 764
+    }
+   ],
+   "total_marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "19. Cosmic microwave background (CMB) radiation was discovered more than 50 years ago.",
+   "raw_text": "19.\nCosmic microwave background (CMB) radiation was discovered more than 50 years ago.\n(a)\nState one characteristic of CMB radiation.\n[1]\n(b)\nOutline the significance of CMB radiation in relation to the Big Bang model.\n[2]\n(c)\nState and explain one additional piece of evidence for the Big Bang model.\n[2]"
+  },
+  {
+   "number": 20,
+   "page": 36,
+   "end_page": 37,
+   "option": "D",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q20-p1.png",
+     "w": 1178,
+     "h": 599
+    },
+    {
+     "src": "figures/p3-2024m-tz2-q20-p2.png",
+     "w": 1178,
+     "h": 94
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q20-ms-p1.png",
+     "w": 1721,
+     "h": 311
+    }
+   ],
+   "total_marks": 0,
+   "parts": [],
+   "stem": "20. Quasars are bright celestial objects which show very large red-shifts. Show that the light from a quasar with a red-shift of 7.5 was emitted when the universe was about 12 % of its current size. [2] (Option D continues on the following page) 36 2224 6709 (Option D continued)",
+   "raw_text": "20.\nQuasars are bright celestial objects which show very large red-shifts.\nShow that the light from a quasar with a red-shift of 7.5 was emitted when the universe was\nabout 12 % of its current size.\n[2]\n(Option D continues on the following page)\n36\n2224   6709\n(Option D continued)"
+  },
+  {
+   "number": 21,
+   "page": 37,
+   "end_page": 37,
+   "option": "D",
+   "pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q21-p1.png",
+     "w": 1178,
+     "h": 1537
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p3-2024m-tz2-q21-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "21. The graph shows possible models for the fate of the universe. D C B A cosmic scale factor (R) time now",
+   "raw_text": "21.\nThe graph shows possible models for the fate of the universe.\nD\nC\nB\nA\ncosmic scale factor (R)\ntime\nnow\n(a)\nComment on the value of the density of the universe for line B.\n[2]\n(b)\nState and explain which line is related to the concept of dark energy.\n[2]\nEnd of Option D\nDisclaimer:\nContent used in IB assessments is taken from authentic, third-party sources. The views expressed within them belong to their\nindividual authors and/or publishers and do not necessarily reflect the views of the IB.\nReferences:\n21.\nNASA/WMAP Science Team. Available at: https://map.gsfc.nasa.gov/media/990350/990350b.jpg. Source adapted.\nAll other texts, graphics and illustrations © International Baccalaureate Organization 2024"
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+  "questions": [
+    {
+      "id": "p1-2024m-tz1-q31",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 31,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "球体引力势与距离的关系",
+      "syllabus": "6.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The radius of a spherical planet is $R$. At the surface of the planet the gravitational potential is $-V$.\n\nWhat is the gravitational potential $R$ above the surface?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$-2V$",
+        "B": "$-V$",
+        "C": "$-\\dfrac{V}{2}$",
+        "D": "$-\\dfrac{V}{4}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "球外引力势 $V_g=-\\dfrac{GM}{r}$，其中 $r$ 从球心量起。在星球表面 $r=R$ 时 $-\\dfrac{GM}{R}=-V$，即 $\\dfrac{GM}{R}=V$。在表面上方 $R$ 处 $r=R+R=2R$，故 $V_g'=-\\dfrac{GM}{2R}=-\\dfrac{V}{2}$，选 C。A 把新位置误当成距球心 $R/2$ 而使势加倍；B 误以为势与距离无关；D 把 $g\\propto 1/r^2$ 的平方反比关系误用到引力势上。",
+      "tags": [
+        "gravitational-potential",
+        "inverse-square-law",
+        "spherical-planet"
+      ],
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "gravitational-field",
+          "why": "把“$R$ above the surface”误当成距球心 $R/2$，得出 $-2V$，没有加上星球半径。"
+        },
+        "B": {
+          "gap": "gravitational-field",
+          "why": "以为引力势只由星球决定、与距离无关，或把新位置的 $r$ 仍取成 $R$，得 $-V$。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "把场强 $g\\propto 1/r^2$ 的平方反比关系套到引力势上，按 $1/r^2$ 算成 $-V/4$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q32",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 32,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "点电荷电势叠加与对称几何",
+      "syllabus": "5.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Four positive charges are fixed at the corners of a square that has a diagonal length of $d$. Three of the charges have a charge of $+Q$.\n\nThe total electric potential at the centre of the square is $\\dfrac{10kQ}{d}$.\n\nWhat is the magnitude of the fourth charge?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$Q$",
+        "B": "$Q\\sqrt{2}$",
+        "C": "$2Q$",
+        "D": "$4Q$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "电势是标量，中心处总电势等于四个点电荷各自电势的代数和。正方形对角线长为 $d$，中心到每个顶点的距离是对角线的一半 $\\dfrac{d}{2}$；每个 $+Q$ 贡献 $\\dfrac{kQ}{d/2}=\\dfrac{2kQ}{d}$，三个共 $\\dfrac{6kQ}{d}$。设第四个电荷为 $q$，则 $\\dfrac{6kQ}{d}+\\dfrac{2kq}{d}=\\dfrac{10kQ}{d}$，解得 $q=2Q$（四个电荷均为正，电荷量大小即 $2Q$），选 C。",
+      "tags": [
+        "electric-potential",
+        "point-charges",
+        "superposition"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "凭对称性想当然认为第四个电荷也是 $+Q$，没有用总电势 $\\frac{10kQ}{d}$ 列式反推（四个 $+Q$ 只能得到 $\\frac{8kQ}{d}$）。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "把中心到顶点的距离误算成边长的一半 $\\frac{d}{2\\sqrt{2}}$（把对角线当成边长），多出 $\\sqrt{2}$ 因子，解出 $Q\\sqrt{2}$。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "漏掉“中心到顶点距离是对角线一半”这个 $\\frac{1}{2}$ 因子，直接用 $r=d$ 列式，得 $q=4Q$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q33",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 33,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "磁通量图像与感应电动势",
+      "syllabus": "11.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The magnetic flux $\\Phi$ varies with time $t$ in a coil as shown. The coil has 250 turns.\n\nWhat is the magnitude of the emf in the coil as a result of this flux change?",
+      "figure": {
+        "src": "figures/p1-2024m-tz1-q33-fig1.png",
+        "alt": "$\\Phi$–$t$ 图象：纵轴为磁通量 $\\Phi/\\mathrm{mWb}$（0 到 3），横轴为时间 $t/10^{-3}\\,\\mathrm{s}$（0 到 10）；图线是一条从 $(0,\\ 3\\ \\mathrm{mWb})$ 线性下降到 $(10\\times 10^{-3}\\ \\mathrm{s},\\ 1\\ \\mathrm{mWb})$ 的直线",
+        "caption": "磁通量随时间均匀减小"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$0.20\\ \\mathrm{V}$",
+        "B": "$0.30\\ \\mathrm{V}$",
+        "C": "$50\\ \\mathrm{V}$",
+        "D": "$75\\ \\mathrm{V}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "由法拉第定律，感应电动势大小 $\\varepsilon=N\\left|\\dfrac{\\Delta \\Phi}{\\Delta t}\\right|$。由图线，在 $\\Delta t=10\\times 10^{-3}\\ \\mathrm{s}$ 内磁通量从 $3\\ \\mathrm{mWb}$ 均匀减小到 $1\\ \\mathrm{mWb}$，变化量 $|\\Delta\\Phi|=2\\times 10^{-3}\\ \\mathrm{Wb}$，故 $\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|=\\dfrac{2\\times 10^{-3}}{10\\times 10^{-3}}=0.20\\ \\mathrm{Wb\\,s^{-1}}$。线圈有 250 匝，$\\varepsilon=250\\times 0.20=50\\ \\mathrm{V}$，选 C。A 只算斜率、漏乘匝数；B 漏乘匝数且把变化量误取成 $3\\ \\mathrm{mWb}$；D 把变化量误取成 $3\\ \\mathrm{mWb}$（用初值代替变化量）。",
+      "tags": [
+        "faraday-law",
+        "magnetic-flux",
+        "induced-emf"
+      ],
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "emf-internal-resistance",
+          "why": "只算出斜率 $0.20\\ \\mathrm{Wb\\,s^{-1}}$ 就当成电动势，漏乘匝数 $N=250$。"
+        },
+        "B": {
+          "gap": "emf-internal-resistance",
+          "why": "漏乘匝数，并把磁通量变化量误取为 $3\\ \\mathrm{mWb}$（拿初值代替变化量），得 $0.30\\ \\mathrm{V}$。"
+        },
+        "D": {
+          "gap": "emf-internal-resistance",
+          "why": "乘了匝数但变化量取错（用 $3\\ \\mathrm{mWb}$ 代替 $2\\ \\mathrm{mWb}$）：$250\\times\\dfrac{3\\times 10^{-3}}{10\\times 10^{-3}}=75\\ \\mathrm{V}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q34",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 34,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "高压输电与焦耳损耗",
+      "syllabus": "11.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Electrical energy is to be transferred from a power station to users using an ac power distribution system.\n\nWhat are the conditions for the transmission voltage and the transmission current for the most efficient energy transfer?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Transmission voltage high; transmission current high",
+        "B": "Transmission voltage high; transmission current low",
+        "C": "Transmission voltage low; transmission current high",
+        "D": "Transmission voltage low; transmission current low"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "输送功率 $P=VI$ 由电站的发电功率决定。输电线上损耗的功率为 $P_{\\text{loss}}=I^2R$（$R$ 为输电线电阻），要减少损耗就应尽量减小输电电流 $I$。在 $P$ 一定时，由 $P=VI$ 知电流小必然电压高，所以最高效的方式是高压、低电流输电，选 B。A 电压、电流都高会使 $I^2R$ 损耗最大；C、D 电压低则电流大，损耗也大，且低电压低电流无法输送足够功率。",
+      "tags": [
+        "power-transmission",
+        "high-voltage",
+        "joule-loss"
+      ],
+      "covers": [
+        "power-efficiency"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "power-efficiency",
+          "why": "以为电压、电流都越大输送功率越大，忽略了线路损耗 $I^2R$ 随电流增大而急剧增加。"
+        },
+        "C": {
+          "gap": "power-efficiency",
+          "why": "把“低电压、大电流”当成大功率输电方式，没意识到同样功率下电流越大线路损耗越大。"
+        },
+        "D": {
+          "gap": "power-efficiency",
+          "why": "以为低电压、低电流更安全、损耗更小，但此时 $P=VI$ 很小，不能有效输送能量。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q35",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 35,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "方波电流的有效值计算",
+      "syllabus": "5.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The variation with time of the current in a resistor is shown.\n\nWhat is the root mean square (rms) current?",
+      "figure": {
+        "src": "figures/p1-2024m-tz1-q35-fig1.png",
+        "alt": "电流–时间图象：纵轴 current/A 标有 10 与 −10；图线为方波，电流在 $+10\\ \\mathrm{A}$ 与 $-10\\ \\mathrm{A}$ 之间交替跳变",
+        "caption": "大小恒为 10 A 的交替方波电流"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$0$",
+        "B": "$\\dfrac{10\\sqrt{2}}{2}\\ \\mathrm{A}$",
+        "C": "$10\\ \\mathrm{A}$",
+        "D": "$10\\sqrt{2}\\ \\mathrm{A}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "有效值（方均根）由 $I_{\\text{rms}}=\\sqrt{\\overline{I^{2}}}$ 定义：先平方、再对时间取平均、最后开方。图线虽是交变方波，但任一时刻电流大小都是 $10\\ \\mathrm{A}$，故 $I^{2}=100\\ \\mathrm{A^{2}}$ 始终不变，其时间平均仍为 $100\\ \\mathrm{A^{2}}$，于是 $I_{\\text{rms}}=\\sqrt{100}=10\\ \\mathrm{A}$，选 C。A 把正负交替当成了平均值为零（有效值要对 $I^2$ 取平均，不是对 $I$ 取平均）；B、D 把正弦交流电的 $I_0/\\sqrt{2}$、$I_0\\sqrt{2}$ 关系错套到方波上。",
+      "tags": [
+        "rms-current",
+        "square-wave",
+        "ac"
+      ],
+      "covers": [
+        "circuit-analysis"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "circuit-analysis",
+          "why": "把交变电流的“时间平均值”直接当成有效值，以为正负对称平均为零，忘了有效值是对 $I^2$ 取平均后再开方。"
+        },
+        "B": {
+          "gap": "circuit-analysis",
+          "why": "把正弦交流电的 $I_{\\text{rms}}=\\dfrac{I_0}{\\sqrt{2}}$ 关系套到方波上，得 $\\dfrac{10}{\\sqrt{2}}$。"
+        },
+        "D": {
+          "gap": "circuit-analysis",
+          "why": "同样套用正弦关系但方向弄反，把有效值当成峰值乘 $\\sqrt{2}$，得 $10\\sqrt{2}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q36",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 36,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "互感中的感应电流与安培力",
+      "syllabus": "11.1",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "A coil X is connected to a cell and a switch that is initially open. Coil Y has its plane parallel to X. X and Y have a common axis.\n\nWhen the switch is closed a force $F$ acts on Y due to X.\n\nWhat is the variation with time of $F$ and what is the direction of $F$?",
+      "figure": {
+        "src": "figures/p1-2024m-tz1-q36-fig1.png",
+        "alt": "示意图：两个共轴且相互平行的竖直圆形线圈 X 与 Y，X 在左、Y 在右，虚线为公共轴；X 与左侧的电池和开关串联成回路，开关初始断开",
+        "caption": "线圈 X 与 Y 共轴平行，X 由电池经开关供电"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Increases initially reaching a constant value; towards X",
+        "B": "Increases initially reaching a constant value; away from X",
+        "C": "Increases initially and then decreases; towards X",
+        "D": "Increases initially and then decreases; away from X"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "开关闭合后 X 中电流由 0 增大到稳定值，穿过 Y 的磁通量随之增大。由楞次定律，Y 中感应电流的磁场要阻碍这一增大，即与 X 的磁场反向，所以 Y 中电流方向与 X 相反；同轴平行且电流反向的两线圈相互排斥，Y 受力背离 X。由于 Y 中感应电流由磁通量变化率决定（$\\varepsilon_Y=-M\\dfrac{\\Delta I_X}{\\Delta t}$），X 电流稳定后 $\\dfrac{\\Delta\\Phi}{\\Delta t}\\to 0$、感应电流趋于零，故 $F\\propto I_X I_Y$ 在刚闭合时从零增大、随后随感应电流衰减而减小并趋于零，即先增大后减小，选 D。",
+      "tags": [
+        "lenz-law",
+        "mutual-induction",
+        "magnetic-force"
+      ],
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "emf-internal-resistance",
+          "why": "误以为 Y 中感应电流随 X 电流一起增大到恒定（忽略感应电流由 $\\Delta\\Phi/\\Delta t$ 决定），并把受力方向判成吸引（朝向 X）。"
+        },
+        "B": {
+          "gap": "emf-internal-resistance",
+          "why": "把感应电流和力都当成趋于恒定，忽略了稳定后磁通量不再变化、感应电流与安培力都降为零。"
+        },
+        "C": {
+          "gap": "emf-internal-resistance",
+          "why": "时间变化判断正确，但方向判反：以为感应电流与 X 同向而相互吸引（朝向 X），违背楞次定律。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q37",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 37,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "波粒二象性的实验证据",
+      "syllabus": "12.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "What is evidence for the wave nature of an electron and evidence for the particulate nature of light?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Electron diffraction; photoelectric effect",
+        "B": "Electron diffraction; polarization",
+        "C": "Photoelectric effect; polarization",
+        "D": "Photoelectric effect; photoelectric effect"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "电子束通过晶体或薄膜后形成衍射花样（电子衍射），是电子具有波动性的直接证据；光电效应中光以能量量子 $hf$ 一份一份地与电子作用、存在截止频率，是光具有粒子性的证据，故选 A。偏振是横波特有的现象，属于光的波动性证据而非粒子性（B、C 错）；把光电效应当成电子波动性的证据则把“波/粒”与“电子/光”的对应关系弄反了（C、D 错）。",
+      "tags": [
+        "wave-particle-duality",
+        "electron-diffraction",
+        "photoelectric-effect"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "particles",
+          "why": "把偏振当成光的粒子性证据；偏振是横波的特征，属于波动性证据。"
+        },
+        "C": {
+          "gap": "particles",
+          "why": "两列都对应错：光电效应是光（不是电子）的粒子性证据，偏振则是光的波动性证据。"
+        },
+        "D": {
+          "gap": "particles",
+          "why": "把光电效应同时当成电子波动性和光粒子性的证据，混淆了电子与光、波动性与粒子性的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q38",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 38,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "α粒子散射与原子核大小",
+      "syllabus": "7.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "When alpha particle scattering experiments were carried out with high-energy alpha particles, deviations from Rutherford scattering were observed.\n\nWhat was deduced as a result of this observation?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "The size of the alpha particle",
+        "B": "The size of the nucleus",
+        "C": "The nature of the electrostatic field inside the nucleus",
+        "D": "The nature of the weak nuclear force within the nucleus"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "卢瑟福散射公式建立在“原子核可视为点电荷、α 粒子只受库仑斥力”的假设上。高能 α 粒子能更接近原子核；当它的最近接近距离小到与核半径相当时，实验开始偏离卢瑟福公式，说明点核假设失效、原子核具有有限大小，由此可估算出核半径的数量级约为 $10^{-15}\\ \\mathrm{m}$，选 B。α 粒子自身的大小不是该实验要推断的量（A 错）；偏离反映的是核的有限尺寸以及 α 粒子接近核表面时核力的作用，而不是核内静电场或弱核力的性质（C、D 错）。",
+      "tags": [
+        "rutherford-scattering",
+        "nuclear-radius",
+        "alpha-scattering"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "以为散射偏离说明 α 粒子本身有大小/结构，其实该实验探测的是靶核（原子核）的尺寸。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "把偏离归因于核内静电场性质改变；核外仍可用库仑势，偏离只说明 α 粒子已接近核表面、点核模型失效，即核有有限大小。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "把偏离与弱核力联系起来；使卢瑟福公式失效的是核的有限尺寸与强核力，与弱力无关。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q39",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 39,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "不确定原理的共轭量对",
+      "syllabus": "12.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "The uncertainty principle links pairs of quantities.\n\nWhat are the pairs according to the principle?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Pair 1: energy and speed; Pair 2: momentum and force",
+        "B": "Pair 1: position and energy; Pair 2: time and momentum",
+        "C": "Pair 1: speed and momentum; Pair 2: force and energy",
+        "D": "Pair 1: energy and time; Pair 2: position and momentum"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "海森堡不确定原理给出两组共轭量的不确定度关系：$\\Delta E\\,\\Delta t\\gtrsim\\dfrac{h}{4\\pi}$ 与 $\\Delta x\\,\\Delta p\\gtrsim\\dfrac{h}{4\\pi}$，即能量与时间成对、位置与动量成对，选 D。速度与动量成正比（$p=mv$）、力与能量都不是共轭对（A、C 错）；B 把两对共轭量交叉配错了（位置配能量、时间配动量）。",
+      "tags": [
+        "uncertainty-principle",
+        "quantum-mechanics"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "particles",
+          "why": "以为速度与能量、动量与力分别成对，把共轭关系与正比/因果联系混淆了。"
+        },
+        "B": {
+          "gap": "particles",
+          "why": "把两对共轭量交叉搭配（位置配能量、时间配动量），记混了共轭对。"
+        },
+        "C": {
+          "gap": "particles",
+          "why": "把速度与动量（只差质量因子 $p=mv$）当成一对不确定量，又把力与能量配成一对。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz1-q40",
+      "source": {
+        "session": "p1-2024m-tz1",
+        "paper": "Paper 1 (HL)",
+        "question": 40,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "α衰变的量子隧穿概率",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Alpha decay occurs when an alpha particle undergoes quantum mechanical tunnelling through the potential barrier of the nucleus.\n\nThree quantities involved in alpha emission from a particular nucleus are:\n\nI. The height of the potential barrier\nII. The radioactive decay constant for alpha emission\nIII. The width of the potential barrier\n\nThe probability of alpha tunnelling is determined by",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "量子隧穿概率 $P$ 由势垒的形状决定：势垒越高、越宽，$P$ 越小（近似有 $P\\propto e^{-2\\kappa w}$，其中 $\\kappa$ 随势垒高度增大而增大）。因此决定隧穿概率的是 I（势垒高度）和 III（势垒宽度）。放射性衰变常数 $\\lambda$ 是单位时间内发生衰变的概率，它由隧穿概率（再乘上 α 粒子撞击势垒的频率）导出，即 $\\lambda\\propto P$，是隧穿的结果而非原因，不能反过来决定 $P$，故选 B。",
+      "tags": [
+        "quantum-tunnelling",
+        "alpha-decay",
+        "potential-barrier"
+      ],
+      "covers": [
+        "radioactive-decay"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "radioactive-decay",
+          "why": "把衰变常数 $\\lambda$ 当成决定隧穿概率的输入量（其实 $\\lambda$ 由隧穿概率导出），同时漏掉了势垒宽度的影响。"
+        },
+        "C": {
+          "gap": "radioactive-decay",
+          "why": "包含了 $\\lambda$ 却漏掉势垒高度；能否隧穿首先取决于势垒高度，与 $\\lambda$ 无关。"
+        },
+        "D": {
+          "gap": "radioactive-decay",
+          "why": "把与 α 衰变有关的三个量都当成原因，未分清 $\\lambda$ 是隧穿概率的结果而非决定因素。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [],
+  "note": "2024 May Paper 1 (HL) TZ1，q31–q40；无 mark scheme，答案均由推导得出并复核。"
+}

@@ -1,0 +1,19 @@
+PAGE 5
+
+8.
+An engine is exerting a horizontal force F on an object that is moving along a horizontal surface at
+a constant velocity v. The mass of the object is m and the coefficient of dynamic friction between
+the object and the surface is µ.
+What is the power of the engine?
+Fv
+A.
+
+µFv
+B.
+mgv
+C.
+
+µmgv
+D.
+
+FIGURES: []

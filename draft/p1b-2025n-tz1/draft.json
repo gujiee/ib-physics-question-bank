@@ -1,0 +1,187 @@
+{
+ "source_pdf": "HL202511(1B)-TZ1.pdf",
+ "ms_pdf": "2025n-1b-TZ1.pdf",
+ "session": "p1b-2025n-tz1",
+ "label": "2025 年 11 月 · Paper 1B HL · TZ1",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 3,
+   "end_page": 6,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p1b-2025n-tz1-q01-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p1b-2025n-tz1-q01-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025n-tz1-q01-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p1b-2025n-tz1-q01-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    }
+   ],
+   "stem": "1. The density of a metal sphere is determined using a digital caliper and a mass balance. The digital caliper is used to measure the diameter D of the sphere by placing the sphere in the jaws of the digital caliper. This reading is shown. The sphere is then removed and another reading is taken immediately afterwards with the jaws closed. 20.6 mm −00.3 mm metal sphere jaws (This question continues on the following page) 3 8825 6708 (Question 1 continued)",
+   "raw_text": "1.\nThe density of a metal sphere is determined using a digital caliper and a mass balance.\nThe digital caliper is used to measure the diameter D of the sphere by placing the sphere in\nthe jaws of the digital caliper. This reading is shown.\nThe sphere is then removed and another reading is taken immediately afterwards with the\njaws closed.\n20.6 mm\n−00.3 mm\nmetal sphere\njaws\n(This question continues on the following page)\n3\n8825   6708\n(Question 1 continued)\n(a)\n(i)\nCalculate D.\n[1]\n(ii)\nThe manufacturer of the digital caliper states that the uncertainty in the device\nreading is ± 0.1 mm.\nCalculate the percentage uncertainty in D.\n[1]\n(b)\nState one way in which the procedure for the measurement of D can be improved\nusing the same digital caliper.\n[1]\n(c)\nThe mass M of the sphere is (54.0 ± 0.2) g.\nThe density of the sphere ρ is calculated to be 11.3 × 103 kg m-3 , using £ O 6\n3\nM\nD\n°\n.\n(i)\nCalculate the percentage uncertainty in ρ.\n[2]\n(ii)\nState the value of ρ, including the absolute uncertainty of ρ.\n[1]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n4\n8825   6708\n5\n8825   6708"
+  },
+  {
+   "number": 2,
+   "page": 6,
+   "end_page": 10,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p1b-2025n-tz1-q02-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p1b-2025n-tz1-q02-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025n-tz1-q02-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025n-tz1-q02-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p1b-2025n-tz1-q02-ms-p1.png",
+     "w": 1721,
+     "h": 1036
+    },
+    {
+     "src": "figures/p1b-2025n-tz1-q02-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 0
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 1
+    }
+   ],
+   "stem": "2. The acceleration of a dynamics cart is measured as the cart rolls from rest down an inclined ramp. A flexible metal strip is attached to the ramp. The metal strip performs simple harmonic oscillations. A pen is attached to the metal strip and makes marks on paper that is fixed to the top surface of the cart. 8.0° metal strip pen dynamics cart direction of motion Side view metal strip pen line drawn by pen dynamics cart paper direction of motion View from above (This question continues on the following page) 6 8825 6708 (Question 2 continued) The pen is displaced from its equilibrium positio",
+   "raw_text": "2.\nThe acceleration of a dynamics cart is measured as the cart rolls from rest down an inclined ramp.\nA flexible metal strip is attached to the ramp. The metal strip performs simple harmonic oscillations.\nA pen is attached to the metal strip and makes marks on paper that is fixed to the top surface\nof the cart.\n8.0°\nmetal strip\npen\ndynamics cart\ndirection of motion\nSide view\nmetal strip\npen\nline drawn by pen\ndynamics cart\npaper\ndirection of motion\nView from above\n(This question continues on the following page)\n6\n8825   6708\n(Question 2 continued)\nThe pen is displaced from its equilibrium position. The pen and the cart are then released at\nthe same time.\nAs the cart accelerates down the ramp, the pen oscillates from side to side. The frequency of\noscillation of the pen is 6.3 Hz.\nThe pen moves from point M to point N on the paper. The paper is shown with a grid, and the\nscale of the grid is marked on the diagram.\nAir resistance is negligible in this experiment.\nN\nM\n2.0 cm\n(This question continues on the following page)\n7\n8825   6708\n(Question 2 continued)\n(a)\nCalculate the time the pen takes to move from M to N.\n[2]\n(b)\nDetermine the acceleration of the cart. State an appropriate unit for your answer.\n[3]\n(c)\nThe ramp is inclined at an angle of 8.0° to the horizontal.\n(i)\nDiscuss how your value for the acceleration of the cart in (b) compares with the\ncomponent of g that acts down the ramp.\n[1]\n(ii)\nExplain why the two values in (c)(i) are different.\n[1]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n8\n8825   6708\n9\n8825   6708"
+  },
+  {
+   "number": 3,
+   "page": 10,
+   "end_page": 13,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p1b-2025n-tz1-q03-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p1b-2025n-tz1-q03-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025n-tz1-q03-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025n-tz1-q03-p4.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p1b-2025n-tz1-q03-ms-p1.png",
+     "w": 1721,
+     "h": 971
+    },
+    {
+     "src": "figures/p1b-2025n-tz1-q03-ms-p2.png",
+     "w": 1721,
+     "h": 1065
+    },
+    {
+     "src": "figures/p1b-2025n-tz1-q03-ms-p3.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "3. A foam forms above a liquid when the liquid is stirred or poured. A student investigates the change in volume of a foam with time. At time t = 0, the liquid is poured quickly into a measuring cylinder and a foam forms above the liquid. The student waits one minute for the foam to settle and then records the volume V of the foam and the time t. The student repeats the measurement every minute. measuring cylinder volume V foam liquid (This question continues on the following page) 10 8825 6708 (Question 3 continued) The student plots the data to show how V varies with t. Error bars are given ",
+   "raw_text": "3.\nA foam forms above a liquid when the liquid is stirred or poured.\nA student investigates the change in volume of a foam with time.\nAt time t = 0, the liquid is poured quickly into a measuring cylinder and a foam forms above\nthe liquid. The student waits one minute for the foam to settle and then records the volume V\nof the foam and the time t.\nThe student repeats the measurement every minute.\nmeasuring\ncylinder\nvolume V\nfoam\nliquid\n(This question continues on the following page)\n10\n8825   6708\n(Question 3 continued)\nThe student plots the data to show how V varies with t. Error bars are given for values of V ;\nerrors in t are negligible.\n0\n100\n200\n300\n400\n500\n600\n5\n0\n10\n15\n20\n25\n30\n35\n40\n45\n50\nt / s\nV / cm3\n(a)\n(i)\nDraw the best-fit line for these data on the graph, extrapolating your line to\nthe V-axis.\n[1]\n(ii)\nEstimate the initial volume of the foam.\n[1]\n(This question continues on the following page)\n11\n8825   6708\n(Question 3 continued)\n(b)\nThe student suggests that the foam experiment can model radioactive decay.\nFor this to be true, the V–t graph must have similar properties to those of a graph of\ncorrected count rate against time for the decay of a radioactive nuclide.\n(i)\nExplain how data from the V–t graph can be tested to decide whether the foam\nexperiment can model radioactive decay.\n[1]\n(ii)\nShow, using data from the V–t graph and your test from (b)(i), that the student’s\nsuggestion is correct.\n[2]\n(c)\nThe student decides to stop the experiment when the volume of the foam has\ndecreased by 7\n8\nth of its original volume.\nPredict the time at which the student will stop the experiment.\n[2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "source_pdf": "HL202505(1B)-TZ2.pdf",
+ "ms_pdf": "2025m-1b-TZ2.pdf",
+ "session": "p1b-2025m-tz2",
+ "label": "2025 年 5 月 · Paper 1B HL · TZ2",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 3,
+   "end_page": 5,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p1b-2025m-tz2-q01-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p1b-2025m-tz2-q01-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025m-tz2-q01-p3.png",
+     "w": 1178,
+     "h": 54
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p1b-2025m-tz2-q01-ms-p1.png",
+     "w": 1721,
+     "h": 959
+    },
+    {
+     "src": "figures/p1b-2025m-tz2-q01-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 11,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 5
+    },
+    {
+     "label": "(d)",
+     "marks": 3
+    }
+   ],
+   "stem": "1. A student determines the resistivity r of a metal that is in the form of a cylindrical wire. The student makes the following measurements: Length L of the wire = (462 ± 2) mm Readings for the diameter d of the wire: Reading 1 2 3 4 5 6 d / mm 0.18 0.20 0.21 0.22 0.26 0.18 Resistance R of the wire = 13.7 W ± 1.5 %",
+   "raw_text": "1.\nA student determines the resistivity r of a metal that is in the form of a cylindrical wire.\nThe student makes the following measurements:\nLength L of the wire = (462 ± 2) mm\nReadings for the diameter d of the wire:\nReading\n1\n2\n3\n4\n5\n6\nd / mm\n0.18\n0.20\n0.21\n0.22\n0.26\n0.18\nResistance R of the wire = 13.7 W ± 1.5 %\n(a)\nOutline why the measurements of d were made at different places along the wire.\n[1]\n(b)\nSuggest suitable instruments for the measurement of\n(i)\nL\n[1]\n(ii)\nd\n[1]\n(This question continues on the following page)\n3\n2225   6714\n(Question 1 continued)\n(c)\n(i)\nShow that the mean diameter of the wire is about 0.2 mm.\n[2]\n(ii)\nCalculate the fractional uncertainty in the diameter of the wire.\n[2]\n(iii)\nCalculate the fractional uncertainty in the length of the wire.\n[1]\n(d)\nThe resistivity of the wire is given by £ O RA\nL where A  is the cross-sectional area of\nthe wire. Calculate the value of r and its absolute uncertainty. State your answers to an\nappropriate number of significant figures.\n[3]\n4\n2225   6714"
+  },
+  {
+   "number": 2,
+   "page": 5,
+   "end_page": 9,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p1b-2025m-tz2-q02-p1.png",
+     "w": 1178,
+     "h": 1572
+    },
+    {
+     "src": "figures/p1b-2025m-tz2-q02-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025m-tz2-q02-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025m-tz2-q02-p4.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p1b-2025m-tz2-q02-p5.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p1b-2025m-tz2-q02-ms-p1.png",
+     "w": 1721,
+     "h": 987
+    },
+    {
+     "src": "figures/p1b-2025m-tz2-q02-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 5
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 1
+    }
+   ],
+   "stem": "2. The equation PV Nk T = B describes the behaviour of an ideal gas. A student tests a fixed mass of gas to confirm that, for a constant temperature, PV K = where K is a constant. The student does this by making measurements of P and V. Five sets of data for this experiment are shown in the table. Four processed values of 1 V are also shown. P / kPa V / 10-5 m3 1 V / 104 m-3 117 1.37 7.30 110 1.42 7.04 103 1.54 94 1.70 5.88 90 1.77 5.65 (This question continues on the following page) 5 2225 6714 (Question 2 continued) The variation of P with 1 V is shown for four data points. 12.0 11.5 11.0 10",
+   "raw_text": "2.\nThe equation PV\nNk T\n=\nB\ndescribes the behaviour of an ideal gas.\nA student tests a fixed mass of gas to confirm that, for a constant temperature,\nPV\nK\n=\nwhere K is a constant.\nThe student does this by making measurements of P and V.\nFive sets of data for this experiment are shown in the table. Four processed values of 1\nV are\nalso shown.\nP / kPa\nV / 10-5 m3\n1\nV / 104 m-3\n117\n1.37\n7.30\n110\n1.42\n7.04\n103\n1.54\n94\n1.70\n5.88\n90\n1.77\n5.65\n(This question continues on the following page)\n5\n2225   6714\n(Question 2 continued)\nThe variation of P with 1\nV is shown for four data points.\n12.0\n11.5\n11.0\n10.5\n10.0\n9.5\n9.0\n8.5\n5.6\n5.8\n6.0\n6.2\n6.4\n6.6\n6.8\n7.0\n7.2\n7.4\nP /  104 Pa\n1\n104\n3\nV /\nm\n(a)\n(i)\nPlot the missing data point on the graph.\n[1]\n(ii)\nDraw the best-fit line on the graph.\n[1]\n(iii)\nExplain how the student can use the graph to decide whether the data support\nthe relationship PV\nK\n=\n.\n[3]\n(This question continues on page 7)\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n6\n2225   6714\n7\n2225   6714\n(Question 2 continued)\n(b)\n(i)\nDetermine K.\n[2]\n(ii)\nState an appropriate SI unit for K.\n[1]\n(c)\nThe laboratory is at a constant temperature of 291 K.\nDetermine the number of molecules in the fixed mass of gas.\n[1]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked."
+  }
+ ]
+}

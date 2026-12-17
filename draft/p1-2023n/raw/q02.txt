@@ -1,0 +1,22 @@
+PAGE 3
+
+2.
+The graph shows the variation of the acceleration a with time t  of an object moving in a
+straight line.
+a
+t
+Which graph shows the variation of the velocity v of the object with time t ?
+A.
+B.
+v
+v
+t
+t
+C.
+D.
+v
+v
+t
+t
+
+FIGURES: [q02-fig1.png, q02-fig2.png, q02-fig3.png, q02-fig4.png, q02-fig5.png]

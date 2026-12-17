@@ -1,0 +1,412 @@
+{
+ "source_pdf": "HL202505(2)-TZ1.pdf",
+ "ms_pdf": "2025m-p2-TZ1.pdf",
+ "session": "p2-2025m-tz1",
+ "label": "2025 年 5 月 · Paper 2 HL · TZ1",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 3,
+   "end_page": 6,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q01-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q01-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q01-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q01-ms-p1.png",
+     "w": 1721,
+     "h": 985
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "1.",
+   "raw_text": "1.\n(a)\nA car of mass 1600 kg accelerates from rest.\nThe graph shows how the resultant force F acting in the direction of motion of the car\nvaries with the distance d travelled by the car.\nF / 103 N\nd / m\n0\n0\n1.0\n2.0\n3.0\n4.0\n10\n20\n30\n40\n50\n60\n70\n80\n90\n100\n(i)\nState what is represented by the area under the graph.\n[1]\n(ii)\nCalculate the final speed of the car.\n[2]\n(This question continues on the following page)\n3\n2225   6709\n(Question 1 continued)\nA different car travels on a horizontal road at a constant speed of 45 m s-1. The engine of\nthe car develops a power of 140 kW. The resistive force Fd acting on the car is given by\nFd = cv 2\nwhere v is the speed of the car and c is a constant.\n(b)\nDetermine c. State the fundamental SI unit for your answer.\n[3]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n4\n2225   6709\n5\n2225   6709"
+  },
+  {
+   "number": 2,
+   "page": 6,
+   "end_page": 7,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q02-p1.png",
+     "w": 1178,
+     "h": 1590
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q02-ms-p1.png",
+     "w": 1721,
+     "h": 985
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "2. Venus is a planet in the Solar System. The following data are given: Orbital period of Venus = 225 days Orbital period of Earth = 365 days",
+   "raw_text": "2.\nVenus is a planet in the Solar System. The following data are given:\nOrbital period of Venus = 225 days\nOrbital period of Earth\n= 365 days\n(a)\nCalculate the ratio orbital radius of Venus\norbital radius of Earth .\n[2]\n(b)\nExplain how observations of the motion of the planets allow scientists to determine\nthe mass of the Sun.\n[2]\n(c)\nThe difference between the maximum and minimum Earth–Sun distances\nis 5.0 × 109 m. The difference in gravitational potential due to the Sun between these\npositions is 3.0 × 107 J kg-1.\nEstimate the average gravitational field strength due to the Sun at the position of Earth.\n[2]\n6\n2225   6709"
+  },
+  {
+   "number": 3,
+   "page": 7,
+   "end_page": 10,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q03-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q03-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q03-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q03-ms-p1.png",
+     "w": 1721,
+     "h": 985
+    }
+   ],
+   "total_marks": 8,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "3.",
+   "raw_text": "3.\n(a)\nRutherford modelled the scattering of alpha particles by a nucleus of gold. However,\nwhen the initial alpha particle energy is greater than a certain value E0, the fraction\nof alpha particles scattered at angles close to 180° does not follow Rutherford’s model.\nOutline\n(i)\nwhy this deviation from the model occurs, and\n[1]\n(ii)\nhow E0 can be used to estimate the nuclear radius of gold.\n[2]\nGold-198 (Au-198) is a radioactive nuclide of gold. Au-198 decays into stable mercury-198\n(Hg-198) with an emission of a beta particle followed by one or two gamma photons.\nThe half-life of Au-198 is 2.69 days.\n(b)\n(i)\nCalculate, in s-1, the decay constant of Au-198.\n[1]\n(ii)\nA sample contains 5.0 mg of pure Au-198. Determine the mass of Hg-198\npresent in the sample after one week.\n[2]\n(This question continues on the following page)\n7\n2225   6709\n(Question 3 continued)\nGamma photons of the following frequencies are emitted in the decay of Au-198:\nFrequency / 1020 Hz\n1.00\n1.63\n2.63\n(c)\nExplain how this observation provides evidence that nuclear energy levels are discrete.\n[2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n8\n2225   6709\n9\n2225   6709"
+  },
+  {
+   "number": 4,
+   "page": 10,
+   "end_page": 11,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q04-p1.png",
+     "w": 1178,
+     "h": 1590
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q04-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "4. A system consists of ten distinguishable particles which can exchange energy in integer multiples of a constant value E. The total energy of the system is 10E. The diagram shows two possible energy configurations of the system. In configuration A, all particles have the same energy E. In configuration B, the particles have a range of energies from 0 to 4E. 0 E 2E 3E 4E 5E energy configuration A configuration B When the energy of any particle in the system changes, a new microstate of the system is formed.",
+   "raw_text": "4.\nA system consists of ten distinguishable particles which can exchange energy in integer\nmultiples of a constant value E. The total energy of the system is 10E.\nThe diagram shows two possible energy configurations of the system. In configuration A, all\nparticles have the same energy E. In configuration B, the particles have a range of energies\nfrom 0 to 4E.\n0\nE\n2E\n3E\n4E\n5E\nenergy\nconfiguration A\nconfiguration B\nWhen the energy of any particle in the system changes, a new microstate of the system is formed.\n(a)\nOutline which of the two configurations has a greater number of microstates.\n[2]\nThe system of ten particles is isolated. Two processes are considered for the overall\nevolution of the system.\nProcess 1: the system is initially in configuration A and evolves to configuration B\nProcess 2: the system is initially in configuration B and evolves to configuration A\n(b)\nExplain why process 1 is more likely to occur.\n[3]\n10\n2225   6709"
+  },
+  {
+   "number": 5,
+   "page": 11,
+   "end_page": 13,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q05-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q05-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q05-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    }
+   ],
+   "stem": "5. A sound detector moves along a line connecting it to a stationary loudspeaker. The loudspeaker emits a sound of frequency 1700 Hz. The speed of sound in air is 340 m s-1. The detected frequency of the sound is 1600 Hz.",
+   "raw_text": "5.\nA sound detector moves along a line connecting it to a stationary loudspeaker.\nThe loudspeaker emits a sound of frequency 1700 Hz. The speed of sound in air is 340 m s-1.\nThe detected frequency of the sound is 1600 Hz.\n(a)\n(i)\nState the direction of motion of the detector.\n[1]\n(ii)\nCalculate the speed of the detector.\n[2]\nThe loudspeaker and the detector are now stationary and above a surface of water. The\nloudspeaker is at point L and the detector is at point D. L and D are at the same height above\nthe surface of the water. The sound reaches D by two routes: along the direct path LD and\nthe reflection-path LPD.\nair\nwater\nL\nD\n0.70 m\n0.50 m\nP\nThe following data are given:\nFrequency of the sound wave = 1700 Hz\nSpeed of sound in air = 340 m s-1\nSpeed of sound in water = 1500 m s-1\nDistance LD = 0.70 m\nDistance LP = 0.50 m\n(This question continues on the following page)\n11\n2225   6709\n(Question 5 continued)\n(b)\n(i)\nCalculate the wavelength of the sound wave in air.\n[1]\n(ii)\nOutline why sound from L undergoes destructive interference at D.\n[2]\n(c)\nPredict whether the sound wave can enter the water at P.\n[3]\n12\n2225   6709"
+  },
+  {
+   "number": 6,
+   "page": 13,
+   "end_page": 15,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q06-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q06-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q06-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 10,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    },
+    {
+     "label": "(d)",
+     "marks": 2
+    }
+   ],
+   "stem": "6. An electron is accelerated from rest by an electric potential difference V. The electron reaches a speed of 9.4 × 106 m s-1.",
+   "raw_text": "6.\nAn electron is accelerated from rest by an electric potential difference V. The electron\nreaches a speed of 9.4 × 106 m s-1.\n(a)\nCalculate V.\n[2]\nThe electron now enters a region of a uniform electric field between two parallel charged\nplates. The electron is initially halfway between the plates and its initial velocity is parallel to\nthe plates.\npositively charged plate\nnegatively charged plate\nelectron\n2.0 cm\n2.0 cm\nThe following data are given:\nInitial speed of the electron = 9.4 × 106 m s-1\nPotential difference between the plates = 30 V\nDistance between the plates = 4.0 cm\n(b)\n(i)\nState the direction of the acceleration of the electron.\n[1]\n(ii)\nShow that the magnitude of the acceleration of the electron is about 1014 m s-2.\n[2]\n(This question continues on the following page)\n13\n2225   6709\n(Question 6 continued)\n(c)\nThe electron collides with one of the plates. Determine the distance the electron travels\nparallel to the plates.\n[3]\nIn another experiment, a uniform magnetic field directed into the plane of the diagram is\nestablished between the charged plates. The initial velocity of the electron, the distance\nbetween the plates and their electric potential difference remain unchanged.\npositively charged plate\nnegatively charged plate\npath of the electron\nmagnetic field\nThe electron passes undeflected through the region of the electric and magnetic fields.\n(d)\nCalculate the magnetic field strength.\n[2]\n14\n2225   6709"
+  },
+  {
+   "number": 7,
+   "page": 15,
+   "end_page": 17,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q07-p1.png",
+     "w": 1178,
+     "h": 1589
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q07-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q07-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "7. The space–time diagram shows the coordinate axes (x, ct ) of an inertial reference frame S. Two events, P and Q, are plotted. ct / m x / m P Q 0 0 1 2 3 4 5 6 1 2 3 4 5 6",
+   "raw_text": "7.\nThe space–time diagram shows the coordinate axes (x, ct ) of an inertial reference frame S.\nTwo events, P and Q, are plotted.\nct / m\nx / m\nP\nQ\n0\n0\n1\n2\n3\n4\n5\n6\n1\n2\n3\n4\n5\n6\n(a)\n(i)\nCalculate the space–time interval (Ds)2 between P and Q.\n[2]\n(ii)\n(Ds)2 is an invariant quantity. Outline what is meant by an invariant quantity.\n[1]\n(This question continues on the following page)\n15\n2225   6709\n(Question 7 continued)\nEvents P and Q occur simultaneously in an inertial reference frame S ′. The clocks of S and\nS ′ are synchronized at  x = x ′ = 0.\n(b)\n(i)\nSketch, on the diagram, the coordinate axes (x ′, ct ′ ) of S ′.\n[2]\n(ii)\nDetermine the speed of S ′ relative to S.\n[1]\n16\n2225   6709"
+  },
+  {
+   "number": 8,
+   "page": 17,
+   "end_page": 21,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q08-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q08-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q08-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q08-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q08-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 20,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 7
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 10
+    }
+   ],
+   "stem": "8.",
+   "raw_text": "8.\n(a)\nState what is meant by the solar constant.\n[1]\nThe diagram shows a simplified energy-balance model for the Earth surface–atmosphere system.\nincoming\nsolar radiation\noutgoing\nradiation\nradiation\nemitted\nby surface\nradiation\nabsorbed\nby surface\nscattered\nradiation\natmosphere\nsurface\nre-radiated\nby atmosphere\nThe following data are given:\nAverage albedo of Earth = 0.30\nAverage global temperature of the surface = 288 K\nAverage Earth–Sun distance = 1.5 × 1011 m\n(b)\n(i)\nOutline the physical mechanism by which some of the radiation emitted by\nthe surface is absorbed by greenhouse gases in the atmosphere and re-radiated\ntowards the surface.\n[2]\n(This question continues on the following page)\n17\n2225   6709\n(Question 8 continued)\n(ii)\nShow that the average global intensity of radiation absorbed by the surface is\nabout 240 W m-2.\n[2]\n(iii)\nDetermine the average intensity re-radiated by the atmosphere towards\nthe surface. Assume that the emissivity of the surface is 0.90.\n[3]\n(c)\nShow, with reference to the solar constant, that the total power radiated by the Sun is\nabout 4 × 1026 W.\n[2]\n(This question continues on the following page)\n18\n2225   6709\n(Question 8 continued)\n(d)\nThe primary energy source of the Sun is the proton–proton (p–p) chain of fusion\nreactions. Four protons and two electrons produce a helium nucleus together with\nneutrinos and gamma photons. The overall reaction is:\n4\n2\n2\n4\n1\n1\n1\n0\n2\n4\n0\n0\np\ne\nHe\n1\n1\n1\n3\nve\ní\n(i)\nThe mass of the helium nucleus is 4.001506 u. Calculate, in MeV, the energy\nreleased in the reaction.\n[2]\n(ii)\nOutline the role of fusion reactions in maintaining a stable radius of the Sun.\n[2]\n(iii)\nOutline how the presence of helium in the Sun can be confirmed empirically.\n[2]\n(This question continues on the following page)\n19\n2225   6709\n(Question 8 continued)\n(e)\nThe positions of the Sun and the star Antares are shown in\nthe Hertzsprung-Russell (HR) diagram.\n106\n104\n102\n100\n10−2\n10−4\n40 000 20 000 10 000\n5000\n2500\nL\nL\nstar\n\ntemperature / K\nAntares\nSun\n(i)\nState the star type of Antares.\n[1]\n(ii)\nDiscuss how nuclear fusion processes in Antares are different from those\nin the Sun.\n[3]\n20\n2225   6709"
+  },
+  {
+   "number": 9,
+   "page": 21,
+   "end_page": 25,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q09-p1.png",
+     "w": 1178,
+     "h": 1589
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q09-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q09-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q09-p4.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025m-tz1-q09-p5.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025m-tz1-q09-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 20,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    },
+    {
+     "label": "(c)",
+     "marks": 7
+    },
+    {
+     "label": "(d)",
+     "marks": 7
+    }
+   ],
+   "stem": "9. A bar magnet of mass 0.12 kg is suspended from a vertical spring of spring constant 7.4 N m-1. The mass of the spring is negligible.",
+   "raw_text": "9.\nA bar magnet of mass 0.12 kg is suspended from a vertical spring of spring constant 7.4 N m-1.\nThe mass of the spring is negligible.\n(a)\nFor the magnet in the equilibrium position, calculate the elastic potential energy stored\nin the spring.\n[2]\nThe magnet–spring system performs simple harmonic motion in the vertical direction. The\nspring remains stretched all the time. The diagram shows how the elastic potential energy Ep\nstored in the spring varies with time t during one period of oscillation.\n0.1\n0.2\n0.3\n0.4\n0.5\n0.6\n0.7\n0.8\n0\n0\n5\n10\n15\n20\n25\n30\nt / s\nEP / 10−2 J\n(This question continues on the following page)\n21\n2225   6709\n(Question 9 continued)\n(b)\n(i)\nState and explain the direction of motion of the magnet at t = 0.2 s.\n[2]\n(ii)\nDescribe the energy transfers that take place between t = 0.2 s and t = 0.4 s.\n[2]\n(This question continues on the following page)\n22\n2225   6709\n(Question 9 continued)\n(c)\n(i)\nShow that the amplitude of the oscillation of the magnet is about 0.1 m.\n[3]\n(ii)\nCalculate the maximum speed of the magnet.\n[2]\n(iii)\nDetermine the kinetic energy of the magnet at t = 0.15 s.\n[2]\n(This question continues on the following page)\n23\n2225   6709\n(Question 9 continued)\nA stationary horizontal coil is placed directly below the oscillating magnet.\nN\nS\ncoil\nmagnet\n(d)\n(i)\nDiscuss two factors that affect the magnitude of the emf induced in the coil.\nIn your answer, you should explain:\nhow an induced emf can arise in the coil, and\nhow each factor affects the magnitude of the emf.\n[4]\n(ii)\nA resistor is now connected across the coil. The amplitude of oscillation of\nthe magnet rapidly decreases.\nExplain this phenomenon.\n[3]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked."
+  }
+ ]
+}

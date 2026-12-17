@@ -1,0 +1,1180 @@
+{
+  "questions": [
+    {
+      "id": "p3-2024m-tz1-q01",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 8
+      },
+      "topic": "measurement",
+      "subtopic": "声速测量与图像不确定度",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "Student A conducts an experiment to determine the speed of sound in air using tubes of different lengths. Each tube is open at one end and c",
+      "summary": "测声脉冲往返时间随管长变化，画误差棒与最佳拟合线求声速，并比较麦克风偏移影响。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q01-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q01-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q01-ms-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q01-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        },
+        {
+          "label": "(d)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "声速测量",
+        "误差棒",
+        "最佳拟合线",
+        "图像斜率",
+        "不确定度"
+      ],
+      "covers": [
+        "uncertainty",
+        "graph-analysis"
+      ],
+      "diagnostics": {},
+      "raw_text": "1. Student A conducts an experiment to determine the speed of sound in air using tubes of different lengths. Each tube is open at one end and closed at the other end. A short pulse of sound is produced by a loudspeaker near the open end of each tube. A microphone is placed at the open end of each tube and detects the sound entering and leaving the tube. loudspeaker microphone closed end L The graph shows the variation with tube length L of the time t for the sound to travel along the tube and be reflected back. 0 10 20 30 40 50 60 70 80 90 0 1 2 3 4 5 t / ms L / cm The percentage uncertainty in each time measurement is 9 %. The uncertainty in L is negligible. (This question continues on the following page) 3 2224 6703 (Question 1 continued) (a) (i) For L = 40 cm, calculate the absolute uncertainty in t. [1] (ii) For L = 40 cm, draw the error bar on the graph for this data point only. [1] (b) Draw the line of best fit. [1] (c) Determine, using the graph, the speed of sound. State an appropriate unit for your answer. [3] (d) Student B conducts the same experiment and analysis but places the microphone 10 cm to the left of the open end of each tube. Compare, with reference to the graphs drawn, the value for speed of sound obtained by student B to that of student A. [2] 4 2224 6703"
+    },
+    {
+      "id": "p3-2024m-tz1-q02",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 2,
+        "page": 5,
+        "marks": 7
+      },
+      "topic": "measurement",
+      "subtopic": "比热容测量与误差分析",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "An experiment is conducted to measure the specific heat capacity of water. A mass of water is placed in a glass beaker and energy is transfe",
+      "summary": "由电加热水数据求比热容及绝对不确定度，取合适有效数字并分析系统误差来源与影响。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q02-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q02-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q02-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q02-ms-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q02-ms-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q02-ms-p3.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 5
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "比热容",
+        "不确定度传递",
+        "有效数字",
+        "系统误差"
+      ],
+      "covers": [
+        "uncertainty",
+        "sig-figs",
+        "specific-heat-latent"
+      ],
+      "diagnostics": {},
+      "raw_text": "2. An experiment is conducted to measure the specific heat capacity of water. A mass of water is placed in a glass beaker and energy is transferred from an electric heater. electric heater The data collected are: Mass of water = (0.250 ± 0.002) kg Change in temperature of the water = (14.0 ± 0.5) °C Energy transferred from the electric heater = (16 000 ± 300) J (a) (i) Calculate the specific heat capacity of water. [1] (ii) Determine the absolute uncertainty in the specific heat capacity of water. [3] (iii) Write down the specific heat capacity of water and its absolute uncertainty to the appropriate number of significant figures. [1] (This question continues on the following page) 5 2224 6703 (Question 2 continued) (b) Outline one source of systematic error in the experiment and its effect on the calculated value of the specific heat capacity of water. [2] 6 2224 6703 Section B Answer all of the questions from one of the options. Answers must be written within the answer boxes provided. Option A — Relativity"
+    },
+    {
+      "id": "p3-2024m-tz1-q03",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 3,
+        "page": 7,
+        "marks": 6
+      },
+      "topic": "relativity",
+      "subtopic": "长度收缩与固有长度",
+      "syllabus": "A.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "A",
+      "stem": "The length of a space station is measured to be 100 m according to observer A at rest in the space station. Observer B is moving at 0.60c wi",
+      "summary": "空间站长100 m，辨析伽利略与相对论长度，定义固有长度并说明对牛顿时空的挑战。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q03-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q03-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q03-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "长度收缩",
+        "固有长度",
+        "伽利略相对性",
+        "光速不变"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {},
+      "raw_text": "3. The length of a space station is measured to be 100 m according to observer A at rest in the space station. Observer B is moving at 0.60c with respect to the space station. (a) Write down the length of the space station according to Galilean relativity. [1] (b) (i) Define what is meant by proper length. [1] (ii) Calculate the length of the space station according to observer B, with reference to special relativity. [2] (c) Outline how the results in (b)(ii) contradict Newton’s postulates concerning time and space. [2] (Option A continues on the following page) 7 2224 6703 (Option A continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q04",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 4,
+        "page": 8,
+        "marks": 4
+      },
+      "topic": "relativity",
+      "subtopic": "相对论速度合成与同时性",
+      "syllabus": "A.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "A",
+      "stem": "The diagram below shows two particles travelling in opposite directions above the ground. ground A B The velocity with respect to the ground",
+      "summary": "两粒子反向运动，求B相对A的速度，并用洛伦兹变换证明地面同时发射在Y系不同时。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q04-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q04-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q04-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "速度合成",
+        "洛伦兹变换",
+        "同时性的相对性"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {},
+      "raw_text": "4. The diagram below shows two particles travelling in opposite directions above the ground. ground A B The velocity with respect to the ground of particle A is 0.6c and the velocity of particle B with respect to the ground is –0.75c. (a) Calculate the velocity of particle B according to particle A. [2] The particles were emitted at the same time according to observer X at rest with respect to the ground. Another observer, Y, is moving parallel to the ground. (b) Show that the particles are not emitted simultaneously in the frame of observer Y, according to the Lorentz transformation equations. [2] (Option A continues on the following page) 8 2224 6703 (Option A continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q05",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 5,
+        "page": 9,
+        "marks": 10
+      },
+      "topic": "relativity",
+      "subtopic": "时空间图与时空变换",
+      "syllabus": "A.3",
+      "difficulty": 5,
+      "type": "structured",
+      "option": "A",
+      "stem": "The spacetime diagram gives the ct-x axes for observer A. The worldline and x′ axis for observer B are also shown. When observer A and obser",
+      "summary": "由时空间图求B的速度，标出事件E，判读B系同时性、求其坐标并验证时空间隔不变。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q05-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q05-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q05-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q05-ms-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q05-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 8
+        }
+      ],
+      "tags": [
+        "时空间图",
+        "洛伦兹变换",
+        "时空间隔",
+        "同时性"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {},
+      "raw_text": "5. The spacetime diagram gives the ct-x axes for observer A. The worldline and x′ axis for observer B are also shown. When observer A and observer B were at the origin of the spacetime diagram their clocks were synchronized. 0 0 1 2 2 1 1 2 3 1 2 3 3 3 x x' –7 7 7 8 –6 –6 6 6 –5 –5 5 5 –4 –4 4 4 4 4 –3 –3 –3 –3 –4 –2 –2 –2 –2 –1 –1 –1 –1 ct ct' (a) Calculate the speed of observer B with respect to observer A. [2] (Option A continues on the following page) 9 2224 6703 (Option A, question 5 continued) (b) For observer A an event has spacetime coordinate x = 3 and ct = 1. (i) Plot the point corresponding to the event on the diagram. Label the point E. [1] (ii) According to observer B, event E occurs before observer A and observer B meet. Justify this statement using the spacetime diagram. [2] (iii) Determine the spacetime coordinates of the event according to observer B. [3] (iv) Show that the spacetime interval between the clock synchronization and the event is invariant. [2] (Option A continues on the following page) 10 2224 6703 (Option A continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q06",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 6,
+        "page": 11,
+        "marks": 5
+      },
+      "topic": "relativity",
+      "subtopic": "相对论能量动量与变换",
+      "syllabus": "A.4",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "A",
+      "stem": "An electron is accelerated from rest by a potential difference in a laboratory.",
+      "summary": "电子经电势差加速至γ=2，求所需电压；再由重子能量求其在电子参考系中的动量。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q06-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q06-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q06-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "相对论动能",
+        "电势差",
+        "能量-动量关系",
+        "参考系变换"
+      ],
+      "covers": [
+        "relativity-energy",
+        "relativity-frames"
+      ],
+      "diagnostics": {},
+      "raw_text": "6. An electron is accelerated from rest by a potential difference in a laboratory. (a) Calculate the potential difference required to accelerate the electron to a speed corresponding to a Lorentz factor γ = 2.0 with respect to the laboratory. [2] (b) A baryon is moving with respect to both the laboratory and the electron. Laboratory reference frame: Momentum of the baryon: 450 MeVc-1 Energy of the baryon: 1100 MeV Electron reference frame: Energy of the baryon: 1700 MeV Determine the momentum of the baryon in the reference frame of the electron. [3] (Option A continues on the following page) 11 2224 6703 (Option A continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q07",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 7,
+        "page": 12,
+        "marks": 5
+      },
+      "topic": "relativity",
+      "subtopic": "引力红移与光线弯曲",
+      "syllabus": "A.5",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "A",
+      "stem": "",
+      "summary": "解释大质量天体附近光线弯曲，并计算14 keV光子上升10 m的引力红移量。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q07-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q07-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q07-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "广义相对论",
+        "引力红移",
+        "光子能量",
+        "光线弯曲"
+      ],
+      "covers": [
+        "relativity-frames",
+        "relativity-energy"
+      ],
+      "diagnostics": {},
+      "raw_text": "7. (a) Explain the path followed by light near massive objects. [3] An experiment is to be conducted on Earth to investigate gravitational redshift. A beam of gamma photons of energy 14 keV is to be emitted and then detected at a height of 10 m above the emission. (b) Calculate the expected change in the frequency of a gamma photon due to the gravitational redshift. [2] End of Option A 12 2224 6703 Option B — Engineering physics"
+    },
+    {
+      "id": "p3-2024m-tz1-q08",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 8,
+        "page": 13,
+        "marks": 7
+      },
+      "topic": "engineering",
+      "subtopic": "斜面纯滚动与转动惯量",
+      "syllabus": "B.1",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "B",
+      "stem": "A solid disk, initially at rest, rolls without slipping down an inclined plane. The disk has a radius R = 5.5 cm. The length of the inclined",
+      "summary": "圆盘沿斜面纯滚动，求角加速度并比较同质量同半径的圆环与圆盘谁先到达底端。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q08-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q08-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q08-p3.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q08-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q08-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 4
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "纯滚动",
+        "角加速度",
+        "转动惯量",
+        "机械能守恒"
+      ],
+      "covers": [
+        "eng-rotation"
+      ],
+      "diagnostics": {},
+      "raw_text": "8. A solid disk, initially at rest, rolls without slipping down an inclined plane. The disk has a radius R = 5.5 cm. The length of the inclined plane is L = 1.5 m. R L (a) The time taken for the disk to roll down the inclined plane is t = 0.96 s. (i) State, for this disk, the relationship between linear displacement, L, and angular displacement, θ . [1] (ii) Calculate the angular acceleration of the disk. [3] (Option B continues on the following page) 13 2224 6703 (Option B, question 8 continued) (b) The disk and a ring, with the same mass and radius, are released from the top of the slope at the same time. Explain, without numerical calculation, which one will reach the bottom of the inclined plane first. [3] (Option B continues on page 15) Please do not write on this page. Answers written on this page will not be marked. 14 2224 6703 15 2224 6703 (Option B continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q09",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 9,
+        "page": 16,
+        "marks": 5
+      },
+      "topic": "engineering",
+      "subtopic": "角动量守恒与轨道运动",
+      "syllabus": "B.1",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "B",
+      "stem": "A planet orbits around a star in an elliptical orbit as shown below. A B planet star At point A the planet is closest to the star and at poi",
+      "summary": "说明r的含义，用角动量守恒证明行星在近日点速度更大，并解释线动量与角动量的差异。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q09-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q09-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q09-ms-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q09-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "角动量守恒",
+        "椭圆轨道",
+        "近日点",
+        "线动量"
+      ],
+      "covers": [
+        "eng-rotation"
+      ],
+      "diagnostics": {},
+      "raw_text": "9. A planet orbits around a star in an elliptical orbit as shown below. A B planet star At point A the planet is closest to the star and at point B it is furthest from the star. As the planet orbits the star it has a moment of inertia I = mr 2 where m is the mass of the planet. (a) State what r represents in this situation. [1] (b) Show, using conservation of angular momentum, that the linear speed of the planet is greater at A than at B. [2] (c) Suggest why, in this situation, the magnitude of the linear momentum of the planet is not conserved whereas the magnitude of its angular momentum is conserved. [2] (Option B continues on the following page) 16 2224 6703 (Option B continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q10",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 10,
+        "page": 17,
+        "marks": 8
+      },
+      "topic": "engineering",
+      "subtopic": "卡诺循环与热力学效率",
+      "syllabus": "B.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "B",
+      "stem": "The pressure p and volume V diagram represents a Carnot cycle for an ideal monatomic gas. A B C D p V",
+      "summary": "单原子气体卡诺循环：用热力学第一定律说明A→B吸热，求V_D并计算循环效率。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q10-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q10-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q10-p3.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q10-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q10-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 5
+        }
+      ],
+      "tags": [
+        "卡诺循环",
+        "热力学第一定律",
+        "绝热过程",
+        "循环效率"
+      ],
+      "covers": [
+        "eng-thermo"
+      ],
+      "diagnostics": {},
+      "raw_text": "10. The pressure p and volume V diagram represents a Carnot cycle for an ideal monatomic gas. A B C D p V (a) Show, using the first law of thermodynamics, that during the process from A to B energy is supplied to the gas. [3] (Option B continues on the following page) 17 2224 6703 (Option B, question 10 continued) (b) The following data are given: Volume of the gas at A: 2.2 × 10-3 m3 Pressure of the gas at A: 4.3 × 105 Pa Pressure of the gas at D: 1.7 × 105 Pa (i) Show that the volume of the gas at D is about 4 × 10-3 m3. [2] (ii) Calculate the efficiency of this Carnot cycle. [3] (Option B continues on page 19) Please do not write on this page. Answers written on this page will not be marked. 18 2224 6703 19 2224 6703 (Option B continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q11",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 11,
+        "page": 20,
+        "marks": 5
+      },
+      "topic": "engineering",
+      "subtopic": "连续性方程与质量流量",
+      "syllabus": "B.3",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "B",
+      "stem": "An ideal fluid is travelling through a pipe that has a large diameter at one end A and a smaller diameter at the other end B. B A",
+      "summary": "理想流体流经变径管，说明B处流速更大的原因，并由质量流量、半径与密度求B处流速。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q11-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q11-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q11-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "连续性方程",
+        "质量流量",
+        "流体流速"
+      ],
+      "covers": [
+        "eng-fluids"
+      ],
+      "diagnostics": {},
+      "raw_text": "11. An ideal fluid is travelling through a pipe that has a large diameter at one end A and a smaller diameter at the other end B. B A (a) Outline why the speed of the fluid is larger at B than at A. [2] The fluid enters the pipe at A at a rate of 2.3 kg s-1. The smaller radius at B is 1.2 cm and the density of the fluid is 900 kg m-3. (b) Calculate the speed of the fluid at B. [3] (Option B continues on the following page) 20 2224 6703 (Option B continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q12",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 12,
+        "page": 21,
+        "marks": 5
+      },
+      "topic": "engineering",
+      "subtopic": "阻尼振动与共振Q因子",
+      "syllabus": "B.4",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "B",
+      "stem": "A mass is attached to a horizontal spring. The mass is displaced so that it is at a position x0 from the equilibrium. The mass is released f",
+      "summary": "由Q因子证明一次全振动后振幅比约0.98，并画出更大Q值的共振曲线并说明理由。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q12-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q12-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q12-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q12-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        }
+      ],
+      "tags": [
+        "阻尼振动",
+        "品质因数",
+        "共振曲线",
+        "受迫振动"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {},
+      "raw_text": "12. A mass is attached to a horizontal spring. The mass is displaced so that it is at a position x0 from the equilibrium. The mass is released from rest and starts oscillating. After one complete oscillation the amplitude is measured to be x1. The Q factor for the system is 200. (a) Show that x x 1 0 is about 0.98. [3] The spring is now connected to an oscillator that drives the oscillations. amplitude driving frequency The graph shows the variation of the amplitude of oscillations with the driving frequency. (b) (i) Draw on the graph above how the amplitude would vary for a system with a much larger Q factor. [1] (Option B continues on the following page) 21 2224 6703 (Option B, question 12 continued) (ii) Justify the curve drawn in (b)(i). [1] End of Option B 22 2224 6703 Option C — Imaging"
+    },
+    {
+      "id": "p3-2024m-tz1-q13",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 13,
+        "page": 23,
+        "marks": 8
+      },
+      "topic": "imaging",
+      "subtopic": "凹透镜成像与球面像差",
+      "syllabus": "C.1",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "C",
+      "stem": "",
+      "summary": "凹透镜成像：解释过光心光线不偏折，作光路图求放大率，并说明球面像差及减小方法。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q13-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q13-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q13-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q13-ms-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q13-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "凹透镜",
+        "光路图",
+        "线放大率",
+        "球面像差"
+      ],
+      "covers": [
+        "imaging-optics"
+      ],
+      "diagnostics": {},
+      "raw_text": "13. (a) The thin lens equation models rays passing through the centre of a lens as undeflected. Outline why a ray passing through the centre of the lens can be assumed to be straight. [2] A ray diagram for a thin diverging lens is shown. lens ray F F object principal axis focal point (b) The lens forms an image of the object. Draw the image and the rays from the object to show the formation of the image. [2] (c) Estimate the linear magnification of the lens. [2] (Option C continues on the following page) 23 2224 6703 (Option C, question 13 continued) (d) Explain how spherical aberration arises for real lenses and how it can be reduced. [2] (Option C continues on the following page) 24 2224 6703 (Option C continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q14",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 14,
+        "page": 25,
+        "marks": 4
+      },
+      "topic": "imaging",
+      "subtopic": "复式显微镜角放大率",
+      "syllabus": "C.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "C",
+      "stem": "An optical compound microscope in normal adjustment is composed of an objective lens of focal length 0.82 cm and an eyepiece lens of focal l",
+      "summary": "复式显微镜正常调节，由焦距和物距求总角放大率，并说明最终像的两个其他特征。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q14-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q14-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q14-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        }
+      ],
+      "tags": [
+        "复式显微镜",
+        "角放大率",
+        "近点",
+        "透镜成像"
+      ],
+      "covers": [
+        "imaging-instruments"
+      ],
+      "diagnostics": {},
+      "raw_text": "14. An optical compound microscope in normal adjustment is composed of an objective lens of focal length 0.82 cm and an eyepiece lens of focal length 2.9 cm. An object is placed 0.91 cm from the objective lens. The image is formed at the near point 25 cm from the eye. (a) Show that the angular magnification of the microscope is about -90. [3] (b) The final image through the eyepiece is magnified. State two other characteristics of the final image. [1] (Option C continues on the following page) 25 2224 6703 (Option C continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q15",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 15,
+        "page": 26,
+        "marks": 8
+      },
+      "topic": "imaging",
+      "subtopic": "光纤导光、色散与衰减",
+      "syllabus": "C.3",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "C",
+      "stem": "",
+      "summary": "光纤包层折射率为何略小于纤芯、渐变折射率如何减小色散，并由衰减系数求最大长度。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q15-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q15-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q15-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "光纤",
+        "全反射",
+        "渐变折射率",
+        "衰减"
+      ],
+      "covers": [
+        "imaging-optics"
+      ],
+      "diagnostics": {},
+      "raw_text": "15. (a) Explain why the refractive index of the cladding in a step-index optical fibre is only slightly less than the refractive index of the core. [2] (b) Explain how a graded-index fibre reduces the effects of waveguide dispersion. [3] (c) An optic fibre has an attenuation per unit length of 1.1 dB km-1. Determine the maximum length of the fibre so that at least 4.0 % of the initial power transmitted reaches the end of the fibre. [3] (Option C continues on the following page) 26 2224 6703 (Option C continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q16",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 16,
+        "page": 27,
+        "marks": 10
+      },
+      "topic": "imaging",
+      "subtopic": "X射线衰减与医学成像",
+      "syllabus": "C.4",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "C",
+      "stem": "An X-ray image is taken of a patient’s leg. Part of the beam, ray A, passes through soft tissue only and leaves the leg with an intensity IA",
+      "summary": "求X射线透射强度比与超声反射率，比较二者优劣，并解释NMR如何区分骨与软组织。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q16-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q16-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q16-p3.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q16-p4.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q16-p5.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q16-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 4
+        }
+      ],
+      "tags": [
+        "X射线衰减",
+        "声阻抗",
+        "超声反射",
+        "核磁共振"
+      ],
+      "covers": [
+        "imaging-techniques"
+      ],
+      "diagnostics": {},
+      "raw_text": "16. An X-ray image is taken of a patient’s leg. Part of the beam, ray A, passes through soft tissue only and leaves the leg with an intensity IA. The remainder of the beam, ray B, passes through soft tissue and bone and leaves the leg with an intensity IB. The diagram shows a simplified model of a cross-section of the leg. soft tissue bone ray A ray B Io Io IA IB The following data are given: Width of the leg: 20 cm Width of the bone: 9 cm Attenuation coefficient of soft tissue: 0.13 cm-1 Attenuation coefficient of bone: 0.59 cm-1 (a) Determine the ratio I I A B . [3] (b) The same leg is to be imaged using ultrasound. State what is meant by acoustic impedance. [1] (Option C continues on the following page) 27 2224 6703 (Option C, question 16 continued) (c) When the ultrasound passes from soft tissue to bone, some of the ultrasound is reflected. The fraction of reflected ultrasound is given by: Z Z Z Z 2 1 2 1 2 2 3 1 . / . / where Z1 is the acoustic impedance of soft tissue and Z2 is the acoustic impedance of bone. The following data are given: Density of soft tissue: 1100 kg m-3 Speed of sound in soft tissue: 1600 m s-1 Density of bone: 1950 kg m-3 Speed of sound in bone: 4100 m s-1 Calculate the fraction of ultrasound reflected at the soft tissue–bone boundary. [2] (d) State one advantage and one disadvantage of using X-ray over ultrasound for a medical image. [2] Advantage: Disadvantage: (Option C continues on page 29) Please do not write on this page. Answers written on t"
+    },
+    {
+      "id": "p3-2024m-tz1-q17",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 17,
+        "page": 31,
+        "marks": 12
+      },
+      "topic": "astrophysics",
+      "subtopic": "恒星视差、光谱与演化",
+      "syllabus": "D.1/D.2",
+      "difficulty": 5,
+      "type": "structured",
+      "option": "D",
+      "stem": "The diagram shows the extreme positions of star A six months apart as seen from Earth. The black dots are the fixed positions of distant sta",
+      "summary": "由视差求恒星距离与日地距离比，说明星座、光谱测温、恒星终局及造父变星亮度变化。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q17-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q17-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q17-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q17-ms-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q17-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 4
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 4
+        },
+        {
+          "label": "(d)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "恒星视差",
+        "恒星光谱",
+        "恒星演化",
+        "造父变星"
+      ],
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {},
+      "raw_text": "17. The diagram shows the extreme positions of star A six months apart as seen from Earth. The black dots are the fixed positions of distant stars. The horizontal scale is in arc-seconds. distant stars star A star B star A arc-seconds 0 0.06 0.12 0.18 0.24 constellation (a) (i) Show that the distance to star A is about 10 pc. [2] (ii) Calculate the ratio distance to star A distance from Earth to the Sun . [2] (Option D continues on the following page) 31 2224 6703 (Option D, question 17 continued) (b) Star B is part of a constellation. Outline what is meant by a constellation. [2] (c) The analysis of the stellar spectrum of star B shows that it has a surface temperature of 9900 K. Star B is a main sequence star with a luminosity of 25 L, where L is the luminosity of the Sun. (i) Outline how the temperature of a star can be determined from its stellar spectrum. [2] (ii) Predict the likely final stage in the stellar evolution of star B. [2] (d) Another star in the constellation is a Cepheid variable. Outline the reason for the variation in brightness of this star. [2] (Option D continues on the following page) 32 2224 6703 (Option D continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q18",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 18,
+        "page": 33,
+        "marks": 8
+      },
+      "topic": "astrophysics",
+      "subtopic": "宇宙学证据与哈勃定律",
+      "syllabus": "D.3",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "D",
+      "stem": "The cosmic microwave background (CMB) radiation is observed to be largely isotropic with a temperature of about 2.76 K.",
+      "summary": "说明CMB佐证大爆炸，用红移与哈勃常数求星系距离和宇宙年龄，并解释超新星证据。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q18-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q18-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q18-p3.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q18-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q18-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 5
+        },
+        {
+          "label": "(c)",
+          "marks": 1
+        }
+      ],
+      "tags": [
+        "宇宙微波背景",
+        "哈勃定律",
+        "宇宙年龄",
+        "Ia型超新星"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ],
+      "diagnostics": {},
+      "raw_text": "18. The cosmic microwave background (CMB) radiation is observed to be largely isotropic with a temperature of about 2.76 K. (a) Explain how these features of the CMB provide evidence for a Hot Big Bang model. [2] (b) A galaxy is observed to have a redshift of 0.01. Hubble’s constant can be assumed to be 70 km s-1 Mpc-1. (i) Calculate, in Mpc, the distance to the galaxy. [3] (ii) Determine the age of the universe, in seconds, corresponding to the above value of Hubble’s constant. Give your answer to at least 2 significant figures. [2] (Option D continues on the following page) 33 2224 6703 (Option D, question 18 continued) (c) Explain how the observation of type l a supernovae provides evidence for an accelerated expansion of the universe. [1] (Option D continues on page 35) Please do not write on this page. Answers written on this page will not be marked. 34 2224 6703 35 2224 6703 (Option D continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q19",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 19,
+        "page": 36,
+        "marks": 5
+      },
+      "topic": "astrophysics",
+      "subtopic": "红巨星氦聚变与r过程",
+      "syllabus": "D.4",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "D",
+      "stem": "In the core of a red giant star, helium fusion occurs for about one billion years before the star enters the next stage of its stellar evolu",
+      "summary": "比较红巨星与超红巨星氦聚变时长差异，并描述超新星中r过程的快中子俘获及其条件。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q19-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q19-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q19-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "氦聚变",
+        "红巨星",
+        "r过程",
+        "超新星"
+      ],
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {},
+      "raw_text": "19. In the core of a red giant star, helium fusion occurs for about one billion years before the star enters the next stage of its stellar evolution. However, a super red giant fuses the helium in its core in about one million years. (a) Deduce the cause of the difference in times. [2] (b) Some super red giants evolve into supernovae. Elements heavier than iron can be produced through the r process in a supernova. Describe the r process and the conditions in a supernova that allow the r process to occur. [3] (Option D continues on the following page) 36 2224 6703 (Option D continued)"
+    },
+    {
+      "id": "p3-2024m-tz1-q20",
+      "source": {
+        "session": "p3-2024m-tz1",
+        "paper": "Paper 3 (HL)",
+        "question": 20,
+        "page": 37,
+        "marks": 5
+      },
+      "topic": "astrophysics",
+      "subtopic": "星系自转曲线与暗物质",
+      "syllabus": "D.3",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "D",
+      "stem": "",
+      "summary": "证明星系中心恒星转速与距离成正比，画出观测自转曲线并给出暗物质假设。",
+      "pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q20-p1.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q20-p2.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q20-p3.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q20-p4.png"
+        },
+        {
+          "src": "figures/p3-2024m-tz1-q20-p5.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024m-tz1-q20-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "星系自转曲线",
+        "暗物质",
+        "万有引力",
+        "牛顿定律"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ],
+      "diagnostics": {},
+      "raw_text": "20. (a) Show, using Newton’s universal law of gravitation, that the rotational speed of stars near the centre of the galaxy, Vrot, is proportional to the distance of each star from the centre of the galaxy, d. Assume the mass density near the centre of the galaxy to be constant and that the galaxy is spherical. [2] (Option D continues on the following page) 37 2224 6703 (Option D, question 20 continued) Vrot d The graph shows how Vrot was originally predicted to vary with d. (b) (i) Sketch the observed relationship on the same axes. [1] (ii) Outline one current hypothesis which supports your answer to (b)(i). [2] End of Option D Please do not write on this page. Answers written on this page will not be marked. Please do not write on this page. Answers written on this page will not be marked. Please do not write on this page. Answers written on this page will not be marked."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+PAGE 29
+
+Radioactive nuclide X decays into a stable nuclide Y. The decay constant of X is λ. The variation
+40.
+with time t of number of nuclei of X and Y are shown on the same axes.
+number of nuclei
+Y
+X
+0,0
+t
+s
+What is the expression for s?
+ln2
+A.
+λ
+1
+B.
+λ
+λ
+C.
+ln2
+D.
+ln2
+References:
+© International Baccalaureate Organization 2023
+
+FIGURES: [q40-fig1.png]

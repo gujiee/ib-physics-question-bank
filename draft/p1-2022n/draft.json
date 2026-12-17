@@ -1,0 +1,720 @@
+{
+  "source_pdf": "D:\\Education\\IB Studio\\Physic\\Test paper\\All\\Physics_paper_1__HL2022N.pdf",
+  "page_count": 22,
+  "zoom": 2.6,
+  "questions": [
+    {
+      "number": 1,
+      "page": 3,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        212.0
+      ],
+      "crop": "q01.png",
+      "figures": [],
+      "raw_text": "1.\t\nWhat is the definition of the SI unit for a force?\nA.\t\nThe force required to accelerate, in the direction of the force, a mass of 1 kg at 1 m s-2 \nB.\t\nThe force required to accelerate, in the direction of the force, a mass at 1 m s-2 \nC.\t\nThe weight of a mass of 0.1 kg\nD.\t\nThe change in momentum per second\n"
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "bbox": [
+        30.0,
+        207.0,
+        565.3,
+        382.5
+      ],
+      "crop": "q02.png",
+      "figures": [],
+      "raw_text": "2.\t\nA rectangular sheet of paper has dimensions of (30.0 ± 0.5) cm and (20.0 ± 0.5) cm.\nWhat is the percentage uncertainty of the perimeter of the paper?\nA.\t\n1 %\nB.\t\n2 %\nC.\t\n2.5 %\nD.\t\n4 %\n"
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "bbox": [
+        30.0,
+        377.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q03.png",
+      "figures": [
+        {
+          "file": "q03-fig1.png",
+          "bbox": [
+            205.5,
+            412.3,
+            389.8,
+            483.2
+          ]
+        },
+        {
+          "file": "q03-fig2.png",
+          "bbox": [
+            102.7,
+            562.5,
+            287.0,
+            633.4
+          ]
+        },
+        {
+          "file": "q03-fig3.png",
+          "bbox": [
+            343.7,
+            562.5,
+            527.9,
+            633.4
+          ]
+        },
+        {
+          "file": "q03-fig4.png",
+          "bbox": [
+            102.7,
+            664.5,
+            287.0,
+            735.4
+          ]
+        },
+        {
+          "file": "q03-fig5.png",
+          "bbox": [
+            343.7,
+            664.5,
+            527.9,
+            735.4
+          ]
+        }
+      ],
+      "raw_text": "3.\t\nTwo forces, F and G, act on a system.\nF\nG\nF is reversed in direction and G is halved.\nWhich vector correctly represents the new resultant force?\nA.\nB.\nC.\nD.\n"
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        457.7
+      ],
+      "crop": "q04.png",
+      "figures": [
+        {
+          "file": "q04-fig1.png",
+          "bbox": [
+            195.9,
+            132.9,
+            397.7,
+            234.9
+          ]
+        }
+      ],
+      "raw_text": "4.\t\nBall 1 is dropped from rest from an initial height h. At the same instant, ball 2 is launched vertically \nupwards at an initial velocity u. \nh\nt\n0,0\ntime\nheight\nball 1\nball 2\nAt what time are both balls at the same distance above the ground?\nA.\t\nh\nu\n4\nB.\t\nh\nu\n2\nC.\t\nh\nu\nD.\t\n2h\nu\n"
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "bbox": [
+        30.0,
+        452.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q05.png",
+      "figures": [
+        {
+          "file": "q05-fig1.png",
+          "bbox": [
+            198.6,
+            512.7,
+            396.7,
+            575.9
+          ]
+        }
+      ],
+      "raw_text": "5.\t\nThe diagram shows the trajectory of a projectile and the velocity v of the projectile at point P in its \ntrajectory. P is located before the projectile reaches the peak altitude. Air resistance acts on the \nprojectile. The acceleration of the projectile at P is a.\nP\nv\nWhat are the magnitudes of the horizontal component and the vertical component of the \nacceleration of the projectile at P?\nHorizontal component of a\nVertical component of a\nA.\nzero\ngreater than 9.8 m s-2\nB.\nnon-zero\ngreater than 9.8 m s-2\nC.\nzero\n9.8 m s-2\nD.\nnon-zero\n9.8 m s-2\n"
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        308.0
+      ],
+      "crop": "q06.png",
+      "figures": [],
+      "raw_text": "6.\t\nAn object of mass 2.0 kg is on a horizontal surface. The object is pulled by a force of 12.0 N and \naccelerates at 2.0 m s-2.\nWhat is the coefficient of dynamic friction between the object and the surface?\n2.0 kg\n12.0 N\nA.\t\n0.3 \nB.\t\n0.4 \nC.\t\n0.6 \nD.\t\n0.8 \n"
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "bbox": [
+        30.0,
+        303.0,
+        565.3,
+        491.7
+      ],
+      "crop": "q07.png",
+      "figures": [],
+      "raw_text": "7.\t\nA person lifts a total mass of 20 kg through a vertical distance of 0.60 m. The person repeats \nthe lift n times to transfer a total energy of 6.0 × 104 J.\nWhat is n?\nA.\t\n5\nB.\t\n50\nC.\t\n500\nD.\t\n5000\n"
+    },
+    {
+      "number": 8,
+      "page": 5,
+      "bbox": [
+        30.0,
+        486.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q08.png",
+      "figures": [],
+      "raw_text": "8.\t\nAn engine is exerting a horizontal force F on an object that is moving along a horizontal surface at \na constant velocity v. The mass of the object is m and the coefficient of dynamic friction between \nthe object and the surface is µ.\nWhat is the power of the engine?\nA.\t\nFv\n\nB.\t\nµFv\nC.\t\nmgv\n\nD.\t\nµmgv\n"
+    },
+    {
+      "number": 9,
+      "page": 6,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        407.0
+      ],
+      "crop": "q09.png",
+      "figures": [
+        {
+          "file": "q09-fig1.png",
+          "bbox": [
+            200.5,
+            134.6,
+            311.9,
+            227.7
+          ]
+        }
+      ],
+      "raw_text": "9.\t\nA model rocket is launched from rest. The graph shows the variation with time t of the net force F \napplied on the rocket. The average mass of the rocket is 0.20 kg.\n20.0\n10.0\n0\n0.50\n1.50\nt / s\nF / N\nWhat is the maximum velocity reached by the rocket?\nA.\t\n3.0 m s-1\nB.\t\n25 m s-1\nC.\t\n75 m s-1\nD.\t\n150 m s-1\n"
+    },
+    {
+      "number": 10,
+      "page": 6,
+      "bbox": [
+        30.0,
+        402.0,
+        565.3,
+        774.0
+      ],
+      "crop": "q10.png",
+      "figures": [],
+      "raw_text": "10.\t\nThree samples of the same liquid are mixed in an insulated container. The masses and initial \ntemperatures of the samples are:\nMass\nInitial temperature/°C\nSample 1\n2M\n60\nSample 2\n2M\n30\nSample 3\nM\n0\nWhat is the equilibrium temperature of the mixture?\nA.\t\n45 °C\nB.\t\n36 °C\nC.\t\n30 °C\nD.\t\n24 °C\n"
+    },
+    {
+      "number": 11,
+      "page": 7,
+      "bbox": [
+        30.0,
+        66.8,
+        565.3,
+        281.7
+      ],
+      "crop": "q11.png",
+      "figures": [],
+      "raw_text": "11.\t\nGases in the atmosphere are compounds of 12\n1\n16\n14\n6\n1\n8\n7\nC, H, \nO and \nN .\nFour of these gases are CO2 , N2O, CH4 and H2O. A pure sample of each gas is produced. Each \nsample has the same mass. \nWhich sample contains the greatest number of molecules?\nA.\t\nN2O\nB.\t\nH2O\nC.\t\nCO2\nD.\t\nCH4\n"
+    },
+    {
+      "number": 12,
+      "page": 7,
+      "bbox": [
+        30.0,
+        276.7,
+        565.3,
+        546.8
+      ],
+      "crop": "q12.png",
+      "figures": [],
+      "raw_text": "12.\t\nThree statements about Boltzmann’s constant kB are:\nI.\t\n kB has a unit of J K-1 \nII.\t\nB\ngas constant\nAvogadro's constant\nk =\nIII.\t\nB\nthe average kinetic energy of particles\ntemperature of the gas\nk =\nWhich statements are correct?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 13,
+      "page": 7,
+      "bbox": [
+        30.0,
+        541.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q13.png",
+      "figures": [
+        {
+          "file": "q13-fig1.png",
+          "bbox": [
+            137.5,
+            641.4,
+            468.1,
+            725.3
+          ]
+        }
+      ],
+      "raw_text": "13.\t\nAn object oscillates at the free end of a vertical spring. The graph shows the variation of the \nobject’s position with time. \nAt which position does the object have zero velocity and a negative acceleration? \nA.\nB.\nC.\nD.\nposition\ntime\n"
+    },
+    {
+      "number": 14,
+      "page": 8,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        416.6
+      ],
+      "crop": "q14.png",
+      "figures": [
+        {
+          "file": "q14-fig1.png",
+          "bbox": [
+            94.2,
+            127.8,
+            488.9,
+            255.1
+          ]
+        }
+      ],
+      "raw_text": "14.\t\nA sound wave travels through a gas at a speed of 270 m s-1. The graph shows the variation of the \ndisplacement s of the gas particles with distance d from the source.\n0\ns / mm\nd / m\n0.2\n0.4\n−0.2\n−0.4\n0.5\n1.0\n1.5\n2.0\n2.5\n3.0\n3.5\nWhat is the frequency of the wave? \nA.\t\n180 Hz\nB.\t\n360 Hz\nC.\t\n450 Hz\nD.\t\n900 Hz\n"
+    },
+    {
+      "number": 15,
+      "page": 8,
+      "bbox": [
+        30.0,
+        411.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q15.png",
+      "figures": [],
+      "raw_text": "15.\t\nA point source emits a sound wave of amplitude Z. A person stands a distance L from the source. \nThe amplitude is changed to 2Z. \nWhat distance must the person move through in order to hear the original intensity again? \nA.\t\nL\nB.\t\n2L\nC.\t\n3L\nD.\t\n7L\n"
+    },
+    {
+      "number": 16,
+      "page": 9,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        299.8
+      ],
+      "crop": "q16.png",
+      "figures": [],
+      "raw_text": "16.\t\nTwo copper wires of equal lengths but different diameters are used to connect a cell to a load. \nWire 1 has a diameter M, wire 2 has a diameter 2M. The electron drift velocities in wires 1 and 2 \nare v1 and v2.\nWhat is \n2\n1\nv\nv ?\nA.\t\n 4\nB.\t\n 2\nC.\t\n1\n2\nD.\t\n1\n4\n"
+    },
+    {
+      "number": 17,
+      "page": 9,
+      "bbox": [
+        30.0,
+        294.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q17.png",
+      "figures": [
+        {
+          "file": "q17-fig1.png",
+          "bbox": [
+            227.5,
+            341.4,
+            367.8,
+            414.2
+          ]
+        }
+      ],
+      "raw_text": "17.\t\nA cell of negligible internal resistance is connected to three identical resistors. The current in the \ncell is 3.0 A.\nThe resistors are now arranged in series.\nWhat is the new current in the cell?\nA.\t\n1.0 A\nB.\t\n1.5 A \nC.\t\n3.0 A \nD.\t\n9.0 A\n"
+    },
+    {
+      "number": 18,
+      "page": 10,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q18.png",
+      "figures": [
+        {
+          "file": "q18-fig1.png",
+          "bbox": [
+            220.1,
+            141.8,
+            343.7,
+            241.0
+          ]
+        }
+      ],
+      "raw_text": "18.\t\nA loop of wire lies in a magnetic field directed into the plane of the page. The loop carries a current \nin a clockwise direction. \nY\nX\nThe magnetic force acting on the wire tends to\nA.\t\nrotate the loop about the X axis.\nB.\t\nrotate the loop about the Y axis.\nC.\t\nreduce the radius of the loop. \nD.\t\nincrease the radius of the loop. \n"
+    },
+    {
+      "number": 19,
+      "page": 11,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q19.png",
+      "figures": [
+        {
+          "file": "q19-fig1.png",
+          "bbox": [
+            205.9,
+            120.5,
+            373.4,
+            182.0
+          ]
+        }
+      ],
+      "raw_text": "19.\t\nTwo masses M and m are connected by a string that runs without friction through a stationary tube. \nMass m rotates at constant speed in a horizontal circle of radius 0.25 m. The weight of M provides \nthe centripetal force for the motion of m. The time period for the rotation of m is 0.50 s. \nM\nm\nr\nWhat is mass of M\nmass of m\n?\nA.\t\n1\nB.\t\n2\nC.\t\n4\nD.\t\n8\n"
+    },
+    {
+      "number": 20,
+      "page": 12,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        420.9
+      ],
+      "crop": "q20.png",
+      "figures": [],
+      "raw_text": "20.\t\nThe centre of the Earth and the Moon are a distance D apart. There is a point X between them \nwhere their gravitational fields cancel out. The distance from the centre of the Earth to X is d. The \nmass of the Earth is ME and the mass of the Moon is MM.\nd\nD\nX\nEarth\nMoon\nWhat is correct at X?\nA.\t\nM\nd\nM\nD\nd\nE\nM\n=\n−\nB.\t\nM\nD\nd\nM\nd\nE\nM\n−\n=\nC.\t\nM\nd\nM\nD\nd\nE\nM\n2\n2\n=\n−\n(\n)\nD.\t\nM\nd\nM\nD\nd\nE\nM\n2\n2\n2\n=\n−\n"
+    },
+    {
+      "number": 21,
+      "page": 12,
+      "bbox": [
+        30.0,
+        415.9,
+        565.3,
+        605.4
+      ],
+      "crop": "q21.png",
+      "figures": [],
+      "raw_text": "21.\t\nThe unified atomic mass unit, u, is a non-SI unit usually used by scientists to state atomic masses.\nWhat is u?\nA.\t\nIt is the mean of the masses of a proton and a neutron.\nB.\t\nIt is the mean of the masses of protons and neutrons in all chemical elements.\nC.\t\nIt is 1\n16 the mass of an 16\n8O atom.\nD.\t\nIt is 1\n12 the mass of a 12\n6C atom. \n"
+    },
+    {
+      "number": 22,
+      "page": 12,
+      "bbox": [
+        30.0,
+        600.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q22.png",
+      "figures": [],
+      "raw_text": "22.\t\nThe nuclide uranium-237 follows a sequence of three decays to produce the nuclide uranium-233.\nWhat is a possible sequence for these decays?\nA.\t\nBeta plus, alpha, beta plus\nB.\t\nBeta minus, alpha, beta minus\nC.\t\nAlpha, beta plus, beta minus\nD.\t\nAlpha, beta minus, beta plus\n"
+    },
+    {
+      "number": 23,
+      "page": 13,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        232.0
+      ],
+      "crop": "q23.png",
+      "figures": [],
+      "raw_text": "23.\t\nWhich development in physics constituted a paradigm shift?\nA.\t\nThe classification of variables into scalars and vectors \nB.\t\nThe determination of the velocity of light in different media \nC.\t\nThe equivalence of F = ma to F\np\nt\n= ∆\n∆ when the mass of the system is constant \nD.\t\nThe equivalence of mass and energy\n"
+    },
+    {
+      "number": 24,
+      "page": 13,
+      "bbox": [
+        30.0,
+        227.0,
+        565.3,
+        423.7
+      ],
+      "crop": "q24.png",
+      "figures": [],
+      "raw_text": "24.\t\nA fusion reaction of one nucleus of hydrogen-2 and one nucleus of hydrogen-3 converts 0.019 u to \nenergy. A fission reaction of one nucleus of uranium-235 converts a mass of 0.190 u to energy. \nWhat is the ratio specific energy of this fusion of hydrogen\nspecific energy of this fission of uranium ?\nA.\t\n0.1\nB.\t\n0.2\nC.\t\n5\nD.\t\n10\n"
+    },
+    {
+      "number": 25,
+      "page": 13,
+      "bbox": [
+        30.0,
+        418.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q25.png",
+      "figures": [],
+      "raw_text": "25.\t\nWater is to be pumped through a vertical height difference of 12.5 m. The pump is driven by a wind \nturbine that has an efficiency of 50 % and an area swept by the blades of 100 m2. The average wind \nspeed is 5.0 m s-1 and the air density is 1.2 kg m-3.\nWhat is the maximum mass of water that can be pumped every second?\nA.\t\n3 kg\nB.\t\n30 kg\nC.\t\n60 kg\nD.\t\n120 kg\n"
+    },
+    {
+      "number": 26,
+      "page": 14,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q26.png",
+      "figures": [
+        {
+          "file": "q26-fig1.png",
+          "bbox": [
+            105.9,
+            137.5,
+            241.1,
+            241.4
+          ]
+        },
+        {
+          "file": "q26-fig2.png",
+          "bbox": [
+            369.4,
+            163.3,
+            483.8,
+            216.6
+          ]
+        },
+        {
+          "file": "q26-fig3.png",
+          "bbox": [
+            128.5,
+            310.9,
+            242.9,
+            364.1
+          ]
+        },
+        {
+          "file": "q26-fig4.png",
+          "bbox": [
+            346.8,
+            285.1,
+            486.0,
+            389.4
+          ]
+        }
+      ],
+      "raw_text": "26.\t\nThe electromagnetic spectrum radiated by a black body at temperature T shows a peak at \nwavelength λ p.\nWhat is the variation of λ p with T ?\nA.\nλp\nT\n0\n0\nB.\nλp\nT\n0\n0\nC.\nλp\nT\n0\n0\nD.\nλp\nT\n0\n0\n"
+    },
+    {
+      "number": 27,
+      "page": 15,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        442.8
+      ],
+      "crop": "q27.png",
+      "figures": [],
+      "raw_text": "27.\t\nA ray of white light is normally incident on a thin layer of oil on water. The refractive index of oil is \n3\n2 and the refractive index of water is 4\n3 .\noil\nwater\nair\nwhite light\nThe wavelength of violet light in air is λ v.\nWhat is the minimum thickness of the thin layer of oil so that the colour of the reflected light \nis violet?\nA.\t\nλ v\n6 \nB.\t\n3\n4\nλ v \nC.\t\nλ v\n2 \nD.\t\nλ v\n3 \n"
+    },
+    {
+      "number": 28,
+      "page": 15,
+      "bbox": [
+        30.0,
+        437.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q28.png",
+      "figures": [],
+      "raw_text": "28.\t\nA telescope can just resolve images that are separated by an angle of 2 × 10-7 rad. Two stars are a \ndistance of 4 × 1016 m from each other. \nWhat is the maximum distance between the stars and the telescope for their images to be resolved \nby the telescope?\nA.\t\n2 × 109 m\nB.\t\n2 × 1011 m\nC.\t\n2 × 1023 m\nD.\t\n4 × 1023 m\n"
+    },
+    {
+      "number": 29,
+      "page": 16,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q29.png",
+      "figures": [
+        {
+          "file": "q29-fig1.png",
+          "bbox": [
+            116.5,
+            138.2,
+            203.8,
+            194.9
+          ]
+        }
+      ],
+      "raw_text": "29.\t\nAn ambulance emitting a sound of frequency  f  is moving towards a point X at a velocity of \n+ 40 m s-1. A car is moving away from X at a velocity of + 20 m s-1.\nX\n40 m s−1\n20 m s−1\nThe speed of sound is v.\nWhat is the frequency detected in the car?\nA.\t\nf v\nv\n−\n(\n)\n−\n(\n)\n20\n40\nB.\t\nf\nv\nv −\n(\n)\n20 \nC.\t\nf v\nv\n+\n(\n)\n+\n(\n)\n20\n40 \nD.\t\nf v\nv\n+\n(\n)\n−\n(\n)\n20\n40 \n"
+    },
+    {
+      "number": 30,
+      "page": 17,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q30.png",
+      "figures": [],
+      "raw_text": "30.\t\nA parallel-plate capacitor is fully charged using a battery.\nX\nY\nd\nThe capacitor has a capacitance C and a charge Q. The plates X and Y of the capacitor are a \ndistance d apart. Edge effects are negligible. \nThree statements about the fully charged capacitor are:\nI.\t\nThe electric field strength between the plates is Q\nCd .\nII.\t\nThe electric field lines are at right angles to the plates.\nIII.\t\nThe equipotential surfaces are parallel to the plates.\nWhich statements are correct?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 31,
+      "page": 18,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        466.8
+      ],
+      "crop": "q31.png",
+      "figures": [],
+      "raw_text": "31.\t\nAn electric field is established between two electrodes separated by distance d, held at a potential \ndifference of V. A charged particle in this field experiences a force F. \nd\nV\nWhat is the charge on the particle?\nA.\t\nd\nFV\nB.\t\nFV\nd \nC.\t\nV\nFd \nD.\t\nFd\nV \n"
+    },
+    {
+      "number": 32,
+      "page": 18,
+      "bbox": [
+        30.0,
+        461.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q32.png",
+      "figures": [],
+      "raw_text": "32.\t\nTwo satellites are in circular orbits around the Earth. Both satellites have the same mass and \nsatellite X is closer to Earth than satellite Y.\nWhat is correct for the orbital periods of X and Y and the total energies of X and Y?\nOrbital periods\nTotal energies\nA.\nX greater than Y\nX greater than Y\nB.\nX greater than Y\nY greater than X\nC.\nY greater than X\nX greater than Y\nD.\nY greater than X\nY greater than X\n"
+    },
+    {
+      "number": 33,
+      "page": 19,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q33.png",
+      "figures": [
+        {
+          "file": "q33-fig1.png",
+          "bbox": [
+            140.7,
+            313.6,
+            449.0,
+            411.2
+          ]
+        }
+      ],
+      "raw_text": "33.\t\nA resistor connects two parallel conducting rails a distance d apart. A conducting bar rolls along \nthe rails at a constant velocity v through a uniform magnetic field of 2.0 T perpendicular to the rails \nas shown. \nThe voltage V across the resistor is measured.\nd\nv\nThe graph shows the variation of V with d.\n0.5\n1.0\n1.5\nV / V\nd / m\n2.0\n4.0\n6.0\n8.0\n0\nWhat is v? \nA.\t\n0.33 m s-1\nB.\t\n3.0 m s-1\nC.\t\n6.0 m s-1\nD.\t\n12.0 m s-1\n"
+    },
+    {
+      "number": 34,
+      "page": 20,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        460.8
+      ],
+      "crop": "q34.png",
+      "figures": [
+        {
+          "file": "q34-fig1.png",
+          "bbox": [
+            184.3,
+            124.0,
+            411.1,
+            279.2
+          ]
+        }
+      ],
+      "raw_text": "34.\t\nTwo coils of wire are wound around an iron cylinder. One coil is connected in a circuit with a \ncell and a switch that is initially closed. The other coil is connected to an ammeter. The switch is \nopened at time t 0. \nA\nswitch\nWhat is the ammeter reading before t 0 and what is the ammeter reading after t 0?\nAmmeter reading before t 0 \nAmmeter reading after t 0 \nA.\nzero\na peak of current falling to zero\nB.\nzero\nzero\nC.\nnon-zero\na peak of current falling to zero\nD.\nnon-zero\nzero\n"
+    },
+    {
+      "number": 35,
+      "page": 20,
+      "bbox": [
+        30.0,
+        455.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q35.png",
+      "figures": [],
+      "raw_text": "35.\t\nWhat is the purpose of using a step-up transformer at a power station?\nA.\t\nTo step up the current to decrease the energy losses\nB.\t\nTo step up the current to decrease the power transmitted\nC.\t\nTo step up the voltage to decrease the energy losses\nD.\t\nTo step up the voltage to decrease the power transmitted\n"
+    },
+    {
+      "number": 36,
+      "page": 21,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        330.3
+      ],
+      "crop": "q36.png",
+      "figures": [],
+      "raw_text": "36.\t\nA student states three facts about the time constant of a resistor-capacitor series circuit.\nI.\t\nIt is the time required for the capacitor to be charged through the resistor to a voltage of \n0.632 V from an initial value of zero, where V is the voltage of the source. \nII.\t\nIt is the time required for the capacitor to be discharged through the resistor to a \nvoltage of 0.632 V, where V is the initial voltage of the capacitor.\nIII.\t\nIt is the product of the resistance of the resistor and the capacitance of the capacitor.\nWhich statements are correct? \nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 37,
+      "page": 21,
+      "bbox": [
+        30.0,
+        325.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q37.png",
+      "figures": [],
+      "raw_text": "37.\t\nMonochromatic electromagnetic radiation ejects photoelectrons from a metal surface. \nThe minimum frequency for which this is possible is  f . \nWhen radiation of frequency 2 f  is incident on the surface, the kinetic energy of the \nphotoelectrons is K. \nWhat is the kinetic energy of the photoelectrons when the frequency of the radiation is 4 f ?\nA.\t\nK\nB.\t\n2K\nC.\t\n3K\nD.\t\n4K\n"
+    },
+    {
+      "number": 38,
+      "page": 22,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        337.5
+      ],
+      "crop": "q38.png",
+      "figures": [],
+      "raw_text": "38.\nA student quotes three equations related to atomic and nuclear physics:\nI.\nE\nn\n= −13 6\n2\n.\n eV\nII.\n N = N0e-λ t\nIII.\nmvr\nnh\n= 2π\nWhich equations refer to the Bohr model for hydrogen?\nA.\nI and II only\nB.\nI and III only\nC.\nII and III only\nD.\nI, II and III\n"
+    },
+    {
+      "number": 39,
+      "page": 22,
+      "bbox": [
+        30.0,
+        332.5,
+        565.3,
+        481.7
+      ],
+      "crop": "q39.png",
+      "figures": [],
+      "raw_text": "39.\nWhich emission shows a continuous energy spectrum?\nA.\nPhotons during energy transitions between atomic energy states\nB.\nGamma photons from the nuclei of radioactive isotopes\nC.\nBeta particles from the nuclei of radioactive isotopes\nD.\nAlpha particles from the nuclei of radioactive isotopes\n"
+    },
+    {
+      "number": 40,
+      "page": 22,
+      "bbox": [
+        30.0,
+        476.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q40.png",
+      "figures": [],
+      "raw_text": "40.\nThe nucleus of the isotope hydrogen-2 has a radius R and a density ρ.\nWhat are the approximate radius and density of a nucleus of oxygen-16?\nOxygen-16 \nradius\nOxygen-16 \ndensity\nA.\n2R\nρ\nB.\n2R\n2ρ\nC.\n8R\nρ\nD.\n8R\n2ρ\nReferences:\n© International Baccalaureate Organization 2022\n"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "questions": [
+    {
+      "id": "p1-2022n-q34",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 34, "page": 20, "marks": 1},
+      "topic": "fields",
+      "subtopic": "互感与断开开关的感应电流",
+      "syllabus": "11.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two coils of wire are wound around an iron cylinder. One coil is connected in a circuit with a cell and a switch that is initially closed. The other coil is connected to an ammeter. The switch is opened at time $t_0$.\n\nWhat is the ammeter reading before $t_0$ and what is the ammeter reading after $t_0$?",
+      "figure": {"src": "figures/p1-2022n-q34-fig1.png", "alt": "铁芯圆柱上绕有两个线圈：左侧线圈与电池、开关串联成闭合回路，右侧线圈两端接电流表。", "caption": ""},
+      "option_mode": "image",
+      "options": {},
+      "options_image": {"src": "figures/p1-2022n-q34-options.png", "alt": "选项表格：左列为断开开关前的电流表读数，右列为断开后的读数。A：zero / a peak of current falling to zero；B：zero / zero；C：non-zero / a peak of current falling to zero；D：non-zero / zero"},
+      "answer": "A",
+      "explanation": "开关闭合时，初级线圈中的电流恒定，铁芯中的磁通量不随时间变化，次级线圈中不产生感应电动势，电流表读数为零，故 C、D 错。在 $t_0$ 时刻断开开关，初级电流迅速减为零，铁芯中的磁通量随之迅速塌缩；由法拉第定律 $\\varepsilon=-\\frac{\\Delta\\Phi}{\\Delta t}$，次级线圈中出现一个短暂的感应电动势，电流表读数先出现峰值、随后随磁通量趋于恒定而降为零，故选 A。",
+      "tags": ["electromagnetic-induction", "mutual-induction", "faraday-law", "lenz-law"],
+      "covers": ["emf-internal-resistance"],
+      "diagnostics": {
+        "B": {"gap": "emf-internal-resistance", "why": "以为次级线圈没有电源就不会有电流，忘了磁通量变化本身就能产生感应电动势。"},
+        "C": {"gap": "emf-internal-resistance", "why": "把变压器原理套错，以为初级有恒定电流次级就有恒定电流，忽略了“只有变化的磁通量才感应”。"},
+        "D": {"gap": "emf-internal-resistance", "why": "既以为恒定磁通能在次级维持稳定电流，又以为断开开关后磁通不再变化，两个时段的判断都反了。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q35",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 35, "page": 20, "marks": 1},
+      "topic": "electricity",
+      "subtopic": "升压变压器与输电损耗",
+      "syllabus": "11.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "What is the purpose of using a step-up transformer at a power station?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "To step up the current to decrease the energy losses",
+        "B": "To step up the current to decrease the power transmitted",
+        "C": "To step up the voltage to decrease the energy losses",
+        "D": "To step up the voltage to decrease the power transmitted"
+      },
+      "answer": "C",
+      "explanation": "输送功率 $P$ 由用户需求决定，不能靠变压器减小。由 $P=VI$，升压变压器把电压升高后，输电线中的电流 $I=\\frac{P}{V}$ 按比例减小；而线路上的发热功率 $P_{\\mathrm{loss}}=I^{2}R$ 与电流的平方成正比，所以能量损耗大幅下降，故选 C。升压是升高电压而不是升高电流（A、B 错），输电功率并不会因此减小（B、D 错）。",
+      "tags": ["transformer", "power-transmission", "energy-loss", "I-squared-R"],
+      "covers": ["power-efficiency"],
+      "diagnostics": {
+        "A": {"gap": "power-efficiency", "why": "把 $P=VI$ 用反了，以为升压要升流，忽略升流反而使 $I^{2}R$ 损耗更大。"},
+        "B": {"gap": "power-efficiency", "why": "以为变压器能“减小输送功率”，混淆了输电功率（由需求决定）与线路损耗。"},
+        "D": {"gap": "power-efficiency", "why": "知道要升压，但把目的说成减小输送功率，而不是减小线路损耗。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q36",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 36, "page": 21, "marks": 1},
+      "topic": "electricity",
+      "subtopic": "时间常数的定义与数值",
+      "syllabus": "11.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A student states three facts about the time constant of a resistor-capacitor series circuit.\n\nI. It is the time required for the capacitor to be charged through the resistor to a voltage of $0.632V$ from an initial value of zero, where $V$ is the voltage of the source.\n\nII. It is the time required for the capacitor to be discharged through the resistor to a voltage of $0.632V$, where $V$ is the initial voltage of the capacitor.\n\nIII. It is the product of the resistance of the resistor and the capacitance of the capacitor.\n\nWhich statements are correct?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "B",
+      "explanation": "充电时 $V=V_{0}\\left(1-e^{-t/\\tau}\\right)$，当 $t=\\tau=RC$ 时 $V=0.632V_{0}$，故 I 正确。放电时 $V=V_{0}e^{-t/\\tau}$，当 $t=\\tau$ 时 $V=0.368V_{0}$，II 把 0.632 与 0.368 弄混了，故 II 错误。时间常数定义为 $\\tau=RC$（电阻与电容的乘积），III 正确。因此 I 与 III 正确，选 B。",
+      "tags": ["time-constant", "RC-circuit", "capacitor-discharge", "exponential-decay"],
+      "covers": ["capacitance"],
+      "diagnostics": {
+        "A": {"gap": "capacitance", "why": "把充电与放电的指数曲线互换，以为放电到 $0.632V_{0}$ 也对应一个时间常数。"},
+        "C": {"gap": "capacitance", "why": "否定了正确的充电结论，只留下 II 与 III，说明把充放电的 0.632 与 0.368 记反。"},
+        "D": {"gap": "capacitance", "why": "不检查数值，默认三个陈述都正确，没发现放电时应为下降到 0.368 倍。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q37",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 37, "page": 21, "marks": 1},
+      "topic": "modern",
+      "subtopic": "光电效应的截止频率与动能",
+      "syllabus": "12.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Monochromatic electromagnetic radiation ejects photoelectrons from a metal surface. The minimum frequency for which this is possible is $f$.\n\nWhen radiation of frequency $2f$ is incident on the surface, the kinetic energy of the photoelectrons is $K$.\n\nWhat is the kinetic energy of the photoelectrons when the frequency of the radiation is $4f$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$K$",
+        "B": "$2K$",
+        "C": "$3K$",
+        "D": "$4K$"
+      },
+      "answer": "C",
+      "explanation": "由爱因斯坦光电方程 $E_{K}=hf-\\phi$，最小（截止）频率 $f$ 满足 $\\phi=hf$。频率为 $2f$ 时，$K=h(2f)-hf=hf$。频率为 $4f$ 时，$E_{K}=h(4f)-hf=3hf=3K$，故选 C。动能与频率是线性关系但不过原点，多出的那部分频率要先扣掉逸出功，所以不能按频率倍数直接放大。",
+      "tags": ["photoelectric-effect", "work-function", "threshold-frequency", "einstein-equation"],
+      "covers": ["photoelectric-effect"],
+      "diagnostics": {
+        "A": {"gap": "photoelectric-effect", "why": "以为动能只由金属决定、与入射频率无关，忽略了 $E_{K}=hf-\\phi$ 中的 $hf$ 项。"},
+        "B": {"gap": "photoelectric-effect", "why": "把频率从 $2f$ 翻倍到 $4f$ 就以为动能也翻倍，忘了先减去逸出功这个常数项。"},
+        "D": {"gap": "photoelectric-effect", "why": "直接用 $4f$ 与截止频率的比值 4 去乘 $K$，没有扣除逸出功。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q38",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 38, "page": 22, "marks": 1},
+      "topic": "modern",
+      "subtopic": "玻尔模型的能级与角动量量子化",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A student quotes three equations related to atomic and nuclear physics:\n\nI. $E_n=-\\frac{13.6}{n^{2}}\\ \\mathrm{eV}$\n\nII. $N=N_{0}e^{-\\lambda t}$\n\nIII. $mvr=\\frac{nh}{2\\pi}$\n\nWhich equations refer to the Bohr model for hydrogen?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "B",
+      "explanation": "I 是氢原子的能级公式 $E_n=-\\frac{13.6}{n^{2}}\\ \\mathrm{eV}$，由玻尔模型的定态假设与频率条件得出，属于玻尔模型。III 是玻尔提出的角动量量子化条件 $mvr=\\frac{nh}{2\\pi}$，正是他用来得到 I 的出发点，也属于玻尔模型。II 是放射性衰变定律 $N=N_{0}e^{-\\lambda t}$，来自核衰变的统计规律，与玻尔模型无关。故 I 与 III 正确，选 B。",
+      "tags": ["bohr-model", "energy-levels", "angular-momentum-quantization", "radioactive-decay-law"],
+      "covers": ["energy-levels"],
+      "diagnostics": {
+        "A": {"gap": "energy-levels", "why": "把放射性衰变定律也当成玻尔模型的结论，看到指数式就以为与原子模型有关。"},
+        "C": {"gap": "energy-levels", "why": "只认角动量量子化条件，没认出 $-13.6/n^{2}$ 就是玻尔的氢原子能级公式。"},
+        "D": {"gap": "energy-levels", "why": "不区分原子物理与核物理，把三个式子一概归入玻尔模型。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q39",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 39, "page": 22, "marks": 1},
+      "topic": "modern",
+      "subtopic": "β衰变的连续能谱与中微子",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Which emission shows a continuous energy spectrum?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Photons during energy transitions between atomic energy states",
+        "B": "Gamma photons from the nuclei of radioactive isotopes",
+        "C": "Beta particles from the nuclei of radioactive isotopes",
+        "D": "Alpha particles from the nuclei of radioactive isotopes"
+      },
+      "answer": "C",
+      "explanation": "β 衰变时，母核放出的能量由 β 粒子和反中微子共同分享，反中微子可以带走任意份额的能量，因此 β 粒子的动能呈连续谱（这正是泡利为解释该现象而提出中微子的原因），故选 C。原子能级间跃迁发出的光子（A）、核能级退激发出的 γ 光子（B）能量都由能级差决定，是分立的线状谱；α 衰变中母核与子核的能级确定（D），α 粒子能量也近似分立。",
+      "tags": ["beta-decay", "continuous-spectrum", "neutrino", "discrete-energy-levels"],
+      "covers": ["radioactive-decay"],
+      "diagnostics": {
+        "A": {"gap": "radioactive-decay", "why": "把原子能级跃迁的线状谱误当成连续谱，以为跃迁能量可以任意取值。"},
+        "B": {"gap": "radioactive-decay", "why": "以为 γ 光子能量连续，实际它由核能级差决定、是分立的。"},
+        "D": {"gap": "radioactive-decay", "why": "把 α 衰变与 β 衰变混淆，忽略 α 粒子能量由两个核的能级差决定、近似单一。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q40",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 40, "page": 22, "marks": 1},
+      "topic": "modern",
+      "subtopic": "核半径与核密度的标度关系",
+      "syllabus": "7.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The nucleus of the isotope hydrogen-2 has a radius $R$ and a density $\\rho$.\n\nWhat are the approximate radius and density of a nucleus of oxygen-16?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "radius $2R$, density $\\rho$",
+        "B": "radius $2R$, density $2\\rho$",
+        "C": "radius $8R$, density $\\rho$",
+        "D": "radius $8R$, density $2\\rho$"
+      },
+      "answer": "A",
+      "explanation": "核半径满足 $R=R_{0}A^{1/3}$，氢-2 的核子数 $A=2$，氧-16 的 $A=16$，故半径之比为 $\\left(\\frac{16}{2}\\right)^{1/3}=2$，即氧-16 的半径约为 $2R$。核物质密度几乎与核子数无关：核质量 $\\approx Am_{p}$ 与体积 $\\frac{4}{3}\\pi R_{0}^{3}A$ 都与 $A$ 成正比，两者相除后 $A$ 消去，所以密度仍为 $\\rho$，故选 A。",
+      "tags": ["nuclear-radius", "nuclear-density", "mass-number", "R0-A-one-third"],
+      "covers": ["nuclear-energy"],
+      "diagnostics": {
+        "B": {"gap": "nuclear-energy", "why": "以为质量数变为 8 倍体积也线性 8 倍，密度随之变化，不知道核密度近似恒定。"},
+        "C": {"gap": "nuclear-energy", "why": "把 $A$ 从 2 到 16 的 8 倍直接当成半径倍数，忽略了 $R\\propto A^{1/3}$。"},
+        "D": {"gap": "nuclear-energy", "why": "半径按 $A$ 而非 $A^{1/3}$ 放大，同时又把密度当成随核子数增大。"}
+      }
+    }
+  ]
+}

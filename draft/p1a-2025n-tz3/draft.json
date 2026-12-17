@@ -1,0 +1,673 @@
+{
+  "source_pdf": "D:\\Education\\IB Studio\\Physic\\Test paper\\HL\\HL202511(1A)-TZ3.pdf",
+  "page_count": 22,
+  "zoom": 2.6,
+  "questions": [
+    {
+      "number": 1,
+      "page": 3,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        225.2
+      ],
+      "crop": "q01.png",
+      "figures": [],
+      "raw_text": "1.\t\nA stone is released from rest and falls vertically. Air resistance is negligible. What is correct about \nthe stone during each consecutive second of its motion?\nA.\t\nThe change in velocity is constant.\nB.\t\nThe change in displacement is constant.\nC.\t\nThe change in acceleration decreases.\nD.\t\nThe change in speed increases.\n"
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "bbox": [
+        30.0,
+        220.2,
+        565.3,
+        408.9
+      ],
+      "crop": "q02.png",
+      "figures": [],
+      "raw_text": "2.\t\nA projectile is launched horizontally from the top of a cliff with a speed of 10 m s−1. The projectile \nhits the ground at a distance of 30 m from the base of the cliff. Air resistance is negligible. \nWhat is the height of the cliff?\nA.\t\n15 m\nB.\t\n30 m\nC.\t\n45 m\nD.\t\n90 m\n"
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "bbox": [
+        30.0,
+        403.9,
+        565.3,
+        774.0
+      ],
+      "crop": "q03.png",
+      "figures": [
+        {
+          "file": "q03-fig1.png",
+          "bbox": [
+            261.3,
+            451.3,
+            373.0,
+            612.9
+          ]
+        }
+      ],
+      "raw_text": "3.\t\nA force is applied to a mass of 3 kg. The graph shows the variation with time t of the acceleration a \nof the mass.\n0\n2\n4\n6\n0\n1\n2\n3\n4\n5\na / m s−2\nt / s\nWhat is the average force acting on the mass?\nA.\t\n5 N\nB.\t\n6 N\nC.\t\n12 N\nD.\t\n24 N\n"
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        275.4
+      ],
+      "crop": "q04.png",
+      "figures": [],
+      "raw_text": "4.\t\nAn object of mass m, moving with a speed v, collides with a stationary object of mass m. The \nobjects stick together.\nWhat is the change in kinetic energy in the collision? \nA.\t\nZero\nB.\t\nmv 2\n8\nC.\t\nmv 2\n4\nD.\t\n3\n8\n2\nmv\n"
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "bbox": [
+        30.0,
+        270.4,
+        565.3,
+        492.2
+      ],
+      "crop": "q05.png",
+      "figures": [],
+      "raw_text": "5.\t\nA mass m is attached to a string and moves in a vertical circle of constant radius R. At the top of \nthe circle, the tension in the string is T. Air resistance is negligible.\nWhat is the kinetic energy of m at the top of the circle?\nA.\t\nR T\nmg\n3\n.\n/\n2\nB.\t\nR T\nmg\n1\n.\n/\n2\nC.\t\nR T\nmg\n3\n.\n/\nD.\t\nR T\nmg\n1\n.\n/\n"
+    },
+    {
+      "number": 6,
+      "page": 4,
+      "bbox": [
+        30.0,
+        487.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q06.png",
+      "figures": [],
+      "raw_text": "6.\t\nA pump has efficiency η when raising water from a well of depth d. The mass of water raised per \nsecond is R. Changes in kinetic energy of the water are considered negligible.\nWhat is the input power to the pump required to raise the water?\nA.\t\nRd\ng\nη\nB.\t\nηR\ngd\nC.\t\nηRgd \nD.\t\nRdg\nη\n"
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q07.png",
+      "figures": [],
+      "raw_text": "7. \nAn ice skater is spinning with their arms extended in a fixed position at a constant angular velocity. \nThe ice skater then quickly pulls their arms closer to their body. Frictional effects are negligible. \nThree statements are made about the ice skater’s motion.\nI. \nThe angular momentum of the ice skater remains constant.\nII. \nThe rotational kinetic energy of the ice skater remains constant.\nIII. \nThe net torque acting on the ice skater is zero.\nWhich of the statements are correct?\nA. \nI and II only\nB. \nI and III only\nC. \nII and III only\nD. \nI, II and III\n"
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        378.8
+      ],
+      "crop": "q08.png",
+      "figures": [
+        {
+          "file": "q08-fig1.png",
+          "bbox": [
+            186.0,
+            151.7,
+            403.7,
+            335.6
+          ]
+        }
+      ],
+      "raw_text": "8.\t\nRocket R travels away from an observer on Earth at a speed of 0.80c. A space–time diagram \nshows four world lines. \nWhat is the correct world line of R in the reference frame of Earth?\n0\n1\n−1\n−2\n2\n1\n2\n3\n4\nx / km\nct / km\nA\nB\nD\nC\n"
+    },
+    {
+      "number": 9,
+      "page": 6,
+      "bbox": [
+        30.0,
+        373.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q09.png",
+      "figures": [],
+      "raw_text": "9.\t\nThe fixed distance between Earth and a star measured in Earth’s reference frame is dE. A \nspaceship travels from Earth to the star at a constant speed of 0.8c relative to Earth. The distance \nbetween Earth and the star as measured by the spaceship is ds.\nWhat is d\nd\ns\nE\n?\nA.\t\n3\n5\nB.\t\n4\n5\nC.\t\n5\n4\nD.\t\n5\n3\n"
+    },
+    {
+      "number": 10,
+      "page": 7,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q10.png",
+      "figures": [
+        {
+          "file": "q10-fig1.png",
+          "bbox": [
+            111.2,
+            501.3,
+            201.2,
+            556.6
+          ]
+        },
+        {
+          "file": "q10-fig2.png",
+          "bbox": [
+            363.2,
+            467.8,
+            456.3,
+            556.6
+          ]
+        }
+      ],
+      "raw_text": "10.\t\nInsulated solid copper rods of different diameters and fixed length are placed in thermal contact \nwith two objects X and Y, maintained at different temperatures TX and TY respectively. The diagram \nshows the setup with one such rod. \nX\nY\ninsulation\ncopper rod\nTY\nTX\nWhich graph shows the variation with rod diameter d of the rate of thermal energy transfer Δ\nΔ\nQ\nt \nalong the rod?\nA.\nd\n∆\n∆\nQ\nt\nB.\nd\n∆\n∆\nQ\nt\nC.\nd\n∆\n∆\nQ\nt\nD.\nd\n∆\n∆\nQ\nt\n"
+    },
+    {
+      "number": 11,
+      "page": 8,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        251.4
+      ],
+      "crop": "q11.png",
+      "figures": [],
+      "raw_text": "11.\t\n80 g of a liquid are heated with a constant power output of 100 W. All the power goes into the liquid.\nAfter 60 s, the rise in temperature is 50 K. \nWhat is the specific heat capacity of the liquid in J kg−1 K−1?\nA.\t\n120\nB.\t\n960\nC.\t\n1200\nD.\t\n1500\n"
+    },
+    {
+      "number": 12,
+      "page": 8,
+      "bbox": [
+        30.0,
+        246.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q12.png",
+      "figures": [],
+      "raw_text": "12.\t\nThe energy balance model of a planet’s climate is shown. The reflected and radiated intensities are \ngiven in terms of the incident incoming intensity I. \nincoming\nintensity I\nreflected from\natmosphere 0.25 I\nreflected by planet\nsurface 0.15 I\nradiated\ninto space \nradiated from\nsurface of planet\nradiated by\natmosphere 0.10 I\nplanet surface\natmosphere\nWhat is the radiated intensity from the surface of the planet? \nA.\t\n0.40 I\nB.\t\n0.50 I\nC.\t\n0.70 I\nD.\t\n1.10 I\n"
+    },
+    {
+      "number": 13,
+      "page": 9,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        253.2
+      ],
+      "crop": "q13.png",
+      "figures": [],
+      "raw_text": "13.\t\nA rigid vessel of volume V contains N molecules of an ideal monatomic gas. The average kinetic \nenergy of the molecules is Ek. What is the pressure in the vessel?\nA.\t\n2\n3\nN\nVEk\nB.\t\n2\n3\nNE\nV\nk\nC.\t\n3\n2\nN\nVEk\nD.\t\n3\n2\nNE\nV\nk\n"
+    },
+    {
+      "number": 14,
+      "page": 9,
+      "bbox": [
+        30.0,
+        248.2,
+        565.3,
+        469.6
+      ],
+      "crop": "q14.png",
+      "figures": [],
+      "raw_text": "14.\t\nA substance changes from a liquid into a solid without a change in temperature.\nWhat is true about the internal energy of the substance and the total intermolecular potential \nenergy of the substance when this phase change occurs?\nInternal energy of \nthe substance\nTotal intermolecular potential \nenergy of the substance\nA.\ndecrease\ndecrease\nB.\nno change\ndecrease\nC.\ndecrease\nno change\nD.\nno change\nno change\n"
+    },
+    {
+      "number": 15,
+      "page": 9,
+      "bbox": [
+        30.0,
+        464.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q15.png",
+      "figures": [],
+      "raw_text": "15.\t\nThe entropy of a system is S, and the number of possible microstates is Ω. What is the number of \npossible microstates for a system of entropy S\n2 ?\nA.\t\nΩ\n2\nB.\t\nΩ\n2\nC.\t\nΩ\nD.\t\nΩ2\n"
+    },
+    {
+      "number": 16,
+      "page": 10,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        245.4
+      ],
+      "crop": "q16.png",
+      "figures": [],
+      "raw_text": "16.\t\nThe Carnot efficiency of a heat engine is 0.4 when the cold reservoir temperature is Tc. The hot \nreservoir is held at a constant temperature. What is the Carnot efficiency when the cold reservoir \ntemperature is Tc\n2 ?\nA.\t\n0.2\nB.\t\n0.3\nC.\t\n0.7\nD.\t\n0.8\n"
+    },
+    {
+      "number": 17,
+      "page": 10,
+      "bbox": [
+        30.0,
+        240.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q17.png",
+      "figures": [
+        {
+          "file": "q17-fig1.png",
+          "bbox": [
+            200.3,
+            288.5,
+            393.9,
+            375.4
+          ]
+        }
+      ],
+      "raw_text": "17.\t\nIn the circuit shown, the cell has negligible internal resistance.\nR\n3R\nI3\nI1\nI2\nWhich equation is correct?\nA.\t\nI1 = 4(I2 + I3)\nB.\t\nI1 = 4I2 \nC.\t\nI3 = 4I2 \nD.\t\nI\nI\n3\n1\n4\n3\n=\n"
+    },
+    {
+      "number": 18,
+      "page": 11,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q18.png",
+      "figures": [
+        {
+          "file": "q18-fig1.png",
+          "bbox": [
+            191.9,
+            128.5,
+            397.9,
+            332.1
+          ]
+        }
+      ],
+      "raw_text": "18.\t\nAn object undergoes simple harmonic motion with frequency f. The graph shows the variation of its \nacceleration with displacement.\n0\n2\n−2\n−0.2\n0.2\n−4\n4\ndisplacement / m\nacceleration / m s−2\nWhat is the value of f 2 in s−2?\nA.\t\n5\n2\nπ\nB.\t\n5\nπ\nC.\t\n100\n2\nπ\nD.\t\n100\nπ\n"
+    },
+    {
+      "number": 19,
+      "page": 12,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        339.7
+      ],
+      "crop": "q19.png",
+      "figures": [],
+      "raw_text": "19.\t\nA mass oscillating vertically on a spring undergoes simple harmonic motion with amplitude X, total \nenergy E and maximum speed vmax.\nWhat is correct about the elastic potential energy EH and speed v when the displacement is X\n2 ?\nA.\nE\nE\nH < 2\nv\nvmax\n>\n2\nB.\nE\nE\nH < 2\nv\nvmax\n<\n2\nC.\nE\nE\nH > 2\nv\nvmax\n>\n2\nD.\nE\nE\nH > 2\nv\nvmax\n<\n2\n"
+    },
+    {
+      "number": 20,
+      "page": 12,
+      "bbox": [
+        30.0,
+        334.7,
+        565.3,
+        602.1
+      ],
+      "crop": "q20.png",
+      "figures": [],
+      "raw_text": "20.\t\nA sound wave in air is directed towards a water boundary, and part of it is refracted.\nThree statements are made about the refracted wave compared to the incident wave.\nI.\t\nThe wavelength is different.\nII.\t\nThe amplitude is different.\nIII.\t\nThe frequency is different.\nWhich of the statements are correct? \nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 21,
+      "page": 12,
+      "bbox": [
+        30.0,
+        597.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q21.png",
+      "figures": [],
+      "raw_text": "21.\t\nThe critical angle for light passing from a medium into air is 30°. \nWhat is the approximate value for the speed of light in the medium?\nA.\t\n0.5 × 108 m s−1\nB.\t\n1.5 × 108 m s−1\nC.\t\n2.0 × 108 m s−1\nD.\t\n2.6 × 108 m s−1\n"
+    },
+    {
+      "number": 22,
+      "page": 13,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        495.2
+      ],
+      "crop": "q22.png",
+      "figures": [],
+      "raw_text": "22.\t\nIn a double-slit experiment using coherent light of wavelength λ, the central bright fringe is \nobserved on a screen at point P. A point of destructive interference occurs at point Q. Only one \npoint of constructive interference is observed between P and Q.\ndiagram not to scale\ndouble slit\nscreen\nQ\nP\nWhat is the path difference at Q?\nA.\t\nλ\n2\nB.\t\nλ \nC.\t\n3\n2\nλ\nD.\t\n2 λ\n"
+    },
+    {
+      "number": 23,
+      "page": 13,
+      "bbox": [
+        30.0,
+        490.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q23.png",
+      "figures": [],
+      "raw_text": "23.\t\nMonochromatic coherent light is directed normally at a diffraction grating with N slits per unit length. \nNine maxima in intensity are produced on a screen far away.\nWhat change will occur to the angle between successive maxima and the number of observable \nmaxima when the number of slits per unit length is 2N ?\nAngle between  \nsuccessive maxima\nNumber of  \nobservable maxima\nA.\nincrease\ndecrease\nB.\nincrease\nincrease\nC.\ndecrease\ndecrease\nD.\ndecrease\nincrease\n"
+    },
+    {
+      "number": 24,
+      "page": 14,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        225.2
+      ],
+      "crop": "q24.png",
+      "figures": [],
+      "raw_text": "24.\t\nA string that is fixed at both ends oscillates in the second harmonic with frequency 100 Hz.  \nWhat other harmonic frequencies, in Hz, can this string oscillate at? \nA.\t\n25 and 50\nB.\t\n25 and 75\nC.\t\n50 and 150\nD.\t\n75 and 150\n"
+    },
+    {
+      "number": 25,
+      "page": 14,
+      "bbox": [
+        30.0,
+        220.2,
+        565.3,
+        579.7
+      ],
+      "crop": "q25.png",
+      "figures": [
+        {
+          "file": "q25-fig1.png",
+          "bbox": [
+            110.9,
+            440.0,
+            209.3,
+            550.5
+          ]
+        },
+        {
+          "file": "q25-fig2.png",
+          "bbox": [
+            366.0,
+            477.2,
+            464.4,
+            550.5
+          ]
+        }
+      ],
+      "raw_text": "25.\t\nA source moving with speed v away from a stationary observer emits light of wavelength λ. The \nwavelength received by the observer is λ + Δλ. The speed v is much less than the speed of light. \nWhich graph gives the variation of Δλ with v ?\nA.\nv\n0\nB.\nv\n0\nC.\nv\n0\nD.\nv\n0\n"
+    },
+    {
+      "number": 26,
+      "page": 14,
+      "bbox": [
+        30.0,
+        574.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q26.png",
+      "figures": [],
+      "raw_text": "26.\t\nWhich is a statement of one of Kepler’s laws of orbital motion?\nA.\t\nThe square of the planet’s orbital period is proportional to the cube of the length of the  \nsemi-major axis of its orbit.\nB.\t\nA line segment joining a planet and the Sun sweeps out equal arc lengths during equal \nintervals of time.\nC.\t\nA planet’s orbital period is proportional to the cube of the length of the semi-major axis of \nits orbit.\nD.\t\nThe orbit of a planet is an ellipse with the Sun positioned at the centre.\n"
+    },
+    {
+      "number": 27,
+      "page": 15,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        373.3
+      ],
+      "crop": "q27.png",
+      "figures": [],
+      "raw_text": "27.\t\nIsolated planets X and Y have masses MX and MY respectively and are separated by a distance R. \nA point P is located at a distance R\n3 from planet X, as shown. The gravitational field strength at P \nis zero.\nX\nY\nP\nR\nR\n3\nWhat is M\nM\nY\nX\n?\nA.\t\n2\nB.\t\n3\nC.\t\n4\nD.\t\n9\n"
+    },
+    {
+      "number": 28,
+      "page": 15,
+      "bbox": [
+        30.0,
+        368.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q28.png",
+      "figures": [],
+      "raw_text": "28.\t\nA point mass of 5 kg is placed at point P located on one of three gravitational equipotential lines, \neach separated by a distance of 100 km, as shown.\nP\n100 km\n100 km\n−5 MJ kg−1\n−3 MJ kg−1\n−1 MJ kg−1\nWhat is the initial acceleration of the point mass?\nA.\t\n4 m s−2 to the left\nB.\t\n4 m s−2 to the right\nC.\t\n20 m s−2 to the left\nD.\t\n20 m s−2 to the right\n"
+    },
+    {
+      "number": 29,
+      "page": 16,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        336.0
+      ],
+      "crop": "q29.png",
+      "figures": [
+        {
+          "file": "q29-fig1.png",
+          "bbox": [
+            103.2,
+            210.4,
+            197.8,
+            305.0
+          ]
+        },
+        {
+          "file": "q29-fig2.png",
+          "bbox": [
+            358.3,
+            210.4,
+            452.9,
+            305.0
+          ]
+        }
+      ],
+      "raw_text": "29.\t\nFour planets have masses M or 2M and radii R or 2R as shown. \nWhich planet has the largest escape speed?\nA.\nM, R\nB.\n2M, R\nC.\nM, 2R\nD.\n2M, 2R\n"
+    },
+    {
+      "number": 30,
+      "page": 16,
+      "bbox": [
+        30.0,
+        331.0,
+        565.3,
+        774.0
+      ],
+      "crop": "q30.png",
+      "figures": [],
+      "raw_text": "30.\t\nA positively charged rod is near a metal plate that is grounded as shown. \nmetal plate\ncharged rod\ngrounding wire\nThe grounding wire and then the rod are removed. What is correct about the overall charge on the \nplate before and after grounding is removed?\nCharge on plate before \ngrounding is removed\nCharge on plate after \ngrounding is removed\nA.\nneutral\nneutral\nB.\nneutral\nnegative\nC.\nnegative\nneutral\nD.\nnegative\nnegative\n"
+    },
+    {
+      "number": 31,
+      "page": 17,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        391.9
+      ],
+      "crop": "q31.png",
+      "figures": [],
+      "raw_text": "31.\t\nAn electron with speed v enters the region between two charged parallel plates midway between \nthe plates, as shown. The potential difference between the plates is V. \ne−\nWhat is the speed of the electron on impact with the plate?\nA.\t\nv\neV\nme\n2\n2\n+\nB.\t\nv\neV\nme\n2\n2\n2\n1 \u001e\n\u001d\n\u001c\n\u001b\n\u001a\n\u0019\nC.\t\nv\neV\nme\n2 +\nD.\t\nv\neV\nme\n2\n2\n1 \u001e\n\u001d\n\u001c\n\u001b\n\u001a\n\u0019 \n"
+    },
+    {
+      "number": 32,
+      "page": 17,
+      "bbox": [
+        30.0,
+        386.9,
+        565.3,
+        774.0
+      ],
+      "crop": "q32.png",
+      "figures": [],
+      "raw_text": "32.\t\nA positively charged particle is moving towards a current-carrying wire as shown.\ncurrent\nWhat is the direction of the magnetic force acting on the charged particle?\nA.\t\nTo the right\nB.\t\nTo the left\nC.\t\nInto the page\nD.\t\nOut of the page\n"
+    },
+    {
+      "number": 33,
+      "page": 18,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        302.0
+      ],
+      "crop": "q33.png",
+      "figures": [],
+      "raw_text": "33.\t\nThree statements are made about emission and absorption spectra.\nI.\t\nThey provide information on the chemical composition of substances.\nII.\t\nThey provide evidence for mass-energy equivalence.\nIII.\t\nThey arise from transitioning electrons between energy levels. \nWhich of the statements are correct?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 34,
+      "page": 18,
+      "bbox": [
+        30.0,
+        297.0,
+        565.3,
+        462.2
+      ],
+      "crop": "q34.png",
+      "figures": [],
+      "raw_text": "34.\t\nFor which of the following atoms would the Bohr model apply, if one electron was removed from \nthe atom?\nA.\t\n11\n22Na\nB.\t\n3\n5Li\nC.\t\n92\n235U\nD.\t\n2\n4He\n"
+    },
+    {
+      "number": 35,
+      "page": 18,
+      "bbox": [
+        30.0,
+        457.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q35.png",
+      "figures": [
+        {
+          "file": "q35-fig1.png",
+          "bbox": [
+            295.5,
+            527.7,
+            405.9,
+            612.3
+          ]
+        }
+      ],
+      "raw_text": "35.\t\nA photon scatters off an electron at an angle θ, as shown. The shift in the photon wavelength after \nscattering is \nh\nm c\ne\n2\n.\nelectron\nθ\nincident photon\nscattered\nphoton\n \nWhat is correct about the frequency of the photon after scattering and θ ?\nFrequency\nθ\nA.\nincreases\n30°\nB.\nincreases\n60°\nC.\ndecreases\n30°\nD.\ndecreases\n60°\n"
+    },
+    {
+      "number": 36,
+      "page": 19,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q36.png",
+      "figures": [
+        {
+          "file": "q36-fig1.png",
+          "bbox": [
+            170.9,
+            182.2,
+            276.2,
+            256.1
+          ]
+        },
+        {
+          "file": "q36-fig2.png",
+          "bbox": [
+            420.4,
+            182.2,
+            525.7,
+            256.1
+          ]
+        }
+      ],
+      "raw_text": "36.\t\nLight is incident on two different metal surfaces L and H. The minimum photon energy required to \nemit electrons from surface H is less than that from surface L. \nWhich graph shows the variation with light frequency f of the maximum kinetic energy Emax of \nphotoelectrons emitted from both surfaces?\nA.\nL\nH\nf\nEmax\n0\nB.\nL\nH\nf\nEmax\n0\nC.\nL\nH\nf\nEmax\n0\nD.\nL\nH\nf\nEmax\n0\n"
+    },
+    {
+      "number": 37,
+      "page": 20,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        550.6
+      ],
+      "crop": "q37.png",
+      "figures": [
+        {
+          "file": "q37-fig1.png",
+          "bbox": [
+            177.7,
+            97.0,
+            509.4,
+            346.6
+          ]
+        }
+      ],
+      "raw_text": "37.\t\nA graph of the variation with nucleon number A of the binding energy per nucleon is shown.\n0\n20\n40\n60\n80\n100 120 140 160 180 200 220 240\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\nnucleon number A\nbinding energy per\nnucleon / MeV\nWhat is the approximate total energy, in MeV, needed to completely separate the nucleons of a \n72\n180Hf  nucleus?\nA.\t\n580\nB.\t\n620\nC.\t\n1440\nD.\t\n2020\n"
+    },
+    {
+      "number": 38,
+      "page": 20,
+      "bbox": [
+        30.0,
+        545.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q38.png",
+      "figures": [],
+      "raw_text": "38.\t\nWhich two components of a nuclear power station are primarily responsible for ensuring that a \ncontrolled chain reaction is maintained?\nA.\t\nControl rods and heat exchangers\nB.\t\nModerators and shielding\nC.\t\nShielding and heat exchangers\nD.\t\nModerators and control rods\n"
+    },
+    {
+      "number": 39,
+      "page": 21,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        443.9
+      ],
+      "crop": "q39.png",
+      "figures": [
+        {
+          "file": "q39-fig1.png",
+          "bbox": [
+            205.7,
+            126.2,
+            487.5,
+            356.1
+          ]
+        }
+      ],
+      "raw_text": "39.\t\nThe Sun and positions of four stars A, B, C and D are plotted on the grid of a Hertzsprung–Russell \n(HR) diagram. Which star is a white dwarf? \n40 000\n20 000\n10 000\n5000\n2500\n10−4\n10−2\n1\n102\n104\nsurface temperature / K\nluminosity relative\nto the Sun\nB\nC\nSun\nD\nA\n"
+    },
+    {
+      "number": 40,
+      "page": 21,
+      "bbox": [
+        30.0,
+        438.9,
+        565.3,
+        774.0
+      ],
+      "crop": "q40.png",
+      "figures": [],
+      "raw_text": "40.\t\nA star is found to have a parallax angle of 0.25 arc-seconds. What is the distance to the star in \nlight years?\nA.\t\n4.0\nB.\t\n13\nC.\t\n6.0 × 1011\nD.\t\n38 × 1015\n\b\n"
+    }
+  ]
+}

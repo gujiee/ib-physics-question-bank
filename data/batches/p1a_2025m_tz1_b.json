@@ -1,0 +1,917 @@
+{
+  "questions": [
+    {
+      "id": "p1a-2025m-tz1-q21",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 21,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "双缝干涉条纹与衍射包络",
+      "syllabus": "4.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Light of wavelength $\\lambda$ is incident on two parallel slits of width $b$ that are separated by distance $d$.\n\nThe graph of intensity against diffraction angle is shown.\n\nWhat are $\\frac{\\lambda}{d}$ and $\\frac{\\lambda}{b}$?",
+      "figure": {
+        "src": "p1a-2025m-tz1-q21-full.png",
+        "alt": "题干与配图（原卷）：双缝干涉光强随衍射角变化曲线，横轴 diffraction angle/rad 从 −0.1 到 0.1，密集干涉极大受单缝衍射包络调制"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{\\lambda}{d}=0.1,\\ \\frac{\\lambda}{b}=0.1$",
+        "B": "$\\frac{\\lambda}{d}=0.1,\\ \\frac{\\lambda}{b}=0.01$",
+        "C": "$\\frac{\\lambda}{d}=0.01,\\ \\frac{\\lambda}{b}=0.1$",
+        "D": "$\\frac{\\lambda}{d}=0.01,\\ \\frac{\\lambda}{b}=0.01$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "双缝干涉极大的角位置满足 $\\sin\\theta=\\frac{n\\lambda}{d}$，相邻极大角间隔约为 $\\frac{\\lambda}{d}$；由图中相邻峰间隔约 $0.01\\,\\mathrm{rad}$ 得 $\\frac{\\lambda}{d}\\approx0.01$。单缝衍射包络的极小满足 $\\sin\\theta=\\frac{m\\lambda}{b}$，包络在约 $\\pm0.1\\,\\mathrm{rad}$ 处第一次降为零，故 $\\frac{\\lambda}{b}\\approx0.1$。两者分别控制密集干涉条纹与宽衍射包络，故正确项为 C。",
+      "covers": [
+        "superposition-interference",
+        "diffraction-grating"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "superposition-interference",
+          "why": "把整个衍射包络的角宽度 0.1 rad 当成相邻干涉极大的间距，从而写出 $\\lambda/d=0.1$；实际上相邻峰间距只有约 0.01 rad。"
+        },
+        "B": {
+          "gap": "diffraction-grating",
+          "why": "把干涉与衍射的控制量对调：$\\lambda/d$ 控制密集干涉条纹（应约 0.01），$\\lambda/b$ 控制宽衍射包络（应约 0.1）。"
+        },
+        "D": {
+          "gap": "diffraction-grating",
+          "why": "正确读出 $\\lambda/d\\approx0.01$，但漏判衍射包络零点约在 $\\pm0.1\\,\\mathrm{rad}$，把 $\\lambda/b$ 也写成 0.01（相当于把单缝极小条件中的 $\\lambda/b$ 写反或误当成 $b/\\lambda$）。"
+        }
+      },
+      "review_note": "自动裁图 q21-fig1.png 切掉了纵轴标题 intensity 和横轴标题 diffraction angle / rad，因此改用整题截图作为 figure。图像判读：相邻干涉极大间距约 0.01 rad，衍射包络在 ±0.1 rad 处为零，故 $\\lambda/d=0.01$、$\\lambda/b=0.1$，与官方 key C 一致。"
+    },
+    {
+      "id": "p1a-2025m-tz1-q22",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 22,
+        "page": 15,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "一端闭管驻波的谐波波长",
+      "syllabus": "4.5",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A pipe of length $L$ is closed at one end.\n\nWhat is the wavelength of the fifth-harmonic standing wave in this pipe?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{8L}{5}$",
+        "B": "$\\frac{5L}{4}$",
+        "C": "$\\frac{4L}{5}$",
+        "D": "$\\frac{5L}{8}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "一端闭管的闭端为波节、开口端为波腹，基频对应 $L=\\frac{\\lambda_1}{4}$，允许的谐波为第 1、3、5… 次，第 $n$ 次谐波满足 $L=\\frac{n\\lambda}{4}$。第五谐波取 $n=5$：$L=\\frac{5\\lambda}{4}$，故 $\\lambda=\\frac{4L}{5}$，选 C。",
+      "covers": [
+        "standing-waves"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "standing-waves",
+          "why": "把闭管第五谐波误当成 $L=\\frac{5\\lambda}{8}$（把闭管的波节—波腹间距关系当成 5 个半波长类结构），得 $\\lambda=\\frac{8L}{5}$。"
+        },
+        "B": {
+          "gap": "standing-waves",
+          "why": "把 5 个半波长塞进管长（$L=\\frac{5\\lambda}{2}$，即当成两端开口或两端固定的第 5 谐波），得 $\\lambda=\\frac{5L}{4}$；闭管应为 5 个四分之一波长。"
+        },
+        "D": {
+          "gap": "standing-waves",
+          "why": "把谐波序号与波长关系写成 $\\lambda=\\frac{5L}{8}$（相当于用 $L=\\frac{5\\lambda}{8}$ 之外的半波长/四分之一波长关系），没有用 $L=\\frac{5\\lambda}{4}$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q23",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 23,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "光栅极大级次与条纹总数",
+      "syllabus": "4.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Light of wavelength $5.8\\times10^{-7}\\,\\mathrm{m}$ is normally incident on a diffraction grating that has $400\\,000$ lines $\\mathrm{m}^{-1}$.\n\nHow many maxima can be observed with this diffraction grating?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "8",
+        "D": "9"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "光栅常量 $d=\\frac{1}{400\\,000}=2.5\\times10^{-6}\\,\\mathrm{m}$。由 $d\\sin\\theta=n\\lambda$ 及 $|\\sin\\theta|\\le1$ 得 $|n|\\le\\frac{d}{\\lambda}=\\frac{2.5\\times10^{-6}}{5.8\\times10^{-7}}\\approx4.3$，故 $n=0,\\pm1,\\pm2,\\pm3,\\pm4$，共 $1+2\\times4=9$ 条极大，选 D。",
+      "covers": [
+        "diffraction-grating"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "diffraction-grating",
+          "why": "只数了正级次 $n=1,2,3,4$ 共 4 条，漏掉中央零级 $n=0$ 和全部负级次 $n=-1,\\dots,-4$。"
+        },
+        "B": {
+          "gap": "diffraction-grating",
+          "why": "只数 $n=0,1,2,3,4$ 共 5 条，忘记光栅两侧会对称出现负级次。"
+        },
+        "C": {
+          "gap": "diffraction-grating",
+          "why": "由 $d/\\lambda\\approx4.3$ 取了 $\\pm1$ 到 $\\pm4$ 共 8 条，却漏掉中央 $n=0$ 的零级极大。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q24",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 24,
+        "page": 16,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "星球表面引力场强比较",
+      "syllabus": "6.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A planet P has a diameter one-third that of the Earth. The mass of Earth is 18 times that of P.\n\nThe gravitational field strength at the surface of the Earth is $g$.\n\nWhat is the gravitational field strength at the surface of P?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{g}{6}$",
+        "B": "$\\frac{g}{2}$",
+        "C": "$2g$",
+        "D": "$6g$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "表面引力场强 $g=\\frac{GM}{R^2}\\propto\\frac{M}{R^2}$。行星 P 的半径 $R_P=\\frac{R_E}{3}$，质量 $M_P=\\frac{M_E}{18}$，故 $g_P=g\\times\\frac{1/18}{(1/3)^2}=g\\times\\frac{1/18}{1/9}=\\frac{g}{2}$，选 B。",
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "gravitational-field",
+          "why": "把 $g\\propto M/R$ 线性处理（或只把 $1/18$ 与半径比 $1/3$ 各用一次方），得 $g/6$，忘记场强与半径的平方反比。"
+        },
+        "C": {
+          "gap": "gravitational-field",
+          "why": "把质量比用反（误取 $M_P=18M_E$）再除以 $(1/3)^2$，得 $18/9=2g$；正确是 $M_P=M_E/18$，结果应为 $g/2$。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "既把质量比用反（乘 18）又忽略半径的平方（只除以 3），得 $18/3=6g$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q25",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 25,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "地表外引力势随距离的变化图",
+      "syllabus": "6.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Which graph shows the variation of gravitational potential $V$ with distance $d$ from the surface of the Earth?\n\n$R$ is the radius of the Earth.",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "p1a-2025m-tz1-q25-options.png",
+        "alt": "选项图（A–D）：四个引力势 V 随距地表距离 d 变化的网格图；横轴均标 R、2R、3R、4R，A、B 的纵轴顶端为 0、底端为 V（负值区），C、D 的纵轴顶端为 V、底端为 0（正值区）"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "引力势 $V=-\\frac{GM}{r}=-\\frac{GM}{R+d}$，为负值：在地表 $d=0$ 时 $V=-\\frac{GM}{R}$ 最负，随 $d$ 增大单调增大（越来越接近 0）并渐近于 0；其斜率大小 $\\frac{GM}{(R+d)^2}$ 随 $d$ 增大而减小，故曲线向上凸。图 A 从纵轴底端（最负）出发，按 $-GM/R,-GM/2R,-GM/3R,-GM/4R$ 的规律上凸地趋近 0，符合；C、D 从正值出发递减，是场强或其他幂次的形状；B 起始上升过快，也不符合 $1/r$。故选 A。",
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "gravitational-field",
+          "why": "知道 $V<0$ 且趋近 0，但把曲线画得在 $d$ 较小时上升过快（相当于用 $V\\propto-1/r^2$ 或指数式衰减代替 $1/r$），在 $2R,3R,4R$ 处的高度与 $-GM/2R,-GM/3R,-GM/4R$ 不符。"
+        },
+        "C": {
+          "gap": "gravitational-field",
+          "why": "把引力势当成正值且随距离递减，与引力场强 $g\\propto1/r^2$ 的曲线（正值、单调减小）混淆；实际 $V$ 为负、随 $d$ 增大而增大。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "同样取正值、从顶端向下递减；且下降更陡，接近 $(R/r)^4$ 的形状，既符号错又把幂次弄错。"
+        }
+      },
+      "review_note": "选项 A–D 均为图像，options_image 采用整题截图。原图横轴刻度 R、2R、3R、4R 从纵轴处开始标注（左端点相当于 $r=R$，而题干说 $d$ 是距地表的距离），图与文字略有出入；按曲线形状（负值、上凸、趋近 0，各刻度处高度约为 $-GM/R,-GM/2R,-GM/3R,-GM/4R$）并结合官方 key，应选 A。"
+    },
+    {
+      "id": "p1a-2025m-tz1-q26",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 26,
+        "page": 17,
+        "marks": 1
+      },
+      "topic": "measurement",
+      "subtopic": "真空介电常数与磁导率乘积量纲",
+      "syllabus": "1.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The unit of $\\mu_0 \\times \\varepsilon_0$ expressed in fundamental SI units is...",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\mathrm{m^{-2}\\,s^{2}}$",
+        "B": "$\\mathrm{T\\,C\\,N^{-1}\\,m^{-1}\\,s}$",
+        "C": "$\\mathrm{m^{2}\\,s^{-2}}$",
+        "D": "$\\mathrm{T\\,C^{2}\\,A^{-1}\\,N^{-1}\\,m^{-1}}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "由电磁波速 $c=\\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$ 得 $\\mu_0\\varepsilon_0=\\frac{1}{c^2}$，而 $c$ 的单位是 $\\mathrm{m\\,s^{-1}}$，故 $\\mu_0\\varepsilon_0$ 的单位为 $\\mathrm{m^{-2}\\,s^{2}}$，选 A。B 的组合虽可约化为 $\\mathrm{s^2\\,m^{-2}}$，但含 T、C、N 等导出单位，不是基本 SI 单位；C 是 $c^2$ 的单位（乘积的倒数）；D 约分后只剩 $\\mathrm{s^2}$，量纲不对。",
+      "covers": [
+        "units-si"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "units-si",
+          "why": "只做量纲等价检验，看到 $\\mathrm{T\\,C\\,N^{-1}\\,m^{-1}\\,s}$ 可化为 $\\mathrm{s^2m^{-2}}$ 就选它，忽略了题目要求用基本 SI 单位（T、C、N 都是导出单位）。"
+        },
+        "C": {
+          "gap": "units-si",
+          "why": "把 $\\mu_0\\varepsilon_0$ 与 $c^2$ 混淆：由 $c^2=1/(\\mu_0\\varepsilon_0)$ 误写成 $\\mu_0\\varepsilon_0=c^2$，得到 $\\mathrm{m^2\\,s^{-2}}$，正好是正确答案的倒数。"
+        },
+        "D": {
+          "gap": "units-si",
+          "why": "把 T、C、A、N 等导出单位随意组合，约分后实为 $\\mathrm{s^2}$（漏掉 $\\mathrm{m^{-2}}$），既不是基本 SI 单位，量纲也不等于 $1/c^2$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q27",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 27,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "平行板间匀强电场与电势差",
+      "syllabus": "5.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Two parallel conducting plates are separated by $5.0\\,\\mathrm{cm}$. The variation of electric potential with distance between the plates is shown.\n\nWhat is the magnitude of the electric field strength between the plates?",
+      "figure": {
+        "src": "p1a-2025m-tz1-q27-full.png",
+        "alt": "题干与配图（原卷）：电势随两板间距离线性下降的图，纵轴 electric potential/kV 从 0 到 20，横轴 distance/cm 从 0 到 5.0，直线由 (0, 20 kV) 降至 (5.0 cm, 0)"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$4.0\\,\\mathrm{N\\,C^{-1}}$",
+        "B": "$1.0\\times10^{3}\\,\\mathrm{N\\,C^{-1}}$",
+        "C": "$1.0\\times10^{5}\\,\\mathrm{N\\,C^{-1}}$",
+        "D": "$4.0\\times10^{5}\\,\\mathrm{N\\,C^{-1}}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "平行板间为匀强电场，$E=\\frac{\\Delta V}{\\Delta d}$；由图线斜率得 $\\Delta V=20\\,\\mathrm{kV}=2.0\\times10^{4}\\,\\mathrm{V}$，$\\Delta d=5.0\\,\\mathrm{cm}=0.050\\,\\mathrm{m}$，故 $E=\\frac{2.0\\times10^{4}}{0.050}=4.0\\times10^{5}\\,\\mathrm{V\\,m^{-1}}=4.0\\times10^{5}\\,\\mathrm{N\\,C^{-1}}$，选 D。",
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "直接算 $20/5.0=4.0$ 就选 4.0 N/C，没有把 20 kV 换成 $2.0\\times10^{4}$ V、5.0 cm 换成 0.050 m，数量级小了 $10^{5}$。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "把 $E=\\frac{V}{d}$ 误写成 $E=V\\times d$：$2.0\\times10^{4}\\times0.050=1.0\\times10^{3}$，公式形式错导致单位也不是 V/m。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "单位换算错误（如把 5.0 cm 当成 0.20 m 或把 20 kV 当成 20 V 后错配量级），得到 $1.0\\times10^{5}$，比正确值小 10 倍；应为 $2.0\\times10^{4}/0.050$。"
+        }
+      },
+      "review_note": "自动裁图 q27-fig1.png 切掉了纵轴标题中的“electric potential”和横轴右侧的“5.0”等标签，因此改用整题截图作为 figure。"
+    },
+    {
+      "id": "p1a-2025m-tz1-q28",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 28,
+        "page": 18,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "磁场中通电导线受力与电流",
+      "syllabus": "5.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Charge is moving in a wire that is at right angles to a uniform magnetic field.\n\nThe length of the wire is $0.32\\,\\mathrm{m}$.\n\nWhen the current in the wire is increased by $5.0\\,\\mathrm{A}$, the force acting on the wire increases by $4.0\\,\\mathrm{mN}$.\n\nWhat is the strength of the magnetic field?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$2.5\\,\\mathrm{mT}$",
+        "B": "$25\\,\\mathrm{mT}$",
+        "C": "$40\\,\\mathrm{T}$",
+        "D": "$40\\,\\mathrm{kT}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "通电导线在垂直磁场中受力 $F=BIL\\sin90^\\circ=BIL$。磁场 $B$ 与导线长度 $L$ 不变，电流增加 $\\Delta I$ 时力的增量 $\\Delta F=BL\\Delta I$，故 $B=\\frac{\\Delta F}{L\\Delta I}=\\frac{4.0\\times10^{-3}}{0.32\\times5.0}=2.5\\times10^{-3}\\,\\mathrm{T}=2.5\\,\\mathrm{mT}$，选 A。",
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "units-si",
+          "why": "数量级大了 10 倍：把 0.32 m 当成 0.032 m（或把 4.0 mN 当成 $4.0\\times10^{-2}$ N）代入，得 $0.025\\,\\mathrm{T}=25\\,\\mathrm{mT}$。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "把 $F=BIL$ 变形倒置成 $B=\\frac{IL}{F}$ 并把 4.0 mN 误作 $4.0\\times10^{-2}$ N：$\\frac{1.6}{0.04}=40\\,\\mathrm{T}$，公式与单位前缀都错。"
+        },
+        "D": {
+          "gap": "units-si",
+          "why": "沿用选 C 的错误表达式得到“40”后，又把单位 T 错写成 kT（多差 $10^{3}$），属公式倒置加前缀换算混乱。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q29",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 29,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "磁场中圆形载流线圈的受力趋势",
+      "syllabus": "5.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Negative charge carriers travel counter-clockwise in a circular coil that lies in the plane of the page.\n\nThe coil is in a uniform magnetic field directed into the page.\n\nWhat is the magnetic effect on the coil?",
+      "figure": {
+        "src": "p1a-2025m-tz1-q29-full.png",
+        "alt": "题干与配图（原卷）：纸面内的圆形线圈置于垂直纸面向里的匀强磁场中，磁场用 × 表示，旁标 coil"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "The coil will rotate clockwise in the plane of the paper.",
+        "B": "The coil will rotate counter-clockwise in the plane of the paper.",
+        "C": "The diameter of the coil will tend to increase.",
+        "D": "The diameter of the coil will tend to decrease."
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "负电荷载流子逆时针运动，等效常规电流为顺时针。磁场垂直纸面向里，由 $\\vec F=I\\vec L\\times\\vec B$：线圈顶部电流向右，$\\hat x\\times(-\\hat z)=+\\hat y$ 即受力向上（向外）；底部电流向左，受力向下（向外），各段受力都沿半径向外，故线圈有扩张趋势、直径增大，选 C。均匀磁场中线圈磁矩垂直纸面向里、与 $\\vec B$ 同向，不受使其在纸面内转动的磁力矩。",
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "把负电荷载流子逆时针运动误当成逆时针电流，又误以为磁场会给线圈一个纸面内的磁力矩使其顺时针转动；实际电流为顺时针，磁矩与 $\\vec B$ 同向，平面内转矩为零，磁力沿径向向外。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "忘记负电荷的运动方向与常规电流方向相反，并把均匀磁场对环形电流的作用当成使其逆时针旋转；磁矩与 $\\vec B$ 平行时力矩为零，不会整体转动。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "电流方向判对（顺时针），但把 $\\vec F=I\\vec L\\times\\vec B$ 的叉乘方向判反（左右手用错或叉乘顺序颠倒），得到径向向内、直径减小；正确方向为径向向外。"
+        }
+      },
+      "review_note": "自动裁图 q29-fig1.png 只保留了线圈及其内部/附近的两排 ×，原图上、下两排磁场符号被裁掉，图不完整，因此改用整题截图作为 figure。"
+    },
+    {
+      "id": "p1a-2025m-tz1-q30",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 30,
+        "page": 19,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "电荷量子化与密立根油滴实验",
+      "syllabus": "5.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Who was the first scientist to show that electric charge is quantized?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Coulomb",
+        "B": "Millikan",
+        "C": "Planck",
+        "D": "Rutherford"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "密立根油滴实验测量带电油滴的电荷，发现其总是元电荷 $e$ 的整数倍，首次用实验表明电荷是量子化的，故选 B。库仑研究点电荷间的相互作用（库仑定律），普朗克提出能量量子化假说，卢瑟福由 α 粒子散射提出原子核式结构，均不是电荷量子化的发现者。",
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "把库仑（库仑定律、点电荷相互作用）与电荷量子化的实验证据混淆；库仑定律只给出电荷间力与电量乘积成正比，并未显示电荷的分立性。"
+        },
+        "C": {
+          "gap": "energy-levels",
+          "why": "把普朗克的能量量子化假说（$E=hf$，黑体辐射/能量子）与电荷量子化混淆；普朗克研究的是能量而非电荷，且早于密立根的油滴实验。"
+        },
+        "D": {
+          "gap": "particles",
+          "why": "把卢瑟福的 α 粒子散射与原子核式结构模型当作电荷量子化的证据；该实验讨论的是原子内正电荷与质量的分布，不是电荷的分立值。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q31",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 31,
+        "page": 20,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "旋转线圈电动势幅值与周期",
+      "syllabus": "11.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A coil of wire rotates at a constant angular speed $\\omega$ in a uniform magnetic field.\n\nThe variation with time of the emf in the coil is shown.\n\nThe angular speed is changed to $\\frac{3\\omega}{4}$.\n\nWhat is the amplitude of the emf and the time period for the variation of the emf in the coil after the change?",
+      "figure": {
+        "src": "p1a-2025m-tz1-q31-full.png",
+        "alt": "题干与配图（原卷）：线圈中电动势随时间变化的正弦图，纵轴 V/V 从 −10 到 10，横轴 time/ms 标到 4.0，幅值 10 V，相邻波峰间隔 0.8 ms"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Amplitude $13\\,\\mathrm{V}$, time period $0.60\\,\\mathrm{ms}$",
+        "B": "Amplitude $13\\,\\mathrm{V}$, time period $1.1\\,\\mathrm{ms}$",
+        "C": "Amplitude $7.5\\,\\mathrm{V}$, time period $0.60\\,\\mathrm{ms}$",
+        "D": "Amplitude $7.5\\,\\mathrm{V}$, time period $1.1\\,\\mathrm{ms}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "线圈在匀强磁场中匀速转动时 $\\varepsilon=NBA\\omega\\sin\\omega t$，电动势幅值 $\\varepsilon_0\\propto\\omega$，周期 $T=\\frac{2\\pi}{\\omega}\\propto\\frac{1}{\\omega}$。由图读出原幅值 10 V、相邻波峰间隔 $T=0.8\\,\\mathrm{ms}$；当 $\\omega'=\\frac{3\\omega}{4}$ 时，幅值 $10\\times\\frac{3}{4}=7.5\\,\\mathrm{V}$，周期 $0.8\\times\\frac{4}{3}\\approx1.1\\,\\mathrm{ms}$，选 D。",
+      "covers": [
+        "emf-internal-resistance"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "emf-internal-resistance",
+          "why": "把幅值与角速度的关系记反（用 $10\\times\\frac{4}{3}\\approx13$ V），又把周期按 $T\\propto\\omega$ 算成 $0.8\\times\\frac{3}{4}=0.60\\,\\mathrm{ms}$，两者都反了。"
+        },
+        "B": {
+          "gap": "emf-internal-resistance",
+          "why": "幅值关系弄反（$10\\times\\frac{4}{3}\\approx13$ V），周期倒是对的（$0.8\\times\\frac{4}{3}\\approx1.1\\,\\mathrm{ms}$）；幅值应与 $\\omega$ 成正比，应减小到 7.5 V。"
+        },
+        "C": {
+          "gap": "emf-internal-resistance",
+          "why": "幅值算对（7.5 V），但把周期与 $\\omega$ 的关系弄反：$0.8\\times\\frac{3}{4}=0.60\\,\\mathrm{ms}$；$T\\propto1/\\omega$，角速度减小周期应增大到约 1.1 ms。"
+        }
+      },
+      "review_note": "自动裁图 q31-fig1.png 切掉了纵轴标题“V/V”中的第一个 V 及左右少量边缘，因此改用整题截图作为 figure。"
+    },
+    {
+      "id": "p1a-2025m-tz1-q32",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 32,
+        "page": 20,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "离子核符号与质量数电荷数",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An ion X contains the following particles:\n\n• 53 protons\n• 89 neutrons\n• 54 electrons.\n\nWhat is the nuclear notation for X?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "${}^{142}_{53}\\mathrm{X}$",
+        "B": "${}^{89}_{53}\\mathrm{X}$",
+        "C": "${}^{143}_{54}\\mathrm{X}$",
+        "D": "${}^{107}_{54}\\mathrm{X}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "核符号 ${}^{A}_{Z}\\mathrm{X}$ 中，质量数 $A=$ 质子数 $+$ 中子数 $=53+89=142$，质子数即核电荷数 $Z=53$；54 个电子只说明该离子带一个单位负电荷，并不改变原子核的 $A$ 与 $Z$。故核符号为 ${}^{142}_{53}\\mathrm{X}$，选 A。",
+      "covers": [
+        "particles"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "particles",
+          "why": "把中子数 89 当成质量数 $A$（或把核素符号的上标当成中子数），忽略 $A=$ 质子数 $+$ 中子数。"
+        },
+        "C": {
+          "gap": "particles",
+          "why": "把电子数 54 当作质子数 $Z$，并把质量数误算成 $53+89+1=143$（多算一个电子），没有区分核内质子数与核外电子数。"
+        },
+        "D": {
+          "gap": "particles",
+          "why": "把质量数误算成质子数 $+$ 电子数 $=53+54=107$，并把电子数 54 当成质子数 $Z$；质量数只由质子和中子决定。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q33",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 33,
+        "page": 21,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "原子核密度与核子数的关系",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "What is the variation with nucleon number of the density of nuclei?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "p1a-2025m-tz1-q33-options.png",
+        "alt": "选项图（A–D）：核密度随核子数变化的四个图像；A 从 0 开始上凸上升，B 向上弯曲加速上升，C 为一条高于 0 的水平直线，D 先急剧上升带小波动后缓慢下降"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "实验表明核半径 $R\\approx R_0A^{1/3}$，核质量 $M\\approx Am_u$，故核密度 $\\rho=\\frac{M}{\\frac{4}{3}\\pi R^3}\\approx\\frac{3m_u}{4\\pi R_0^3}$ 与核子数 $A$ 无关，近似为常数（约 $2.3\\times10^{17}\\,\\mathrm{kg\\,m^{-3}}$），图像是一条水平直线，选 C。",
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "凭“核子越多质量越大”误认为核密度随核子数增大，或把 $R\\propto A^{1/3}$ 错记为 $\\rho\\propto A^{1/3}$ 之类，未推出 $\\rho\\propto A/A=$ 常数。"
+        },
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "把核体积与核子数的关系想错（如认为体积 $\\propto A^2$ 或密度 $\\propto A$），得出密度加速上升；实际 $R^3\\propto A$，质量与体积同比例增大。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "把比结合能随核子数变化的曲线（轻核上升、铁附近最大、重核缓慢下降）误当成核密度曲线；核密度并不随 $A$ 这样变化。"
+        }
+      },
+      "review_note": "四个选项均为图像；自动裁图 q33-fig1–3 只裁出 A–C，D 图缺失，故 options_image 采用整题截图 p1a-2025m-tz1-q33-options.png。"
+    },
+    {
+      "id": "p1a-2025m-tz1-q34",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 34,
+        "page": 21,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "光电效应最大初动能与速度",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A photoelectron is emitted when a photon of energy $E$ is incident on a metal surface.\n\nThe work function of the surface is $\\Phi$.\n\nWhat is the maximum possible speed of the photoelectron as it leaves the surface?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\sqrt{\\frac{2(E-\\Phi)}{m_e}}$",
+        "B": "$\\sqrt{\\frac{E-\\Phi}{m_e}}$",
+        "C": "$\\sqrt{\\frac{E-\\Phi}{m_e h}}$",
+        "D": "$\\sqrt{\\frac{2(E-\\Phi)}{m_e h}}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "光电方程 $E=\\Phi+K_{\\max}$，最大初动能 $K_{\\max}=E-\\Phi$；又 $K_{\\max}=\\frac{1}{2}m_ev_{\\max}^2$，解得 $v_{\\max}=\\sqrt{\\frac{2(E-\\Phi)}{m_e}}$，选 A。",
+      "covers": [
+        "photoelectric-effect"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "photoelectric-effect",
+          "why": "由 $\\frac{1}{2}m_ev^2=E-\\Phi$ 解 $v$ 时漏掉因子 2，写成 $v=\\sqrt{(E-\\Phi)/m_e}$。"
+        },
+        "C": {
+          "gap": "photoelectric-effect",
+          "why": "在速度式中多除了普朗克常量 $h$（把 $E=hf$ 中的 $h$ 与动能公式混用），分子也漏了 2；$h$ 的单位 $\\mathrm{J\\,s}$ 无法消去，量纲不是 $\\mathrm{m\\,s^{-1}}$。"
+        },
+        "D": {
+          "gap": "photoelectric-effect",
+          "why": "虽保留了动能式中的因子 2，却多除了 $h$，量纲不是速度单位；$E$ 已是光子能量，无需再引入 $h$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q35",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 35,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "康普顿散射波长与频率关系",
+      "syllabus": "12.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "In a Compton scattering experiment a photon of wavelength $\\lambda_0$ and frequency $f_0$ interacts with an electron.\n\nAfter the interaction the wavelength and frequency of the photon are $\\lambda$ and $f$.\n\nWhat are $\\frac{\\lambda}{\\lambda_0}$ and $\\frac{\\lambda\\times f}{\\lambda_0\\times f_0}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{\\lambda}{\\lambda_0}$ greater than 1; $\\frac{\\lambda f}{\\lambda_0 f_0}$ equal to 1",
+        "B": "$\\frac{\\lambda}{\\lambda_0}$ greater than 1; $\\frac{\\lambda f}{\\lambda_0 f_0}$ less than 1",
+        "C": "$\\frac{\\lambda}{\\lambda_0}$ less than 1; $\\frac{\\lambda f}{\\lambda_0 f_0}$ equal to 1",
+        "D": "$\\frac{\\lambda}{\\lambda_0}$ less than 1; $\\frac{\\lambda f}{\\lambda_0 f_0}$ less than 1"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "康普顿散射中光子把一部分能量交给电子，散射后光子能量减小、频率降低（$f<f_0$），由 $c=\\lambda f$ 知波长变长（$\\lambda>\\lambda_0$），故 $\\frac{\\lambda}{\\lambda_0}>1$。同时对真空中的光子恒有 $\\lambda f=c=\\lambda_0f_0$，故 $\\frac{\\lambda f}{\\lambda_0f_0}=1$，选 A。",
+      "covers": [
+        "photoelectric-effect",
+        "particles"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "photoelectric-effect",
+          "why": "知道散射后波长变大，却把 $\\lambda f$ 的乘积也当成减小（把 $\\lambda$ 与 $f$ 都当成同向变化），忘记所有光子都有 $\\lambda f=c$。"
+        },
+        "C": {
+          "gap": "photoelectric-effect",
+          "why": "把康普顿散射的能量转移方向弄反，认为光子能量增大、频率升高、波长变短（$\\lambda<\\lambda_0$ 即 $\\lambda/\\lambda_0<1$），但第二列 $\\lambda f=c$ 的关系用对了。"
+        },
+        "D": {
+          "gap": "photoelectric-effect",
+          "why": "既把波长变化方向弄反（误以为 $\\lambda<\\lambda_0$），又误以为 $\\lambda f$ 乘积减小；康普顿散射中光子能量、频率减小而波长增大，且 $\\lambda f=c$ 不变。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q36",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 36,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "三种放射线在电磁场中的偏转",
+      "syllabus": "7.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Three products of radioactive decay are:\n\nI. alpha particles\nII. beta particles\nIII. gamma photons.\n\nWhich products can be deflected by both magnetic and electric fields?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "α 粒子是氦核（带 $+2e$），β 粒子是高速电子或正电子（带 $-e$ 或 $+e$），二者都带电，在电场中受电场力偏转、在磁场中受洛伦兹力偏转。γ 光子不带电，在电场和磁场中都不偏转。故只有 I 和 II，选 A。",
+      "covers": [
+        "radioactive-decay"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "radioactive-decay",
+          "why": "误以为 γ 射线也能被电场或磁场偏转（把 γ 当成带电粒子），或把 α 与 γ 的性质记混；γ 是中性光子，不受电磁力。"
+        },
+        "C": {
+          "gap": "radioactive-decay",
+          "why": "认为 α 粒子不带电（不知其为带 $+2e$ 的氦核），又错误地认为 γ 能偏转；实际 α、β 都带电，γ 不带电。"
+        },
+        "D": {
+          "gap": "radioactive-decay",
+          "why": "把三种射线都当成带电粒子，误以为 γ 也受电场、磁场作用；γ 光子不带电，不会偏转。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q37",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 37,
+        "page": 22,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "衰变系列与同位素条件",
+      "syllabus": "7.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A nucleus of nuclide X decays.\n\nWhich series of emissions will produce an isotope of X?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "One $\\alpha$ and two $\\beta^{-}$",
+        "B": "One $\\alpha$ and two $\\beta^{+}$",
+        "C": "Two $\\alpha$ and two $\\beta^{-}$",
+        "D": "Two $\\alpha$ and two $\\beta^{+}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "同位素要求质子数 $Z$ 不变而质量数 $A$ 改变。α 衰变使 $A\\to A-4$、$Z\\to Z-2$；$\\beta^{-}$ 衰变使 $A$ 不变、$Z\\to Z+1$；$\\beta^{+}$ 衰变使 $A$ 不变、$Z\\to Z-1$。一个 α 加两个 $\\beta^{-}$：$A\\to A-4$，$Z\\to Z-2+2=Z$，符合同位素条件，选 A。",
+      "covers": [
+        "radioactive-decay"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "radioactive-decay",
+          "why": "误以为 $\\beta^{+}$ 与 $\\beta^{-}$ 一样使 $Z$ 增加 1（或不知 $\\beta^{+}$ 使 $Z$ 减 1）：一个 α 加两个 $\\beta^{+}$ 后净 $Z\\to Z-4$，不是同位素。"
+        },
+        "C": {
+          "gap": "radioactive-decay",
+          "why": "只注意到两个 $\\beta^{-}$ 的 $Z+2$ 与一个 α 的 $Z-2$ 可抵消，却忽略了两个 α 共使 $Z$ 减 4，净结果 $Z\\to Z-2$、$A\\to A-8$，不是同位素。"
+        },
+        "D": {
+          "gap": "radioactive-decay",
+          "why": "错把两个 $\\beta^{+}$ 的电荷变化当成能抵消两个 α 的 $Z-4$：实际 $\\beta^{+}$ 每个使 $Z-1$，两个 α 加两个 $\\beta^{+}$ 净 $Z\\to Z-6$，不是同位素。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q38",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 38,
+        "page": 23,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "核反应堆慢化剂材料的选择",
+      "syllabus": "7.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "A suitable material for use as a moderator in a nuclear reactor is...",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "cadmium.",
+        "B": "concrete.",
+        "C": "uranium-238.",
+        "D": "water."
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "慢化剂的作用是通过与裂变产生的快中子反复弹性碰撞使其减速，因此需由轻核组成且吸收中子少；水含氢核，氢核质量与中子接近，减速效率高，是常用慢化剂，选 D。镉吸收中子能力很强，用作控制棒；混凝土主要作屏蔽；铀-238 是重核，不适合做慢化剂。",
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "把慢化剂与中子吸收材料（控制棒）混淆：镉对热中子吸收截面很大，用来吸收中子而非慢化中子。"
+        },
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "把慢化剂与屏蔽层混淆：混凝土主要用来屏蔽中子和 γ 辐射，其中重核较多，不能让快中子有效减速。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "把核燃料/可转换材料当成慢化剂：铀-238 是重核，与中子碰撞几乎不损失能量，不能起慢化作用（它可吸收快中子生成钚-239）。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q39",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 39,
+        "page": 23,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "核反应堆临界稳定的中子平衡",
+      "syllabus": "7.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "In a simple model of a nuclear reactor, four neutrons are emitted per fission on average.\n\nThe average number of neutrons absorbed by the control rods is $N_c$ per fission.\n\nThe average number of neutrons that are lost through the walls of the reactor is $N_1$ per fission.\n\nAny remaining neutrons induce further fissions.\n\nWhat are possible values for $N_c$ and $N_1$ for the reactor to maintain a steady reaction?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$N_c=1,\\ N_1=1$",
+        "B": "$N_c=1,\\ N_1=3$",
+        "C": "$N_c=2,\\ N_1=1$",
+        "D": "$N_c=2,\\ N_1=2$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "每次裂变平均产生 4 个中子，其中 $N_c$ 个被控制棒吸收、$N_1$ 个从器壁泄漏，剩下 $4-N_c-N_1$ 个中子引发下一次裂变。稳态（临界）要求每次裂变恰好有 1 个中子引发下一次裂变，即 $4-N_c-N_1=1$，$N_c+N_1=3$。选项 C 的 $2+1=3$ 满足；A 剩 2 个（超临界），B、D 均剩 0 个（次临界）。",
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "nuclear-energy",
+          "why": "把稳态条件误当成“剩余中子数大于 0 即可”或漏掉“恰好 1 个”：$4-1-1=2$，每次裂变后中子数翻倍，属超临界而非稳态。"
+        },
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "把稳态条件写成 $N_c+N_1=4$（或把 $4-N_c-N_1$ 算成 0 仍接受）：$4-1-3=0$，没有中子引发下一次裂变，反应会熄灭（次临界）。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "以为吸收 2 个、泄漏 2 个正好把 4 个中子用完就是稳定：$4-2-2=0$，实际缺少继续裂变所需的那 1 个中子，属次临界。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025m-tz1-q40",
+      "source": {
+        "session": "p1a-2025m-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 40,
+        "page": 23,
+        "marks": 1
+      },
+      "topic": "astrophysics",
+      "subtopic": "周年视差与恒星距离计算",
+      "syllabus": "12.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "A star has a parallax angle of $1\\times10^{-2}$ arc-second at the orbit of the Earth.\n\nWhat is the distance from the Sun to the star?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "0.01 pc",
+        "B": "0.02 pc",
+        "C": "50 pc",
+        "D": "100 pc"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "秒差距的定义是视差角为 $1^{\\prime\\prime}$ 的恒星距离为 $1\\,\\mathrm{pc}$，故距离 $d(\\mathrm{pc})=\\frac{1}{p(\\mathrm{arcsec})}$。代入 $p=1\\times10^{-2}{}^{\\prime\\prime}$ 得 $d=\\frac{1}{1\\times10^{-2}}=100\\,\\mathrm{pc}$，选 D。",
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "astro-stars",
+          "why": "把视差角 $0.01^{\\prime\\prime}$ 的数值直接当成距离（pc），忘记取倒数；$d=1/p$ 应得 100 pc。"
+        },
+        "B": {
+          "gap": "astro-stars",
+          "why": "把 $0.01\\,\\mathrm{pc}$ 乘 2 得 0.02 pc，可能把周年视差角与地球轨道直径（长基线加倍）混淆；秒差距公式用的是地球轨道半径对应的视角，$d=1/p$。"
+        },
+        "C": {
+          "gap": "astro-stars",
+          "why": "把视差角误取为 $0.02^{\\prime\\prime}$（把角度/基线加倍）代入 $d=1/p$，得 $1/0.02=50\\,\\mathrm{pc}$；题给视差角就是 $1\\times10^{-2}{}^{\\prime\\prime}$。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [
+    25,
+    33
+  ],
+  "note": "Paper 1A (HL) 2025 May TZ1, q21–q40. Answers taken from official IB mark scheme (answer_source=official); independently checked, no conflicts. Figures: q21/q27/q29/q31 use full question screenshots because auto-crops were incomplete; q25/q33 are image-option questions using full question screenshots; see each review_note."
+}

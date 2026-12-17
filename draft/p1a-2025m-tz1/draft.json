@@ -1,0 +1,739 @@
+{
+  "source_pdf": "D:\\Education\\IB Studio\\Physic\\Test paper\\HL\\HL202505(1A)-TZ1.pdf",
+  "page_count": 23,
+  "zoom": 2.6,
+  "questions": [
+    {
+      "number": 1,
+      "page": 3,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        239.0
+      ],
+      "crop": "q01.png",
+      "figures": [],
+      "raw_text": "1.\t\nInstantaneous velocity is defined as...\nA.\t\ndisplacement\ntime taken\n.\nB.\t\nrate of change of position.\nC.\t\ndistance moved\ntime taken\n.\nD.\t\nrate of change of distance.\n"
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "bbox": [
+        30.0,
+        234.0,
+        565.3,
+        774.0
+      ],
+      "crop": "q02.png",
+      "figures": [
+        {
+          "file": "q02-fig1.png",
+          "bbox": [
+            205.5,
+            267.7,
+            411.8,
+            460.1
+          ]
+        }
+      ],
+      "raw_text": "2.\t\nThe variation with time t of the acceleration a of an object is shown. At t = 0 the object is at rest.\n2\n2\n4\n4\n6\n6\n8\n8\n10\n10\nt / s\na / m s−2\nWhat is the speed of the object when t = 8.0 s?\nA.\t\n1.0 m s-1\nB.\t\n32 m s-1 \nC.\t\n50 m s-1\nD.\t\n64 m s-1\n"
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        521.5
+      ],
+      "crop": "q03.png",
+      "figures": [
+        {
+          "file": "q03-fig1.png",
+          "bbox": [
+            227.6,
+            120.4,
+            347.4,
+            300.6
+          ]
+        }
+      ],
+      "raw_text": "3.\t\nA force acts on a cube of mass m that accelerates upwards along a vertical frictionless surface. \nThe magnitude of the force is F and it acts at q  to the vertical.\nθ\nF\ncube\nWhat is the magnitude of the acceleration of the cube?\nA.\t\nF\nmg\nm\ncos¢ 3\n.\n/\nB.\t\nF\nmg\nm\nsin¢ 3\n.\n/\nC.\t\nF\ng\nm\ncos¢ 3\n.\n/\nD.\t\nF\ng\nm\nsin¢ 3\n.\n/\n"
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "bbox": [
+        30.0,
+        516.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q04.png",
+      "figures": [],
+      "raw_text": "4.\t\nA sphere of density r and radius R rests on the bottom of a tank of water. The buoyancy force on \nthe sphere is F1.\nA sphere of density 2r  and radius R\n2 is at the bottom of the same tank. The buoyancy force on \nthe second sphere is F2.\nWhat is F\nF\n1\n2\n?\nA.\t\n2\nB.\t\n4 \nC.\t\n8 \nD.\t\n16 \n"
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        238.2
+      ],
+      "crop": "q05.png",
+      "figures": [],
+      "raw_text": "5.\t\nA satellite undergoes one circular orbit of the Earth every 24 hours.\nWhat is the angular velocity of the satellite?\nA.\t\n4.4 × 10-3 rad s-1\nB.\t\n1.7 × 10-3 rad s-1\nC.\t\n7.3 × 10-5 rad s-1\nD.\t\n1.2 × 10-5 rad s-1\n"
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "bbox": [
+        30.0,
+        233.2,
+        565.3,
+        408.7
+      ],
+      "crop": "q06.png",
+      "figures": [],
+      "raw_text": "6.\t\nAn object of mass 5.0 kg is initially at rest. An impulse of 2.0 N s acts on the object.\nWhat is the final kinetic energy of the object?\nA.\t\n0.40 J \nB.\t\n10 J \nC.\t\n20 J\nD.\t\n40 J\n"
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "bbox": [
+        30.0,
+        403.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q07.png",
+      "figures": [],
+      "raw_text": "7.\t\nA system of moment of inertia I rotates from rest about a given axis. The angular acceleration a of \nthe system is constant. \nWhat is the change in angular momentum when the system has made four complete rotations \nabout the given axis?\nA.\t\n2\n2\nI\n°Ü\nB.\t\n4I °Ü\nC.\t\n2\n2\nI\na\nD.\t\n4I a\n"
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        339.2
+      ],
+      "crop": "q08.png",
+      "figures": [],
+      "raw_text": "8.\t\nTwo small spheres each of mass 10 kg are 8.0 m apart and connected by a rod of negligible mass. \nThis system rotates about an axis halfway along the rod and at right angles to it.\n8.0 m\nWhat is the moment of inertia of the system? \nA.\t\n160 kg m2\nB.\t\n320 kg m2 \nC.\t\n640 kg m2\nD.\t\n1280 kg m2\n"
+    },
+    {
+      "number": 9,
+      "page": 6,
+      "bbox": [
+        30.0,
+        334.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q09.png",
+      "figures": [],
+      "raw_text": "9.\t\nObserver X sees a spacecraft moving in the positive  x-direction at a speed of 0.50c. \nObserver Y sees the same spacecraft moving in the negative  x-direction at a speed of 0.50c. \nWhat is the speed of Y in the frame of reference of X? \nA.\t\n0\nB.\t\n0.80c \nC.\t\nc\nD.\t\n1.3c\n"
+    },
+    {
+      "number": 10,
+      "page": 7,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        469.1
+      ],
+      "crop": "q10.png",
+      "figures": [
+        {
+          "file": "q10-fig1.png",
+          "bbox": [
+            220.1,
+            135.7,
+            356.0,
+            232.4
+          ]
+        }
+      ],
+      "raw_text": "10.\t\nA block of ice of mass M is at its melting point. \nA smaller mass m of water at a temperature of T °C is placed on the top surface of the ice and \nremains there.\nwater\nice\nThe specific latent heat of fusion of ice is L and the specific heat capacity of water is c.\nWhat mass of ice melts?\nA.\t\nmcT\nL\nB.\t\nmLT\nc\nC.\t\nMcT\nL\nD.\t\nMLT\nc\n"
+    },
+    {
+      "number": 11,
+      "page": 7,
+      "bbox": [
+        30.0,
+        464.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q11.png",
+      "figures": [],
+      "raw_text": "11.\t\nWhat is a primary cause of the enhanced greenhouse effect?\nA.\t\nMelting of ice at Earth’s poles\nB.\t\nIncreases in volcanic activity\nC.\t\nDeforestation of rainforests\nD.\t\nBurning of fossil fuels\n"
+    },
+    {
+      "number": 12,
+      "page": 8,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        309.5
+      ],
+      "crop": "q12.png",
+      "figures": [],
+      "raw_text": "12.\t\nAn ideal gas is held in a cylinder by a piston. The piston compresses the gas rapidly. \ngas\nThe average speed of the gas molecules increases because the gas molecules... \nA.\t\nhave a smaller volume available in which they can move.\nB.\t\nreceive thermal energy transferred from outside the cylinder.\nC.\t\nreceive energy from the piston as they collide with it.\nD.\t\nmake more collisions every second with each other.\n"
+    },
+    {
+      "number": 13,
+      "page": 8,
+      "bbox": [
+        30.0,
+        304.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q13.png",
+      "figures": [
+        {
+          "file": "q13-fig1.png",
+          "bbox": [
+            108.0,
+            343.8,
+            249.7,
+            455.2
+          ]
+        },
+        {
+          "file": "q13-fig2.png",
+          "bbox": [
+            363.1,
+            343.8,
+            504.8,
+            455.2
+          ]
+        },
+        {
+          "file": "q13-fig3.png",
+          "bbox": [
+            108.0,
+            507.3,
+            249.7,
+            618.7
+          ]
+        },
+        {
+          "file": "q13-fig4.png",
+          "bbox": [
+            363.1,
+            507.3,
+            504.8,
+            618.7
+          ]
+        }
+      ],
+      "raw_text": "13.\t\nWhich pressure–volume (P–V) diagram represents a Carnot cycle?\nA.\nP\nV\nB.\nP\nV\nC.\nP\nV\nD.\nP\nV\n"
+    },
+    {
+      "number": 14,
+      "page": 9,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q14.png",
+      "figures": [],
+      "raw_text": "14.\t\nThree combinations of resistors are shown. The resistors are identical.\nP\nQ\nR\nWhat is the total resistance of each combination of resistors in order of increasing resistance?\nA.\t\nP Q R\nB.\t\nQ P R\nC.\t\nP R Q\nD.\t\nQ R P\n"
+    },
+    {
+      "number": 15,
+      "page": 10,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        413.4
+      ],
+      "crop": "q15.png",
+      "figures": [
+        {
+          "file": "q15-fig1.png",
+          "bbox": [
+            172.5,
+            137.4,
+            414.2,
+            250.5
+          ]
+        }
+      ],
+      "raw_text": "15.\t\nA continuous belt of width 0.60 m travels at a constant speed of 2.5 m s-1. The belt has a uniform \ndistribution of charge of 5.0 mC m-2 on its surface. \nAs the belt passes a point all the charge is removed and is carried as a current in a wire.\nwire\n2.5 m s−1\n0.60 m\nbelt\n \nWhat is the current in the wire?\nA.\t\n1.2 mA \nB.\t\n7.5 mA \nC.\t\n19 mA \nD.\t\n21 mA \n"
+    },
+    {
+      "number": 16,
+      "page": 10,
+      "bbox": [
+        30.0,
+        408.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q16.png",
+      "figures": [],
+      "raw_text": "16.\t\nA cube of side 1.0 cm has a resistance between opposite sides of 50 W. \nThe material is reshaped into a block of length 4.0 cm and constant square cross-section. \n1.0 cm\n4.0 cm\nWhat is the resistance of the block between its square ends?\nA.\t\n3.1 W\nB.\t\n50 W\nC.\t\n800 W \nD.\t\n3200 W\n"
+    },
+    {
+      "number": 17,
+      "page": 11,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q17.png",
+      "figures": [
+        {
+          "file": "q17-fig1.png",
+          "bbox": [
+            228.5,
+            294.0,
+            366.8,
+            370.5
+          ]
+        }
+      ],
+      "raw_text": "17.\t\nA mass–spring system oscillates with time period T1  .\nAnother identical spring is connected in parallel with the first spring as shown. The mass \nis unchanged.\nThe time period of the oscillation for the two-spring system is T2 .\nWhat is T\nT\n2\n1\n?\nA.\t\n1\n2\nB.\t\n1\n2\nC.\t\n2\nD.\t\n 2\n"
+    },
+    {
+      "number": 18,
+      "page": 12,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q18.png",
+      "figures": [
+        {
+          "file": "q18-fig1.png",
+          "bbox": [
+            164.6,
+            112.1,
+            449.4,
+            253.4
+          ]
+        }
+      ],
+      "raw_text": "18.\t\nA wave is travelling through a medium. The variation with time t of the displacement d of a particle \nin the medium is shown.\n5.0\n−5.0\n0\n1.0\n2.0\n3.0\n4.0\n5.0\nd / nm\nt / ms\n \nWhat is the frequency and the amplitude of the wave?\nFrequency / Hz\nAmplitude / nm\nA.\n4.0 × 10-3\n  5.0\nB.\n250\n  5.0\nC.\n4.0 × 10-3\n10.0\nD.\n250\n10.0\n"
+    },
+    {
+      "number": 19,
+      "page": 13,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q19.png",
+      "figures": [],
+      "raw_text": "19.\t\nAn object performs simple harmonic motion with frequency  f . The distance between the extreme \npositions at which the object is at rest is b. \nb\nO\nextreme\nposition\nextreme\nposition\nWhat is the speed of the object when it is halfway between its equilibrium position O and \nits extreme position?\nA.\t\n1\n4 ° f b \nB.\t\n1\n2 ° f b\nC.\t\n3\n4 ° f b\nD.\t\n3\n2 ° f b \n"
+    },
+    {
+      "number": 20,
+      "page": 14,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q20.png",
+      "figures": [
+        {
+          "file": "q20-fig1.png",
+          "bbox": [
+            191.5,
+            164.5,
+            403.8,
+            339.0
+          ]
+        }
+      ],
+      "raw_text": "20.\t\nLight passes through two parallel layers as shown.\nThe refractive indices for light travelling between air and the media are shown in the diagram  \nas n1 and n2.\ndiagram not to scale\nθ\n50°\nn2\n4\n3\n=\nn1\n5\n3\n=\nWhat is θ ?\nA.\t\n31°\nB.\t\n38°\nC.\t\n53°\nD.\t\n73°\n"
+    },
+    {
+      "number": 21,
+      "page": 15,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        515.7
+      ],
+      "crop": "q21.png",
+      "figures": [
+        {
+          "file": "q21-fig1.png",
+          "bbox": [
+            98.5,
+            139.8,
+            496.8,
+            289.8
+          ]
+        }
+      ],
+      "raw_text": "21.\t\nLight of wavelength l is incident on two parallel slits of width b that are separated by distance d.\nThe graph of intensity against diffraction angle is shown.\n−0.1\n−0.05\n0\n0.05\n0.1\nintensity\ndiffraction angle / rad\n \nWhat are l\nd and l\nb ? \nl\nd\nl\nb\nA.\n0.1\n0.1\nB.\n0.1\n  0.01\nC.\n  0.01\n0.1\nD.\n  0.01\n  0.01\n"
+    },
+    {
+      "number": 22,
+      "page": 15,
+      "bbox": [
+        30.0,
+        510.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q22.png",
+      "figures": [],
+      "raw_text": "22.\t\nA pipe of length L is closed at one end.\nWhat is the wavelength of the fifth-harmonic standing wave in this pipe?\nA.\t\n8\n5\nL\nB.\t\n5\n4\nL\nC.\t\n4\n5\nL\nD.\t\n5\n8\nL\n"
+    },
+    {
+      "number": 23,
+      "page": 16,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        251.7
+      ],
+      "crop": "q23.png",
+      "figures": [],
+      "raw_text": "23.\t\nLight of wavelength 5.8 × 10-7 m is normally incident on a diffraction grating that  \nhas 400 000 lines m-1.\nHow many maxima can be observed with this diffraction grating?\nA.\t\n4 \nB.\t\n5 \nC.\t\n8 \nD.\t\n9\n"
+    },
+    {
+      "number": 24,
+      "page": 16,
+      "bbox": [
+        30.0,
+        246.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q24.png",
+      "figures": [],
+      "raw_text": "24.\t\nA planet P has a diameter one-third that of the Earth. The mass of Earth is 18 times that of P. \nThe gravitational field strength at the surface of the Earth is g.\nWhat is the gravitational field strength at the surface of P?\nA.\t\ng\n6\nB.\t\ng\n2\nC.\t\n 2g\nD.\t\n 6g\n"
+    },
+    {
+      "number": 25,
+      "page": 17,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        479.7
+      ],
+      "crop": "q25.png",
+      "figures": [
+        {
+          "file": "q25-fig1.png",
+          "bbox": [
+            109.2,
+            149.2,
+            247.2,
+            277.2
+          ]
+        },
+        {
+          "file": "q25-fig2.png",
+          "bbox": [
+            364.3,
+            149.2,
+            502.3,
+            277.2
+          ]
+        },
+        {
+          "file": "q25-fig3.png",
+          "bbox": [
+            109.2,
+            313.9,
+            247.2,
+            437.2
+          ]
+        },
+        {
+          "file": "q25-fig4.png",
+          "bbox": [
+            364.3,
+            313.9,
+            502.3,
+            437.2
+          ]
+        }
+      ],
+      "raw_text": "25.\t\nWhich graph shows the variation of gravitational potential V with distance d from the surface of \nthe Earth?\nR is the radius of the Earth.\nA.\n0\nR\n2R\n3R\n4R\nd\nV\nB.\n0\nR\n2R\n3R\n4R\nd\nV\nC.\n0\nR\n2R\n3R\n4R\nd\nV\nD.\n0\nR\n2R\n3R\n4R\nd\nV\n"
+    },
+    {
+      "number": 26,
+      "page": 17,
+      "bbox": [
+        30.0,
+        474.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q26.png",
+      "figures": [],
+      "raw_text": "26.\t\nThe unit of m 0 × e 0 expressed in fundamental SI units is...\nA.\t\nm-2 s2.\nB.\t\nT C N-1 m-1 s.\nC.\t\nm2 s-2.\nD.\t\nT C2 A-1 N-1 m-1.\n"
+    },
+    {
+      "number": 27,
+      "page": 18,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        391.3
+      ],
+      "crop": "q27.png",
+      "figures": [
+        {
+          "file": "q27-fig1.png",
+          "bbox": [
+            243.8,
+            115.0,
+            392.3,
+            216.9
+          ]
+        }
+      ],
+      "raw_text": "27.\t\nTwo parallel conducting plates are separated by 5.0 cm. The variation of electric potential with \ndistance between the plates is shown.\n0\n0\n20\n5.0\nelectric\npotential / kV\ndistance / cm\n \nWhat is the magnitude of the electric field strength between the plates?\nA.\t\n4.0 N C-1 \nB.\t\n1.0 × 103 N C-1 \nC.\t\n1.0 × 105 N C-1\nD.\t\n4.0 × 105 N C-1 \n"
+    },
+    {
+      "number": 28,
+      "page": 18,
+      "bbox": [
+        30.0,
+        386.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q28.png",
+      "figures": [],
+      "raw_text": "28.\t\nCharge is moving in a wire that is at right angles to a uniform magnetic field.\nThe length of the wire is 0.32 m.\nWhen the current in the wire is increased by 5.0 A, the force acting on the wire increases  \nby 4.0 mN.\nWhat is the strength of the magnetic field?\nA.\t\n2.5 mT \nB.\t\n25 mT\nC.\t\n40 T \nD.\t\n40 kT\n"
+    },
+    {
+      "number": 29,
+      "page": 19,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        398.4
+      ],
+      "crop": "q29.png",
+      "figures": [
+        {
+          "file": "q29-fig1.png",
+          "bbox": [
+            232.6,
+            142.8,
+            366.4,
+            216.6
+          ]
+        }
+      ],
+      "raw_text": "29.\t\nNegative charge carriers travel counter-clockwise in a circular coil that lies in the plane of the page. \nThe coil is in a uniform magnetic field directed into the page.\ncoil\nWhat is the magnetic effect on the coil?\nA.\t\nThe coil will rotate clockwise in the plane of the paper.\nB.\t\nThe coil will rotate counter-clockwise in the plane of the paper.\nC.\t\nThe diameter of the coil will tend to increase.\nD.\t\nThe diameter of the coil will tend to decrease.\n"
+    },
+    {
+      "number": 30,
+      "page": 19,
+      "bbox": [
+        30.0,
+        393.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q30.png",
+      "figures": [],
+      "raw_text": "30.\t\nWho was the first scientist to show that electric charge is quantized?\nA.\t\nCoulomb\nB.\t\nMillikan\nC.\t\nPlanck\nD.\t\nRutherford\n"
+    },
+    {
+      "number": 31,
+      "page": 20,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        513.3
+      ],
+      "crop": "q31.png",
+      "figures": [
+        {
+          "file": "q31-fig1.png",
+          "bbox": [
+            152.6,
+            122.9,
+            453.0,
+            251.4
+          ]
+        }
+      ],
+      "raw_text": "31.\t\nA coil of wire rotates at a constant angular speed w  in a uniform magnetic field.\nThe variation with time of the emf in the coil is shown.\n10\n−10\n0\n1.0\n2.0\n3.0\n4.0\ntime / ms\nV / V\nThe angular speed is changed to 3\n4\nw .\nWhat is the amplitude of the emf and the time period for the variation of the emf in the coil after \nthe change?\nAmplitude of emf / V\nTime period / ms\nA.\n13\n0.60\nB.\n13\n1.1\nC.\n  7.5\n0.60\nD.\n  7.5\n1.1\n"
+    },
+    {
+      "number": 32,
+      "page": 20,
+      "bbox": [
+        30.0,
+        508.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q32.png",
+      "figures": [],
+      "raw_text": "32.\t\nAn ion X contains the following particles:\n•\t 53 protons\n•\t 89 neutrons\n•\t 54 electrons.\nWhat is the nuclear notation for X?\nA.\t\n53\n142X\nB.\t\n53\n89X\nC.\t\n54\n143X\nD.\t\n54\n107X\n"
+    },
+    {
+      "number": 33,
+      "page": 21,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        446.7
+      ],
+      "crop": "q33.png",
+      "figures": [
+        {
+          "file": "q33-fig1.png",
+          "bbox": [
+            153.4,
+            133.1,
+            274.2,
+            196.5
+          ]
+        },
+        {
+          "file": "q33-fig2.png",
+          "bbox": [
+            366.0,
+            103.5,
+            517.5,
+            216.8
+          ]
+        },
+        {
+          "file": "q33-fig3.png",
+          "bbox": [
+            366.0,
+            277.3,
+            532.7,
+            374.3
+          ]
+        }
+      ],
+      "raw_text": "33.\t\nWhat is the variation with nucleon number of the density of nuclei?\nA.\nnuclear\ndensity\nnucleon\nnumber\n0\n0\nB.\nnuclear\ndensity\nnucleon\nnumber\n0\n0\nC.\nnuclear\ndensity\nnucleon\nnumber\n0\n0\nD.\nnuclear\ndensity\nnucleon\nnumber\n0\n0\n"
+    },
+    {
+      "number": 34,
+      "page": 21,
+      "bbox": [
+        30.0,
+        441.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q34.png",
+      "figures": [],
+      "raw_text": "34.\t\nA photoelectron is emitted when a photon of energy E is incident on a metal surface. \nThe work function of the surface is F.\nWhat is the maximum possible speed of the photoelectron as it leaves the surface?\nA.\t\n2 E\nm\n3\n.\n/\n^\ne\nB.\t\nE\nm\n3 ^\ne\nC.\t\nE\nm h\n3 ^\ne\nD.\t\n2 E\nm h\n3\n.\n/\n^\ne\n"
+    },
+    {
+      "number": 35,
+      "page": 22,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        335.0
+      ],
+      "crop": "q35.png",
+      "figures": [],
+      "raw_text": "35.\t\nIn a Compton scattering experiment a photon of wavelength l0 and frequency  f 0 interacts with \nan electron. \nAfter the interaction the wavelength and frequency of the photon are l and  f .\nWhat are l\nl0\n and ó\nó\n\u001e\n\u001e\nf\nf\n0\n0\n? \nl\nl0\nó\nó\n\u001e\n\u001e\nf\nf\n0\n0\nA.\nGreater than 1\nEqual to 1\nB.\nGreater than 1\nLess than 1\nC.\nLess than 1\nEqual to 1\nD.\nLess than 1\nLess than 1\n"
+    },
+    {
+      "number": 36,
+      "page": 22,
+      "bbox": [
+        30.0,
+        330.0,
+        565.3,
+        571.2
+      ],
+      "crop": "q36.png",
+      "figures": [],
+      "raw_text": "36.\t\nThree products of radioactive decay are:\nI.\t\nalpha particles \nII.\t\nbeta particles \nIII.\t\ngamma photons.\nWhich products can be deflected by both magnetic and electric fields?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 37,
+      "page": 22,
+      "bbox": [
+        30.0,
+        566.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q37.png",
+      "figures": [],
+      "raw_text": "37.\t\nA nucleus of nuclide X decays.\nWhich series of emissions will produce an isotope of X?\nA.\t\nOne a and two b-\nB.\t\nOne a and two b+\nC.\t\nTwo a and two b-\nD.\t\nTwo a and two b+\n"
+    },
+    {
+      "number": 38,
+      "page": 23,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        212.0
+      ],
+      "crop": "q38.png",
+      "figures": [],
+      "raw_text": "38.\t\nA suitable material for use as a moderator in a nuclear reactor is... \nA.\t\ncadmium.\nB.\t\nconcrete.\nC.\t\nuranium-238.\nD.\t\nwater.\n"
+    },
+    {
+      "number": 39,
+      "page": 23,
+      "bbox": [
+        30.0,
+        207.0,
+        565.3,
+        514.7
+      ],
+      "crop": "q39.png",
+      "figures": [],
+      "raw_text": "39.\t\nIn a simple model of a nuclear reactor, four neutrons are emitted per fission on average.\nThe average number of neutrons absorbed by the control rods is Nc per fission. \nThe average number of neutrons that are lost through the walls of the reactor is N1 per fission.\nAny remaining neutrons induce further fissions.\nWhat are possible values for Nc and N1 for the reactor to maintain a steady reaction?\nNc\nN1\nA.\n1\n1\nB.\n1\n3\nC.\n2\n1\nD.\n2\n2\n"
+    },
+    {
+      "number": 40,
+      "page": 23,
+      "bbox": [
+        30.0,
+        509.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q40.png",
+      "figures": [],
+      "raw_text": "40.\t\nA star has a parallax angle of 1 × 10-2 arc-second at the orbit of the Earth.\nWhat is the distance from the Sun to the star?\nA.\t\n0.01 pc\nB.\t\n0.02 pc\nC.\t\n50 pc\nD.\t\n100 pc \n\b\n"
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "questions": [
+    {
+      "id": "p1-2024m-tz2-q11",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 11,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "球面波振幅与距离的反比律",
+      "syllabus": "4.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Radio waves are emitted spherically from a source. At a distance $d$ from the source the amplitude of the waves is $X$.\n\nWhat is the amplitude at a distance $2d$ from the source?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{X}{8}$",
+        "B": "$\\frac{X}{2}$",
+        "C": "$\\frac{X}{\\sqrt{2}}$",
+        "D": "$X$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "球面波向外传播时能量均匀分布在半径为 $r$ 的球面上，强度 $I\\propto\\frac{1}{r^{2}}$；而强度与振幅的平方成正比 $I\\propto X^{2}$，所以振幅 $X\\propto\\frac{1}{r}$。距离由 $d$ 增大到 $2d$ 时振幅变为原来的 $\\frac{1}{2}$，即 $\\frac{X}{2}$，选 B。A 错把振幅当作与 $r^{3}$ 成反比；C 错记成振幅 $\\propto\\frac{1}{\\sqrt{r}}$；D 忽略了球面扩散。",
+      "tags": [
+        "inverse-square-law",
+        "amplitude",
+        "intensity"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "把振幅随距离的衰减误当作与 $r^{3}$ 成反比（$X/(2^{3})$），把平方反比律用成了立方反比。"
+        },
+        "C": {
+          "gap": "wave-basics",
+          "why": "误以为强度只按 $1/r$ 衰减（应为 $1/r^{2}$），再由振幅 $\\propto\\sqrt{I}$ 推出振幅按 $1/\\sqrt{r}$ 衰减，于是取 $X/\\sqrt{2}$。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "以为波在传播过程中振幅保持不变，忽略了球面波能量扩散使振幅按 $1/r$ 减小。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q12",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 12,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "纵波质点位移与波长读取",
+      "syllabus": "4.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The equilibrium positions of six particles in a medium are separated by a distance of $2\\ \\mathrm{cm}$ as shown.\n\nThe positions of these particles, when a longitudinal wave is transmitted through the medium, are now shown.\n\nWhat is the wavelength of the wave?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q12-full.png",
+        "alt": "题干与配图（原卷）：两幅 0–10 cm 的刻度轴；第一幅给出六个质点的平衡位置（0、2、4、6、8、10 cm），第二幅给出纵波通过时六个质点的位置（约在 0、3、4、5、8、11 cm）。",
+        "caption": "各质点位移 = 波中位置 − 平衡位置"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$2\\ \\mathrm{cm}$",
+        "B": "$4\\ \\mathrm{cm}$",
+        "C": "$6\\ \\mathrm{cm}$",
+        "D": "$8\\ \\mathrm{cm}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "比较两幅图，六个质点相对平衡位置的位移依次为 $0$、$+1$、$0$、$-1$、$0$、$+1\\ \\mathrm{cm}$，即位移随平衡位置 $x=0,2,4,6,8,10\\ \\mathrm{cm}$ 按正弦规律变化：$x=0$ 向上过零、$x=4$ 向下过零、$x=8$ 再次向上过零，是一个完整波形。相邻同相点（如 $x=2$ 与 $x=10$ 处均为 $+1\\ \\mathrm{cm}$）相距 $8\\ \\mathrm{cm}$，故 $\\lambda=8\\ \\mathrm{cm}$，选 D。B 把相邻过零点间距 $4\\ \\mathrm{cm}$（半个波长）当作波长；A 把质点间距 $2\\ \\mathrm{cm}$ 当波长；C 把 $x=2$ 到 $x=8$ 的 $6\\ \\mathrm{cm}$（$\\frac{3}{4}\\lambda$）当作波长。",
+      "tags": [
+        "longitudinal-wave",
+        "wavelength",
+        "displacement"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "把相邻质点平衡位置间距 $2\\ \\mathrm{cm}$ 直接当作波长，没有先由两幅图相减得到各质点的位移。"
+        },
+        "B": {
+          "gap": "wave-basics",
+          "why": "把相邻两个位移为零的质点间距 $4\\ \\mathrm{cm}$ 当作波长，其实那只是半个波长。"
+        },
+        "C": {
+          "gap": "wave-basics",
+          "why": "把 $x=2$ 处（位移 $+1\\ \\mathrm{cm}$）到 $x=8$ 处（位移 $0$）的 $6\\ \\mathrm{cm}$ 当作一个波长，其实这段只有 $\\frac{3}{4}\\lambda$。"
+        }
+      },
+      "review_note": "配图（两幅质点位置数轴）未被自动裁出，暂用整题截图作为 figure；图上刻度与题干一致，读数可确定，不影响作答。"
+    },
+    {
+      "id": "p1-2024m-tz2-q13",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 13,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "临界角与介质中光速",
+      "syllabus": "4.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Light passes from a medium into air. The critical angle is $\\theta_c$.\n\nWhich expression gives the speed of light in the medium?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{1}{c\\sin\\theta_c}$",
+        "B": "$\\frac{\\sin\\theta_c}{c}$",
+        "C": "$\\frac{c}{\\sin\\theta_c}$",
+        "D": "$c\\sin\\theta_c$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "光从介质射向空气发生全反射的临界条件是折射角为 $90^{\\circ}$：$n\\sin\\theta_c=1\\times\\sin 90^{\\circ}=1$，即 $n=\\frac{1}{\\sin\\theta_c}$。介质中光速 $v=\\frac{c}{n}=c\\sin\\theta_c$，选 D。C 把临界角关系错写成 $n=\\sin\\theta_c$，得到 $\\frac{c}{\\sin\\theta_c}$；B 把 $v=\\frac{c}{n}$ 与 $n=\\frac{c}{v}$ 弄混；A 连量纲都不是速度。",
+      "tags": [
+        "critical-angle",
+        "refractive-index",
+        "speed-of-light"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "由 $n\\sin\\theta_c=1$ 得到 $n=\\frac{1}{\\sin\\theta_c}$ 后，又把 $v=\\frac{c}{n}$ 误写成 $v=\\frac{1}{nc}$，得到 $\\frac{1}{c\\sin\\theta_c}$，量纲也不是速度。"
+        },
+        "B": {
+          "gap": "wave-basics",
+          "why": "把 $v=\\frac{c}{n}$ 与 $n=\\frac{c}{v}$ 弄混，又把 $n$ 写成 $\\sin\\theta_c$，得到 $\\frac{\\sin\\theta_c}{c}$，量纲是 $\\mathrm{s\\,m^{-1}}$。"
+        },
+        "C": {
+          "gap": "wave-basics",
+          "why": "记得 $v=\\frac{c}{n}$，却把临界角关系误记成 $n=\\sin\\theta_c$（应为 $n=\\frac{1}{\\sin\\theta_c}$），得到 $\\frac{c}{\\sin\\theta_c}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q14",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 14,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "双电源三支路电路与电流表读数",
+      "syllabus": "5.2",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "Two $1.0\\ \\Omega$ resistors are placed in a circuit with two $6\\ \\mathrm{V}$ cells of negligible internal resistance as shown.\n\nWhat is the reading on the ideal ammeter?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q14-fig1.png",
+        "alt": "电路图：左上节点与右下节点之间有三条支路——左侧支路为 $6\\ \\mathrm{V}$ 电源（正极在上）与底部 $1.0\\ \\Omega$ 电阻串联；右侧支路为竖直的 $1.0\\ \\Omega$ 电阻；对角支路为理想电流表 A 与另一个 $6\\ \\mathrm{V}$ 电源（正极朝左上）串联。",
+        "caption": "两电源正极都朝向同一节点（左上）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$2.0\\ \\mathrm{A}$",
+        "B": "$3.0\\ \\mathrm{A}$",
+        "C": "$6.0\\ \\mathrm{A}$",
+        "D": "$12.0\\ \\mathrm{A}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "把左上节点记为 T、右下节点记为 B。中间对角支路中理想电流表电阻为零，该支路上的 $6\\ \\mathrm{V}$ 电源正极朝向 T，所以 T、B 间电压被固定为 $6\\ \\mathrm{V}$（T 比 B 高 $6\\ \\mathrm{V}$）。右侧 $1.0\\ \\Omega$ 电阻两端电压为 $6\\ \\mathrm{V}$，电流 $I=\\frac{6}{1.0}=6\\ \\mathrm{A}$。左侧支路从 T 经 $6\\ \\mathrm{V}$ 电源（正极在 T 侧）到 B，其电动势恰好抵消节点电压 $6\\ \\mathrm{V}$，该支路电流为 $\\frac{6-6}{1.0}=0$。因此这 $6\\ \\mathrm{A}$ 全部由对角支路提供（由 B 经电源、电流表流回 T），电流表读数为 $6.0\\ \\mathrm{A}$，选 C。B 把两个电阻当串联；D 把两个电源当串联成 $12\\ \\mathrm{V}$；A 误把电流均分。",
+      "tags": [
+        "parallel-circuits",
+        "ideal-ammeter",
+        "cells"
+      ],
+      "covers": [
+        "circuit-analysis"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "circuit-analysis",
+          "why": "认为节点间 $6\\ \\mathrm{V}$ 产生的电流要在三条支路中均分，得 $2.0\\ \\mathrm{A}$；没有看出左侧支路电流为 0、电流表支路承担全部电流。"
+        },
+        "B": {
+          "gap": "circuit-analysis",
+          "why": "把两个 $1.0\\ \\Omega$ 电阻当作串联（总电阻 $2.0\\ \\Omega$），用 $\\frac{6\\ \\mathrm{V}}{2\\ \\Omega}=3\\ \\mathrm{A}$，没有按节点把电路分成并联支路分析。"
+        },
+        "D": {
+          "gap": "circuit-analysis",
+          "why": "把两个 $6\\ \\mathrm{V}$ 电源当作串联成 $12\\ \\mathrm{V}$ 加在 $1.0\\ \\Omega$ 上得 $12\\ \\mathrm{A}$；实际上两电源经节点并联，节点间电压只有 $6\\ \\mathrm{V}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q15",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 15,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "平行板电场中的电荷平衡",
+      "syllabus": "5.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A sphere of mass $m$ and positive charge $q$ is at rest midway between two horizontal parallel plates separated by a distance $s$. The potential difference across the plates is $V$.\n\nWhat is $q$?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q15-fig1.png",
+        "alt": "两块水平平行板：上板带负电、下板带正电；板间电压为 $V$、间距为 $s$；带正电 $+q$、质量 $m$ 的小球静止在两板中央。",
+        "caption": "电场力向上与重力平衡"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{s}{mgV}$",
+        "B": "$\\frac{V}{mgs}$",
+        "C": "$\\frac{mgV}{s}$",
+        "D": "$\\frac{mgs}{V}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "两板间是匀强电场，场强 $E=\\frac{V}{s}$，方向由带正电的下板指向带负电的上板，即竖直向上。小球带正电且静止，向上的电场力与重力平衡：$qE=mg$。代入 $E=\\frac{V}{s}$ 得 $q\\frac{V}{s}=mg$，所以 $q=\\frac{mgs}{V}$，选 D。C 把 $q=\\frac{mg}{E}$ 误写成 $q=mgE$；A、B 量纲也不是电荷（电荷单位 $\\mathrm{C}=\\mathrm{J\\,V^{-1}}=\\mathrm{N\\,m\\,V^{-1}}$，只有 $\\frac{mgs}{V}$ 符合）。",
+      "tags": [
+        "electric-field",
+        "equilibrium",
+        "parallel-plates"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "把 $qE=mg$ 解成 $q=\\frac{1}{mgE}$，再代入 $E=\\frac{V}{s}$ 凑出 $\\frac{s}{mgV}$，量纲（$\\mathrm{m\\,N^{-1}\\,V^{-1}}$）不是电荷。"
+        },
+        "B": {
+          "gap": "electric-field",
+          "why": "把 $qE=mg$ 误写成 $q=\\frac{E}{mg}$，代入 $E=\\frac{V}{s}$ 得 $\\frac{V}{mgs}$，量纲为 $\\mathrm{C^{-1}}$，不是电荷。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "把 $qE=mg$ 变形时写成 $q=mgE$（应除以 $E$），代入 $E=\\frac{V}{s}$ 得 $\\frac{mgV}{s}$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q16",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 16,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "并联支路中电流表的读数",
+      "syllabus": "5.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A $2.0\\ \\Omega$ and a $4.0\\ \\Omega$ resistor are connected in parallel to a cell with negligible internal resistance. An ammeter placed in the circuit as shown measures a current of $1.0\\ \\mathrm{A}$.\n\nWhat is the current passing through the $2.0\\ \\Omega$ resistor?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q16-fig1.png",
+        "alt": "电路图：电池在上方；中间支路为 $4.0\\ \\Omega$ 电阻与理想电流表 A 串联，下方支路为 $2.0\\ \\Omega$ 电阻，两条支路并联接在电池两端。",
+        "caption": "电流表与 $4.0\\ \\Omega$ 电阻串联在同一支路"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$0.5\\ \\mathrm{A}$",
+        "B": "$1.0\\ \\mathrm{A}$",
+        "C": "$2.0\\ \\mathrm{A}$",
+        "D": "$4.0\\ \\mathrm{A}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "电流表与 $4.0\\ \\Omega$ 电阻串联在同一支路，所以通过 $4.0\\ \\Omega$ 电阻的电流就是 $1.0\\ \\mathrm{A}$，该并联支路两端电压 $V=IR=1.0\\times 4.0=4.0\\ \\mathrm{V}$。$2.0\\ \\Omega$ 电阻与它并联，两端电压同为 $4.0\\ \\mathrm{V}$，故通过它的电流 $I_2=\\frac{4.0}{2.0}=2.0\\ \\mathrm{A}$，选 C。A、B 把并联分流关系弄反或当成等流；D 直接把电压数值当电流。",
+      "tags": [
+        "parallel-circuits",
+        "ammeter",
+        "current"
+      ],
+      "covers": [
+        "circuit-analysis"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "circuit-analysis",
+          "why": "以为并联支路电流与电阻成正比，$2.0\\ \\Omega$ 是 $4.0\\ \\Omega$ 的一半就取 $0.5\\ \\mathrm{A}$；实际上电阻越小分流越大。"
+        },
+        "B": {
+          "gap": "circuit-analysis",
+          "why": "以为并联各支路电流相等，直接把电流表读数 $1.0\\ \\mathrm{A}$ 当作 $2.0\\ \\Omega$ 中的电流，忘了两支路电阻不同。"
+        },
+        "D": {
+          "gap": "circuit-analysis",
+          "why": "由 $V=4.0\\ \\mathrm{V}$ 求电流时把电压数值直接抄成电流（或误用 $I=\\frac{V}{1.0\\ \\Omega}$），没有除以 $2.0\\ \\Omega$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q17",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 17,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "电流磁场与运动电荷受力方向",
+      "syllabus": "5.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Electrons in a conductor are moving down the page. A proton outside the wire is moving to the right.\n\nWhat is the direction of the magnetic force acting on the proton?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q17-full.png",
+        "alt": "题干与配图（原卷）：竖直导线中四个电子 e 各带向下箭头（向下运动）；导线右侧有一质子 p，带指向右的箭头（向右运动）。",
+        "caption": "质子位于导线右侧"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Down the page",
+        "B": "Up the page",
+        "C": "Out of the page",
+        "D": "Into the page"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "电子带负电，向下运动对应常规电流向上。由右手螺旋定则，导线右侧（质子所在处）的磁场垂直于纸面向里。质子带正电、向右运动，由 $\\vec F=q\\vec v\\times\\vec B$：四指由向右转向纸内，拇指指向纸面上方，故磁场力向上，选 B。若把电子运动方向当作电流方向，会判出磁场向外、力向下（A）；C、D 是把磁场方向直接当成力的方向或叉乘顺序弄错。",
+      "tags": [
+        "magnetic-force",
+        "right-hand-rule",
+        "current-direction"
+      ],
+      "covers": [
+        "electric-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "electric-field",
+          "why": "把电子向下运动直接当作电流方向（应为向上），于是判断导线右侧磁场向外，再由 $\\vec v\\times\\vec B$ 得到磁场力向下。"
+        },
+        "C": {
+          "gap": "electric-field",
+          "why": "判断磁场方向时把电流方向取成向下（磁场向外），又把磁场方向当成力的方向，误答向外。"
+        },
+        "D": {
+          "gap": "electric-field",
+          "why": "只做到“导线右侧磁场向里”就把磁场方向当作磁场力的方向；磁场力应垂直于 $v$ 与 $B$ 所决定的平面。"
+        }
+      },
+      "review_note": "配图（导线中电子向下运动、右侧质子向右运动）未被自动裁出，暂用整题截图作为 figure；方向判断依赖图中质子位于导线右侧，已据图确认。"
+    },
+    {
+      "id": "p1-2024m-tz2-q18",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 18,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "fields",
+      "subtopic": "引力场强与平均加速度",
+      "syllabus": "6.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An asteroid falling towards a planet has a speed of $20.0\\ \\mathrm{km\\,s^{-1}}$ at point P.\n\n10 minutes later the asteroid is at point Q and its speed is $20.6\\ \\mathrm{km\\,s^{-1}}$.\n\nWhat is the average gravitational field strength between P and Q?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$0.001\\ \\mathrm{N\\,kg^{-1}}$",
+        "B": "$0.006\\ \\mathrm{N\\,kg^{-1}}$",
+        "C": "$1\\ \\mathrm{N\\,kg^{-1}}$",
+        "D": "$6\\ \\mathrm{N\\,kg^{-1}}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "引力场强的大小等于引力加速度：$g=a$。速度变化 $\\Delta v=20.6-20.0=0.6\\ \\mathrm{km\\,s^{-1}}=600\\ \\mathrm{m\\,s^{-1}}$，时间 $\\Delta t=10\\ \\mathrm{min}=600\\ \\mathrm{s}$，故平均场强 $g=\\frac{\\Delta v}{\\Delta t}=\\frac{600}{600}=1\\ \\mathrm{m\\,s^{-2}}=1\\ \\mathrm{N\\,kg^{-1}}$，选 C。A 漏了 $\\mathrm{km}\\to\\mathrm{m}$ 的换算；B、D 把 10 分钟错当成 100 s。",
+      "tags": [
+        "gravitational-field-strength",
+        "acceleration",
+        "unit-conversion"
+      ],
+      "covers": [
+        "gravitational-field"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "gravitational-field",
+          "why": "把 $\\Delta v=0.6\\ \\mathrm{km\\,s^{-1}}$ 直接当 SI 值除以 $600\\ \\mathrm{s}$ 得 $0.001$，漏了 $\\mathrm{km}\\to\\mathrm{m}$ 的 $\\times10^{3}$ 换算。"
+        },
+        "B": {
+          "gap": "gravitational-field",
+          "why": "把 10 分钟当成 100 s，且忘了把 $0.6\\ \\mathrm{km\\,s^{-1}}$ 换成 $\\mathrm{m\\,s^{-1}}$，$0.6/100=0.006$。"
+        },
+        "D": {
+          "gap": "gravitational-field",
+          "why": "把 10 分钟当成 100 s（或把 $0.6\\ \\mathrm{km\\,s^{-1}}$ 错换成 $3600\\ \\mathrm{m\\,s^{-1}}$），得到 $6$。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q19",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 19,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "滚动车轮轮缘点的加速度比",
+      "syllabus": "6.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "An old-fashioned bicycle is moving with a constant speed $v$. The front wheel has a radius 3 times that of the rear wheel. Points X and Y are positioned on the front and rear wheel as shown.\n\nWhat is $\\dfrac{\\text{acceleration of X}}{\\text{acceleration of Y}}$?",
+      "figure": {
+        "src": "figures/p1-2024m-tz2-q19-fig1.png",
+        "alt": "老式（前大后小）自行车：前轮半径标注为 $3r$，轮缘上标有点 X（右上）；后轮半径标注为 $r$，轮缘上标有点 Y（左侧）。",
+        "caption": "两轮均无滑滚动，轮心速度同为 $v$"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{1}{9}$",
+        "B": "$\\frac{1}{3}$",
+        "C": "$3$",
+        "D": "$9$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "自行车匀速前进，两轮均无滑滚动，所以两轮轮心速度都是 $v$，角速度 $\\omega=\\frac{v}{R}$：前轮 $\\omega_X=\\frac{v}{3r}$，后轮 $\\omega_Y=\\frac{v}{r}$。轮缘上的点随轮心做匀速圆周运动，轮心无加速度，故 X、Y 的加速度就是向心加速度 $a=\\omega^{2}R=\\frac{v^{2}}{R}$（与点在轮缘上的具体位置无关）。于是 $a_X=\\frac{v^{2}}{3r}$、$a_Y=\\frac{v^{2}}{r}$，比值 $\\frac{a_X}{a_Y}=\\frac{1}{3}$，选 B。A 误用 $a\\propto 1/R^{2}$ 得 $\\frac{1}{9}$；C 误认为两轮角速度相同，得 $3$；D 把半径比平方。",
+      "tags": [
+        "circular-motion",
+        "rolling",
+        "centripetal-acceleration"
+      ],
+      "covers": [
+        "circular"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "circular",
+          "why": "把 $a=\\omega^{2}R$ 与 $\\omega=\\frac{v}{R}$ 联立时误得 $a\\propto\\frac{1}{R^{2}}$（漏了一个 $R$），得 $\\frac{1}{9}$。"
+        },
+        "C": {
+          "gap": "circular",
+          "why": "以为两轮角速度相同，直接由 $a=\\omega^{2}R$ 得 $a\\propto R$，比值为 $3$；实际上两轮角速度 $\\omega=\\frac{v}{R}$ 不同。"
+        },
+        "D": {
+          "gap": "circular",
+          "why": "既把两轮角速度当成相同，又把半径比平方（$a\\propto R^{2}$），得 $9$；或把前后轮半径比倒置后平方。"
+        }
+      }
+    },
+    {
+      "id": "p1-2024m-tz2-q20",
+      "source": {
+        "session": "p1-2024m-tz2",
+        "paper": "Paper 1 (HL)",
+        "question": 20,
+        "page": 14,
+        "marks": 1
+      },
+      "topic": "modern",
+      "subtopic": "裂变核子数与比结合能比较",
+      "syllabus": "7.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A nucleus of uranium undergoes fission.\n\n$${}^{1}_{0}\\mathrm{n}+{}^{235}_{92}\\mathrm{U}\\rightarrow{}^{141}_{56}\\mathrm{Ba}+{}^{x}_{36}\\mathrm{Kr}+3{}^{1}_{0}\\mathrm{n}$$\n\nWhat is correct about the number of nucleons $x$ in the Kr nucleus and the ratio $\\dfrac{\\text{binding energy per nucleon of Kr}}{\\text{binding energy per nucleon of Ba}}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$x=92$, ratio greater than 1",
+        "B": "$x=92$, ratio less than 1",
+        "C": "$x=94$, ratio greater than 1",
+        "D": "$x=94$, ratio less than 1"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "由核子数守恒：$1+235=141+x+3$，得 $x=92$（电荷数 $92=56+36$ 也吻合）。结合能曲线上 $A\\approx 56$ 附近比结合能最大；对 $A>56$ 的核，比结合能随 $A$ 增大而缓慢减小。Kr-92 比 Ba-141 轻、更靠近峰值，所以 Kr 的比结合能（每个核子）大于 Ba，比值大于 1，选 A。B、D 的“小于 1”把趋势弄反；C 的 $x=94$ 是把右边生成的中子数 $3$ 误当作 $1$。",
+      "tags": [
+        "nuclear-fission",
+        "binding-energy",
+        "nucleon-number"
+      ],
+      "covers": [
+        "nuclear-energy"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "nuclear-energy",
+          "why": "核子数 $x=92$ 算对了，但把比结合能随 $A$ 的趋势弄反：$A>56$ 后比结合能随 $A$ 增大而减小，较轻的 Kr 反而更大，比值应大于 1。"
+        },
+        "C": {
+          "gap": "nuclear-energy",
+          "why": "把生成的中子数 $3$ 误当作 $1$（或漏算右边两个中子），由 $1+235=141+x+1$ 得 $x=94$。"
+        },
+        "D": {
+          "gap": "nuclear-energy",
+          "why": "核子数错算成 $94$（漏掉右边 3 个中子中的 2 个），同时把比结合能趋势弄反，误以为较重的 Ba 比结合能更大。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [],
+  "note": "2024 May Paper 1 (HL) TZ2，q11–q20（part B）；无 markscheme，答案均由推导得出并逐项复核。"
+}

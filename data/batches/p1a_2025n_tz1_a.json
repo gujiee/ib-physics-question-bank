@@ -1,0 +1,1060 @@
+{
+  "questions": [
+    {
+      "id": "p1a-2025n-tz1-q01",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "抛体运动的飞行时间",
+      "syllabus": "2.1",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "A projectile is launched with an initial velocity $v$ at an angle $\\theta$ above the horizontal. The projectile lands at the same height from which it was released. Air resistance is negligible.",
+      "figure": {
+        "src": "p1a-2025n-tz1-q01-fig1.png",
+        "alt": "题干配图（原卷）：从水平地面以初速度 $v$、与水平方向成 $\\theta$ 角斜向上抛出的抛体；虚线画出抛物线轨迹，落回与抛出点等高的地面。",
+        "caption": "斜抛运动的初速度与轨迹"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{v\\sin\\theta}{g}$",
+        "B": "$\\dfrac{2v\\sin\\theta}{g}$",
+        "C": "$\\dfrac{2v\\cos\\theta}{g}$",
+        "D": "$\\dfrac{2v\\sin\\theta\\cos\\theta}{g}$"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "斜抛运动的竖直分速度为 $v\\sin\\theta$。取向上为正，落地时竖直位移为零：$0 = v\\sin\\theta\\,T - \\frac{1}{2}gT^2$，解得 $T = \\dfrac{2v\\sin\\theta}{g}$。故选 B。",
+      "tags": [
+        "projectile",
+        "time-of-flight",
+        "vertical-motion"
+      ],
+      "covers": [
+        "projectile"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "projectile",
+          "why": "把 $\\dfrac{v\\sin\\theta}{g}$ 当作飞行时间：这是竖直分速度减为零（到达最高点）所需的时间，只算了上升一半，漏掉下降阶段。"
+        },
+        "C": {
+          "gap": "projectile",
+          "why": "把竖直分速度错写成 $v\\cos\\theta$，且同样只算到最高点；决定飞行时间的是竖直分量 $v\\sin\\theta$。"
+        },
+        "D": {
+          "gap": "projectile",
+          "why": "在 $\\dfrac{2v\\sin\\theta}{g}$ 上又乘了 $\\cos\\theta$（把水平射程公式中的 $\\cos\\theta$ 混入）；飞行时间只由竖直分运动决定，与 $\\cos\\theta$ 无关。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q02",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 2,
+        "page": 3,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "匀变速直线运动的速度比",
+      "syllabus": "2.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A cart starts from rest at point S and moves in a straight line with a constant acceleration. Two points X and Y are $0.50\\,\\mathrm{m}$ and $1.0\\,\\mathrm{m}$ from S.\n\nThe cart passes X with speed $v_X$ and passes Y with speed $v_Y$. What is $\\dfrac{v_Y}{v_X}$?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q02-full.png",
+        "alt": "题干与配图（原卷整题截图）：小车从 S 点由静止出发沿水平直线向右做匀加速运动；X 距 S 为 0.50 m，Y 距 S 为 1.0 m，下方用双箭头标出 S–X 与 S–Y 的距离，S、X、Y 处有竖直虚线。",
+        "caption": "小车由静止匀加速通过 X、Y（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$\\sqrt{2}$",
+        "B": "$2$",
+        "C": "$2\\sqrt{2}$",
+        "D": "$4$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "小车由静止做匀加速直线运动，由 $v^2 = u^2 + 2as$（$u=0$）知 $v^2 \\propto s$。因此 $\\dfrac{v_Y^2}{v_X^2} = \\dfrac{s_Y}{s_X} = \\dfrac{1.0}{0.50} = 2$，即 $\\dfrac{v_Y}{v_X} = \\sqrt{2}$。故选 A。",
+      "tags": [
+        "kinematics",
+        "constant-acceleration",
+        "speed-ratio"
+      ],
+      "covers": [
+        "kin-equations"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "kin-equations",
+          "why": "认为速度与位移成正比（$v \\propto s$），直接得 $\\dfrac{1.0}{0.50} = 2$；初速为零的匀加速运动中应是 $v^2 \\propto s$。"
+        },
+        "C": {
+          "gap": "kin-equations",
+          "why": "由 $v^2 \\propto s$ 得到比值 2 后没有取平方根，反而再乘 $\\sqrt{2}$（把位移比 2 当成速度平方后再多开一次方），得 $2\\sqrt{2}$。"
+        },
+        "D": {
+          "gap": "kin-equations",
+          "why": "把位移比 2 的平方当作速度比（误用 $v \\propto s^2$），得 4；速度比的平方才等于位移比。"
+        }
+      },
+      "review_note": "图未自动裁出，暂用整题截图（figure 为 p1a-2025n-tz1-q02-full.png）。官方 key 为 A，与推导一致（$v^2 \\propto s$）。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q03",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 3,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "有阻力时加速度的大小比较",
+      "syllabus": "2.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A ball is thrown vertically upwards. Air resistance is not negligible. Four positions of the ball are shown: A and B on the way up, C at the maximum height, and D on the way down. At which position does the acceleration of the ball have its greatest magnitude?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q03-full.png",
+        "alt": "题干与配图（原卷整题截图）：小球竖直上抛的轨迹示意：上行途中自下而上依次为位置 A、B，最高点为 C，下行途中位置 D 位于 A 的下方；底部标有 up（向上）与 down（向下）的方向箭头。",
+        "caption": "竖直上抛小球的四个位置（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "上行时空气阻力与重力同向（都向下），加速度大小 $a = g + \\dfrac{F}{m}$，速率越大阻力越大。A、B 都在上行，但 A 的位置更低、速率更大，故 A 点阻力最大、加速度最大；B 点速率较小，加速度较小。C 点速率为零，阻力为零，$a = g$；D 点在下降，阻力向上，$a = g - \\dfrac{F}{m} < g$。故加速度大小最大的位置是 A，选 A。",
+      "tags": [
+        "newton-laws",
+        "air-resistance",
+        "acceleration"
+      ],
+      "covers": [
+        "newton-laws"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "newton-laws",
+          "why": "以为越靠近最高点加速度越大（把「速度减小」误当成「加速度增大」）；B 在上行但速率比 A 小，阻力较小，$a = g + F/m$ 小于 A 点。"
+        },
+        "C": {
+          "gap": "newton-laws",
+          "why": "把最高点当作加速度最大处；C 点速率为零、空气阻力为零，加速度只有重力加速度 $g$，并非最大。"
+        },
+        "D": {
+          "gap": "newton-laws",
+          "why": "忽略下行时阻力方向向上，$a = g - F/m < g$；且 D 的速率小于上行对应高度处的速率，加速度大小小于 A 点。"
+        }
+      },
+      "review_note": "图未自动裁出，暂用整题截图。四个位置中 A 在上行途中最低（速率最大），空气阻力与重力同向叠加使加速度最大；D 在下行且位置低于 A，但阻力向上抵消重力、加速度小于 $g$。官方 key 为 A，与推导一致。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q04",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 4,
+        "page": 4,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "一维碰撞的动量守恒",
+      "syllabus": "2.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Cart X, of mass $2\\,\\mathrm{kg}$, is moving at a speed of $3\\,\\mathrm{m\\,s^{-1}}$ to the right and collides on a horizontal track with cart Y of mass $1\\,\\mathrm{kg}$. Y is initially stationary.\n\nThe velocity of Y immediately after the collision is $4\\,\\mathrm{m\\,s^{-1}}$ to the right. What is the velocity of X immediately after the collision?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q04-full.png",
+        "alt": "题干与配图（原卷整题截图）：水平轨道上，质量 2 kg 的小车 X 在左、以 3 m s⁻¹ 向右运动（带箭头），质量 1 kg 的小车 Y 在右、静止。",
+        "caption": "两小车碰撞前的情景（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$1\\,\\mathrm{m\\,s^{-1}}$ to the right",
+        "B": "$1\\,\\mathrm{m\\,s^{-1}}$ to the left",
+        "C": "$2\\,\\mathrm{m\\,s^{-1}}$ to the right",
+        "D": "$2\\,\\mathrm{m\\,s^{-1}}$ to the left"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "取向右为正，碰撞前后系统动量守恒：$2\\times 3 + 1\\times 0 = 2v_X + 1\\times 4$，解得 $v_X = +1\\,\\mathrm{m\\,s^{-1}}$，即 $1\\,\\mathrm{m\\,s^{-1}}$ 向右。故选 A。",
+      "tags": [
+        "momentum-conservation",
+        "collision",
+        "one-dimension"
+      ],
+      "covers": [
+        "momentum"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "momentum",
+          "why": "数值算出 1 后方向判反（或把动量方程写成 $6 = 2v_X - 4$），得 $v_X = -1\\,\\mathrm{m\\,s^{-1}}$；实际 $v_X = +1\\,\\mathrm{m\\,s^{-1}}$，符号为正，方向向右。"
+        },
+        "C": {
+          "gap": "momentum",
+          "why": "把总动量减去 Y 的动量后，把剩余的 2 直接当作 X 的速度（漏除以 X 的质量 $2\\,\\mathrm{kg}$），得 $2\\,\\mathrm{m\\,s^{-1}}$；方向虽对但数值未除以质量。"
+        },
+        "D": {
+          "gap": "momentum",
+          "why": "把剩余动量 $6 - 4 = 2$ 除以 Y 的质量 $1\\,\\mathrm{kg}$ 并取负号，得 $-2\\,\\mathrm{m\\,s^{-1}}$（2 m/s 向左）；对 $2\\,\\mathrm{kg}$ 的 X 应为 $(6-4)/2 = +1\\,\\mathrm{m\\,s^{-1}}$。"
+        }
+      },
+      "review_note": "图未自动裁出，暂用整题截图。官方 key 为 A，与推导一致。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q05",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 5,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "含摩擦斜面的动能定理",
+      "syllabus": "2.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A block of mass $m$ is released from rest and slides down a ramp of length $d$ that makes an angle $\\theta$ with the horizontal. A constant frictional force $F$ acts on the block.\n\nWhat is the kinetic energy of the block at the bottom of the ramp?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q05-fig1.png",
+        "alt": "题干配图（原卷）：倾角为 $\\theta$、长度为 $d$ 的斜面；质量 $m$ 的滑块（block）位于斜面顶端，图中用双向箭头标出斜面长度 $d$ 并标出斜面与水平面的夹角 $\\theta$。",
+        "caption": "滑块沿粗糙斜面下滑"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$mgd - Fd\\cos\\theta$",
+        "B": "$mgd - Fd$",
+        "C": "$mgd\\sin\\theta - Fd\\cos\\theta$",
+        "D": "$mgd\\sin\\theta - Fd$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "滑块下降的竖直高度为 $h = d\\sin\\theta$，重力做功 $W_G = mgh = mgd\\sin\\theta$；摩擦力沿斜面，做负功 $W_f = -Fd$。由动能定理，末动能 $E_k = mgd\\sin\\theta - Fd$。故选 D。",
+      "tags": [
+        "work-energy-theorem",
+        "friction",
+        "incline"
+      ],
+      "covers": [
+        "energy-work",
+        "friction"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "energy-work",
+          "why": "重力做功误用 $mgd$（未乘 $\\sin\\theta$，把斜面长度当成竖直高度），又把摩擦力做功写成 $Fd\\cos\\theta$（摩擦力沿斜面，做功应为 $Fd$）；两个功都错。"
+        },
+        "B": {
+          "gap": "energy-work",
+          "why": "重力做功误用 $mgd$（未乘 $\\sin\\theta$），摩擦力做功 $Fd$ 正确；重力沿斜面分力做功应为 $mgd\\sin\\theta$。两个错项都错在重力做功漏了 $\\sin\\theta$。"
+        },
+        "C": {
+          "gap": "friction",
+          "why": "重力做功 $mgd\\sin\\theta$ 正确，但把摩擦力做功多乘了 $\\cos\\theta$；摩擦力与位移都沿斜面，做功大小为 $Fd$。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q06",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 6,
+        "page": 5,
+        "marks": 1
+      },
+      "topic": "mechanics",
+      "subtopic": "电动机提升重物的效率",
+      "syllabus": "2.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "An electric motor of efficiency 75\\,\\% raises a mass of $120\\,\\mathrm{kg}$ at a constant speed of $0.50\\,\\mathrm{m\\,s^{-1}}$. What is the power input to the motor?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$20\\,\\mathrm{W}$",
+        "B": "$450\\,\\mathrm{W}$",
+        "C": "$600\\,\\mathrm{W}$",
+        "D": "$800\\,\\mathrm{W}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "电动机的有用功率等于克服重力提升重物的功率：$P_{\\text{out}} = mgv = 120\\times 10\\times 0.50 = 600\\,\\mathrm{W}$（取 $g = 10\\,\\mathrm{m\\,s^{-2}}$；若取 $9.81$ 得约 $589\\,\\mathrm{W}$）。效率 $\\eta = 75\\%$，故输入功率 $P_{\\text{in}} = \\dfrac{P_{\\text{out}}}{\\eta} = \\dfrac{600}{0.75} = 800\\,\\mathrm{W}$（用 $g=9.81$ 得约 $785\\,\\mathrm{W}$，仍最接近 800 W）。故选 D。",
+      "tags": [
+        "power",
+        "efficiency",
+        "work-energy"
+      ],
+      "covers": [
+        "power-efficiency",
+        "energy-work"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "power-efficiency",
+          "why": "数量级出错（如把 $120\\times 0.50 = 60$ 再除以 3 得 20 W），远小于把 120 kg 以 0.50 m/s 提升所需的有用功率约 600 W，输入功率更不可能只有 20 W。"
+        },
+        "B": {
+          "gap": "power-efficiency",
+          "why": "算出有用功率约 600 W 后把效率乘上去（$600\\times 0.75 = 450\\,\\mathrm{W}$）当作输入功率；效率 $\\eta = P_{\\text{out}}/P_{\\text{in}}$，输入功率应除以 0.75。"
+        },
+        "C": {
+          "gap": "power-efficiency",
+          "why": "只算出有用功率 $P_{\\text{out}} = mgv = 600\\,\\mathrm{W}$，忘记除以效率 0.75，把有用功率当成输入功率（输入功率应大于有用功率）。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q07",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 7,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "engineering",
+      "subtopic": "转动惯量的图像斜率法",
+      "syllabus": "B.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The graph shows how the angular acceleration $\\alpha$ of a flywheel varies with torque $\\tau$ applied to the flywheel.\n\nWhat is the moment of inertia of the flywheel?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q07-full.png",
+        "alt": "题干与配图（原卷整题截图）：飞轮角加速度 $\\alpha$ 随施加力矩 $\\tau$ 变化的 $\\alpha$–$\\tau$ 图线：纵轴 $\\alpha/\\mathrm{rad\\,s^{-2}}$ 标 0、5、10、15、20，横轴 $\\tau/\\mathrm{N\\,m}$ 标 0、1、2、3、4；图线为过原点的直线，经过 $(4\\,\\mathrm{N\\,m},\\ 20\\,\\mathrm{rad\\,s^{-2}})$。",
+        "caption": "角加速度 α 随力矩 τ 的变化图线（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$0.20\\,\\mathrm{kg\\,m^2}$",
+        "B": "$5.0\\,\\mathrm{kg\\,m^2}$",
+        "C": "$40\\,\\mathrm{kg\\,m^2}$",
+        "D": "$80\\,\\mathrm{kg\\,m^2}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "由转动定律 $\\tau = I\\alpha$ 得 $I = \\dfrac{\\tau}{\\alpha}$，即 $\\alpha$–$\\tau$ 图线斜率的倒数。图线过原点与 $(4\\,\\mathrm{N\\,m},\\ 20\\,\\mathrm{rad\\,s^{-2}})$，斜率 $\\dfrac{\\Delta\\alpha}{\\Delta\\tau} = \\dfrac{20}{4} = 5\\,\\mathrm{rad\\,s^{-2}}$ per N m，所以 $I = \\dfrac{1}{5} = 0.20\\,\\mathrm{kg\\,m^2}$。故选 A。",
+      "tags": [
+        "rotational-dynamics",
+        "moment-of-inertia",
+        "graph-slope"
+      ],
+      "covers": [
+        "eng-rotation"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "eng-rotation",
+          "why": "把图线斜率 $\\dfrac{\\alpha}{\\tau} = 5$ 直接当成转动惯量；由 $\\tau = I\\alpha$ 应取倒数 $I = \\dfrac{\\tau}{\\alpha} = 0.20\\,\\mathrm{kg\\,m^2}$。"
+        },
+        "C": {
+          "gap": "eng-rotation",
+          "why": "把 $(\\tau,\\alpha) = (4, 20)$ 代入 $I = \\dfrac{\\alpha\\tau}{2}$ 得 40；转动惯量应由 $I = \\dfrac{\\tau}{\\alpha}$ 求得，不存在除以 2 的关系。"
+        },
+        "D": {
+          "gap": "eng-rotation",
+          "why": "把 $\\tau$ 与 $\\alpha$ 直接相乘 $4\\times 20 = 80$ 当作转动惯量，误以为 $I \\propto \\alpha$；实际 $I = \\tau/\\alpha$，$\\alpha$ 越大说明转动惯量越小。"
+        }
+      },
+      "review_note": "自动裁图 q07-fig1.png 不完整（纵轴 $\\alpha/\\mathrm{rad\\,s^{-2}}$、横轴 $\\tau/\\mathrm{N\\,m}$ 的标签及坐标轴箭头被裁掉），改用整题截图。官方 key 为 A，与推导一致（$I = \\tau/\\alpha = 1/5 = 0.20\\,\\mathrm{kg\\,m^2}$）。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q08",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 8,
+        "page": 6,
+        "marks": 1
+      },
+      "topic": "relativity",
+      "subtopic": "时间膨胀与 μ 子飞行距离",
+      "syllabus": "A.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A muon of proper lifetime $t$ is produced in the high atmosphere and travels towards Earth at a relativistic speed $v$. What is the distance travelled by the muon in the reference frame of Earth?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$vt$",
+        "B": "$vt\\left(1 - \\dfrac{v^2}{c^2}\\right)$",
+        "C": "$vt\\sqrt{1 - \\dfrac{v^2}{c^2}}$",
+        "D": "$\\dfrac{vt}{\\sqrt{1 - \\dfrac{v^2}{c^2}}}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "在地球参考系中，μ子的寿命是时间膨胀后的 $\\gamma t = \\dfrac{t}{\\sqrt{1 - v^2/c^2}}$（$t$ 为固有时）。μ子以速率 $v$ 飞行，故地球系测得的距离为 $v\\gamma t = \\dfrac{vt}{\\sqrt{1 - v^2/c^2}}$。故选 D。",
+      "tags": [
+        "special-relativity",
+        "time-dilation",
+        "proper-time"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "relativity-frames",
+          "why": "忽略时间膨胀，直接用固有寿命 $t$ 乘速率 $v$；$vt$ 是忽略相对论效应（或相当于 μ子自身参考系）的结果，不是地球系测得的距离。"
+        },
+        "B": {
+          "gap": "relativity-frames",
+          "why": "把时间膨胀因子误写成 $1 - v^2/c^2$（漏掉开方，还把 $\\gamma$ 写成了 $\\gamma^{-2}$），距离被错误地改小。"
+        },
+        "C": {
+          "gap": "relativity-frames",
+          "why": "把时间膨胀误作时间收缩，用 $vt\\sqrt{1 - v^2/c^2}$；这是 μ子参考系中看到的地球大气收缩后的距离，不是地球系测得的距离。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q09",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 9,
+        "page": 7,
+        "marks": 1
+      },
+      "topic": "relativity",
+      "subtopic": "时空图的同时性与固有时",
+      "syllabus": "A.2",
+      "difficulty": 4,
+      "type": "mcq",
+      "stem": "The space–time diagram shows coordinate axes of inertial reference frames $\\mathrm{S}(x,\\,ct)$ and $\\mathrm{S}'(x',\\,ct')$. Event X occurs at $t = 1\\,\\mathrm{s}$ according to the S reference frame. A line of constant space–time interval is drawn through X.\n\nIn the S′ reference frame, which event is simultaneous with X and which event has the time coordinate $t' = 1\\,\\mathrm{s}$?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q09-fig1.png",
+        "alt": "题干配图（原卷）：惯性系 S($x$, $ct$) 与 S′($x'$, $ct'$) 的时空图，两坐标系原点重合，$ct'$ 轴与 $x'$ 轴相对 $ct$、$x$ 轴倾斜；事件 X 位于 $ct$ 轴上（$t = 1\\,\\mathrm{s}$）；过 X 的虚线双曲线标注为 constant space–time interval，它与 $ct'$ 轴交于 Q；P、Q、R 三点均在 $ct'$ 轴上，P 在 Q 下方，R 在 Q 上方。",
+        "caption": "S 与 S′ 参考系的时空图"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Simultaneous with X: P; $t' = 1\\,\\mathrm{s}$: R",
+        "B": "Simultaneous with X: Q; $t' = 1\\,\\mathrm{s}$: R",
+        "C": "Simultaneous with X: R; $t' = 1\\,\\mathrm{s}$: P",
+        "D": "Simultaneous with X: R; $t' = 1\\,\\mathrm{s}$: Q"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "X 在 $ct$ 轴上（$x=0$）且 $t = 1\\,\\mathrm{s}$，其固有时为 1 s；过 X 的等时空间隔曲线（双曲线）上各事件到原点的原时均为 1 s。该曲线与 $ct'$ 轴交于 Q，而 $ct'$ 轴上 $x' = 0$，坐标时 $t'$ 即原时，所以 Q 对应 $t' = 1\\,\\mathrm{s}$。S′ 系中同时的事件均在平行于 $x'$ 轴的同一直线上（$t'$ 相同）：过 X 作平行于 $x'$ 轴的直线，它交 $ct'$ 轴于 Q 上方的 R（X 的 $t' = \\gamma\\cdot 1\\,\\mathrm{s} > 1\\,\\mathrm{s}$，R 在 $ct'$ 轴上的 $t'$ 与之相同），故与 X 同时的是 R。答案为 R、Q，选 D。",
+      "tags": [
+        "spacetime-diagram",
+        "simultaneity",
+        "invariant-interval"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "relativity-frames",
+          "why": "把 P 当成与 X 同时、R 当成 $t' = 1\\,\\mathrm{s}$：P 在 $ct'$ 轴上 $t' < 1\\,\\mathrm{s}$（比 Q 更靠近原点），而 R 的 $t'$ 才与 X 相同（与 X 同时），两栏恰好对调。"
+        },
+        "B": {
+          "gap": "relativity-frames",
+          "why": "把 Q 当作与 X 同时的事件：Q 在 $ct'$ 轴上 $t' = 1\\,\\mathrm{s}$，而 X 的 $t' = \\gamma\\cdot 1\\,\\mathrm{s} > 1\\,\\mathrm{s}$，二者在 S′ 系不同时（把「原时相同」误当成「同时」）。"
+        },
+        "C": {
+          "gap": "relativity-frames",
+          "why": "把同时性与 $t' = 1\\,\\mathrm{s}$ 两栏对调：P 在 $ct'$ 轴上 $t' < 1\\,\\mathrm{s}$，不是 $t' = 1\\,\\mathrm{s}$；R 与 X 同时，并非 $t' = 1\\,\\mathrm{s}$。"
+        }
+      },
+      "review_note": "官方 key 为 D，独立推导一致：Q 为等时空间隔曲线与 $ct'$ 轴的交点（$t' = 1\\,\\mathrm{s}$），过 X 平行于 $x'$ 轴的同时线交 $ct'$ 轴于 R（R 与 X 的 $t'$ 同为 $\\gamma\\,\\mathrm{s}$，与 X 同时）。自动裁图完整，直接使用。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q10",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 10,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "玻璃层厚度与温度梯度",
+      "syllabus": "8.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A layer of glass separates cold air from hot air. The temperature gradient across the glass is $H$, and the rate of thermal energy transfer through a unit surface area of the glass is $P$.\n\nThe thickness of the glass layer is doubled. What are the temperature gradient and the rate of thermal energy transfer through the glass after this change?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q10-full.png",
+        "alt": "题干与配图（原卷整题截图）：三层结构示意：上方为 cold air（冷空气），中间为 glass（玻璃层，矩形条），下方为 hot air（热空气）。",
+        "caption": "夹在冷、热空气之间的玻璃层（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Temperature gradient: $2H$; rate of thermal energy transfer: $2P$",
+        "B": "Temperature gradient: $2H$; rate of thermal energy transfer: $\\dfrac{P}{2}$",
+        "C": "Temperature gradient: $\\dfrac{H}{2}$; rate of thermal energy transfer: $2P$",
+        "D": "Temperature gradient: $\\dfrac{H}{2}$; rate of thermal energy transfer: $\\dfrac{P}{2}$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "玻璃两侧冷、热空气的温度差 $\\Delta T$ 不变，温度梯度 $H = \\dfrac{\\Delta T}{d}$；厚度 $d$ 加倍后 $H$ 变为 $\\dfrac{H}{2}$。由傅里叶定律，单位面积传热速率正比于温度梯度（$\\propto \\dfrac{1}{d}$），故也减半为 $\\dfrac{P}{2}$。选 D。",
+      "tags": [
+        "thermal-conduction",
+        "temperature-gradient",
+        "fourier-law"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "thermal-transfer",
+          "why": "误以为厚度加倍使温度梯度加倍、传热速率也加倍；$\\Delta T$ 不变而 $d$ 加倍时梯度 $H = \\Delta T/d$ 应减半，传热速率随梯度减小而减半。"
+        },
+        "B": {
+          "gap": "thermal-transfer",
+          "why": "把温度梯度误算为 $2H$（把 $H = \\Delta T/d$ 当成与 $d$ 成正比），但传热速率又判为减半，前后矛盾；梯度应为 $H/2$。"
+        },
+        "C": {
+          "gap": "thermal-transfer",
+          "why": "温度梯度正确减半，但误以为厚度加倍会使传热更快（$2P$）；单位面积传热速率与温度梯度（即 $1/d$）成正比，应减半为 $P/2$。"
+        }
+      },
+      "review_note": "图未自动裁出，暂用整题截图。双栏表格选项按「栏目: 取值; 栏目: 取值」文本写入。官方 key 为 D，与推导一致。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q11",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 11,
+        "page": 8,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "反照率与发射率的比较",
+      "syllabus": "8.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The diagram shows the incident, radiated and reflected intensities of the solar radiation for two regions X and Y on the surface of Earth. X and Y have the same surface temperature.\n\nWhich region has a greater albedo, and which region has a greater emissivity?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q11-full.png",
+        "alt": "题干与配图（原卷整题截图）：地表两区域 X、Y 的太阳辐射强度：X 入射 500 W m⁻²、radiated 350 W m⁻²、reflected 150 W m⁻²；Y 入射 500 W m⁻²、radiated 320 W m⁻²、reflected 180 W m⁻²；箭头分别表示向下入射、向上辐射与向上反射。",
+        "caption": "区域 X 与 Y 的太阳辐射收支（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "Greater albedo: X; greater emissivity: X",
+        "B": "Greater albedo: Y; greater emissivity: X",
+        "C": "Greater albedo: X; greater emissivity: Y",
+        "D": "Greater albedo: Y; greater emissivity: Y"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "反照率 $\\alpha = \\dfrac{\\text{反射强度}}{\\text{入射强度}}$：X 为 $\\dfrac{150}{500} = 0.30$，Y 为 $\\dfrac{180}{500} = 0.36$，故 Y 的反照率更大。两区域温度相同，而 X 的辐射强度 350 W m⁻² 大于 Y 的 320 W m⁻²，说明 X 在相同温度下辐射本领更强，即 X 的发射率更大。故选 B。",
+      "tags": [
+        "albedo",
+        "emissivity",
+        "thermal-radiation"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "thermal-transfer",
+          "why": "反照率判错：X 反射 150 W m⁻² 小于 Y 的 180 W m⁻²（入射相同），反照率 X 为 0.30、Y 为 0.36，应 Y 更大；发射率 X 更大是对的。"
+        },
+        "C": {
+          "gap": "thermal-transfer",
+          "why": "两栏都判反：反照率应 Y 更大（$180/500 > 150/500$），同温度下辐射更强的是 X（350 > 320 W m⁻²），发射率应 X 更大。"
+        },
+        "D": {
+          "gap": "thermal-transfer",
+          "why": "反照率判对（Y 更大），但发射率判错：同温度下 X 辐射 350 W m⁻² 大于 Y 的 320 W m⁻²，X 的发射率更大，不是 Y。"
+        }
+      },
+      "review_note": "图未自动裁出，暂用整题截图。双栏表格选项按「栏目: 取值; 栏目: 取值」文本写入。官方 key 为 B，与推导一致（反照率 Y 0.36 > X 0.30；同温度下 X 辐射更强故发射率 X 更大）。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q12",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 12,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "温室效应的主要机制",
+      "syllabus": "8.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "Which process involving gas molecules in the Earth’s atmosphere is the main cause of the greenhouse effect?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Reflection of incoming solar radiation",
+        "B": "Absorption and re-radiation of incoming solar radiation",
+        "C": "Reflection of outgoing infrared radiation",
+        "D": "Absorption and re-radiation of outgoing infrared radiation"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "温室效应的主因是地表发出的红外长波辐射被大气中的温室气体吸收，随后向各个方向（包括向下）再辐射，使地表附近能量滞留、温度升高。大气并非靠反射入射太阳辐射或反射红外辐射增温。故选 D。",
+      "tags": [
+        "greenhouse-effect",
+        "infrared",
+        "re-radiation"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "thermal-transfer",
+          "why": "把温室效应误当作大气反射入射太阳辐射；反射会减少地表吸收的能量、使地表降温，不是温室效应增温的原因。"
+        },
+        "B": {
+          "gap": "thermal-transfer",
+          "why": "以为温室气体主要吸收并再辐射入射的太阳短波辐射；入射太阳辐射大部分可透过大气到达地表，关键是地表射出的红外长波被大气吸收后再辐射。"
+        },
+        "C": {
+          "gap": "thermal-transfer",
+          "why": "以为大气只是反射地表射出的红外辐射；增温来自大气（温室气体）对红外辐射的吸收与再辐射（含向下返回的部分），单纯反射不能解释温室效应。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q13",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 13,
+        "page": 9,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "等容 P–T 图线求气体体积",
+      "syllabus": "3.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A sample of $n$ moles of an ideal gas is kept at a constant volume. The graph shows how the pressure $P$ of the gas varies with absolute temperature $T$.\n\nWhat is the volume of the gas?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q13-full.png",
+        "alt": "题干与配图（原卷整题截图）：一定量理想气体等容过程的 $P$–$T$ 图：横轴为绝对温度 $T$（标 0、$T_1$、$T_2$），纵轴为压强 $P$（标 0、$P_1$、$P_2$），图线为连接 $(T_1, P_1)$ 与 $(T_2, P_2)$ 的直线段，虚线标出对应的坐标。",
+        "caption": "等容过程的 P–T 图线（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$nR\\dfrac{T_2 - T_1}{P_2 - P_1}$",
+        "B": "$nR\\dfrac{P_2 - P_1}{T_2 - T_1}$",
+        "C": "$nR\\left(\\dfrac{T_2}{P_2} - \\dfrac{T_1}{P_1}\\right)$",
+        "D": "$nR\\left(\\dfrac{P_2}{T_2} - \\dfrac{P_1}{T_1}\\right)$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "等容时由理想气体状态方程 $\\dfrac{P}{T} = \\dfrac{nR}{V}$ 为常量，故 $P$–$T$ 图线斜率 $k = \\dfrac{P_2 - P_1}{T_2 - T_1} = \\dfrac{nR}{V}$。解得 $V = \\dfrac{nR}{k} = nR\\dfrac{T_2 - T_1}{P_2 - P_1}$。故选 A。",
+      "tags": [
+        "ideal-gas-law",
+        "isochoric",
+        "graph-slope"
+      ],
+      "covers": [
+        "ideal-gas-law",
+        "graph-analysis"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "ideal-gas-law",
+          "why": "把体积与斜率的关系写反：由 $\\dfrac{P}{T} = \\dfrac{nR}{V}$ 得斜率 $k = \\dfrac{nR}{V}$，应 $V = \\dfrac{nR}{k}$；选项 B 写成了 $nR\\,k$，即 $nR\\dfrac{P_2-P_1}{T_2-T_1}$。"
+        },
+        "C": {
+          "gap": "ideal-gas-law",
+          "why": "把 $V = \\dfrac{nRT}{P}$ 在两状态相减得 $V_2 - V_1 = nR\\left(\\dfrac{T_2}{P_2} - \\dfrac{T_1}{P_1}\\right)$，这是体积的变化量（等容时为零），不是体积本身。"
+        },
+        "D": {
+          "gap": "ideal-gas-law",
+          "why": "把 $\\dfrac{P}{T} = \\dfrac{nR}{V}$ 的关系用反，写出 $nR\\left(\\dfrac{P_2}{T_2} - \\dfrac{P_1}{T_1}\\right)$；因 $P/T$ 为常量，该式恒为零，且形式也不是体积（量纲不符）。"
+        }
+      },
+      "review_note": "图未自动裁出，暂用整题截图。官方 key 为 A，与推导一致（$V = nR/\\text{斜率}$）。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q14",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 14,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "单原子气体内能之比",
+      "syllabus": "3.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two containers are filled with monatomic gas of equal mass at the same temperature. One container holds helium and the other neon.\n\nThe mass of a neon atom is five times the mass of a helium atom.\n\nWhat is $\\dfrac{\\text{internal energy of the helium gas}}{\\text{internal energy of the neon gas}}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\dfrac{1}{5}$",
+        "B": "$1$",
+        "C": "$\\sqrt{5}$",
+        "D": "$5$"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "单原子理想气体的内能 $U = \\dfrac{3}{2}nRT = \\dfrac{3}{2}\\dfrac{m}{M}RT$，其中 $M$ 为摩尔质量。两气体质量 $m$ 与温度 $T$ 相同，故 $U \\propto \\dfrac{1}{M}$；氖原子质量为氦的 5 倍，所以 $\\dfrac{U_{\\text{He}}}{U_{\\text{Ne}}} = \\dfrac{5}{1} = 5$。故选 D。",
+      "tags": [
+        "internal-energy",
+        "monatomic-gas",
+        "moles"
+      ],
+      "covers": [
+        "kinetic-theory",
+        "ideal-gas-law"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "kinetic-theory",
+          "why": "把内能与摩尔质量成正比（$U \\propto M$），得 $\\dfrac{1}{5}$；由 $U = \\dfrac{3}{2}\\dfrac{m}{M}RT$，相同质量时 $U \\propto \\dfrac{1}{M}$，方向反了。"
+        },
+        "B": {
+          "gap": "kinetic-theory",
+          "why": "认为同质量、同温度则内能相同，忽略了两种气体摩尔质量不同、物质的量 $n = m/M$ 不同（氦的摩尔数更大，内能更大）。"
+        },
+        "C": {
+          "gap": "kinetic-theory",
+          "why": "把 $\\sqrt{5}$ 当作内能比：这是方均根速率之比 $v_{\\text{rms}} \\propto 1/\\sqrt{M}$，而内能 $U \\propto nT \\propto 1/M$，与摩尔质量成一次反比。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q15",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 15,
+        "page": 10,
+        "marks": 1
+      },
+      "topic": "thermal",
+      "subtopic": "放热与做功时的内能变化",
+      "syllabus": "3.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A thermal energy of $7.0\\,\\mathrm{J}$ is removed from an ideal gas, and a work of $2.0\\,\\mathrm{J}$ is done by the gas. What is the change in the internal energy of the gas?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$-9.0\\,\\mathrm{J}$",
+        "B": "$-5.0\\,\\mathrm{J}$",
+        "C": "$+5.0\\,\\mathrm{J}$",
+        "D": "$+9.0\\,\\mathrm{J}$"
+      },
+      "answer": "A",
+      "answer_source": "official",
+      "explanation": "按热力学第一定律 $\\Delta U = Q + W$（$Q$ 为向气体传递的热量，$W$ 为外界对气体做的功）。放热 $Q = -7.0\\,\\mathrm{J}$，气体对外做功 $W = -2.0\\,\\mathrm{J}$，故 $\\Delta U = -7.0 + (-2.0) = -9.0\\,\\mathrm{J}$。选 A。",
+      "tags": [
+        "first-law-of-thermodynamics",
+        "internal-energy",
+        "sign-convention"
+      ],
+      "covers": [
+        "ideal-gas-law"
+      ],
+      "diagnostics": {
+        "B": {
+          "gap": "ideal-gas-law",
+          "why": "把「气体对外做功 2.0 J」当成外界对气体做功 $+2.0\\,\\mathrm{J}$（符号取反），得 $\\Delta U = -7.0 + 2.0 = -5.0\\,\\mathrm{J}$；气体对外做功应取 $-2.0\\,\\mathrm{J}$。"
+        },
+        "C": {
+          "gap": "ideal-gas-law",
+          "why": "把放热 7.0 J 当成吸热取 $+7.0\\,\\mathrm{J}$、对外做功记为 $-2.0\\,\\mathrm{J}$，得 $+5.0\\,\\mathrm{J}$；放热应取 $Q = -7.0\\,\\mathrm{J}$。"
+        },
+        "D": {
+          "gap": "ideal-gas-law",
+          "why": "放热和对外做功两个符号都取反（$Q = +7.0\\,\\mathrm{J}$、$W = +2.0\\,\\mathrm{J}$），得 $+9.0\\,\\mathrm{J}$；两项都使内能减少，结果应为负。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q16",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 16,
+        "page": 11,
+        "marks": 1
+      },
+      "topic": "electricity",
+      "subtopic": "串并联网络的功率比较",
+      "syllabus": "5.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Three identical resistors are arranged in four different networks. The same potential difference is applied across each network. Which network dissipates the greatest electrical power?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "p1a-2025n-tz1-q16-options.png",
+        "alt": "选项图（A–D 四个网络，每个由三个相同电阻组成）：A 三个电阻串联；B 一个电阻与两个并联的电阻串联；C 两个串联的电阻与一个电阻并联；D 三个电阻并联。"
+      },
+      "answer": "D",
+      "answer_source": "official",
+      "explanation": "同一电压 $V$ 下，网络耗散功率 $P = \\dfrac{V^2}{R_{\\text{eq}}}$，等效电阻最小者功率最大。设每个电阻为 $R$：A 为 $3R$；B 为 $R + \\dfrac{R}{2} = 1.5R$；C 为 $\\dfrac{2R\\cdot R}{2R + R} = \\dfrac{2}{3}R$；D 为 $\\dfrac{R}{3}$。D 的等效电阻最小，功率最大。选 D。",
+      "tags": [
+        "series-parallel",
+        "equivalent-resistance",
+        "electrical-power"
+      ],
+      "covers": [
+        "circuit-analysis"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "circuit-analysis",
+          "why": "三个电阻串联，等效电阻 $3R$ 最大；由 $P = V^2/R_{\\text{eq}}$，相同电压下功率最小。误以为串联电阻多、总电阻大则总功率大。"
+        },
+        "B": {
+          "gap": "circuit-analysis",
+          "why": "混联网络未化简对：一个电阻与两并联电阻串联，$R_{\\text{eq}} = R + \\dfrac{R}{2} = 1.5R$，仍远大于 D 的 $\\dfrac{R}{3}$，功率不是最大。"
+        },
+        "C": {
+          "gap": "circuit-analysis",
+          "why": "把「两串再一并」的等效电阻判为最小：两串联支路 $2R$ 与一支路 $R$ 并联，$R_{\\text{eq}} = \\dfrac{2R\\cdot R}{3R} = \\dfrac{2}{3}R$，大于 D 的 $\\dfrac{R}{3}$，功率小于 D。"
+        }
+      },
+      "review_note": "选项 A–D 为四个电阻网络图，options_image 采用整题截图（p1a-2025n-tz1-q16-options.png），已计入 image_option_questions；options 保留四个空串。官方 key 为 D，与推导一致（三电阻并联等效电阻最小，$P = V^2/R_{\\text{eq}}$ 最大）。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q17",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 17,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "简谐运动的回复力条件",
+      "syllabus": "4.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A force $F$ acts on a particle. The displacement of the particle is $x$. Which variation of $F$ with $x$ results in simple harmonic motion?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "options_image": {
+        "src": "p1a-2025n-tz1-q17-options.png",
+        "alt": "选项图（A–D 四幅 $F$–$x$ 图）：A 过原点、斜率为正的直线；B 过原点、斜率为负的直线；C 过原点的 S 形曲线（$F$ 随 $x$ 单调增但斜率变化）；D 开口向上、关于 $F$ 轴对称的抛物线（$F \\ge 0$）。"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "简谐运动的回复力与位移成正比、方向相反，即 $F = -kx$（$k$ 为正常数），$F$–$x$ 图线应是过原点且斜率为负的直线。图 B 符合；A 斜率为正（力与位移同向，不是回复力），C 为非线性曲线，D 为抛物线且 $F \\ge 0$。故选 B。",
+      "tags": [
+        "simple-harmonic-motion",
+        "restoring-force",
+        "force-displacement-graph"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "shm",
+          "why": "把过原点、斜率为正的直线当作回复力；$F \\propto +x$ 表示力与位移同向，是背离平衡位置的力，不能产生简谐运动。"
+        },
+        "C": {
+          "gap": "shm",
+          "why": "S 形曲线虽过原点且单调，但 $\\dfrac{F}{x}$ 不是常数（斜率随 $x$ 变化），不满足 $F \\propto -x$，不是简谐运动。"
+        },
+        "D": {
+          "gap": "shm",
+          "why": "把抛物线当作回复力；图 D 中 $F \\ge 0$ 且 $F \\propto x^2$，力不与位移反向，也不是线性关系。"
+        }
+      },
+      "review_note": "选项 A–D 为四幅 $F$–$x$ 图，options_image 采用整题截图（p1a-2025n-tz1-q17-options.png），已计入 image_option_questions；options 保留四个空串。官方 key 为 B，与推导一致（$F = -kx$ 为过原点负斜率直线）。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q18",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 18,
+        "page": 12,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "横波质点的速度方向",
+      "syllabus": "4.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The graph shows how the displacement of a wave varies with the position $x$ along the wave. The wave travels towards positive $x$.\n\nAt the instant shown, which point along the wave has the maximum positive velocity?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q18-full.png",
+        "alt": "题干与配图（原卷整题截图）：沿 $+x$ 方向传播的横波在某时刻的位移–位置正弦图线（纵轴 displacement，横轴 $x$）：波峰处标 A，向下的过零点标 B，波谷处标 C，向上的过零点标 D。",
+        "caption": "横波的位移–位置图线与 A–D 四点（整题截图）"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "answer": "B",
+      "answer_source": "official",
+      "explanation": "波沿 $+x$ 方向传播时，质点速度与波形斜率的关系为 $v_y = -v_{\\text{wave}}\\dfrac{\\partial y}{\\partial x}$：斜率 $\\dfrac{\\partial y}{\\partial x}$ 越负（越陡的下降段），质点正向（$+y$）速度越大。B 位于下降段的平衡位置，斜率最负，故正向速度最大；A、C 在波峰、波谷，斜率为零，速度为零；D 在上升段，向下运动，速度为最大负值。选 B。",
+      "tags": [
+        "travelling-wave",
+        "particle-velocity",
+        "waveform-gradient"
+      ],
+      "covers": [
+        "wave-basics"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "wave-basics",
+          "why": "把波峰当作速度最大处；A 在波峰，波形斜率 $\\dfrac{\\partial y}{\\partial x} = 0$，质点速度为零（此时加速度最大）。"
+        },
+        "C": {
+          "gap": "wave-basics",
+          "why": "把波谷当作速度最大处；C 在波谷，斜率也为零，质点速度为零。"
+        },
+        "D": {
+          "gap": "wave-basics",
+          "why": "方向判反：D 在上升过零点，波向 $+x$ 传播时该处质点向下运动，速度是最大负值；最大正向速度出现在下降过零点的 B。"
+        }
+      },
+      "review_note": "自动裁图 q18-fig1.png 不完整（缺纵轴 displacement、横轴 $x$ 的标签，A. 标注顶部被裁），改用整题截图。官方 key 为 B，与推导一致（下降过零点正向速度最大）。"
+    },
+    {
+      "id": "p1a-2025n-tz1-q19",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 19,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "双波源干涉的极小条件",
+      "syllabus": "4.4",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Two loudspeakers are driven in phase and emit sound of the same frequency. A minimum intensity of sound is detected at point P.\n\nP is $4.0\\,\\mathrm{m}$ from one loudspeaker and $4.6\\,\\mathrm{m}$ from the other.\n\nWhat is a possible wavelength of the sound?",
+      "figure": {
+        "src": "p1a-2025n-tz1-q19-fig1.png",
+        "alt": "题干配图（原卷）：两个扬声器一上一下放置，均发出声波；空间中的点 P 到上方扬声器的距离标为 4.0 m，到下方扬声器的距离标为 4.6 m。",
+        "caption": "两扬声器到点 P 的距离"
+      },
+      "option_mode": "text",
+      "options": {
+        "A": "$20\\,\\mathrm{cm}$",
+        "B": "$30\\,\\mathrm{cm}$",
+        "C": "$40\\,\\mathrm{cm}$",
+        "D": "$60\\,\\mathrm{cm}$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "两声源同相，P 点干涉极小，故到两波源的路程差为半波长的奇数倍：$\\Delta r = 4.6 - 4.0 = 0.60\\,\\mathrm{m} = \\left(n + \\dfrac{1}{2}\\right)\\lambda$（$n = 0, 1, 2, \\dots$），即 $\\lambda = \\dfrac{1.2}{2n+1}\\,\\mathrm{m}$：$n=0$ 时 $\\lambda = 1.2\\,\\mathrm{m}$，$n=1$ 时 $\\lambda = 0.40\\,\\mathrm{m} = 40\\,\\mathrm{cm}$，……。选项中只有 40 cm 满足。选 C。",
+      "tags": [
+        "two-source-interference",
+        "path-difference",
+        "destructive-interference"
+      ],
+      "covers": [
+        "superposition-interference"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "superposition-interference",
+          "why": "20 cm 不满足极小条件：$\\dfrac{\\Delta r}{\\lambda} = \\dfrac{0.60}{0.20} = 3$ 为整数，对应相长（极大）而非极小。"
+        },
+        "B": {
+          "gap": "superposition-interference",
+          "why": "30 cm 时 $\\dfrac{\\Delta r}{\\lambda} = \\dfrac{0.60}{0.30} = 2$ 为整数，是极大；极小要求路程差为半波长的奇数倍。"
+        },
+        "D": {
+          "gap": "superposition-interference",
+          "why": "60 cm 时 $\\dfrac{\\Delta r}{\\lambda} = \\dfrac{0.60}{0.60} = 1$ 为整数，是极大；由 $\\lambda = \\dfrac{1.2}{2n+1}\\,\\mathrm{m}$ 得相邻极小对应 1.2 m、0.40 m、0.24 m…，无 60 cm。"
+        }
+      }
+    },
+    {
+      "id": "p1a-2025n-tz1-q20",
+      "source": {
+        "session": "p1a-2025n-tz1",
+        "paper": "Paper 1A (HL)",
+        "question": 20,
+        "page": 13,
+        "marks": 1
+      },
+      "topic": "waves",
+      "subtopic": "光栅衍射极大的数目",
+      "syllabus": "9.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Monochromatic light of wavelength $\\lambda$ is incident normally on a diffraction grating. The adjacent lines of the diffraction grating are separated by a distance of $2.8\\,\\lambda$. How many diffraction maxima are present in the transmitted light?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$5$",
+        "D": "$7$"
+      },
+      "answer": "C",
+      "answer_source": "official",
+      "explanation": "光栅衍射极大的条件是 $d\\sin\\theta = n\\lambda$，其中 $|\\sin\\theta| \\le 1$，故 $|n| \\le \\dfrac{d}{\\lambda} = 2.8$，$n$ 可取 $0, \\pm 1, \\pm 2$。共 $2\\times 2 + 1 = 5$ 个衍射极大（中央 0 级与两侧各 2 级）。选 C。",
+      "tags": [
+        "diffraction-grating",
+        "maxima-count",
+        "grating-equation"
+      ],
+      "covers": [
+        "diffraction-grating"
+      ],
+      "diagnostics": {
+        "A": {
+          "gap": "diffraction-grating",
+          "why": "只取 $n = \\pm 1$ 两级（漏掉中央 0 级和 $\\pm 2$ 级），或把 $d/\\lambda = 2.8$ 误作只能到 1 级，得 2 个。"
+        },
+        "B": {
+          "gap": "diffraction-grating",
+          "why": "只数了 $n = 0, \\pm 1$ 三级（漏掉 $\\pm 2$ 级）；$n = \\pm 2$ 时 $\\sin\\theta = 2/2.8 \\approx 0.71 < 1$，仍存在。"
+        },
+        "D": {
+          "gap": "diffraction-grating",
+          "why": "误把 $n$ 可取到 $\\pm 3$（把 2.8 四舍五入成 3），数成 7 个（$0, \\pm1, \\pm2, \\pm3$）；$n = 3$ 时 $\\sin\\theta = 3/2.8 > 1$，不存在第 3 级。"
+        }
+      }
+    }
+  ],
+  "image_option_questions": [
+    16,
+    17
+  ],
+  "note": "Paper 1A (HL) 2025 November TZ1, q01–q20. Answers are taken from the official IB mark scheme (answer_source=official); independent derivations agree with the official key for all 20 questions, no conflicts. Figures: q02/q03/q04/q10/q11/q13 have no auto-crop although the screenshot clearly contains a diagram, and q07/q18 auto-crops are incomplete, so these use the full question screenshot (<session>-qNN-full.png) as figure with review_note; q01/q05/q09/q19 use the auto-cropped figures. q16 and q17 are image-option questions using the full screenshot as options_image (image_option_questions=[16,17]). q09/q10/q11 are two-column table options written as text 'Column: value; Column: value'. Topic notes: q07 engineering (B.1 rotational dynamics), q08–q09 relativity (Option A)."
+}

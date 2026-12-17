@@ -1,0 +1,250 @@
+{
+  "questions": [
+    {
+      "id": "p1-2022n-q13",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 13, "page": 7, "marks": 1},
+      "topic": "waves",
+      "subtopic": "简谐运动的速度与加速度方向",
+      "syllabus": "4.1",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "An object oscillates at the free end of a vertical spring. The graph shows the variation of the object’s position with time.\n\nAt which position does the object have zero velocity and a negative acceleration?",
+      "figure": null,
+      "option_mode": "image",
+      "options": {},
+      "options_image": {"src": "figures/p1-2022n-q13-options.png", "alt": "位移-时间图像上的四个标记点：A 在第一个波峰、B 在第一次过零点、C 在波谷、D 在第二次过零点"},
+      "answer": "A",
+      "explanation": "简谐运动中速度为零的只有最大位移处，即波峰 A 与波谷 C。加速度由 $a=-\\omega^{2}x$ 决定，方向总指向平衡位置：A 点位移为正，加速度为负，符合题意；C 点位移为负，加速度为正。B、D 两处位移为零但速率最大，不满足速度为零。",
+      "tags": ["shm", "position-time-graph", "acceleration-direction"],
+      "covers": ["shm"],
+      "diagnostics": {
+        "B": {"gap": "shm", "why": "把位移为零处误当成速度为零，忽略了此处速率最大。"},
+        "C": {"gap": "shm", "why": "只看位置在轴下方就把加速度判为负，忘了 $a$ 与 $x$ 方向相反。"},
+        "D": {"gap": "shm", "why": "把第二个过零点当成折返点，认为物体在此处速度为零。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q14",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 14, "page": 8, "marks": 1},
+      "topic": "waves",
+      "subtopic": "由波形图求波长与频率",
+      "syllabus": "4.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "A sound wave travels through a gas at a speed of $270\\ \\mathrm{m\\,s^{-1}}$. The graph shows the variation of the displacement $s$ of the gas particles with distance $d$ from the source.\n\nWhat is the frequency of the wave?",
+      "figure": {"src": "figures/p1-2022n-q14-fig1.png", "alt": "位移 $s$ 随距离 $d$ 变化的波形图：纵轴 $\\pm 0.4\\ \\mathrm{mm}$，横轴 0 到 3.5 m，每小格 0.125 m，图中约 2.3 个完整波形", "caption": "相邻两个同相点的间距即为波长"},
+      "option_mode": "text",
+      "options": {"A": "$180\\ \\mathrm{Hz}$", "B": "$360\\ \\mathrm{Hz}$", "C": "$450\\ \\mathrm{Hz}$", "D": "$900\\ \\mathrm{Hz}$"},
+      "answer": "A",
+      "explanation": "位移-距离图上相邻两个同相点（相邻波峰、相邻波谷或相邻过零点）的间距就是一个波长，由图读出 $\\lambda \\approx 1.5\\ \\mathrm{m}$。由 $v=f\\lambda$ 得 $f=\\frac{v}{\\lambda}=\\frac{270}{1.5}=180\\ \\mathrm{Hz}$。",
+      "tags": ["wave-speed", "wavelength", "frequency"],
+      "covers": ["wave-basics"],
+      "diagnostics": {
+        "B": {"gap": "wave-basics", "why": "把相邻峰与谷之间的 0.75 m 当作波长，其实那是半个波长。"},
+        "C": {"gap": "wave-basics", "why": "数错图中周期个数，取了约 0.6 m 作波长。"},
+        "D": {"gap": "wave-basics", "why": "把峰到相邻过零点的 0.3 m 当作波长，少乘了 4 倍。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q15",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 15, "page": 8, "marks": 1},
+      "topic": "waves",
+      "subtopic": "声强与振幅、距离的关系",
+      "syllabus": "4.3",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A point source emits a sound wave of amplitude $Z$. A person stands a distance $L$ from the source. The amplitude is changed to $2Z$.\n\nWhat distance must the person move through in order to hear the original intensity again?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {"A": "$L$", "B": "$2L$", "C": "$3L$", "D": "$7L$"},
+      "answer": "A",
+      "explanation": "声强与振幅平方成正比，同时按距离平方反比衰减，故 $I \\propto \\frac{Z^{2}}{r^{2}}$。振幅变为 $2Z$ 后要与原来等强，需 $\\frac{(2Z)^{2}}{r^{2}}=\\frac{Z^{2}}{L^{2}}$，得 $r=2L$。人移动的距离为 $2L-L=L$。",
+      "tags": ["intensity", "amplitude", "inverse-square-law"],
+      "covers": ["wave-basics"],
+      "diagnostics": {
+        "B": {"gap": "wave-basics", "why": "把新距离 2L 直接当作需要移动的距离，忘了减去原来的 L。"},
+        "C": {"gap": "wave-basics", "why": "算出新距离 2L 后把它与原来的 L 相加而不是相减，得到 3L。"},
+        "D": {"gap": "wave-basics", "why": "把强度当作与振幅三次方成正比，得到 8L 再减 L，误用为 7L。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q16",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 16, "page": 9, "marks": 1},
+      "topic": "electricity",
+      "subtopic": "漂移速度与导线截面积",
+      "syllabus": "5.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "Two copper wires of equal lengths but different diameters are used to connect a cell to a load. Wire 1 has a diameter $M$, wire 2 has a diameter $2M$. The electron drift velocities in wires 1 and 2 are $v_1$ and $v_2$.\n\nWhat is $\\frac{v_2}{v_1}$?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {"A": "4", "B": "2", "C": "$\\frac{1}{2}$", "D": "$\\frac{1}{4}$"},
+      "answer": "D",
+      "explanation": "两段导线串联在同一回路中，通过的电流相同。由 $I=nAve$ 得 $v=\\frac{I}{nAe}\\propto \\frac{1}{A}$，而截面积 $A=\\frac{\\pi d^{2}}{4}\\propto d^{2}$。直径加倍使面积变为 4 倍，故 $v_2=\\frac{v_1}{4}$，即 $\\frac{v_2}{v_1}=\\frac{1}{4}$。",
+      "tags": ["drift-velocity", "current", "cross-sectional-area"],
+      "covers": ["circuit-analysis"],
+      "diagnostics": {
+        "A": {"gap": "circuit-analysis", "why": "误以为漂移速度与截面积成正比，直径加倍就取 4 倍。"},
+        "B": {"gap": "circuit-analysis", "why": "只按直径的一次方考虑，误以为 $v \\propto d$。"},
+        "C": {"gap": "circuit-analysis", "why": "误以为 $v \\propto \\frac{1}{d}$，漏掉面积与直径平方成正比。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q17",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 17, "page": 9, "marks": 1},
+      "topic": "electricity",
+      "subtopic": "串并联等效电阻与电流",
+      "syllabus": "5.2",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A cell of negligible internal resistance is connected to three identical resistors. The current in the cell is $3.0\\ \\mathrm{A}$.\n\nThe resistors are now arranged in series.\n\nWhat is the new current in the cell?",
+      "figure": {"src": "figures/p1-2022n-q17-fig1.png", "alt": "电路图：一只电阻与两只并联电阻串联后接到电池两端", "caption": "三只电阻相同，记每只电阻为 R"},
+      "option_mode": "text",
+      "options": {"A": "$1.0\\ \\mathrm{A}$", "B": "$1.5\\ \\mathrm{A}$", "C": "$3.0\\ \\mathrm{A}$", "D": "$9.0\\ \\mathrm{A}$"},
+      "answer": "B",
+      "explanation": "原电路为一只电阻与两只并联电阻串联，$R_{\\text{eq}}=R+\\frac{R}{2}=1.5R$，故电动势 $\\varepsilon = I R_{\\text{eq}} = 3.0\\times 1.5R = 4.5R$。三只电阻全串联时 $R'_{\\text{eq}}=3R$，新电流 $I'=\\frac{\\varepsilon}{3R}=1.5\\ \\mathrm{A}$。",
+      "tags": ["series-circuit", "parallel-circuit", "equivalent-resistance"],
+      "covers": ["circuit-analysis"],
+      "diagnostics": {
+        "A": {"gap": "circuit-analysis", "why": "把原电路总电阻当成 R（漏掉串联那一只），于是认为电流变为原来的三分之一。"},
+        "C": {"gap": "circuit-analysis", "why": "认为重新连接不改变总电阻，电流仍为 3.0 A。"},
+        "D": {"gap": "circuit-analysis", "why": "把串联误当并联，以为总电阻变为原来的三分之一、电流变 3 倍。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q18",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 18, "page": 10, "marks": 1},
+      "topic": "fields",
+      "subtopic": "磁场对载流线圈的作用趋势",
+      "syllabus": "5.4",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "A loop of wire lies in a magnetic field directed into the plane of the page. The loop carries a current in a clockwise direction.\n\nThe magnetic force acting on the wire tends to",
+      "figure": {"src": "figures/p1-2022n-q18-fig1.png", "alt": "圆形线圈位于垂直纸面向里的均匀磁场中（用一组叉号表示），线圈上箭头显示电流沿顺时针方向，图中还画出了水平的 X 轴与竖直的 Y 轴", "caption": "磁场方向垂直纸面向里"},
+      "option_mode": "text",
+      "options": {
+        "A": "rotate the loop about the X axis.",
+        "B": "rotate the loop about the Y axis.",
+        "C": "reduce the radius of the loop.",
+        "D": "increase the radius of the loop."
+      },
+      "answer": "D",
+      "explanation": "用 $\\vec{F}=I\\vec{L}\\times\\vec{B}$（左手定则）判断：磁场垂直纸面向里，线圈顶部的电流向右，$\\vec{L}\\times\\vec{B}$ 在纸面内指向正上方，即背离圆心；底部同理指向正下方，左右两侧指向外侧。四段受力都沿半径向外，故线圈有扩张趋势，半径增大。",
+      "tags": ["magnetic-force", "current-loop", "left-hand-rule"],
+      "covers": ["electric-field"],
+      "diagnostics": {
+        "A": {"gap": "electric-field", "why": "把上下两段的受力方向判断反了，误以为会绕 X 轴翻转。"},
+        "B": {"gap": "electric-field", "why": "把左右两段的受力方向判断反了，误以为会绕 Y 轴翻转。"},
+        "C": {"gap": "electric-field", "why": "电流方向或磁场方向用反，得到指向圆心的力，误判为半径缩小。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q20",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 20, "page": 12, "marks": 1},
+      "topic": "fields",
+      "subtopic": "引力场抵消点的质量关系",
+      "syllabus": "6.2",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "The centre of the Earth and the Moon are a distance $D$ apart. There is a point X between them where their gravitational fields cancel out. The distance from the centre of the Earth to X is $d$. The mass of the Earth is $M_{\\mathrm{E}}$ and the mass of the Moon is $M_{\\mathrm{M}}$.\n\nWhat is correct at X?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "$\\frac{M_{\\mathrm{E}}}{d} = \\frac{M_{\\mathrm{M}}}{D-d}$",
+        "B": "$\\frac{M_{\\mathrm{E}}}{D-d} = \\frac{M_{\\mathrm{M}}}{d}$",
+        "C": "$\\frac{M_{\\mathrm{E}}}{d^{2}} = \\frac{M_{\\mathrm{M}}}{(D-d)^{2}}$",
+        "D": "$\\frac{M_{\\mathrm{E}}}{d^{2}} = \\frac{M_{\\mathrm{M}}}{D^{2}-d^{2}}$"
+      },
+      "answer": "C",
+      "explanation": "X 处两天体的引力场大小相等、方向相反：$\\frac{GM_{\\mathrm{E}}}{d^{2}}=\\frac{GM_{\\mathrm{M}}}{(D-d)^{2}}$，约去 $G$ 即得 $\\frac{M_{\\mathrm{E}}}{d^{2}}=\\frac{M_{\\mathrm{M}}}{(D-d)^{2}}$。到月球的距离是 $D-d$，不能写成 $D^{2}-d^{2}$。",
+      "tags": ["gravitational-field-strength", "inverse-square-law", "field-cancellation"],
+      "covers": ["gravitational-field"],
+      "diagnostics": {
+        "A": {"gap": "gravitational-field", "why": "把 $g$ 当成与距离一次方成反比，漏掉平方反比。"},
+        "B": {"gap": "gravitational-field", "why": "把地球到 X 与月球到 X 的两个距离互换。"},
+        "D": {"gap": "gravitational-field", "why": "把 $(D-d)^{2}$ 错误展开成 $D^{2}-d^{2}$。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q21",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 21, "page": 12, "marks": 1},
+      "topic": "modern",
+      "subtopic": "原子质量单位的定义",
+      "syllabus": "7.2",
+      "difficulty": 1,
+      "type": "mcq",
+      "stem": "The unified atomic mass unit, u, is a non-SI unit usually used by scientists to state atomic masses.\n\nWhat is u?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "It is the mean of the masses of a proton and a neutron.",
+        "B": "It is the mean of the masses of protons and neutrons in all chemical elements.",
+        "C": "It is $\\frac{1}{16}$ the mass of an ${}^{16}_{8}\\mathrm{O}$ atom.",
+        "D": "It is $\\frac{1}{12}$ the mass of a ${}^{12}_{6}\\mathrm{C}$ atom."
+      },
+      "answer": "D",
+      "explanation": "统一原子质量单位定义为碳-12 原子质量的十二分之一，即 $1\\ \\mathrm{u}=\\frac{1}{12}m({}^{12}_{6}\\mathrm{C})$。它不等于质子与中子质量的算术平均（A、B 错）；以氧-16 质量的 $\\frac{1}{16}$ 为基准是 1961 年以前的旧定义（C 错）。",
+      "tags": ["atomic-mass-unit", "carbon-12", "definition"],
+      "covers": ["units-si"],
+      "diagnostics": {
+        "A": {"gap": "units-si", "why": "把 u 当成质子与中子质量的算术平均，忽略了核结合能造成的质量差。"},
+        "B": {"gap": "units-si", "why": "以为 u 是所有元素核子质量的平均值，把定义与统计平均混淆。"},
+        "C": {"gap": "units-si", "why": "沿用旧原子质量单位（以氧-16 的十六分之一为基准）。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q22",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 22, "page": 12, "marks": 1},
+      "topic": "modern",
+      "subtopic": "衰变序列中质量数与电荷数",
+      "syllabus": "7.1",
+      "difficulty": 3,
+      "type": "mcq",
+      "stem": "The nuclide uranium-237 follows a sequence of three decays to produce the nuclide uranium-233.\n\nWhat is a possible sequence for these decays?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "Beta plus, alpha, beta plus",
+        "B": "Beta minus, alpha, beta minus",
+        "C": "Alpha, beta plus, beta minus",
+        "D": "Alpha, beta minus, beta plus"
+      },
+      "answer": "B",
+      "explanation": "α 衰变使质量数减 4、电荷数减 2，β 衰变不改变质量数。237 到 233 只减 4，故三次衰变中恰有一次 α 衰变，另两次为 β 衰变。铀的 $Z=92$：一次 α 后变为 90，要回到 92 需两次 $\\beta^{-}$ 衰变（每次使 $Z$ 加 1），故序列为 beta minus、alpha、beta minus，即选项 B。",
+      "tags": ["alpha-decay", "beta-decay", "nuclide-notation"],
+      "covers": ["radioactive-decay"],
+      "diagnostics": {
+        "A": {"gap": "radioactive-decay", "why": "只核对质量数减 4，没核对电荷数：两个 $\\beta^{+}$ 使 $Z$ 净减 4，最终不是铀。"},
+        "C": {"gap": "radioactive-decay", "why": "把 $\\beta^{+}$ 与 $\\beta^{-}$ 的电荷变化抵消，净使 $Z$ 减 2，得不到铀-233。"},
+        "D": {"gap": "radioactive-decay", "why": "把 $\\beta^{-}$ 与 $\\beta^{+}$ 的电荷变化对调，净使 $Z$ 减 2，最终是镤而不是铀。"}
+      }
+    },
+    {
+      "id": "p1-2022n-q23",
+      "source": {"session": "p1-2022n", "paper": "Paper 1 (HL)", "question": 23, "page": 13, "marks": 1},
+      "topic": "modern",
+      "subtopic": "物理学中的范式转换",
+      "syllabus": "7.3",
+      "difficulty": 2,
+      "type": "mcq",
+      "stem": "Which development in physics constituted a paradigm shift?",
+      "figure": null,
+      "option_mode": "text",
+      "options": {
+        "A": "The classification of variables into scalars and vectors",
+        "B": "The determination of the velocity of light in different media",
+        "C": "The equivalence of $F = ma$ to $F = \\frac{\\Delta p}{\\Delta t}$ when the mass of the system is constant",
+        "D": "The equivalence of mass and energy"
+      },
+      "answer": "D",
+      "explanation": "范式转换指整套理论框架和世界观的更替。质能等价 $E=mc^{2}$ 打破了质量与能量彼此独立、各自守恒的经典观念，把两者统一起来，是典型的范式转换。标量与矢量的分类属数学表述（A），光速测量属精密测量（B），$F=ma$ 与 $F=\\frac{\\Delta p}{\\Delta t}$ 在质量不变时只是同一规律的等价写法（C），都不是范式转换。",
+      "tags": ["paradigm-shift", "mass-energy-equivalence", "nature-of-science"],
+      "covers": ["nuclear-energy"],
+      "diagnostics": {
+        "A": {"gap": "nuclear-energy", "why": "把数学化的分类工作误当成理论框架的更替。"},
+        "B": {"gap": "nuclear-energy", "why": "把精密测量和实验技术进步当作范式转换。"},
+        "C": {"gap": "nuclear-energy", "why": "把同一规律的不同数学写法当成新范式。"}
+      }
+    }
+  ]
+}

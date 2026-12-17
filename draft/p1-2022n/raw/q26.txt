@@ -1,0 +1,28 @@
+PAGE 14
+
+26.
+The electromagnetic spectrum radiated by a black body at temperature T shows a peak at
+wavelength λ p.
+What is the variation of λ p with T ?
+λp
+λp
+A.
+B.
+0
+0
+0
+0
+T
+T
+λp
+λp
+C.
+D.
+0
+0
+0
+0
+T
+T
+
+FIGURES: [q26-fig1.png, q26-fig2.png, q26-fig3.png, q26-fig4.png]

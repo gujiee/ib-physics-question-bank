@@ -1,0 +1,480 @@
+{
+ "source_pdf": "HL202511(2)-TZ3.pdf",
+ "ms_pdf": "2025n-p2-TZ3.pdf",
+ "session": "p2-2025n-tz3",
+ "label": "2025 年 11 月 · Paper 2 HL · TZ3",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 4,
+   "end_page": 5,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q01-p1.png",
+     "w": 1178,
+     "h": 1532
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q01-ms-p1.png",
+     "w": 1721,
+     "h": 953
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "1. The diagram shows the three lowest energy levels of the hydrogen atom. The energy of each level is indicated. diagram not to scale −13.6 eV −3.40 eV −1.51 eV",
+   "raw_text": "1.\nThe diagram shows the three lowest energy levels of the hydrogen atom.\nThe energy of each level is indicated.\ndiagram not to scale\n−13.6 eV\n−3.40 eV\n−1.51 eV\n(a)\nState the number of transitions between these levels that result in the emission\nof photons.\n[1]\n(b)\nCalculate the largest photon wavelength for these transitions.\n[3]\n4\n8825   6721"
+  },
+  {
+   "number": 2,
+   "page": 5,
+   "end_page": 9,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q02-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q02-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q02-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q02-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q02-ms-p1.png",
+     "w": 1721,
+     "h": 1002
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q02-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 11,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 4
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 3
+    }
+   ],
+   "stem": "2. A ball is connected to a string that is attached to the ceiling of a truck. The truck accelerates to the right on a horizontal road. The string makes an angle of 30° with the vertical. 30 acceleration",
+   "raw_text": "2.\nA ball is connected to a string that is attached to the ceiling of a truck. The truck accelerates\nto the right on a horizontal road. The string makes an angle of 30° with the vertical.\n30\nacceleration\n(a)\n(i)\nDraw a labelled free-body diagram of the forces on the ball.\n[2]\n(This question continues on the following page)\n5\n8825   6721\n(Question 2 continued)\n(ii)\nDetermine the acceleration of the truck.\n[2]\n(b)\nThe truck now moves at constant speed up an incline that makes an angle of 10° to\nthe horizontal. State and explain the angle between the string and the vertical.\n[2]\n(This question continues on page 7)\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n6\n8825   6721\n7\n8825   6721\n(Question 2 continued)\nOn another occasion, the truck enters a horizontal semicircular road of radius of 75 m.\nThe coefficient of static friction between the road and the tyres is 0.60.\nvelocity\n75 m\ntruck\nservice station\n(c)\nCalculate the maximum speed at which the truck can travel on this road.\n[2]\n(d)\nThe truck runs out of fuel just as it enters the semicircle with speed 15 m s−1. The\nresultant force opposing the motion has magnitude 520 N. The mass of the truck is\n1400 kg. A service station is at the other end of the semicircle.\nDetermine whether the truck will be able to reach the service station.\n[3]\n8\n8825   6721"
+  },
+  {
+   "number": 3,
+   "page": 9,
+   "end_page": 13,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q03-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q03-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q03-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q03-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q03-ms-p1.png",
+     "w": 1721,
+     "h": 1064
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 0
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "3.",
+   "raw_text": "3.\n(a)\nTwo identical conducting spheres X and Y that carry positive charges are separated\nby a centre-to-centre distance of 24.0 cm in a vacuum. The charge on X is 9Q and the\ncharge on Y is Q. Point R is 6.0 cm from the centre of Y, as shown.\nR\nY\nX\nQ\n9Q\n6.0 cm\n24.0 cm\nThe resultant electric field at R is 32.6 MN C−1. Determine Q, giving an appropriate unit.\n[2]\n(This question continues on the following page)\n9\n8825   6721\n(Question 3 continued)\n(b)\nA particle of mass m and positive charge q moves on a circular path with speed v in a\nvacuum. A uniform magnetic field B is directed into the plane of the page.\nv\nB\n(i)\nShow that the radius R of the circular path is given by R\nmv\nqB\n=\n.\n[1]\n(ii)\nSuggest why the speed of the particle stays constant, even though a force\nacts on the particle.\n[1]\n(This question continues on page 11)\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n10\n8825   6721\n11\n8825   6721\n(Question 3 continued)\n(c)\nThe particle in (b), now moving in a region of magnetic field in air, follows the path shown.\nv\nExplain the shape of this path.\n[2]\n12\n8825   6721"
+  },
+  {
+   "number": 4,
+   "page": 13,
+   "end_page": 15,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q04-p1.png",
+     "w": 1178,
+     "h": 1581
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q04-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q04-ms-p1.png",
+     "w": 1721,
+     "h": 1064
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 7
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "4.",
+   "raw_text": "4.\n(a)\nA pure radioactive sample of bismuth-204 (\n83\n204Bi ) is placed near a detector, which is\nconnected to a counter.\nbismuth-204 sample\ndetector\nto counter\nBismuth-204 decays into lead (\n82\n204Pb ) by beta-plus decay according to the equation\n83\n204\n82\n204\nBi\nPb\n1\n1\n1\ne\nü . The graph shows the variation with time t of the count rate R.\n0\n0\n500\n1000\n1500\n2000\n2500\n3000\n5 10 15 20 25 30 35 40 45 50 55 60 65 70 75 80 85 90\n100\n95\nR / hour\n−1\nt / hour\n(i)\nState the background count rate.\n[1]\n(This question continues on the following page)\n13\n8825   6721\n(Question 4 continued)\n(ii)\nEstimate the half-life of\n83\n204Bi .\n[3]\n(iii)\nState and explain how the binding energy per nucleon of\n83\n204Bi compares with\nthat of\n82\n204Pb .\n[2]\n(iv)\nThe distance between the sample and the detector is 20 cm. State why this\nwould be an inappropriate distance for a sample that decayed by alpha decay.\n[1]\n(b)\nThe following data are available for nuclear masses:\nbismuth\t=\t203.932254 u\nlead\t=\t203.928034 u\nCalculate the energy released in the decay of one nucleus of bismuth-204.\n[2]\n14\n8825   6721"
+  },
+  {
+   "number": 5,
+   "page": 15,
+   "end_page": 16,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q05-p1.png",
+     "w": 1178,
+     "h": 1590
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q05-ms-p1.png",
+     "w": 1721,
+     "h": 1064
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "5. The graph shows the cycle of a heat engine operating with an ideal monatomic gas. It consists of three stages: an isothermal A → B, an isobaric B → C and an adiabatic C → A. The temperature at A is 560 K. 10 20 30 40 50 60 2.0 2.5 3.0 3.5 4.0 4.5 5.0 P / kPa V / 10−2 m3 A C B",
+   "raw_text": "5.\nThe graph shows the cycle of a heat engine operating with an ideal monatomic gas. It\nconsists of three stages: an isothermal A → B, an isobaric B → C and an adiabatic C → A.\nThe temperature at A is 560 K.\n10\n20\n30\n40\n50\n60\n2.0\n2.5\n3.0\n3.5\n4.0\n4.5\n5.0\nP / kPa\nV / 10−2 m3\nA\nC\nB\n(a)\nShow that the thermal energy transferred from the gas along B → C is about 700 J.\n[3]\n(b)\nThe work done along A → B is 840 J. Calculate the efficiency of the engine.\n[3]\n15\n8825   6721"
+  },
+  {
+   "number": 6,
+   "page": 16,
+   "end_page": 17,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q06-p1.png",
+     "w": 1178,
+     "h": 1590
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q06-ms-p1.png",
+     "w": 1721,
+     "h": 1064
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    }
+   ],
+   "stem": "6. Two blocks of mass m and 2m are connected with a string that goes over a pulley of mass m. diagram not to scale m m 2m axle pulley When the blocks are released, the pulley turns about the axle as the blocks move. The string does not slip relative to the pulley. The radius of the pulley is r and its moment of inertia about the axle is mr 2 2 .",
+   "raw_text": "6.\nTwo blocks of mass m and 2m are connected with a string that goes over a pulley of mass m.\ndiagram not to scale\nm\nm\n2m\naxle\npulley\nWhen the blocks are released, the pulley turns about the axle as the blocks move. The string\ndoes not slip relative to the pulley. The radius of the pulley is r and its moment of inertia\nabout the axle is mr 2\n2\n.\n(a)\nShow that the acceleration a of the blocks is given by a\ng\n= 2\n7 .\n[3]\n(b)\nSuggest whether the angular momentum of the pulley–blocks system is conserved.\n[1]\n16\n8825   6721"
+  },
+  {
+   "number": 7,
+   "page": 17,
+   "end_page": 19,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q07-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q07-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q07-ms-p1.png",
+     "w": 1721,
+     "h": 901
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "7. A monochromatic light beam is incident on a single slit. M is the point on a screen far from the slit, directly across from the mid-point of the slit. The diagram shows two of the incident rays that reach M after they have diffracted at the slit. These rays are symmetrical with respect to the dotted line. diagram not to scale light beam slit screen M",
+   "raw_text": "7.\nA monochromatic light beam is incident on a single slit. M is the point on a screen far from\nthe slit, directly across from the mid-point of the slit. The diagram shows two of the incident\nrays that reach M after they have diffracted at the slit. These rays are symmetrical with\nrespect to the dotted line.\ndiagram not to scale\nlight beam\nslit\nscreen\nM\n(a)\nOutline, by considering pairs of rays arriving at M such as the ones shown, why a\nmaximum in intensity will be observed at M.\n[2]\n(This question continues on the following page)\n17\n8825   6721\n(Question 7 continued)\n(b)\nThe graph shows the variation with diffraction angle θ of the intensity I on the screen.\n0.00\n0.05\n0.05\n20\n40\n60\n80\nI / W m 2\nθ / rad\nThe slit width is 1.3 × 10−5 m. Calculate the wavelength of the light.\n[2]\n18\n8825   6721"
+  },
+  {
+   "number": 8,
+   "page": 19,
+   "end_page": 21,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q08-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q08-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q08-ms-p1.png",
+     "w": 1721,
+     "h": 987
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    }
+   ],
+   "stem": "8.",
+   "raw_text": "8.\n(a)\nA conducting rod is placed on horizontal, conducting, frictionless rails.\nrod\nview from above\nrails\nA uniform magnetic field is directed into the plane of the page.\nThe rod begins to move to the right after it is given a short push. Explain why the rod will\nquickly stop moving.\n[3]\n(This question continues on the following page)\n19\n8825   6721\n(Question 8 continued)\n(b)\nIn another experiment, the rod is at rest on the rails. A cell and a switch are inserted\nas shown.\nswitch\nThe switch is closed.\n(i)\nSuggest what happens to the rod.\n[1]\n(ii)\nExplain why the rod will eventually reach terminal speed.\n[2]\n20\n8825   6721"
+  },
+  {
+   "number": 9,
+   "page": 21,
+   "end_page": 25,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q09-p1.png",
+     "w": 1178,
+     "h": 1589
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q09-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q09-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q09-p4.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q09-ms-p1.png",
+     "w": 1721,
+     "h": 927
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q09-ms-p2.png",
+     "w": 1721,
+     "h": 1065
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q09-ms-p3.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 20,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 5
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    },
+    {
+     "label": "(d)",
+     "marks": 11
+    }
+   ],
+   "stem": "9.",
+   "raw_text": "9.\n(a)\nA copper rod has mass 0.400 kg. The density of solid copper is 8.94 × 103 kg m−3.\nThe molar mass (the mass of a mole) of copper is 63.5 g mol−1.\nEstimate\n(i)\nthe mass of a copper atom;\n[2]\n(ii)\nthe volume corresponding to each atom, given by\nvolume of copper\nnumber of copper atoms ;\n[2]\n(iii)\nthe average separation of two neighbouring copper atoms, assuming that the\nvolume corresponding to each atom is a cube.\n[1]\n(b)\nThe specific latent heat of fusion of copper is 206 kJ kg−1. Calculate the energy needed\nto completely melt 0.400 kg of solid copper at its melting point.\n[1]\n(This question continues on the following page)\n21\n8825   6721\n(Question 9 continued)\n(c)\nCopper atoms in the solid and liquid phase coexist at the melting point. Comparing\nequal numbers of atoms in the solid and liquid phase at the melting point, state and\nexplain which atoms have the greater internal energy.\n[3]\n(d)\nA copper rod is suspended at its centre, as shown. P and Q are the equilibrium\npositions of two copper atoms in the rod. When a hammer taps the left-hand end of\nthe rod, the first harmonic sound standing wave is formed in the rod. The longitudinal\nstanding wave in this rod is identical to a standing wave in a pipe with both ends open.\ndiagram not to scale\nP\nQ\nhammer\ncopper rod\n(i)\nExplain, by reference to the principle of superposition, why a standing wave is\nset up in the pipe.\n[2]\n(This question continues on the following page)\n22\n8825   6721\n(Question 9 continued)\n(ii)\nDraw, on the diagram, the standing wave in the rod. The width of the rod is\nshown larger to help with your drawing.\n[1]\nP\nQ\n(iii)\nThe graph shows the variation with time of the displacement of the atom at P.\nDraw, on the same axes, the variation with time of the displacement of the\natom at Q.\n[2]\ndisplacement\ndisplacement of P\ntime\n(This question continues on the following page)\n23\n8825   6721\n(Question 9 continued)\n(e)\nThe copper rod is brought close to a glass tube that contains light sand. When the\nleft-hand end of the rod is tapped with a hammer and the length of the tube is adjusted\nby moving the piston, a standing wave is established in the tube. Sand collects in piles\nas shown. The distance between the centres of two consecutive piles of sand is d.\ndiagram not to scale\ncopper rod\nglass tube\npiles of sand\nd\npiston\n(i)\nOutline why the sand collects in piles.\n[2]\n(ii)\nThe following data are available:\nd\t=\t1.8 cm\nspeed of sound in air\t=\t330 m s−1\nlength of copper rod\t=\t34 cm\nDetermine the speed of sound in copper.\n[4]\n24\n8825   6721"
+  },
+  {
+   "number": 10,
+   "page": 25,
+   "end_page": 29,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q10-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q10-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q10-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q10-p4.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q10-p5.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2025n-tz3-q10-ms-p1.png",
+     "w": 1721,
+     "h": 955
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q10-ms-p2.png",
+     "w": 1721,
+     "h": 1065
+    },
+    {
+     "src": "figures/p2-2025n-tz3-q10-ms-p3.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 20,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    },
+    {
+     "label": "(c)",
+     "marks": 5
+    },
+    {
+     "label": "(d)",
+     "marks": 1
+    },
+    {
+     "label": "(d)",
+     "marks": 7
+    }
+   ],
+   "stem": "10.",
+   "raw_text": "10.\n(a)\nOutline one experimental piece of evidence that shows that photons have momentum.\n[2]\n(b)\nPhotons of wavelength λ are incident normally on a flat surface of area A.\nThe photons are reflected without change in wavelength.\narea A\nphotons\nThere are N photons incident per second.\n(i)\nShow that the intensity I that is incident on the surface is given by I O N\nA\nhc\nó .\n[2]\n(This question continues on the following page)\n25\n8825   6721\n(Question 10 continued)\n(ii)\nDeduce that the pressure P exerted on the surface is given by P\nc\n= 2I .\n[3]\n(This question continues on the following page)\n26\n8825   6721\n(Question 10 continued)\n(c)\nIt is proposed to send a spacecraft to Jupiter. The spacecraft would be launched to\na point Q far from Earth and would then be accelerated by the pressure of the Sun’s\nradiation on a sail attached to the spacecraft. The following data are available:\ntotal mass of spacecraft =\t1400 kg\nsail area =\t1600 m2\nsolar radiation intensity at Q =\t420 W m−2\n(i)\nShow that the acceleration of the spacecraft at Q due to solar radiation alone is\nabout 3 × 10−6 m s−2.\n[2]\n(ii)\nThe distance between Q and Jupiter is 6.1 × 1011 m. Estimate the time, in years,\nit would take the spacecraft to reach Jupiter, assuming that the spacecraft moves\nwith the acceleration in (i).\n[2]\n(iii)\nState one reason why the acceleration of the spacecraft will not be constant.\n[1]\n(This question continues on the following page)\n27\n8825   6721\n(Question 10 continued)\n(d)\nThe spacecraft enters an elliptical orbit around Jupiter.\nspacecraft\nAt the position shown, the spacecraft has its maximum orbital speed.\n(i)\nDraw, on the diagram, a possible position of Jupiter.\n[1]\n(ii)\nExplain your answer to (d) (i).\n[2]\n(This question continues on the following page)\n28\n8825   6721\n(Question 10 continued)\n(e)\nThe spacecraft changes its orbit into a circular orbit just above the surface of Jupiter, so\nthat the orbit radius is essentially equal to the radius of Jupiter.\ndiagram not to scale\nJupiter\nspacecraft\norbit\n(i)\nShow that the orbital period, T, of the spacecraft is given by T\nG\nO\n3°\n£ ,\nwhere ρ is the density of Jupiter.\n[3]\n(ii)\nThe orbital period is 2.9 hours. Estimate the density of Jupiter.\n[2]"
+  }
+ ]
+}

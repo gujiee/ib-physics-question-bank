@@ -1,0 +1,747 @@
+{
+  "source_pdf": "D:\\Education\\IB Studio\\Physic\\Test paper\\All\\Physics_paper_1__TZ1_HL2023N.pdf",
+  "page_count": 22,
+  "zoom": 2.6,
+  "questions": [
+    {
+      "number": 1,
+      "page": 3,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        225.2
+      ],
+      "crop": "q01.png",
+      "figures": [],
+      "raw_text": "1.\t\nThe resistive force F that acts on an object moving through a fluid at speed v is given \nby F = kv where k is a constant. What is the unit of k ?\nA.\t\nN s-1\nB.\t\nN m s-1\nC.\t\nkg m2 s-3\nD.\t\nkg s-1\n"
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "bbox": [
+        30.0,
+        220.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q02.png",
+      "figures": [
+        {
+          "file": "q02-fig1.png",
+          "bbox": [
+            233.6,
+            294.6,
+            359.9,
+            361.6
+          ]
+        },
+        {
+          "file": "q02-fig2.png",
+          "bbox": [
+            108.0,
+            430.0,
+            214.5,
+            512.2
+          ]
+        },
+        {
+          "file": "q02-fig3.png",
+          "bbox": [
+            349.0,
+            430.0,
+            453.1,
+            510.4
+          ]
+        },
+        {
+          "file": "q02-fig4.png",
+          "bbox": [
+            108.0,
+            554.9,
+            214.5,
+            637.2
+          ]
+        },
+        {
+          "file": "q02-fig5.png",
+          "bbox": [
+            349.0,
+            554.9,
+            453.1,
+            635.4
+          ]
+        }
+      ],
+      "raw_text": "2.\t\nThe graph shows the variation of the acceleration a with time t  of an object moving in a \nstraight line.\na\nt\nWhich graph shows the variation of the velocity v of the object with time t ?\nA.\nv\nt\nB.\nv\nt\nC.\nv\nt\nD.\nv\nt\n"
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        255.6
+      ],
+      "crop": "q03.png",
+      "figures": [
+        {
+          "file": "q03-fig1.png",
+          "bbox": [
+            146.4,
+            109.5,
+            411.9,
+            220.0
+          ]
+        }
+      ],
+      "raw_text": "3.\t\nA projectile moving in air has the path shown. What is the direction of the net force at the \npoint shown?\nA.\nB. C.\nD.\n"
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "bbox": [
+        30.0,
+        250.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q04.png",
+      "figures": [
+        {
+          "file": "q04-fig1.png",
+          "bbox": [
+            169.5,
+            327.3,
+            307.0,
+            393.8
+          ]
+        }
+      ],
+      "raw_text": "4.\t\nThe diagram shows two blocks of mass m and M in contact on a frictionless surface. A force F is \napplied on the block of mass m and causes the blocks to move with an acceleration a.\ndirection of motion\nF\nM\nm\nWhat is the force that the block of mass M is exerting on the block of mass m ?\nA.\t\nm a\nB.\t\nM a\nC.\t\n(M + m) a\nD.\t\n+\nm\na\nM\nm\n"
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q05.png",
+      "figures": [
+        {
+          "file": "q05-fig1.png",
+          "bbox": [
+            221.0,
+            108.6,
+            374.3,
+            214.4
+          ]
+        }
+      ],
+      "raw_text": "5.\t\nThe diagram shows a block of mass m sliding at constant speed down an inclined plane. \nThe plane makes an angle θ  with the horizontal.\nθ\nThe coefficient of dynamic friction between the block and the plane is mD and the magnitude of \nthe normal reaction force on the block is N. What is θ ?\nA.\t\ncos-1\nmg\nN\nûD\n\u001e\n\u001d\n\u001c\n\u001b\n\u001a\n\u0019\nB.\t\ncos-1 ûD N\nmg\n\u001e\n\u001d\u001c\n\u001b\n\u001a\u0019\nC.\t\nsin-1\nmg\nN\nûD\n\u001e\n\u001d\n\u001c\n\u001b\n\u001a\n\u0019\nD.\t\nsin-1 ûD N\nmg\n\u001e\n\u001d\u001c\n\u001b\n\u001a\u0019\n"
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        409.3
+      ],
+      "crop": "q06.png",
+      "figures": [
+        {
+          "file": "q06-fig1.png",
+          "bbox": [
+            110.9,
+            138.8,
+            221.6,
+            230.8
+          ]
+        },
+        {
+          "file": "q06-fig2.png",
+          "bbox": [
+            351.9,
+            139.0,
+            462.6,
+            230.8
+          ]
+        },
+        {
+          "file": "q06-fig3.png",
+          "bbox": [
+            110.9,
+            283.9,
+            221.6,
+            375.9
+          ]
+        },
+        {
+          "file": "q06-fig4.png",
+          "bbox": [
+            363.4,
+            283.9,
+            452.5,
+            344.5
+          ]
+        }
+      ],
+      "raw_text": "6.\t\nAn object falls from rest in vacuum. R is the rate of the change of kinetic energy with time t . \nHow does R vary with t ?\nA.\n0\n0\nR\nt\nB.\n0\n0\nR\nt\nC.\n0\n0\nR\nt\nD.\n0\n0\nR\nt\n"
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "bbox": [
+        30.0,
+        404.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q07.png",
+      "figures": [],
+      "raw_text": "7.\t\nX has a mass that is twice the mass of Y. The kinetic energy of X is four times that of Y.\nWhat is the value of momentum of X\nmomentum of Y ?\nA.\t\n2\nB.\t\n2\nC.\t\n2 2\nD.\t\n4\n"
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        459.0
+      ],
+      "crop": "q08.png",
+      "figures": [
+        {
+          "file": "q08-fig1.png",
+          "bbox": [
+            150.5,
+            110.6,
+            453.2,
+            297.5
+          ]
+        }
+      ],
+      "raw_text": "8.\t\nEnergy is supplied at a constant rate to a fixed mass of a substance. The graph shows \nthe variation of the temperature of the substance with time.\n0\ntemperature\ntime\nWhich statement about the substance is correct?\nA.\t\nSpecific latent heat of vaporization > specific latent heat of fusion\nB.\t\nSpecific latent heat of fusion > specific latent heat of vaporization\nC.\t\nSpecific heat capacity of solid > specific heat capacity of liquid\nD.\t\nSpecific heat capacity of vapour > specific heat capacity of liquid\n"
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "bbox": [
+        30.0,
+        454.0,
+        565.3,
+        774.0
+      ],
+      "crop": "q09.png",
+      "figures": [],
+      "raw_text": "9.\t\nFor a fixed mass of an ideal gas the pressure is proportional to…\nA.\t\ndensity and volume.\nB.\t\ndensity and absolute temperature.\nC.\t\nabsolute temperature and volume.\nD.\t\nabsolute temperature only.\n"
+    },
+    {
+      "number": 10,
+      "page": 8,
+      "bbox": [
+        30.0,
+        71.6,
+        565.3,
+        245.9
+      ],
+      "crop": "q10.png",
+      "figures": [],
+      "raw_text": "10.\t\nWhat is the \n0\nnumber of atoms in 20g of Neon-20\nnumber of atoms in 40\nof Kry\n \npton-8\ng\n?\nA.\t\n1\n4\nB.\t\n1\n2\nC.\t\n2\nD.\t\n4\n"
+    },
+    {
+      "number": 11,
+      "page": 8,
+      "bbox": [
+        30.0,
+        240.9,
+        565.3,
+        774.0
+      ],
+      "crop": "q11.png",
+      "figures": [
+        {
+          "file": "q11-fig1.png",
+          "bbox": [
+            206.8,
+            288.7,
+            334.3,
+            403.4
+          ]
+        },
+        {
+          "file": "q11-fig2.png",
+          "bbox": [
+            206.8,
+            430.8,
+            342.5,
+            545.5
+          ]
+        }
+      ],
+      "raw_text": "11.\t\nA wave is travelling on a string. The graphs show the variation of the displacement of the string \nwith distance and the variation of the displacement of a particle on the string with time.\n1\n2\n3\n4\n5\n0\n−5\n5\ndistance / cm\ndisplacement\n/ cm\n0\n−5\n5\ntime / s\ndisplacement\n/ cm\n0.5 1\n1.5\n2 2.5 3\nWhat is the speed of the wave?\nA.\t\n2.0 cm s-1\nB.\t\n2.5 cm s-1\nC.\t\n8.0 cm s-1\nD.\t\n10 cm s-1\n"
+    },
+    {
+      "number": 12,
+      "page": 9,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        358.6
+      ],
+      "crop": "q12.png",
+      "figures": [],
+      "raw_text": "12.\t\nUnpolarized light of intensity  I0  is incident on a polarizer with a vertical axis of polarization. \nThe transmitted intensity of this polarizer is  I1 . The light is then incident on a second polarizer with \na vertical axis of polarization. The transmitted intensity of this polarizer is  I2 . What are  I1  and  I2 ?\nI1\nI2\nA.\nI0\n2\nI0\n4\nB.\nI0\n2\nI0\n2\nC.\n I0 \nI0\n4\nD.\n I0 \nI0\n2\n"
+    },
+    {
+      "number": 13,
+      "page": 9,
+      "bbox": [
+        30.0,
+        353.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q13.png",
+      "figures": [],
+      "raw_text": "13.\t\nA wave is travelling from medium 1 to medium 2.\nmedium 1\nmedium 2\nMedium 1 has a refractive index n1 and medium 2 has a refractive index n2. The wavelength of \nthe wave in medium 1 is λ1 and in medium 2 is λ2 . What is correct for the comparison of the \nrefractive indices and wavelengths?\nRefractive indices\nWavelengths\nA.\nn1 > n2\nλ1 > λ2\nB.\nn1 > n2\nλ1 < λ2\nC.\nn1 < n2\nλ1 > λ2\nD.\nn1 < n2\nλ1 < λ2\n"
+    },
+    {
+      "number": 14,
+      "page": 10,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        238.4
+      ],
+      "crop": "q14.png",
+      "figures": [],
+      "raw_text": "14.\t\nThe first harmonic of a standing sound wave is established in a tube with one end open and \none end closed. When the length of the tube is increased by 0.10 m the next harmonic \nis formed. What is the wavelength of the sound?\nA.\t\n0.10 m\nB.\t\n0.13 m\nC.\t\n0.20 m\nD.\t\n0.40 m\n"
+    },
+    {
+      "number": 15,
+      "page": 10,
+      "bbox": [
+        30.0,
+        233.4,
+        565.3,
+        358.4
+      ],
+      "crop": "q15.png",
+      "figures": [],
+      "raw_text": "15.\t\nTwo point charges of + 4q and -q are placed a fixed distance apart. Where is the electric field \nstrength equal to zero?\nA.\nB.\nC.\nD.\n+ 4q\n− q\n"
+    },
+    {
+      "number": 16,
+      "page": 10,
+      "bbox": [
+        30.0,
+        353.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q16.png",
+      "figures": [],
+      "raw_text": "16.\t\nA cylinder of copper with diameter d and length L has a resistance R. What is the resistance of a \ncopper cylinder with diameter 2d and length 2L ?\nA.\t\n8\nR\nB.\t\n2\nR\nC.\t\n2R\nD.\t\n8R\n"
+    },
+    {
+      "number": 17,
+      "page": 11,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        453.6
+      ],
+      "crop": "q17.png",
+      "figures": [
+        {
+          "file": "q17-fig1.png",
+          "bbox": [
+            239.6,
+            122.5,
+            354.0,
+            220.6
+          ]
+        }
+      ],
+      "raw_text": "17.\t\nThe path of three particles with identical magnitude of charge but different mass is shown \nas they enter a region of uniform magnetic field. The particles have the same initial velocity. \nThe magnetic field is directed into the plane of the paper.\nparticle X\nWhat is the mass of particle X compared to the other particles and what is the sign of the \ncharge on particle X?\nMass in comparison\nSign of charge\nA.\nlarger\npositive\nB.\nlarger\nnegative\nC.\nsmaller\npositive\nD.\nsmaller\nnegative\n"
+    },
+    {
+      "number": 18,
+      "page": 11,
+      "bbox": [
+        30.0,
+        448.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q18.png",
+      "figures": [],
+      "raw_text": "18.\t\nThe mass of a planet X is 300 times larger than the mass of the Earth and its radius is 10 times \nlarger than the radius of the Earth. What is the gravitational field strength on the surface of planet X \nin terms of the gravitational field strength g on the surface of Earth?\nA.\t\n30\ng\nB.\t\n3\ng\nC.\t\n3 g\nD.\t\n30 g\n"
+    },
+    {
+      "number": 19,
+      "page": 12,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        225.5
+      ],
+      "crop": "q19.png",
+      "figures": [],
+      "raw_text": "19.\t\nA sample of the artificial element Seaborgium-265 (Sg-265) is created with 4.0 × 1022 atoms. \nSg-265 has a half-life of 15 s. How many atoms of Sg-265 remain after one minute?\nA.\t\n2.5 × 1021\nB.\t\n5.0 × 1021\nC.\t\n1.0 × 1022\nD.\t\n2.0 × 1022\n"
+    },
+    {
+      "number": 20,
+      "page": 12,
+      "bbox": [
+        30.0,
+        220.5,
+        565.3,
+        443.0
+      ],
+      "crop": "q20.png",
+      "figures": [],
+      "raw_text": "20.\t\nA π+ meson can decay as shown in the equation.\nπ+ → X + µ+\nWhich of the following is correct for particle X and the exchange particle for this interaction?\nParticle X\nExchange particle\nA.\nvm\nW +\nB.\nvm\nW -\nC.̅\nvm\nW +\nD.̅\nvm\nW -\n"
+    },
+    {
+      "number": 21,
+      "page": 12,
+      "bbox": [
+        30.0,
+        438.0,
+        565.3,
+        774.0
+      ],
+      "crop": "q21.png",
+      "figures": [],
+      "raw_text": "21.\t\nWhich of the following is not considered to be a greenhouse gas?\nA.\t\nN2O\nB.\t\nH2O\nC.\t\nO2\nD.\t\nCH4\n"
+    },
+    {
+      "number": 22,
+      "page": 13,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        253.4
+      ],
+      "crop": "q22.png",
+      "figures": [],
+      "raw_text": "22.\t\nA black body at temperature T (kelvin) has a peak wavelength l . What is the peak wavelength \nwhen the temperature increases by 33 %?\nA.\t\nλ\n3\nB.\t\n3\n4 λ\nC.\t\n4\n3 λ\nD.\t\n3 l\n"
+    },
+    {
+      "number": 23,
+      "page": 13,
+      "bbox": [
+        30.0,
+        248.4,
+        565.3,
+        471.5
+      ],
+      "crop": "q23.png",
+      "figures": [],
+      "raw_text": "23.\t\nA particle is executing simple harmonic oscillations with total energy E and amplitude x0.\nWhat is the kinetic energy of the particle when the displacement from the equilibrium \nposition is x0\n2 ?\nA.\t\n4\nE\nB.\t\n2\nE\nC.\t\n3\n4\nE\nD.\t\n3\n2\nE\n"
+    },
+    {
+      "number": 24,
+      "page": 13,
+      "bbox": [
+        30.0,
+        466.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q24.png",
+      "figures": [],
+      "raw_text": "24.\t\nAn interference intensity pattern is obtained in an experiment with 4 slits. What change occurs \nwhen the number of slits is increased but the separation of the slits and the width of the slits \ndo not change?\nA.\t\nThe width of the primary maxima decreases.\nB.\t\nThe position of the primary maxima changes.\nC.\t\nThe number of secondary maxima decreases.\nD.\t\nThe intensity of the secondary maxima increases.\n"
+    },
+    {
+      "number": 25,
+      "page": 14,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        238.4
+      ],
+      "crop": "q25.png",
+      "figures": [],
+      "raw_text": "25.\t\nA diffraction grating with 6000 slits is used to resolve two spectral lines. The mean wavelength of \nthe lines is 500 nm and the difference in their wavelength is 0.050 nm. What is the minimum order \nat which the diffraction grating can resolve the two lines?\nA.\t\nFirst order\nB.\t\nSecond order\nC.\t\nThird order\nD.\t\nFourth order\n"
+    },
+    {
+      "number": 26,
+      "page": 14,
+      "bbox": [
+        30.0,
+        233.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q26.png",
+      "figures": [],
+      "raw_text": "26.\t\nA siren emits sound of wavelength l  and speed c  when at rest. The siren now moves towards a \nstationary observer at speed v . What is the wavelength and the speed of the sound received by \nthe observer when v is much less than c ?\nWavelength\nSpeed\nA.\nv\nc\nλ\nc\nB.\n13\n\u001e\n\u001d\u001c\n\u001b\n\u001a\u0019\nv\nc ó\nc\nC.\nv\nc\nλ\nc + v\nD.\n13\n\u001e\n\u001d\u001c\n\u001b\n\u001a\u0019\nv\nc ó\nc + v\n"
+    },
+    {
+      "number": 27,
+      "page": 15,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q27.png",
+      "figures": [
+        {
+          "file": "q27-fig1.png",
+          "bbox": [
+            176.3,
+            95.7,
+            412.0,
+            152.7
+          ]
+        }
+      ],
+      "raw_text": "27.\t\nAn isolated point charge q is located at point X. Two other points Y and Z are such that YZ = 2 XY.\nq\nY\nX\nZ\nWhat is electric field at Y\nelectric field at Z ?\nA.\t\n1\n9\nB.\t\n1\n3\nC.\t\n3\nD.\t\n9\n"
+    },
+    {
+      "number": 28,
+      "page": 16,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q28.png",
+      "figures": [],
+      "raw_text": "28.\t\nTwo very long parallel plates, X and Y, have equal and opposite charges. The potential on X is VX \nand that on Y is VY where VX > VY . A point particle of positive charge q and mass m  is held at rest \nmidway between the plates.\nplate X\nplate Y\nThe particle is then released. Which plate will the particle move toward and what kinetic energy \ndoes it have when it reaches the plate?\nPlate\nKinetic energy\nA.\nX\nq(VX - VY)\nB.\nX\nq V\nV\n(\n)\nX\nY\n-\n2\nC.\nY\nq(VX - VY)\nD.\nY\nq V\nV\n(\n)\nX\nY\n-\n2\n"
+    },
+    {
+      "number": 29,
+      "page": 17,
+      "bbox": [
+        30.0,
+        70.8,
+        565.3,
+        506.3
+      ],
+      "crop": "q29.png",
+      "figures": [
+        {
+          "file": "q29-fig1.png",
+          "bbox": [
+            246.2,
+            116.6,
+            349.1,
+            219.5
+          ]
+        }
+      ],
+      "raw_text": "29.\t\nA hollow metallic sphere of radius R has a positive charge Q. P is a point a distance 2\nR from the \ncentre of the sphere.\nP\nR\n2\nWhat are the electric potential and the electric field at point P?\nElectric potential\nElectric field\nA.\n2kQ\nR\n2\n4kQ\nR\nB.\n2kQ\nR\nzero\nC.\nkQ\nR\n2\n4kQ\nR\nD.\nkQ\nR\nzero\n"
+    },
+    {
+      "number": 30,
+      "page": 17,
+      "bbox": [
+        30.0,
+        501.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q30.png",
+      "figures": [],
+      "raw_text": "30.\t\nA satellite of mass m is in orbit around a planet of radius R and mass M. The total energy of the \nsatellite is - GMm\nR\n4\n.\nWhat is the radius of the orbit?\nA.\t\nR\nB.\t\n4\n3\nR\nC.\t\n2R\nD.\t\n8\n3\nR\n"
+    },
+    {
+      "number": 31,
+      "page": 18,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        259.0
+      ],
+      "crop": "q31.png",
+      "figures": [],
+      "raw_text": "31.\t\nIn a direct current (dc) circuit a current of 4 A dissipates power P in a resistor. In an alternating \ncurrent (ac) circuit the average power dissipated in the same resistor is also P. What is the value of \nthe root mean square (rms) current in the ac circuit?\nA.\t\n2 A\nB.\t\n4\n2\n A\nC.\t\n4 A\nD.\t\n4 2 A\n"
+    },
+    {
+      "number": 32,
+      "page": 18,
+      "bbox": [
+        30.0,
+        254.0,
+        565.3,
+        774.0
+      ],
+      "crop": "q32.png",
+      "figures": [],
+      "raw_text": "32.\t\nA conducting ring is dropped from rest from above the ground. As it falls the ring passes through a \nregion of uniform horizontal magnetic field. Air resistance is negligible.\nWhich is correct about the acceleration a  of the ring as it enters and as it leaves the region of \nmagnetic field?\nRing enters\nRing leaves\nA.\na > g\na > g\nB.\na > g\na < g\nC.\na < g\na > g\nD.\na < g\na < g\n"
+    },
+    {
+      "number": 33,
+      "page": 19,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q33.png",
+      "figures": [
+        {
+          "file": "q33-fig1.png",
+          "bbox": [
+            73.5,
+            131.4,
+            276.5,
+            253.4
+          ]
+        },
+        {
+          "file": "q33-fig2.png",
+          "bbox": [
+            322.2,
+            113.2,
+            551.5,
+            272.2
+          ]
+        },
+        {
+          "file": "q33-fig3.png",
+          "bbox": [
+            321.5,
+            313.0,
+            486.3,
+            406.5
+          ]
+        }
+      ],
+      "raw_text": "33.\t\nWhich of the following parallel plate capacitors has the greatest capacitance? \n(All plates are drawn to the same scale)\nA.\n2 mm separation\nB.\n10 mm separation\nC.\n2 mm separation\nD.\n10 mm separation\n"
+    },
+    {
+      "number": 34,
+      "page": 20,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        440.3
+      ],
+      "crop": "q34.png",
+      "figures": [
+        {
+          "file": "q34-fig1.png",
+          "bbox": [
+            224.0,
+            106.3,
+            371.3,
+            211.1
+          ]
+        }
+      ],
+      "raw_text": "34.\t\nA fully charged capacitor is connected to an ideal voltmeter.\nThe capacitor is initially separated by air. Paper is inserted between the plates of the capacitor. \nWhat is the change in the charge on the capacitor plates and the change in the potential difference \nacross the capacitor plates?\nCharge\nPotential difference\nA.\nstays the same\nstays the same\nB.\nstays the same\ndecreases\nC.\nincreases\nstays the same\nD.\nincreases\ndecreases\n"
+    },
+    {
+      "number": 35,
+      "page": 20,
+      "bbox": [
+        30.0,
+        435.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q35.png",
+      "figures": [],
+      "raw_text": "35.\t\nA fully charged capacitor discharges through a resistor. The time constant of the circuit is t . \nThe initial energy stored in the capacitor is E. What is the energy stored in the capacitor \nat time t = t ?\nA.\t\n2\nE\nB.\t\n4\nE\nC.\t\nE\ne\nD.\t\n2\nE\ne\n"
+    },
+    {
+      "number": 36,
+      "page": 21,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        434.4
+      ],
+      "crop": "q36.png",
+      "figures": [
+        {
+          "file": "q36-fig1.png",
+          "bbox": [
+            360.8,
+            299.7,
+            449.5,
+            375.3
+          ]
+        }
+      ],
+      "raw_text": "36.\t\nLight falls on a metallic surface whose threshold frequency is  f 0 . The number of photons incident \nper second is constant. Which graph correctly shows how the current  I  emitted from the surface \ndepends on the frequency  f  of the incident light?\nA.\nI\n0\nf 0\nf\nB.\nI\n0\nf 0\nf\nC.\nI\n0\nf 0\nf\nD.\nI\n0\nf 0\nf\nangular momentum of first excited state\n"
+    },
+    {
+      "number": 37,
+      "page": 21,
+      "bbox": [
+        30.0,
+        429.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q37.png",
+      "figures": [],
+      "raw_text": "37.\t\nIn the Bohr model for the hydrogen atom, what is angular momentum of first excited state\nangular momentum of ground state\n?\nA.\t\n1\n4\nB.\t\n1\n2\nC.\t\n2\nD.\t\n4\n"
+    },
+    {
+      "number": 38,
+      "page": 22,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        225.2
+      ],
+      "crop": "q38.png",
+      "figures": [],
+      "raw_text": "38.\t\nIn alpha decay, an alpha particle is emitted even though its kinetic energy is smaller than the height \nof the nuclear potential barrier. What makes alpha decay possible?\nA.\t\nConservation of energy does not apply to alpha particles.\nB.\t\nThe de Broglie wavelength of the alpha particle is larger than the nuclear radius.\nC.\t\nThe binding energy of alpha particles is greater than the binding energy of the nucleus.\nD.\t\nThe alpha particle wave function extends outside the nucleus.\n"
+    },
+    {
+      "number": 39,
+      "page": 22,
+      "bbox": [
+        30.0,
+        220.2,
+        565.3,
+        369.4
+      ],
+      "crop": "q39.png",
+      "figures": [],
+      "raw_text": "39.\t\nIn beta decay, the energy of the emitted beta particles is continuous. This is explained by the…\nA.\t\nmass of alpha particles.\nB.\t\nemission of gamma rays.\nC.\t\npresence of energy levels in the nucleus.\nD.\t\nexistence of the neutrino.\n"
+    },
+    {
+      "number": 40,
+      "page": 22,
+      "bbox": [
+        30.0,
+        364.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q40.png",
+      "figures": [],
+      "raw_text": "40.\t\nThe results obtained from Rutherford scattering experiments provide evidence for the existence of \nthe nucleus in atoms. Deviations from Rutherford scattering…\nI.\t\nprovide evidence for the existence of the strong nuclear force.\nII.\t\nallow for an estimation of the radius of the nucleus.\nIII.\t\noccur when alpha particles are incident at low energies.\nWhich statements are correct?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n\b\n"
+    }
+  ]
+}

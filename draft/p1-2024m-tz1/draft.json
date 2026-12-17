@@ -1,0 +1,606 @@
+{
+  "source_pdf": "D:\\Education\\IB Studio\\Physic\\Test paper\\HL\\HL202405(1)-TZ1.pdf",
+  "page_count": 19,
+  "zoom": 2.6,
+  "questions": [
+    {
+      "number": 1,
+      "page": 3,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        490.6
+      ],
+      "crop": "q01.png",
+      "figures": [
+        {
+          "file": "q01-fig1.png",
+          "bbox": [
+            249.3,
+            140.2,
+            346.0,
+            236.9
+          ]
+        }
+      ],
+      "raw_text": "1.\t\nThe diameter of a particular circle is equal to the length of the side of a square. The length of one \nside of the square is d ± d. \nd\nThe area of the circle is °\u001e d 2\n4 .\nWhat is the fractional uncertainty in the area of the square\nfractional uncertainty in the area of the circle ?\nA.\t\n4\nπ\nB.\t\n1\nC.\t\nπ\n4\nD.\t\n1\n2\n"
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "bbox": [
+        30.0,
+        485.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q02.png",
+      "figures": [],
+      "raw_text": "2.\t\nAn object is launched upwards at an initial velocity +u at an angle of q  to the horizontal. Air \nresistance is negligible.\nAt a later time the object has a vertical displacement of zero.\nWhat are the horizontal component of the velocity and the vertical component of the velocity at this \nlater time?\nHorizontal component \nof the velocity\nVertical component of \nthe velocity\nA.\nu cos q \n   u sin q\nB.\nu cos q \n-u sin q\nC.\nu sin q\n   u cos q \nD.\nu sin q\n-u cos q \n"
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        451.8
+      ],
+      "crop": "q03.png",
+      "figures": [
+        {
+          "file": "q03-fig1.png",
+          "bbox": [
+            257.1,
+            129.9,
+            419.6,
+            243.5
+          ]
+        }
+      ],
+      "raw_text": "3.\t\nAn object is released from rest and slides down a frictionless ramp. The object then leaves the \nramp and slides along a rough horizontal surface. The object stops in a distance s along the ramp.\ns\nobject\nheight of\nramp\nThe coefficient of dynamic friction between the object and the rough horizontal surface is m.\nWhat is the height of the ramp?\nA.\t\nm g s \nB.\t\ns\ng\n2 µ\nC.\t\ns\nµ\nD.\t\nm s\n"
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "bbox": [
+        30.0,
+        446.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q04.png",
+      "figures": [],
+      "raw_text": "4.\t\nAn object with mass m falls through the air with a terminal speed v for a short time t.\nWhat is the work done on the air by the falling object during this time?\nA.\t\nmgvt\nB.\t\nmgt\nC.\t\nmgv\nt\n \nD.\t\nmv\nt\n"
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        251.4
+      ],
+      "crop": "q05.png",
+      "figures": [],
+      "raw_text": "5.\t\nAn electric motor has an energy of 1.8 kJ transferred to it in 0.50 minutes. The efficiency of the \nmotor is 40 %.\nWhat is the useful power output of the motor?\nA.\t\n1.5 W \nB.\t\n24 W \nC.\t\n150 W\nD.\t\n360 W\n"
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "bbox": [
+        30.0,
+        246.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q06.png",
+      "figures": [
+        {
+          "file": "q06-fig1.png",
+          "bbox": [
+            248.4,
+            294.5,
+            386.6,
+            377.4
+          ]
+        }
+      ],
+      "raw_text": "6.\t\nA particle X has a small positive charge and is free to move. Y has a large positive charge and is \nfixed. X is initially moving towards Y.\nX\nY\nF\npath of X\nY exerts an electric force F on X. Gravitational forces are negligible.\nThe magnitude of the force exerted by X on Y is\nA.\t\nzero. \nB.\t\nless than the magnitude of F. \nC.\t\nequal to the magnitude of F.\nD.\t\ngreater than the magnitude of F. \n"
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        451.7
+      ],
+      "crop": "q07.png",
+      "figures": [],
+      "raw_text": "7.\t\nA ball, moving horizontally, strikes a vertical wall. The ball rebounds horizontally.\nThe mass of the ball is M and the change in magnitude of the momentum of the ball is p.\nball\nMg\nWhat is the magnitude of the impulse acting on the wall due to the ball?\nA.\t\nMg + p\nB.\t\nMg - p\nC.\t\n2p \nD.\t\np\n"
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "bbox": [
+        30.0,
+        446.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q08.png",
+      "figures": [],
+      "raw_text": "8.\t\nAn assumption of the kinetic model of an ideal gas is that each gas particle\nA.\t\nhas the same speed as all the others.\nB.\t\ncollides elastically with the container walls.\nC.\t\ntravels parallel to the container walls.\nD.\t\nhas a momentum that does not change.\n"
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        291.7
+      ],
+      "crop": "q09.png",
+      "figures": [],
+      "raw_text": "9.\t\nTwo containers X and Y are filled with the same ideal gas and connected by a tube of negligible \nvolume. The volume of X is twice the volume of Y.\nX is held at a temperature of 150 K and Y is held at a temperature of 300 K.\nWhat is mass of gas in X\nmass of gas in Y ?\nA.\t\n1\n4\nB.\t\n1\nC.\t\n2\nD.\t\n4\n"
+    },
+    {
+      "number": 10,
+      "page": 7,
+      "bbox": [
+        30.0,
+        286.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q10.png",
+      "figures": [],
+      "raw_text": "10.\t\nThe graph shows the variation of pressure p with Celsius temperature q  for n moles of an ideal \ngas. The volume V of the gas is constant.\n100\n0\n27\np / Pa\n / ºC\nθ\nWhat is nR\nV for the gas?\nA.\t\n0.27 \nB.\t\n0.33 \nC.\t\n3.0  \nD.\t\n3.7 \n"
+    },
+    {
+      "number": 11,
+      "page": 8,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        272.0
+      ],
+      "crop": "q11.png",
+      "figures": [],
+      "raw_text": "11.\t\nAn object is undergoing simple harmonic motion.\nFor this object, what is the phase difference between the variation of displacement with time and \nthe variation of acceleration with time?\nA.\t\n0\nB.\t\nπ\n4 rad\nC.\t\nπ\n2 rad\nD.\t\nπ rad\n"
+    },
+    {
+      "number": 12,
+      "page": 8,
+      "bbox": [
+        30.0,
+        267.0,
+        565.3,
+        455.6
+      ],
+      "crop": "q12.png",
+      "figures": [],
+      "raw_text": "12.\t\nA vibrating string is fixed at both ends. The frequency of the second harmonic of a stationary wave \ngenerated on the string is 240 Hz.\nWhat is the frequency of the fifth harmonic?\nA.\t\n96 Hz \nB.\t\n360 Hz \nC.\t\n600 Hz\nD.\t\n1200 Hz \n"
+    },
+    {
+      "number": 13,
+      "page": 8,
+      "bbox": [
+        30.0,
+        450.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q13.png",
+      "figures": [],
+      "raw_text": "13.\t\nA longitudinal wave travels along a horizontal spring. The frequency of the wave is 4.0 Hz and the \nspeed of the wave is 2.0 m s-1.\nA particle in the wave\nA.\t\nchanges direction 4 times every second.\nB.\t\nmoves in phase with a particle 0.25 m away.\nC.\t\noscillates with a time period of 0.25 s.\nD.\t\ntravels at a constant speed of 2.0 m s-1.\n"
+    },
+    {
+      "number": 14,
+      "page": 9,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        487.1
+      ],
+      "crop": "q14.png",
+      "figures": [],
+      "raw_text": "14.\t\nUnpolarized light is incident on a pair of polarizers. \nThe polarizing axis of the second polarizer is at 60° to the axis of the first polarizer. \nThe light emerging from the second polarizer has an intensity I.\ncos (60°) = 0.50\nfirst\npolarizer\nsecond\npolarizer\nincident light\nlight intensity I\nWhat light intensity is incident on the first polarizer?\nA.\t\n8I \nB.\t\n4I\nC.\t\n2I \nD.\t\nI\n2\n2\n \n"
+    },
+    {
+      "number": 15,
+      "page": 9,
+      "bbox": [
+        30.0,
+        482.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q15.png",
+      "figures": [],
+      "raw_text": "15.\t\nElectrons are moving in a long wire that is normal to the plane of the paper. The electrons move \ninto the paper.\nwire\nA.\nB.\nP\nC.\nD.\nWhat is the direction of the magnetic field at point P?\n"
+    },
+    {
+      "number": 16,
+      "page": 10,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        212.0
+      ],
+      "crop": "q16.png",
+      "figures": [],
+      "raw_text": "16.\t\nWhat is a possible unit of electrical resistance?\nA.\t\nW A-2\t\nB.\t\nA V-1\t\nC.\t\nV W-2 \nD.\t\nW V-2\n"
+    },
+    {
+      "number": 17,
+      "page": 10,
+      "bbox": [
+        30.0,
+        207.0,
+        565.3,
+        408.7
+      ],
+      "crop": "q17.png",
+      "figures": [],
+      "raw_text": "17.\t\nA particle with charge Q is accelerated from rest through a potential difference V over a distance s.\nThe particle then enters a magnetic field of strength P at right angles to the magnetic field direction. \nWhat single change will make the radius of curvature of the path of the particle smaller?\nA.\t\nIncrease P\nB.\t\nDecrease s\nC.\t\nIncrease V\nD.\t\nDecrease Q\n"
+    },
+    {
+      "number": 18,
+      "page": 10,
+      "bbox": [
+        30.0,
+        403.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q18.png",
+      "figures": [],
+      "raw_text": "18.\t\nAn object of mass m is attached to the end of a rope. The object is rotated in a horizontal circle \nat the end of the rope with an increasing speed. The rope breaks when the angular velocity w  is \nreached. \nAt what other combination of mass and angular velocity will this rope break?\nMass\nAngular velocity\nA.\n3m\nw\n2\nB.\n4m\nw\n4\nC.\n3m\nw\n4\nD.\n4m\nw\n2\n"
+    },
+    {
+      "number": 19,
+      "page": 11,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        212.0
+      ],
+      "crop": "q19.png",
+      "figures": [],
+      "raw_text": "19.\t\nWhat are three fundamental forces listed in decreasing order of strength?\nA.\t\nStrong nuclear, gravity, electromagnetic\nB.\t\nElectromagnetic, strong nuclear, gravity\nC.\t\nStrong nuclear, electromagnetic, gravity\nD.\t\nGravity, weak nuclear, electromagnetic\n"
+    },
+    {
+      "number": 20,
+      "page": 11,
+      "bbox": [
+        30.0,
+        207.0,
+        565.3,
+        362.2
+      ],
+      "crop": "q20.png",
+      "figures": [],
+      "raw_text": "20.\t\nWhich equation is an example of b + decay?\nA.\t\n6\n14\n7\n14\nC\nN\ne\ne\n\u001f\n1\n1\n3\nü\nB.\t\n6\n14\n7\n14\nC\nN\ne\ne\n\u001f\n1\n1\n1\nü\nC.\t\n12\n23\n11\n23\nMg\nNa\ne\ne\n\u001f\n1\n1\n1\nü\nD.\t\n12\n23\n11\n23\nMg\nNa\ne\ne\n\u001f\n1\n1\n1\nü\n"
+    },
+    {
+      "number": 21,
+      "page": 11,
+      "bbox": [
+        30.0,
+        357.2,
+        565.3,
+        533.7
+      ],
+      "crop": "q21.png",
+      "figures": [],
+      "raw_text": "21.\t\nThe rest mass of an O-17 nucleus is mO.\nWhat is the binding energy of a 8\n17O nucleus?\nA.\t\n(8mp + 9mn - mO) × c 2\nB.\t\n(8mp + 9mn + mO) × c 2 \nC.\t\n(9mp + 8mn + mO) × c 2 \nD.\t\n(9mp + 8mn - mO) × c 2 \n"
+    },
+    {
+      "number": 22,
+      "page": 11,
+      "bbox": [
+        30.0,
+        528.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q22.png",
+      "figures": [],
+      "raw_text": "22.\t\nThree changes that may affect the climate are:\nI.\t\nIncreasing the capture of carbon dioxide and then storing it\nII.\t\nChanging the fuel of power stations from natural gas to Uranium-235\nIII.\t\nChanging the fuel of power stations from natural gas to oil \nWhich changes are likely to reduce the enhanced greenhouse effect?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 23,
+      "page": 12,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        332.2
+      ],
+      "crop": "q23.png",
+      "figures": [],
+      "raw_text": "23.\t\nThe power emitted by a spherical black body at absolute temperature T is P. \nThe absolute temperature of the black body is halved and its radius is doubled so that the power \nemitted becomes P ′.\nWhat is \n′\nP\nP ?\nA.\t\n1\n16 \nB.\t\n1\n8\nC.\t\n1\n4\nD.\t\n1\n2\n"
+    },
+    {
+      "number": 24,
+      "page": 12,
+      "bbox": [
+        30.0,
+        327.2,
+        565.3,
+        483.5
+      ],
+      "crop": "q24.png",
+      "figures": [],
+      "raw_text": "24.\t\nControl rods are lowered into a thermal nuclear fission reactor to\nA.\t\ndecrease the overall rate of fission occurring in the reactor.\nB.\t\nincrease the overall rate of fission occurring in the reactor.\nC.\t\nreduce the energies of fission neutrons to thermal values.\nD.\t\nincrease the energies of fission neutrons to thermal values.\n1\n"
+    },
+    {
+      "number": 25,
+      "page": 12,
+      "bbox": [
+        30.0,
+        478.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q25.png",
+      "figures": [],
+      "raw_text": "25.\t\nThe equation P O 1\n2\n3\nA v\n£\n gives the maximum power output P of a wind turbine when the wind \nspeed is v.\nThis is a maximum power output because\nA.\t\nthe wind leaves the wind turbine with non-zero speed.\nB.\t\na nearby wind turbine causes a shadow effect. \nC.\t\nthe air is compressed by the wind turbine blades.\nD.\t\nthe wind turbine blades require a constant wind supply. \n"
+    },
+    {
+      "number": 26,
+      "page": 13,
+      "bbox": [
+        30.0,
+        72.8,
+        565.3,
+        288.5
+      ],
+      "crop": "q26.png",
+      "figures": [],
+      "raw_text": "26.\t\nAn object performs simple harmonic motion. When the displacement of the object is x0\n2 the kinetic \nenergy of the object is E.\nWhat is the total energy of the motion? \nA.\t\n3\n4\nE\nB.\t\n4\n3\nE\nC.\t\n2E\nD.\t\n4E\n"
+    },
+    {
+      "number": 27,
+      "page": 13,
+      "bbox": [
+        30.0,
+        283.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q27.png",
+      "figures": [],
+      "raw_text": "27.\t\nLight of wavelength 400 nm is incident normally on a diffraction grating. The slit separation of the \ndiffraction grating is 1.0 mm.\nWhat is the greatest number of maxima that can be observed ?\nA.\t\n2\nB.\t\n3\nC.\t\n5\nD.\t\n7\n"
+    },
+    {
+      "number": 28,
+      "page": 14,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        480.8
+      ],
+      "crop": "q28.png",
+      "figures": [],
+      "raw_text": "28.\t\nA reflecting surface is covered with a thin film of refractive n and thickness t. The refractive index of \nthe reflecting surface is greater than the refractive index of the thin film.\nt\nlight at \nnormal incidence\nair\nthin film\nrefractive index n\nreflecting surface\nLight of wavelength λ is incident normally from air on the thin film.\nWhat is the minimum thickness of the film for which no light is reflected back into the air?\nA.\t\nλ\n4n \nB.\t\nλ\n4\nC.\t\nλ\n2n\nD.\t\nλ\n2\n"
+    },
+    {
+      "number": 29,
+      "page": 14,
+      "bbox": [
+        30.0,
+        475.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q29.png",
+      "figures": [],
+      "raw_text": "29.\t\nA microphone M on a moving train detects the sound from a stationary loudspeaker L placed on \nthe track. The track is straight. \nM\nL\nL emits a sound of constant frequency. The frequency detected by M is continuously decreasing. \nThe train is moving \nA.\t\naway from L at an increasing speed.\nB.\t\naway from L at a constant speed.\nC.\t\ntowards L at a constant speed.\nD.\t\ntowards L at an increasing speed.\n"
+    },
+    {
+      "number": 30,
+      "page": 15,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        489.6
+      ],
+      "crop": "q30.png",
+      "figures": [
+        {
+          "file": "q30-fig1.png",
+          "bbox": [
+            110.9,
+            244.1,
+            238.5,
+            322.4
+          ]
+        },
+        {
+          "file": "q30-fig2.png",
+          "bbox": [
+            110.9,
+            370.3,
+            238.5,
+            448.6
+          ]
+        }
+      ],
+      "raw_text": "30.\t\nTwo spheres M and N are far from any other mass. The mass of sphere M is greater than the mass \nof sphere N. \nA distance  x  is measured from the surface of M along the line between the centres of M and N. \nThe variation with  x  of the gravitational field strength g is determined.\nM\nN\nx\nWhat is the variation of g with  x ?\nA.\ng\nx\n0\nB.\ng\nx\n0\nC.\ng\nx\n0\nD.\ng\nx\n0\n"
+    },
+    {
+      "number": 31,
+      "page": 15,
+      "bbox": [
+        30.0,
+        484.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q31.png",
+      "figures": [],
+      "raw_text": "31.\t\nThe radius of a spherical planet is R. At the surface of the planet the gravitational potential is -V. \nWhat is the gravitational potential R above the surface?\nA.\t\n-2V\nB.\t\n-V\nC.\t\n-V\n2\nD.\t\n-V\n4\n"
+    },
+    {
+      "number": 32,
+      "page": 16,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        280.2
+      ],
+      "crop": "q32.png",
+      "figures": [],
+      "raw_text": "32.\t\nFour positive charges are fixed at the corners of a square that has a diagonal length of d. Three of \nthe charges have a charge of +Q.\nThe total electric potential at the centre of the square is 10kQ\nd\n .\nWhat is the magnitude of the fourth charge?\nA.\t\nQ\nB.\t\nQ 2\nC.\t\n2Q\nD.\t\n4Q \n"
+    },
+    {
+      "number": 33,
+      "page": 16,
+      "bbox": [
+        30.0,
+        275.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q33.png",
+      "figures": [
+        {
+          "file": "q33-fig1.png",
+          "bbox": [
+            186.2,
+            310.5,
+            440.4,
+            481.9
+          ]
+        }
+      ],
+      "raw_text": "33.\t\nThe magnetic flux Φ varies with time t in a coil as shown. The coil has 250 turns.\n3\n2\n2\n4\n6\n8\n10\n1\n00\nt / 10−3 s\n/ mWb\nΦ\nWhat is the magnitude of the emf in the coil as a result of this flux change?\nA.\t\n0.20 V\nB.\t\n0.30 V\nC.\t\n50 V\nD.\t\n75 V\n"
+    },
+    {
+      "number": 34,
+      "page": 17,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        284.1
+      ],
+      "crop": "q34.png",
+      "figures": [],
+      "raw_text": "34.\t\nElectrical energy is to be transferred from a power station to users using an ac power distribution \nsystem.\nWhat are the conditions for the transmission voltage and the transmission current for the most \nefficient energy transfer?\nTransmission voltage\nTransmission current \nA.\nHigh\nHigh\nB.\nHigh\nLow\nC.\nLow\nHigh\nD.\nLow\nLow\n"
+    },
+    {
+      "number": 35,
+      "page": 17,
+      "bbox": [
+        30.0,
+        279.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q35.png",
+      "figures": [
+        {
+          "file": "q35-fig1.png",
+          "bbox": [
+            245.4,
+            338.6,
+            369.6,
+            418.9
+          ]
+        }
+      ],
+      "raw_text": "35.\t\nThe variation with time of the current in a resistor is shown.\ntime\ncurrent / A\n10\n−10\nWhat is the root mean square (rms) current?\nA.\t\n0\nB.\t\n10 2\n2\nA\nC.\t\n10 A\nD.\t\n10 2 A\n"
+    },
+    {
+      "number": 36,
+      "page": 18,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        484.3
+      ],
+      "crop": "q36.png",
+      "figures": [
+        {
+          "file": "q36-fig1.png",
+          "bbox": [
+            186.5,
+            130.0,
+            287.6,
+            222.9
+          ]
+        }
+      ],
+      "raw_text": "36.\t\nA coil X is connected to a cell and a switch that is initially open. Coil Y has its plane parallel to X. \nX and Y have a common axis.\nX\nY\nWhen the switch is closed a force F acts on Y due to X.\nWhat is the variation with time of F and what is the direction of F?\nVariation with time of F\nDirection of F\nA.\nIncreases initially \nreaching a constant value\nTowards X\nB.\nIncreases initially \nreaching a constant value\nAway from X\nC.\nIncreases initially and \nthen decreases\nTowards X\nD.\nIncreases initially then \ndecreases\nAway from X\n"
+    },
+    {
+      "number": 37,
+      "page": 18,
+      "bbox": [
+        30.0,
+        479.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q37.png",
+      "figures": [],
+      "raw_text": "37.\t\nWhat is evidence for the wave nature of an electron and evidence for the particulate nature of \nlight?\nEvidence for wave nature \nof an electron\nEvidence for the \nparticulate nature of light\nA.\nElectron diffraction\nPhotoelectric effect\nB.\nElectron diffraction\nPolarization\nC.\nPhotoelectric effect\nPolarization\nD.\nPhotoelectric effect\nPhotoelectric effect\n"
+    },
+    {
+      "number": 38,
+      "page": 19,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        251.4
+      ],
+      "crop": "q38.png",
+      "figures": [],
+      "raw_text": "38.\t\nWhen alpha particle scattering experiments were carried out with high-energy alpha particles, \ndeviations from Rutherford scattering were observed.\nWhat was deduced as a result of this observation?\nA.\t\nThe size of the alpha particle\nB.\t\nThe size of the nucleus\nC.\t\nThe nature of the electrostatic field inside the nucleus \nD.\t\nThe nature of the weak nuclear force within the nucleus\n"
+    },
+    {
+      "number": 39,
+      "page": 19,
+      "bbox": [
+        30.0,
+        246.4,
+        565.3,
+        441.4
+      ],
+      "crop": "q39.png",
+      "figures": [],
+      "raw_text": "39.\t\nThe uncertainty principle links pairs of quantities.\nWhat are the pairs according to the principle?\nPair 1\nPair 2\nA.\nEnergy and speed\nMomentum and force\nB.\nPosition and energy\nTime and momentum\nC.\nSpeed and momentum\nForce and energy \nD.\nEnergy and time \nPosition and momentum\n"
+    },
+    {
+      "number": 40,
+      "page": 19,
+      "bbox": [
+        30.0,
+        436.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q40.png",
+      "figures": [],
+      "raw_text": "40.\t\nAlpha decay occurs when an alpha particle undergoes quantum mechanical tunnelling through the \npotential barrier of the nucleus. \nThree quantities involved in alpha emission from a particular nucleus are: \nI.\t\nThe height of the potential barrier\nII.\t\nThe radioactive decay constant for alpha emission \nIII.\t\nThe width of the potential barrier\nThe probability of alpha tunnelling is determined by\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n\b\n"
+    }
+  ]
+}

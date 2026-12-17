@@ -1,0 +1,1195 @@
+{
+  "questions": [
+    {
+      "id": "p3-2024n-q01",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 7
+      },
+      "topic": "measurement",
+      "subtopic": "电阻温度系数与最佳拟合线",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "Two students investigate the variation with temperature q of the resistance R of a copper wire. The plastic covered copper wire is wrapped a",
+      "summary": "铜丝电阻随温度变化，作最佳拟合线并由斜率与截距求电阻温度系数α及单位。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q01-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q01-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q01-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 7
+        }
+      ],
+      "tags": [
+        "电阻温度系数",
+        "最佳拟合线",
+        "图像斜率",
+        "单位"
+      ],
+      "covers": [
+        "graph-analysis",
+        "units-si"
+      ],
+      "diagnostics": {},
+      "raw_text": "1. Two students investigate the variation with temperature q of the resistance R of a copper wire. The plastic covered copper wire is wrapped around a mercury-in-glass thermometer and immersed in a beaker of water. thermometer beaker of water coil of wire The students allow the water to cool slowly from 95 °C. The students measure the resistance of the wire and the temperature of the water at the same instant. (This question continues on the following page) 3 8824 9592 (Question 1 continued) Their results are shown with error bars for R. Errors in q can be ignored. 0 20 40 60 80 100 120 R / Ω θ /C 5 5.5 6 6.5 7 7.5 8 8.5 (a) The students suggest that R is given by R  R0 1 + q . (i) Draw a line of best fit for these data that is consistent with this equation. [1] (ii) Calculate the gradient of your best-fit line. [2] (iii) Deduce . State an appropriate unit for . [4] 4 8824 9592"
+    },
+    {
+      "id": "p3-2024n-q02",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 2,
+        "page": 5,
+        "marks": 8
+      },
+      "topic": "measurement",
+      "subtopic": "频闪照片测g与不确定度",
+      "syllabus": "1.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "A small ball is released from rest at time t = 0 in front of a vertical ruler. A multi-flash photograph is taken of the ball at t = 0 and ev",
+      "summary": "由频闪照片测g，按t的±5%不确定度估算g的绝对不确定度，并估计闪光最长时长。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q02-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q02-p2.png"
+        },
+        {
+          "src": "figures/p3-2024n-q02-p3.png"
+        },
+        {
+          "src": "figures/p3-2024n-q02-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q02-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "频闪照片",
+        "自由落体",
+        "不确定度传递",
+        "实验设计"
+      ],
+      "covers": [
+        "uncertainty",
+        "kin-equations"
+      ],
+      "diagnostics": {},
+      "raw_text": "2. A small ball is released from rest at time t = 0 in front of a vertical ruler. A multi-flash photograph is taken of the ball at t = 0 and every 0.050 s from then on. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 release position at t = 0 (This question continues on the following page) 5 8824 9592 (Question 2 continued) The distance s fallen by the ball is related to the acceleration g of the ball and t by s gt = 1 2 2 . (a) Determine g using the photograph. [3] (b) The percentage uncertainty in t is ± 5 %. Estimate the absolute uncertainty in your value of g. [3] (c) Suggest a suitable value for the maximum duration of the flash. [2] Please do not write on this page. Answers written on this page will not be marked. 6 8824 9592 7 8824 9592 Section B Answer all of the questions from one of the options. Answers must be written within the answer boxes provided. Option A — Relativity"
+    },
+    {
+      "id": "p3-2024n-q03",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 3,
+        "page": 8,
+        "marks": 4
+      },
+      "topic": "relativity",
+      "subtopic": "伽利略与相对论速度合成",
+      "syllabus": "A.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "A",
+      "stem": "P transmits a radio signal to Q. Relative to the Earth’s surface, Q is stationary and P moves at a speed of 0.70c as shown. P Q Earth 0.70c",
+      "summary": "比较伽利略与相对论速度合成求信号相对Q速度，并联系麦克斯韦方程说明范式转变。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q03-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q03-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q03-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 1
+        }
+      ],
+      "tags": [
+        "相对论速度合成",
+        "伽利略相对性",
+        "光速不变",
+        "麦克斯韦方程"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {},
+      "raw_text": "3. P transmits a radio signal to Q. Relative to the Earth’s surface, Q is stationary and P moves at a speed of 0.70c as shown. P Q Earth 0.70c (a) State, using Galilean relativity, the speed of the radio signal relative to Q. [1] (b) Determine, using relativistic velocity addition, the speed of the radio signal relative to Q. [2] (c) A paradigm shift in science replaced Galilean relativity with the theory of special relativity. Explain how this paradigm shift was linked to Maxwell’s discovery of a set of electromagnetic equations. [1] (Option A continues on the following page) 8 8824 9592 (Option A continued)"
+    },
+    {
+      "id": "p3-2024n-q04",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 4,
+        "page": 9,
+        "marks": 11
+      },
+      "topic": "relativity",
+      "subtopic": "时空图与同时性的相对性",
+      "syllabus": "A.3",
+      "difficulty": 5,
+      "type": "structured",
+      "option": "A",
+      "stem": "The spacetime diagram (x, ct) for a space station S shows the worldlines of two clocks (clock 1 and clock 2). Each clock is 2.0 km from S. T",
+      "summary": "读时空图求A的速度与固有时间、定拦截事件X时刻，并解释返航时同时性的突变。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q04-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q04-p2.png"
+        },
+        {
+          "src": "figures/p3-2024n-q04-p3.png"
+        },
+        {
+          "src": "figures/p3-2024n-q04-p4.png"
+        },
+        {
+          "src": "figures/p3-2024n-q04-p5.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q04-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 6
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "时空图",
+        "同时性的相对性",
+        "固有时间",
+        "洛伦兹变换"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {},
+      "raw_text": "4. The spacetime diagram (x, ct) for a space station S shows the worldlines of two clocks (clock 1 and clock 2). Each clock is 2.0 km from S. The spacetime diagram also shows the worldline of spaceship A. 0 1 1 2 2 3 3 4 4 5 5 6 7 8 9 10 −1 −2 ct / km x / km A E clock 2 clock 1 (Option A continues on the following page) 9 8824 9592 (Option A, question 4 continued) (a) (i) Outline how clock 1 and clock 2 can be synchronized with a clock on S. [2] (ii) Determine, in terms of c, the speed of A in the reference frame of S. [2] (iii) Clock 1 and clock 2 emit separate light signals when A is at (0,0). Identify, on the diagram, the proper time that elapses between the arrival of the light signals at A. [2] (b) At event E, spaceship P leaves S to intercept spaceship A. The speed of P is 0.50c in the reference frame of S. (i) Identify, with the letter X on the diagram, the event of P intercepting A. [1] (ii) State, in seconds, the time of event X for clock 2. [1] (Option A continues on page 11) Please do not write on this page. Answers written on this page will not be marked. 10 8824 9592 11 8824 9592 (Option A, question 4 continued) (c) Spaceship A then returns to S. The spacetime diagram shows the rest frame of A on its outward journey (x, ct ) and on its return journey (x, ct ). ct ct ″ x″ ct ′ x′ x An observer in A determines, for the reference frame of S, the time t1 immediately before the change of velocity of A and the time t2 immediately after the change of velocity of A. "
+    },
+    {
+      "id": "p3-2024n-q05",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 5,
+        "page": 13,
+        "marks": 5
+      },
+      "topic": "relativity",
+      "subtopic": "μ子寿命与时间膨胀",
+      "syllabus": "A.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "A",
+      "stem": "Muons are formed in the Earth’s atmosphere 2.5 km above the surface and then travel vertically downwards at a speed of 0.975c. The mean life",
+      "summary": "计算μ子在地球参考系的平均寿命，并用飞行距离论证其到达地面是时间膨胀的证据。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q05-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q05-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q05-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "时间膨胀",
+        "μ子寿命",
+        "相对论运动学",
+        "实验证据"
+      ],
+      "covers": [
+        "relativity-frames"
+      ],
+      "diagnostics": {},
+      "raw_text": "5. Muons are formed in the Earth’s atmosphere 2.5 km above the surface and then travel vertically downwards at a speed of 0.975c. The mean lifetime of a muon is 2.2 ms when measured in a frame in which the muon is at rest. (a) Calculate the mean lifetime of the muon for the reference frame of the Earth. [2] (b) Muons are detected at the Earth’s surface. Explain, with supporting calculations, why this is evidence for time dilation. [3] (Option A continues on the following page) 13 8824 9592 (Option A continued)"
+    },
+    {
+      "id": "p3-2024n-q06",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 6,
+        "page": 14,
+        "marks": 4
+      },
+      "topic": "relativity",
+      "subtopic": "相对论动能与加速电势差",
+      "syllabus": "A.4",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "A",
+      "stem": "The graph shows the variation of kinetic energy EK with  (gamma factor) for a muon. 0 1 2 3 4 5 0 50 100 150 250 350 450 200 300 400 γ EK /",
+      "summary": "由动能-γ图像斜率求μ子静能，再计算将其由静止加速到0.96c所需的电势差。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q06-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q06-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q06-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "相对论动能",
+        "静能",
+        "γ因子",
+        "电势差"
+      ],
+      "covers": [
+        "relativity-energy"
+      ],
+      "diagnostics": {},
+      "raw_text": "6. The graph shows the variation of kinetic energy EK with  (gamma factor) for a muon. 0 1 2 3 4 5 0 50 100 150 250 350 450 200 300 400 γ EK / MeV (a) Calculate the rest energy of the muon. [2] (b) The muon has the same charge as an electron. Deduce the potential difference required to accelerate a muon from rest to a speed of 0.96c. [2] (Option A continues on the following page) 14 8824 9592 (Option A continued)"
+    },
+    {
+      "id": "p3-2024n-q07",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 7,
+        "page": 15,
+        "marks": 6
+      },
+      "topic": "relativity",
+      "subtopic": "黑洞附近光路与引力时间膨胀",
+      "syllabus": "A.5",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "A",
+      "stem": "A distant observer observes a spacecraft that is falling freely towards a black hole. According to an observer in the spacecraft, a light ra",
+      "summary": "比较飞船内外观察者所见光线路径，求黑洞附近无线电信号时长及黑洞质量。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q07-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q07-p2.png"
+        },
+        {
+          "src": "figures/p3-2024n-q07-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q07-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "广义相对论",
+        "黑洞",
+        "引力时间膨胀",
+        "光线弯曲",
+        "史瓦西半径"
+      ],
+      "covers": [
+        "relativity-frames",
+        "relativity-energy"
+      ],
+      "diagnostics": {},
+      "raw_text": "7. A distant observer observes a spacecraft that is falling freely towards a black hole. According to an observer in the spacecraft, a light ray enters an observation window of the spacecraft and leaves through a second window directly opposite the first. spacecraft light ray event horizon (a) Explain the difference between the path of the light ray as described by the distant observer and the path of the light ray as described by the observer in the spacecraft. [3] (Option A continues on the following page) 15 8824 9592 (Option A, question 7 continued) (b) The event horizon is 300 km from the centre of the black hole. When the spacecraft is at 100 km from the event horizon of the black hole it transmits a radio signal to the distant observer. The duration of the radio message according to the observer on the spacecraft is 7.5 ms. (i) Calculate the duration of the radio message as received by the distant observer. [2] (ii) Calculate the mass of the black hole. [1] End of Option A 16 8824 9592 Option B — Engineering physics"
+    },
+    {
+      "id": "p3-2024n-q08",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 8,
+        "page": 17,
+        "marks": 8
+      },
+      "topic": "engineering",
+      "subtopic": "飞轮转动动能、力矩与转数",
+      "syllabus": "B.1",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "B",
+      "stem": "A flywheel is a rotating cylinder used to store rotational kinetic energy. Energy can be transferred from the flywheel as it slows down. A f",
+      "summary": "飞轮减速：证明平均功率约200kW，求力矩与转数，并指出提升储能的设计因素。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q08-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q08-p2.png"
+        },
+        {
+          "src": "figures/p3-2024n-q08-p3.png"
+        },
+        {
+          "src": "figures/p3-2024n-q08-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q08-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 6
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "飞轮储能",
+        "转动动能",
+        "力矩",
+        "角位移"
+      ],
+      "covers": [
+        "eng-rotation"
+      ],
+      "diagnostics": {},
+      "raw_text": "8. A flywheel is a rotating cylinder used to store rotational kinetic energy. Energy can be transferred from the flywheel as it slows down. A flywheel used to store energy has a moment of inertia of 0.072 kg m2 and a maximum angular speed of 8400 rad s-1. (Option B continues on the following page) 17 8824 9592 (Option B, question 8 continued) (a) The rotational speed of the flywheel is reduced uniformly from the maximum speed to 3600 rad s-1 in a time of 9.6 s. (i) Show that an average power of about 200 kW is transferred from the flywheel as its speed is reduced. [2] (ii) Calculate the torque acting on the flywheel as it decelerates. [2] (iii) Calculate the number of revolutions that the flywheel makes as it slows down. [2] (b) An engineer changes the flywheel design to increase the maximum energy that it can store. Identify two factors that the engineer can change to do this. [2] (Option B continues on page 19) Please do not write on this page. Answers written on this page will not be marked. 18 8824 9592 19 8824 9592 (Option B continued)"
+    },
+    {
+      "id": "p3-2024n-q09",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 9,
+        "page": 20,
+        "marks": 12
+      },
+      "topic": "engineering",
+      "subtopic": "热力学循环、第一定律与效率",
+      "syllabus": "B.2",
+      "difficulty": 5,
+      "type": "structured",
+      "option": "B",
+      "stem": "A fixed mass of an ideal gas is taken through a cycle that consists of three processes: X  Y Isothermal compression from a pressure of 0.10",
+      "summary": "理想气体三过程循环：画pV图、补全第一定律表、求效率，并说明其不适于实际热机。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q09-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q09-p2.png"
+        },
+        {
+          "src": "figures/p3-2024n-q09-p3.png"
+        },
+        {
+          "src": "figures/p3-2024n-q09-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q09-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 7
+        },
+        {
+          "label": "(d)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "热力学循环",
+        "第一定律",
+        "pV图",
+        "循环效率",
+        "绝热过程"
+      ],
+      "covers": [
+        "eng-thermo"
+      ],
+      "diagnostics": {},
+      "raw_text": "9. A fixed mass of an ideal gas is taken through a cycle that consists of three processes: X  Y Isothermal compression from a pressure of 0.10 MPa and volume of 1.20  10-3 m3 to a pressure of 0.48 MPa Y  Z Isobaric expansion Z  X Adiabatic expansion to the initial state (a) Draw, on the axes, the pV diagram for this cycle. X and Y are plotted for you. Numbers are not required on the axes. [2] p V 0 0 Y X (b) Show that the volume of the gas at Y is 0.25  10-3 m3. [1] (Option B continues on the following page) 20 8824 9592 (Option B, question 9 continued) (c) An algebraic statement of the first law of thermodynamics is Q U W O V 1 . Data for the cycle are provided in the table. Process Q / J ∆U / J W / J X  Y -188 Y  Z +262 +105 Z  X +157 whole cycle +74 (i) Complete the table. Use the answer box below for your calculations. [3] (ii) Determine the volume of the gas at Z. [2] (iii) Determine the efficiency of this cycle. [2] (Option B continues on the following page) 21 8824 9592 (Option B, question 9 continued) (d) Outline why this theoretical cycle is unsuitable for use in a practical heat engine. [2] (Option B continues on the following page) 22 8824 9592 (Option B continued)"
+    },
+    {
+      "id": "p3-2024n-q10",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 10,
+        "page": 23,
+        "marks": 6
+      },
+      "topic": "engineering",
+      "subtopic": "流体湍流、伯努利与浮力",
+      "syllabus": "B.3",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "B",
+      "stem": "A swimming pool consists of a large tank above ground that is being filled with water. The water flows into the tank through a pipe of radiu",
+      "summary": "判断管中水流是否湍流，由连续性方程与伯努利方程求水深d，并用压强解释浮力成因。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q10-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q10-p2.png"
+        },
+        {
+          "src": "figures/p3-2024n-q10-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q10-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "雷诺数",
+        "湍流",
+        "伯努利方程",
+        "连续性方程",
+        "浮力"
+      ],
+      "covers": [
+        "eng-fluids"
+      ],
+      "diagnostics": {},
+      "raw_text": "10. A swimming pool consists of a large tank above ground that is being filled with water. The water flows into the tank through a pipe of radius 0.13 m at a flow speed of 66 mm s-1. diagram not to scale pipe swimming pool small hole 0.80 m Density of water = 1000 kg m-3 Viscosity of water = 1.1  10-3 Pa s (a) Identify whether the flow of the water in the pipe is likely to be turbulent. [1] (b) There is a small hole in the side of the tank through which water escapes. The small hole is 0.80 m above the bottom of the tank and the radius of the small hole is 19 mm. The depth of water d does not change once the flow rate into the tank is equal to the flow rate out of the tank. Determine this constant value of d. [3] (Option B continues on the following page) 23 8824 9592 (Option B, question 10 continued) (c) A block of wood floats on the surface of the water. Outline, with reference to pressure, the origin of the buoyancy force on the block. [2] (Option B continues on the following page) 24 8824 9592 (Option B continued)"
+    },
+    {
+      "id": "p3-2024n-q11",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 11,
+        "page": 25,
+        "marks": 4
+      },
+      "topic": "engineering",
+      "subtopic": "受迫振动、共振与阻尼",
+      "syllabus": "B.4",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "B",
+      "stem": "A person rides a recumbent bicycle that has a suspension unit mounted between the saddle and the bicycle frame. The suspension unit supports",
+      "summary": "由车速与凸起间距求驱动频率，解释3.0m/s时共振不适，并说明加阻尼后的变化。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q11-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q11-p2.png"
+        },
+        {
+          "src": "figures/p3-2024n-q11-p3.png"
+        },
+        {
+          "src": "figures/p3-2024n-q11-p4.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q11-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "受迫振动",
+        "共振",
+        "阻尼",
+        "固有频率"
+      ],
+      "covers": [
+        "shm"
+      ],
+      "diagnostics": {},
+      "raw_text": "11. A person rides a recumbent bicycle that has a suspension unit mounted between the saddle and the bicycle frame. The suspension unit supports the mass of the person and consists of a spring with a damping mechanism. The natural frequency of vibration of the suspension unit is 2.6 Hz. recumbent cycle suspension unit The suspension unit is damaged so that the spring is undamped. The bicycle travels over bumpy ground with bumps separated by equal distances of 1.2 m. (a) Explain why the ride is uncomfortable when the speed of the bicycle is 3.0 m s-1. [2] (Option B continues on the following page) 25 8824 9592 (Option B, question 11 continued) (b) The suspension unit is repaired so that the spring is damped. Describe any changes that the person will notice when riding over the same bumpy ground. [2] End of Option B Please do not write on this page. Answers written on this page will not be marked. 26 8824 9592 27 8824 9592 Option C — Imaging"
+    },
+    {
+      "id": "p3-2024n-q12",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 12,
+        "page": 28,
+        "marks": 5
+      },
+      "topic": "imaging",
+      "subtopic": "透镜成像公式与光路图",
+      "syllabus": "C.1",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "C",
+      "stem": "A real image, four times larger than the object, is formed 0.40 m from a converging lens.",
+      "summary": "由放大率与像距求会聚透镜焦距，再作光路图判断发散透镜所成虚像的性质。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q12-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q12-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q12-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "凸透镜",
+        "放大率",
+        "透镜公式",
+        "凹透镜",
+        "光路图"
+      ],
+      "covers": [
+        "imaging-optics"
+      ],
+      "diagnostics": {},
+      "raw_text": "12. A real image, four times larger than the object, is formed 0.40 m from a converging lens. (a) Calculate the focal length of the lens. [3] (b) The converging lens is replaced by a diverging lens of focal length ƒ. The position of the object is shown. f f Determine, using a ray diagram, the nature of the image formed. [2] (Option C continues on the following page) 28 8824 9592 (Option C continued)"
+    },
+    {
+      "id": "p3-2024n-q13",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 13,
+        "page": 29,
+        "marks": 8
+      },
+      "topic": "imaging",
+      "subtopic": "反射望远镜与卡塞格林光路",
+      "syllabus": "C.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "C",
+      "stem": "",
+      "summary": "辨认牛顿式望远镜部件与卡塞格林式优点，求主镜成像高度、作光路图并求副镜焦距。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q13-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q13-p2.png"
+        },
+        {
+          "src": "figures/p3-2024n-q13-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q13-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 5
+        }
+      ],
+      "tags": [
+        "反射望远镜",
+        "卡塞格林",
+        "牛顿式",
+        "光路图",
+        "焦距"
+      ],
+      "covers": [
+        "imaging-instruments",
+        "imaging-optics"
+      ],
+      "diagnostics": {},
+      "raw_text": "13. (a) (i) Identify the optical components in an astronomical reflecting telescope with Newtonian mounting. [2] (ii) Explain one advantage that an astronomical reflecting telescope with a Cassegrain mounting has over one with a Newtonian mounting. [1] (Option C continues on the following page) 29 8824 9592 (Option C, question 13 continued) (b) In a reflecting telescope with a Cassegrain mounting, the primary mirror has a focal length of 8.0 m. The telescope is used to view a feature on the Moon that subtends an angle of 2.5 mrad at the axis of the primary mirror. X principal axis secondary mirror primary mirror (i) Calculate the height of the image formed by the primary mirror. [1] (ii) The initial paths of two rays parallel to the principal axis are shown on the diagram. Show, by completing the paths of these rays, the formation of the final image at X. [2] (iii) The secondary mirror is 4.5 m from X. Calculate the focal length of the secondary mirror. [2] (Option C continues on the following page) 30 8824 9592 (Option C continued)"
+    },
+    {
+      "id": "p3-2024n-q14",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 14,
+        "page": 31,
+        "marks": 7
+      },
+      "topic": "imaging",
+      "subtopic": "光纤全反射与衰减",
+      "syllabus": "C.3",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "C",
+      "stem": "Light propagates along an optic fibre that has a core of refractive index 1.59 and a cladding of refractive index 1.48.",
+      "summary": "求纤芯-包层临界角与空气中最大入射角，说明超限现象，并由衰减系数估算光纤长度。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q14-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q14-p2.png"
+        },
+        {
+          "src": "figures/p3-2024n-q14-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q14-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "光纤",
+        "全反射",
+        "临界角",
+        "衰减系数"
+      ],
+      "covers": [
+        "imaging-optics"
+      ],
+      "diagnostics": {},
+      "raw_text": "14. Light propagates along an optic fibre that has a core of refractive index 1.59 and a cladding of refractive index 1.48. (a) Show that the critical angle at the core-cladding boundary is approximately 70°. [2] (b) A ray enters the optic fibre from the air through a core surface that is at 90° to the axis of the fibre. I core cladding (i) Determine the largest angle of incidence I that this ray can have in the air for total internal reflection to occur at the core-cladding boundary. [2] (ii) Describe what happens to rays of light with angles of incidence greater than I. [1] (Option C continues on the following page) 31 8824 9592 (Option C, question 14 continued) (c) The attenuation per unit length in the core material is 5.5 dB km-1. Estimate the length of the optic fibre that will reduce the brightness of light by a factor of 106. [2] (Option C continues on the following page) 32 8824 9592 (Option C continued)"
+    },
+    {
+      "id": "p3-2024n-q15",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 15,
+        "page": 33,
+        "marks": 6
+      },
+      "topic": "imaging",
+      "subtopic": "X射线衰减系数与最佳能量",
+      "syllabus": "C.4",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "C",
+      "stem": "",
+      "summary": "区分质量与线性衰减系数，由骨/肌衰减比峰值换算eV光子能量并说明最佳选择。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q15-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q15-p2.png"
+        },
+        {
+          "src": "figures/p3-2024n-q15-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q15-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 4
+        }
+      ],
+      "tags": [
+        "质量衰减系数",
+        "线性衰减系数",
+        "X射线成像",
+        "光子能量",
+        "图像对比度"
+      ],
+      "covers": [
+        "imaging-techniques"
+      ],
+      "diagnostics": {},
+      "raw_text": "15. (a) Distinguish between mass attenuation coefficient and linear attenuation coefficient as used in X-ray imaging. [2] (Option C continues on the following page) 33 8824 9592 (Option C, question 15 continued) (b) Monochromatic X-radiation of photon energy E is used to image a bone fracture in a human leg. The mass attenuation coefficient for the bone is b and the mass attenuation coefficient for the muscle around the bone is m. The graph shows the variation of µ µ b m with ln E MeV . /. ln(E / MeV) µ µ b m −8.0 −6.0 −4.0 −2.0 0.0 0.0 2.0 2.0 1.0 4.0 3.0 6.0 5.0 4.0 Justify, in eV, the photon energy that is most suitable for imaging the bone fracture. [4] (Option C continues on the following page) 34 8824 9592 (Option C continued)"
+    },
+    {
+      "id": "p3-2024n-q16",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 16,
+        "page": 35,
+        "marks": 4
+      },
+      "topic": "imaging",
+      "subtopic": "核磁共振梯度磁场定位",
+      "syllabus": "C.4",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "C",
+      "stem": "In a nuclear magnetic resonance (NMR) scanner, a patient is placed in a magnetic field formed by combining gradient and uniform fields.",
+      "summary": "说明NMR中磁场的作用，并解释梯度磁场如何使不同位置信号频率不同以确定来源。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q16-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q16-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q16-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "核磁共振",
+        "梯度磁场",
+        "拉莫尔频率",
+        "医学成像"
+      ],
+      "covers": [
+        "imaging-techniques"
+      ],
+      "diagnostics": {},
+      "raw_text": "16. In a nuclear magnetic resonance (NMR) scanner, a patient is placed in a magnetic field formed by combining gradient and uniform fields. (a) Outline why magnetic fields are used. [1] (b) Outline how the gradient magnetic field allows the location of a signal from the patient to be determined. [3] End of Option C 35 8824 9592 Option D — Astrophysics"
+    },
+    {
+      "id": "p3-2024n-q17",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 17,
+        "page": 36,
+        "marks": 7
+      },
+      "topic": "astrophysics",
+      "subtopic": "星团、造父变星与星际消光",
+      "syllabus": "D.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "D",
+      "stem": "",
+      "summary": "比较疏散与球状星团差异，说明造父变星测距原理，并预测星际尘埃对距离估计的影响。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q17-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q17-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q17-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "疏散星团",
+        "球状星团",
+        "造父变星",
+        "标准烛光",
+        "星际消光"
+      ],
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {},
+      "raw_text": "17. (a) Outline the differences between open stellar clusters and globular stellar clusters. [2] (b) Discuss how Cepheid variable stars are used for distance determinations in astronomy. [3] (c) Galactic dust absorbs light. Predict the effect that galactic dust has on the estimate of the distance to a Cepheid variable star. [2] (Option D continues on the following page) 36 8824 9592 (Option D continued)"
+    },
+    {
+      "id": "p3-2024n-q18",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 18,
+        "page": 37,
+        "marks": 7
+      },
+      "topic": "astrophysics",
+      "subtopic": "主序星半径、质量与终局",
+      "syllabus": "D.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "D",
+      "stem": "Data for the main-sequence star 10 Lacertae are provided. T¤ and L¤ refer to the temperature of the Sun and to the luminosity of the Sun. su",
+      "summary": "由温度与光度比求10 Lacertae半径比，估算其质量并推断最终归宿。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q18-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q18-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q18-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "主序星",
+        "斯特藩-玻尔兹曼定律",
+        "质光关系",
+        "黑洞"
+      ],
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {},
+      "raw_text": "18. Data for the main-sequence star 10 Lacertae are provided. T¤ and L¤ refer to the temperature of the Sun and to the luminosity of the Sun. surface temperature of 10 Lacertae = 6.3 T¤ luminosity of 10 Lacertae = 100 000 L¤ (a) Calculate radius of 10 Lacertae radius of the Sun . [3] (b) Show that the mass of 10 Lacertae is about 30 times the mass of the Sun. [2] (c) Outline, with reference to its mass, the likely final state of 10 Lacertae. [2] (Option D continues on the following page) 37 8824 9592 (Option D continued)"
+    },
+    {
+      "id": "p3-2024n-q19",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 19,
+        "page": 38,
+        "marks": 6
+      },
+      "topic": "astrophysics",
+      "subtopic": "哈勃定律与宇宙年龄估算",
+      "syllabus": "D.3",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "D",
+      "stem": "The galaxy NGC 6251 is 350 Mly from Earth and has a redshift of 0.025.",
+      "summary": "由星系红移与距离求哈勃常数，进而估算宇宙年龄（秒），并说明匀速膨胀的假设。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q19-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q19-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q19-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 0
+        },
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        }
+      ],
+      "tags": [
+        "哈勃常数",
+        "红移",
+        "宇宙年龄",
+        "哈勃定律"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ],
+      "diagnostics": {},
+      "raw_text": "19. The galaxy NGC 6251 is 350 Mly from Earth and has a redshift of 0.025. (a) Show that the NGC 6251 data lead to an estimate for the Hubble constant of about 70 km s-1 Mpc-1. [3] (b) (i) Estimate, using your answer to (a), the age of the universe in seconds. [2] (ii) State the assumption you made in your estimate for (b)(i). [1] (Option D continues on the following page) 38 8824 9592 (Option D continued) CRT"
+    },
+    {
+      "id": "p3-2024n-q20",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 20,
+        "page": 39,
+        "marks": 6
+      },
+      "topic": "astrophysics",
+      "subtopic": "金斯质量与星云稳定性",
+      "syllabus": "D.4",
+      "difficulty": 4,
+      "type": "structured",
+      "option": "D",
+      "stem": "The Jeans mass Mj of an interstellar gas cloud is equal to CRT m where: R is the radius of the gas cloud T is the temperature of the gas clo",
+      "summary": "说明金斯质量的物理意义，由星云半径、温度与密度求云团质量，并判断其引力稳定性。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q20-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q20-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q20-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 4
+        }
+      ],
+      "tags": [
+        "金斯质量",
+        "引力坍缩",
+        "星云",
+        "恒星形成"
+      ],
+      "covers": [
+        "astro-stars"
+      ],
+      "diagnostics": {},
+      "raw_text": "20. The Jeans mass Mj of an interstellar gas cloud is equal to CRT m where: R is the radius of the gas cloud T is the temperature of the gas cloud m is the mass of the particles in the cloud C is a constant that has the value 6.2  10-13 kg2 m-1 K-1. (a) Outline the significance of Mj. [2] (b) A spherical gas cloud of radius 7  1015 m contains particles of mass 3.3  10-27 kg at a density of 5.0  10-19 kg m-3. The mean temperature of the cloud is 10 K. Determine the stability of this cloud. [4] (Option D continues on the following page) 39 8824 9592 (Option D continued)"
+    },
+    {
+      "id": "p3-2024n-q21",
+      "source": {
+        "session": "p3-2024n",
+        "paper": "Paper 3 (HL)",
+        "question": 21,
+        "page": 40,
+        "marks": 4
+      },
+      "topic": "astrophysics",
+      "subtopic": "宇宙学原理与CMB温度涨落",
+      "syllabus": "D.3",
+      "difficulty": 3,
+      "type": "structured",
+      "option": "D",
+      "stem": "",
+      "summary": "解释宇宙学原理为何意味着宇宙无边界，并概述CMB温度涨落对宇宙结构形成的意义。",
+      "pages": [
+        {
+          "src": "figures/p3-2024n-q21-p1.png"
+        },
+        {
+          "src": "figures/p3-2024n-q21-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p3-2024n-q21-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "宇宙学原理",
+        "各向同性",
+        "宇宙微波背景",
+        "密度涨落"
+      ],
+      "covers": [
+        "astro-cosmology"
+      ],
+      "diagnostics": {},
+      "raw_text": "21. (a) Explain why the cosmological principle suggests that there can be no boundary to the universe. [2] (b) The Planck Space Observatory revealed temperature fluctuations in the Cosmic Microwave Background (CMB) radiation. Outline one consequence of these fluctuations. [2] End of Option D Please do not write on this page. Answers written on this page will not be marked."
+    }
+  ]
+}

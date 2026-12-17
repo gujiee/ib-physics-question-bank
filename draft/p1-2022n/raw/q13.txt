@@ -1,0 +1,14 @@
+PAGE 7
+
+13.
+An object oscillates at the free end of a vertical spring. The graph shows the variation of the
+object’s position with time.
+At which position does the object have zero velocity and a negative acceleration?
+position
+A.
+B.
+D.
+time
+C.
+
+FIGURES: [q13-fig1.png]

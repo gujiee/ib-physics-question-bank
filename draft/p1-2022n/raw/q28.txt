@@ -1,0 +1,17 @@
+PAGE 15
+
+A telescope can just resolve images that are separated by an angle of 2 × 10-7 rad. Two stars are a
+28.
+distance of 4 × 1016 m from each other.
+What is the maximum distance between the stars and the telescope for their images to be resolved
+by the telescope?
+2 × 109 m
+A.
+2 × 1011 m
+B.
+2 × 1023 m
+C.
+4 × 1023 m
+D.
+
+FIGURES: []

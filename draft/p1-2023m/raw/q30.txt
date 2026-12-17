@@ -1,0 +1,39 @@
+PAGE 23
+
+30.
+Two isolated point masses, P of mass m and Q of mass 2m, are separated by a distance 3d. X is a
+point a distance d from P and 2d from Q.
+2d
+d
+X
+P
+Q
+What is the net gravitational field strength at X and the net gravitational potential at X?
+Net gravitational field
+Net gravitational
+strength at X
+potential at X
+Gm
+0
+A.
+d 2
+- 2Gm
+Gm
+B.
+d 2
+d
+Gm
+C.
+0
+2
+2
+d
+- 2Gm
+Gm
+D.
+2
+2
+d
+d
+
+FIGURES: []

@@ -1,0 +1,527 @@
+{
+ "source_pdf": "HL202405(2)-TZ1.pdf",
+ "ms_pdf": "2024m-TZ1-p2.pdf",
+ "session": "p2-2024m-tz1",
+ "label": "2024 年 5 月 · Paper 2 HL · TZ1",
+ "zoom": 2.2,
+ "questions": [
+  {
+   "number": 1,
+   "page": 3,
+   "end_page": 6,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q01-p1.png",
+     "w": 1178,
+     "h": 1532
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q01-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q01-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q01-ms-p1.png",
+     "w": 1721,
+     "h": 985
+    }
+   ],
+   "total_marks": 8,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 2
+    }
+   ],
+   "stem": "1. A stationary ball is hanging from a light string. A pellet from an air rifle is travelling horizontally and becomes embedded in the ball. The velocity of the pellet when it strikes the ball is 160 m s-1. path of the pellet ball The following data are given. Mass of the ball = 250 g Mass of the pellet = 2.0 g",
+   "raw_text": "1.\nA stationary ball is hanging from a light string. A pellet from an air rifle is travelling horizontally\nand becomes embedded in the ball. The velocity of the pellet when it strikes the ball is 160 m s-1.\npath of the pellet\nball\nThe following data are given.\nMass of the ball = 250 g\nMass of the pellet = 2.0 g\n(a)\nCalculate the speed of the ball and the pellet immediately after the impact.\n[2]\n(b)\nSuggest why the combined kinetic energy of the ball and the pellet after the impact is\nless than the initial kinetic energy of the pellet.\n[2]\n(This question continues on the following page)\n3\n2224   6702\n(Question 1 continued)\nThe ball with the embedded pellet rises to a maximum vertical height h.\nh\n(c)\nDraw and label the free-body diagram for the ball at height h.\n[2]\nstring\ndirection\nball and pellet\n(d)\nDetermine h.\n[2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n4\n2224   6702\n5\n2224   6702"
+  },
+  {
+   "number": 2,
+   "page": 6,
+   "end_page": 7,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q02-p1.png",
+     "w": 1178,
+     "h": 1590
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q02-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 7,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 5
+    }
+   ],
+   "stem": "2. A student throws a ball towards a wall. The ball is released from a point 1.8 m above the ground and 8.0 m from the wall. The initial velocity of the ball makes an angle of 48° with the horizontal. Air resistance is negligible. The diagram shows the initial path of the ball. P is a point on the path. 48º 1.8 m 8.0 m P",
+   "raw_text": "2.\nA student throws a ball towards a wall. The ball is released from a point 1.8 m above the\nground and 8.0 m from the wall. The initial velocity of the ball makes an angle of 48° with the\nhorizontal. Air resistance is negligible.\nThe diagram shows the initial path of the ball. P is a point on the path.\n48º\n1.8 m\n8.0 m\nP\n(a)\nDraw, on the diagram, an arrow to show\n(i)\nthe velocity of the ball at P. Label this arrow v.\n[1]\n(ii)\nthe acceleration of the ball at P. Label this arrow a.\n[1]\nThe ball takes 1.3 s to reach the wall.\n(b)\n(i)\nShow that the initial speed of the ball is about 9 m s-1.\n[2]\n(ii)\nDetermine the height above the ground at which the ball hits the wall.\n[3]\n6\n2224   6702"
+  },
+  {
+   "number": 3,
+   "page": 7,
+   "end_page": 9,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q03-p1.png",
+     "w": 1178,
+     "h": 1589
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q03-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q03-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    }
+   ],
+   "stem": "3. A fixed quantity of 4.5 × 10-3 mol of air is compressed at a constant temperature. The graph shows the variation of pressure p with volume V of the air. 1 2 3 4 5 1 2 3 4 5 6 7 8 9 10 11 12 13 14 0 0 p / 105 Pa V / 10−5 m3",
+   "raw_text": "3.\nA fixed quantity of 4.5 × 10-3 mol of air is compressed at a constant temperature. The graph\nshows the variation of pressure p with volume V of the air.\n1\n2\n3\n4\n5\n1\n2\n3\n4\n5\n6\n7\n8\n9 10 11 12 13 14\n0\n0\np / 105 Pa\nV / 10−5 m3\n(a)\nSuggest whether the air behaves as an ideal gas during this change.\n[2]\n(b)\nCalculate the temperature of the air.\n[2]\n(This question continues on the following page)\n7\n2224   6702\n(Question 3 continued)\n(c)\nOutline how the kinetic theory of gases relates observable properties of a gas to the\nmotion of the molecules.\n[2]\n8\n2224   6702"
+  },
+  {
+   "number": 4,
+   "page": 9,
+   "end_page": 11,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q04-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q04-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q04-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 10,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 3
+    }
+   ],
+   "stem": "4. A solid block of glass is covered with water. The diagram shows the path of a monochromatic light ray entering the water from the glass block. 71º 55º water glass The speed of light in the glass is 2.0 × 108 m s-1.",
+   "raw_text": "4.\nA solid block of glass is covered with water. The diagram shows the path of a monochromatic\nlight ray entering the water from the glass block.\n71º\n55º\nwater\nglass\nThe speed of light in the glass is 2.0 × 108 m s-1.\n(a)\nCalculate the speed of light in the water. State the answer to an appropriate number of\nsignificant figures.\n[3]\n(b)\nExplain the change in the wavelength of the light at the glass–water boundary.\n[2]\n(This question continues on the following page)\n9\n2224   6702\n(Question 4 continued)\nThe light ray is partly reflected from the glass–water boundary.\n(c)\n(i)\nDraw, on the diagram, the path of the reflected ray.\n[1]\n(ii)\nIdentify the direction of polarization of the reflected ray.\n[1]\nThe water is removed and replaced with air. The refractive index of air is 1.0. The direction of\nthe incident light ray in the glass is unchanged.\n(d)\nDetermine whether light emerges from the glass block into the air.\n[3]\n10\n2224   6702"
+  },
+  {
+   "number": 5,
+   "page": 11,
+   "end_page": 13,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q05-p1.png",
+     "w": 1178,
+     "h": 1589
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q05-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q05-ms-p1.png",
+     "w": 1721,
+     "h": 841
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q05-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    }
+   ],
+   "stem": "5. A 50.0 Ω resistor is connected to a cell of emf 3.00 V. The voltmeter and the ammeter in the circuit are ideal. V A 50.0 Ω",
+   "raw_text": "5.\nA 50.0 Ω resistor is connected to a cell of emf 3.00 V. The voltmeter and the ammeter in the\ncircuit are ideal.\nV\nA\n50.0 Ω\n(a)\nThe current in the ammeter is 59.0 mA.\nCalculate the internal resistance of the cell.\n[2]\nThe circuit is changed by connecting another resistor R in parallel to the 50.0 Ω resistor.\nV\nA\n50.0 Ω\nR\n(b)\nExplain the effect of this change on\n(i)\nthe reading of the ammeter.\n[2]\n(This question continues on the following page)\n11\n2224   6702\n(Question 5 continued)\n(ii)\nthe reading of the voltmeter.\n[2]\nR is made of a resistive wire of uniform cross-sectional area 3.1 × 10-8 m2, resistivity\n4.9 × 10-7 Ω m and length L. The resistance of R is given by the equation\nR = kL\nwhere k is a constant.\n(c)\nCalculate k. State an appropriate unit for your answer.\n[3]\n12\n2224   6702"
+  },
+  {
+   "number": 6,
+   "page": 13,
+   "end_page": 16,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q06-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q06-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q06-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q06-ms-p1.png",
+     "w": 1721,
+     "h": 1009
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q06-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "marks": 1
+    },
+    {
+     "label": "(d)",
+     "marks": 4
+    },
+    {
+     "label": "(d)",
+     "marks": 1
+    }
+   ],
+   "stem": "6.",
+   "raw_text": "6.\n(a)\nState what is meant by the half-life of a radioactive nuclide.\n[1]\nTritium, 1\n3H, is a radioactive isotope of hydrogen. The activity of a sample of tritium decreases\nto A0\n8 after a time of 37.0 years where A0 is the initial activity.\n(b)\nCalculate the half-life of tritium.\n[2]\nDeuterium, 1\n2H, and tritium undergo nuclear fusion according to:\n1\n2\n1\n3\n0\n1\nH\nH\nX\n1\n1 n\n(c)\nIdentify nuclide X.\n[1]\n(This question continues on the following page)\n13\n2224   6702\n(Question 6 continued)\nThe following data are given for binding energies per nucleon.\nNuclide\nBinding energy\nper nucleon / MeV\n1\n2H\n1.112\n1\n3H\n2.827\nX\n7.074\n(d)\n(i)\nShow that the energy released in this reaction is about 18 MeV.\n[2]\n(ii)\nHence, estimate the energy, in J, released as a result of fusion of 1 kg of nuclear\nfuel according to this reaction.\n[2]\n(iii)\nThe specific energy of typical fossil fuels is about 107 J kg-1.\nOutline, with reference to your answer in (d)(ii), the advantage of nuclear fusion\nover fossil fuels as a source of energy.\n[1]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n14\n2224   6702\n15\n2224   6702"
+  },
+  {
+   "number": 7,
+   "page": 16,
+   "end_page": 17,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q07-p1.png",
+     "w": 1178,
+     "h": 1590
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q07-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 2
+    }
+   ],
+   "stem": "7. In a simplified model of energy balance of the Earth: • the surface of the Earth absorbs incoming solar radiation of average global intensity I0 • the surface emits thermal radiation of average intensity I1 • some of the radiation emitted by the surface is absorbed by the atmosphere and re-emitted towards the surface. The average intensity of this radiation is I2. atmosphere surface surface radiation re-emitted by atmosphere absorbed solar radiation I0 I1 I2",
+   "raw_text": "7.\nIn a simplified model of energy balance of the Earth:\n• the surface of the Earth absorbs incoming solar radiation of average global intensity I0\n• the surface emits thermal radiation of average intensity I1\n• some of the radiation emitted by the surface is absorbed by the atmosphere and\nre-emitted towards the surface. The average intensity of this radiation is I2.\natmosphere\nsurface\nsurface\nradiation\nre-emitted by\natmosphere\nabsorbed\nsolar\nradiation\nI0\nI1\nI2\n(a)\nExplain the effect of an increase in the concentration of greenhouse gases in the\natmosphere on I2.\n[2]\nThe following data are given.\nI0 = 240 W m-2\nI2 = 150 W m-2\n(b)\nDetermine the average temperature of the surface of the Earth according to this model.\n[2]\n16\n2224   6702"
+  },
+  {
+   "number": 8,
+   "page": 17,
+   "end_page": 19,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q08-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q08-p2.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q08-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "marks": 5
+    }
+   ],
+   "stem": "8. At a distance r from the centre of a planet, the gravitational potential due to the planet is Vg and the gravitational field strength is g.",
+   "raw_text": "8.\nAt a distance r from the centre of a planet, the gravitational potential due to the planet is Vg\nand the gravitational field strength is g.\n(a)\nShow that Vg = -gr.\n[1]\nFor the Earth, the variation of Vg with r is shown.\n0\n−1\n−2\n−3\n−4\n−5\n−6\n−7\n0.5\n1.0\n1.5\n2.0\nVg / 107 J kg−1\nr / 107 m\nA satellite of mass 750 kg orbits the Earth in a circular orbit of radius 1.0 × 107 m.\n(b)\nCalculate the magnitude of\n(i)\nthe gravitational field strength at the orbital radius of the satellite.\n[2]\n(This question continues on the following page)\n17\n2224   6702\n(Question 8 continued)\n(ii)\nthe gravitational force acting on the satellite.\n[1]\nThe satellite is moved to a new circular orbit. The orbital radius of the satellite increases by 2.0 km.\n(c)\n(i)\nOutline why the magnitude of the gravitational field strength at the new orbit is\napproximately the same as at the old orbit.\n[2]\n(ii)\nDetermine the change in the total orbital energy of the satellite.\n[3]\n18\n2224   6702"
+  },
+  {
+   "number": 9,
+   "page": 19,
+   "end_page": 22,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q09-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q09-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q09-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q09-ms-p1.png",
+     "w": 1721,
+     "h": 1009
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q09-ms-p2.png",
+     "w": 1721,
+     "h": 1069
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "marks": 5
+    }
+   ],
+   "stem": "9. An object attached to a spring oscillates with simple harmonic motion in a horizontal plane. The graph shows how the kinetic energy of the object varies with the displacement x . 10 15 20 −6 −4 −2 0 0 5 2 4 6 energy / mJ x / cm",
+   "raw_text": "9.\nAn object attached to a spring oscillates with simple harmonic motion in a horizontal plane.\nThe graph shows how the kinetic energy of the object varies with the displacement  x .\n10\n15\n20\n−6\n−4\n−2\n0\n0\n5\n2\n4\n6\nenergy / mJ\nx / cm\n(a)\nState the amplitude of the motion.\n[1]\n(b)\nDraw, on the axes above, the variation with  x  of the potential energy stored in the spring. [1]\n(c)\nExplain how many times during one oscillation the kinetic energy of the object and the\npotential energy stored in the spring are equal.\n[2]\n(This question continues on the following page)\n19\n2224   6702\n(Question 9 continued)\n(d)\nThe mass of the object is 0.15 kg.\n(i)\nShow that the period of the oscillations is about 0.7 s.\n[3]\n(ii)\nCalculate the maximum force exerted on the object by the spring.\n[2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\n20\n2224   6702\n21\n2224   6702"
+  },
+  {
+   "number": 10,
+   "page": 22,
+   "end_page": 25,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q10-p1.png",
+     "w": 1178,
+     "h": 1589
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q10-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q10-p3.png",
+     "w": 1178,
+     "h": 1607
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q10-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 10,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    },
+    {
+     "label": "(d)",
+     "marks": 3
+    }
+   ],
+   "stem": "10. A 1.0 mF capacitor is connected in series to a 2.3 kΩ resistor and a cell of negligible internal resistance. 2.3 kΩ 1.0 mF A B The capacitor is initially uncharged. At time t = 0 the switch is moved to position A. The initial current in the resistor is 3.9 mA.",
+   "raw_text": "10.\nA 1.0 mF capacitor is connected in series to a 2.3 kΩ resistor and a cell of negligible internal\nresistance.\n2.3 kΩ\n1.0 mF\nA\nB\nThe capacitor is initially uncharged. At time t = 0 the switch is moved to position A. The initial\ncurrent in the resistor is 3.9 mA.\n(a)\n(i)\nCalculate the emf of the cell.\n[1]\n(ii)\nExplain why the current in the resistor decreases with time.\n[2]\nAt time t = 5.0 s the switch is moved to position B.\n(b)\nDraw, on the circuit diagram above, an arrow showing the direction of the conventional\ncurrent in the resistor for t > 5.0 s.\n[1]\n(This question continues on the following page)\n22\n2224   6702\n(Question 10 continued)\nThe graph shows how the voltage across the capacitor varies with t.\n0\n0\n2\n4\n6\n8\n1\n2\n3\n4\n5\n6\n7\n8\n10\nvoltage across the capacitor / V\nt / s\n(c)\nEstimate the energy dissipated in the resistor between t = 5.0 s and t = 8.0 s.\n[3]\n(This question continues on the following page)\n23\n2224   6702\n(Question 10 continued)\n(d)\nA rectification circuit contains a diode bridge, an alternating current (ac) supply and a\nload resistor R. A capacitor C is added in parallel with the resistor.\nR\nC\nac supply\nState and explain the effect of the capacitor on the current in R.\n[3]\n24\n2224   6702"
+  },
+  {
+   "number": 11,
+   "page": 25,
+   "end_page": 29,
+   "option": null,
+   "pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q11-p1.png",
+     "w": 1178,
+     "h": 1590
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q11-p2.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q11-p3.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q11-p4.png",
+     "w": 1178,
+     "h": 1607
+    },
+    {
+     "src": "figures/p2-2024m-tz1-q11-p5.png",
+     "w": 1178,
+     "h": 1612
+    }
+   ],
+   "ms_pages": [
+    {
+     "src": "figures/p2-2024m-tz1-q11-ms-p1.png",
+     "w": 1721,
+     "h": 1013
+    }
+   ],
+   "total_marks": 9,
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "marks": 4
+    },
+    {
+     "label": "(c)",
+     "marks": 3
+    }
+   ],
+   "stem": "11. In an experiment to investigate the photoelectric effect, a beam of monochromatic light is incident on a metal surface. When the frequency of light is less than a certain threshold frequency f 0, no electrons are emitted from the surface.",
+   "raw_text": "11.\nIn an experiment to investigate the photoelectric effect, a beam of monochromatic light is\nincident on a metal surface. When the frequency of light is less than a certain threshold\nfrequency f 0, no electrons are emitted from the surface.\n(a)\nOutline how this observation supports the photon model of light.\n[2]\nThe collecting plate of the photoelectric cell is at a variable potential V relative to the metal surface.\nA\nV\ncollecting plate\nbeam of light\nmetal surface\nThe graph shows the variation of the current  I  in the ammeter with V, for light of wavelength\n430 nm.\n−2.0 −1.5 −1.0 −0.5\n0.5\n1.0\n1.5\n2.0\n0\n0\n10\n20\n30\n40\n50\nI / nA\nV / V\n(This question continues on the following page)\n25\n2224   6702\n(Question 11 continued)\n(b)\nExplain why I\n(i)\nis zero for large negative V.\n[2]\n(ii)\napproaches a constant value for large positive V.\n[2]\n(c)\nCalculate, in eV,\n(i)\nthe energy of a photon of wavelength 430 nm.\n[1]\n(ii)\nthe work function of the metal surface.\n[2]\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked.\nPlease do not write on this page.\nAnswers written on this page\nwill not be marked."
+  }
+ ]
+}

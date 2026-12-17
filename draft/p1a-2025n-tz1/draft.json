@@ -1,0 +1,674 @@
+{
+  "source_pdf": "D:\\Education\\IB Studio\\Physic\\Test paper\\HL\\HL202511(1A)-TZ1.pdf",
+  "page_count": 24,
+  "zoom": 2.6,
+  "questions": [
+    {
+      "number": 1,
+      "page": 3,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        395.9
+      ],
+      "crop": "q01.png",
+      "figures": [
+        {
+          "file": "q01-fig1.png",
+          "bbox": [
+            211.7,
+            108.9,
+            394.8,
+            163.4
+          ]
+        }
+      ],
+      "raw_text": "1.\t\nA projectile is launched with an initial velocity v at an angle θ  above the horizontal. The projectile \nlands at the same height from which it was released. Air resistance is negligible.\nv\nθ\nWhat is the time of flight of the projectile?\nA.\t\nv\ng\nsinθ\nB.\t\n2v\ng\nsinθ\nC.\t\n2v\ng\ncosθ\nD.\t\n2v\ng\nsin cos\nθ\nθ\n"
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "bbox": [
+        30.0,
+        390.9,
+        565.3,
+        774.0
+      ],
+      "crop": "q02.png",
+      "figures": [],
+      "raw_text": "2.\t\nA cart starts from rest at point S and moves in a straight line with a constant acceleration. \nTwo points X and Y are 0.50 m and 1.0 m from S.\n0.50 m\n1.0 m\nS\nX\nY\nThe cart passes X with speed vX and passes Y with speed vY. What is v\nv\nY\nX\n?\nA.\t\n2\nB.\t\n2\nC.\t\n2 2\nD.\t\n4\n"
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        350.2
+      ],
+      "crop": "q03.png",
+      "figures": [],
+      "raw_text": "3.\t\nA ball is thrown vertically upwards. Air resistance is not negligible. Four positions of the ball are \nshown: A and B on the way up, C at the maximum height, and D on the way down. At which \nposition does the acceleration of the ball have its greatest magnitude?\nA.\nB.\nC.\nD.\nup\ndown\n"
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "bbox": [
+        30.0,
+        345.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q04.png",
+      "figures": [],
+      "raw_text": "4.\t\nCart X, of mass 2 kg, is moving at a speed of 3 m s-1 to the right and collides on a horizontal track \nwith cart Y of mass 1 kg. Y is initially stationary.\n2 kg\n1 kg\n3 m s−1\nX\nY\nThe velocity of Y immediately after the collision is 4 m s-1 to the right. What is the velocity of X \nimmediately after the collision?\nA.\t\n1 m s-1 to the right\nB.\t\n1 m s-1 to the left\nC.\t\n2 m s-1 to the right\nD.\t\n2 m s-1 to the left\n"
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        354.1
+      ],
+      "crop": "q05.png",
+      "figures": [
+        {
+          "file": "q05-fig1.png",
+          "bbox": [
+            230.3,
+            112.9,
+            373.2,
+            188.7
+          ]
+        }
+      ],
+      "raw_text": "5.\t\nA block of mass m is released from rest and slides down a ramp of length d that makes an angle θ \nwith the horizontal. A constant frictional force F acts on the block. \nd\nθ\nblock\nWhat is the kinetic energy of the block at the bottom of the ramp?\nA.\t\nmgd - Fd cos θ\nB.\t\nmgd - Fd\nC.\t\nmgd sin θ - Fd cos θ\nD.\t\nmgd sin θ - Fd\n"
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "bbox": [
+        30.0,
+        349.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q06.png",
+      "figures": [],
+      "raw_text": "6.\t\nAn electric motor of efficiency 75 % raises a mass of 120 kg at a constant speed of 0.50 m s-1. \nWhat is the power input to the motor?\nA.\t\n20 W\nB.\t\n450 W\nC.\t\n600 W\nD.\t\n800 W\n"
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        467.3
+      ],
+      "crop": "q07.png",
+      "figures": [
+        {
+          "file": "q07-fig1.png",
+          "bbox": [
+            172.1,
+            119.7,
+            464.6,
+            279.2
+          ]
+        }
+      ],
+      "raw_text": "7.\t\nThe graph shows how the angular acceleration α of a flywheel varies with torque τ  applied to \nthe flywheel.\n0\n0\n5\n10\n15\n20\n1\n2\n3\n4\n/ rad s−2\nα \n/ N m\nτ\nWhat is the moment of inertia of the flywheel?\nA.\t\n0.20 kg m2\nB.\t\n5.0 kg m2\nC.\t\n40 kg m2\nD.\t\n80 kg m2\n"
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "bbox": [
+        30.0,
+        462.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q08.png",
+      "figures": [],
+      "raw_text": "8.\t\nA muon of proper lifetime t is produced in the high atmosphere and travels towards Earth at a \nrelativistic speed v. What is the distance travelled by the muon in the reference frame of Earth?\nA.\t\nvt\nB.\t\nvt\nv\nc\n1\n2\n2\n3\n\u001e\n\u001d\u001c\n\u001b\n\u001a\u0019\nC.\t\nvt\nv\nc\n1\n2\n2\n−\nD.\t\nvt\nv\nc\n1\n2\n2\n3\n"
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q09.png",
+      "figures": [
+        {
+          "file": "q09-fig1.png",
+          "bbox": [
+            179.2,
+            123.0,
+            403.9,
+            266.9
+          ]
+        }
+      ],
+      "raw_text": "9.\t\nThe space–time diagram shows coordinate axes of inertial reference frames S (x , ct ) and \nS′(x′ , ct ′). Event X occurs at t = 1 s according to the S reference frame. A line of constant \nspace–time interval is drawn through X.\nX\nx\nct\nct ′\nx′\nR\nQ\nP\nconstant\nspace-time interval\nIn the S′ reference frame, which event is simultaneous with X and which event has the time \ncoordinate t ′ = 1 s?\nSimultaneous with X \nin the S′frame\nt ′ = 1 s in the S′frame\nA.\nP\nR\nB.\nQ\nR\nC.\nR\nP\nD.\nR\nQ\n"
+    },
+    {
+      "number": 10,
+      "page": 8,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        440.0
+      ],
+      "crop": "q10.png",
+      "figures": [],
+      "raw_text": "10.\t\nA layer of glass separates cold air from hot air. The temperature gradient across the glass is H, and \nthe rate of thermal energy transfer through a unit surface area of the glass is P.\nglass\ncold air\nhot air\nThe thickness of the glass layer is doubled. What are the temperature gradient and the rate of \nthermal energy transfer through the glass after this change?\nTemperature gradient\nRate of thermal \nenergy transfer\nA.\n2H\n2P\nB.\n2H\nP\n2\nC.\nH\n2\n2P\nD.\nH\n2\nP\n2\n"
+    },
+    {
+      "number": 11,
+      "page": 8,
+      "bbox": [
+        30.0,
+        435.0,
+        565.3,
+        774.0
+      ],
+      "crop": "q11.png",
+      "figures": [],
+      "raw_text": "11.\t\nThe diagram shows the incident, radiated and reflected intensities of the solar radiation for two \nregions X and Y on the surface of Earth. X and Y have the same surface temperature.\nincident 500 W m−2\nradiated 350 W m−2\nreflected 150 W m−2\nregion X\nincident 500 W m−2\nradiated 320 W m−2\nreflected 180 W m−2\nregion Y\nWhich region has a greater albedo, and which region has a greater emissivity?\nGreater albedo\nGreater emissivity\nA.\nX\nX\nB.\nY\nX\nC.\nX\nY\nD.\nY\nY\n"
+    },
+    {
+      "number": 12,
+      "page": 9,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        225.2
+      ],
+      "crop": "q12.png",
+      "figures": [],
+      "raw_text": "12.\t\nWhich process involving gas molecules in the Earth’s atmosphere is the main cause of the \ngreenhouse effect?\nA.\t\nReflection of incoming solar radiation \nB.\t\nAbsorption and re-radiation of incoming solar radiation\nC.\t\nReflection of outgoing infrared radiation\nD.\t\nAbsorption and re-radiation of outgoing infrared radiation\n"
+    },
+    {
+      "number": 13,
+      "page": 9,
+      "bbox": [
+        30.0,
+        220.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q13.png",
+      "figures": [],
+      "raw_text": "13.\t\nA sample of n moles of an ideal gas is kept at a constant volume. The graph shows how the \npressure P of the gas varies with absolute temperature T.\nP\nT\nP2\nP1\nT1\nT2\n0\n0\nWhat is the volume of the gas?\nA.\t\nnR T\nT\nP\nP\n2\n1\n2\n1\n−\n−\nB.\t\nnR P\nP\nT\nT\n2\n1\n2\n1\n−\n−\nC.\t\nnR T\nP\nT\nP\n2\n2\n1\n1\n3\n\u001e\n\u001d\n\u001c\n\u001b\n\u001a\n\u0019\nD.\t\nnR P\nT\nP\nT\n2\n2\n1\n1\n3\n\u001e\n\u001d\n\u001c\n\u001b\n\u001a\n\u0019\n"
+    },
+    {
+      "number": 14,
+      "page": 10,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        327.3
+      ],
+      "crop": "q14.png",
+      "figures": [],
+      "raw_text": "14.\t\nTwo containers are filled with monatomic gas of equal mass at the same temperature. \nOne container holds helium and the other neon. \nThe mass of a neon atom is five times the mass of a helium atom. \nWhat is internal energy of the helium gas\ninternal energy of the neon gas ?\nA.\t\n1\n5\nB.\t\n1\nC.\t\n5\nD.\t\n5\n"
+    },
+    {
+      "number": 15,
+      "page": 10,
+      "bbox": [
+        30.0,
+        322.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q15.png",
+      "figures": [],
+      "raw_text": "15.\t\nA thermal energy of 7.0 J is removed from an ideal gas, and a work of 2.0 J is done by the gas. \nWhat is the change in the internal energy of the gas?\nA.\t\n-9.0 J\nB.\t\n-5.0 J\nC.\t\n+5.0 J\nD.\t\n+9.0 J\n"
+    },
+    {
+      "number": 16,
+      "page": 11,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q16.png",
+      "figures": [],
+      "raw_text": "16.\t\nThree identical resistors are arranged in four different networks. The same potential difference is \napplied across each network. Which network dissipates the greatest electrical power?\nA.\nB.\nC.\nD.\n"
+    },
+    {
+      "number": 17,
+      "page": 12,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        407.9
+      ],
+      "crop": "q17.png",
+      "figures": [],
+      "raw_text": "17.\t\nA force F acts on a particle. The displacement of the particle is x. Which variation of F with x results \nin simple harmonic motion?\nA.\nF\nx\n0\n0\nB.\nF\nx\n0\n0\nC.\nF\nx\n0\n0\nD.\nF\nx\n0\n0\n"
+    },
+    {
+      "number": 18,
+      "page": 12,
+      "bbox": [
+        30.0,
+        402.9,
+        565.3,
+        774.0
+      ],
+      "crop": "q18.png",
+      "figures": [
+        {
+          "file": "q18-fig1.png",
+          "bbox": [
+            212.3,
+            514.8,
+            385.3,
+            596.6
+          ]
+        }
+      ],
+      "raw_text": "18.\t\nThe graph shows how the displacement of a wave varies with the position  x  along the wave. \nThe wave travels towards positive  x .\nAt the instant shown, which point along the wave has the maximum positive velocity?\nA.\nB.\nC.\nD.\nx\ndisplacement\n"
+    },
+    {
+      "number": 19,
+      "page": 13,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        426.7
+      ],
+      "crop": "q19.png",
+      "figures": [
+        {
+          "file": "q19-fig1.png",
+          "bbox": [
+            218.5,
+            135.7,
+            361.3,
+            262.0
+          ]
+        }
+      ],
+      "raw_text": "19.\t\nTwo loudspeakers are driven in phase and emit sound of the same frequency. A minimum intensity \nof sound is detected at point P. \nP is 4.0 m from one loudspeaker and 4.6 m from the other.\nP\n4.0 m\n4.6 m\nWhat is a possible wavelength of the sound?\nA.\t\n20 cm\nB.\t\n30 cm\nC.\t\n40 cm\nD.\t\n60 cm\n"
+    },
+    {
+      "number": 20,
+      "page": 13,
+      "bbox": [
+        30.0,
+        421.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q20.png",
+      "figures": [],
+      "raw_text": "20.\t\nMonochromatic light of wavelength λ is incident normally on a diffraction grating. The adjacent \nlines of the diffraction grating are separated by a distance of 2.8 λ. How many diffraction maxima \nare present in the transmitted light?\nA.\t\n2\nB.\t\n3\nC.\t\n5\nD.\t\n7\n"
+    },
+    {
+      "number": 21,
+      "page": 14,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        278.3
+      ],
+      "crop": "q21.png",
+      "figures": [],
+      "raw_text": "21.\t\nA standing sound wave is formed in a pipe of length L that is open at both ends. The standing \nwave has two nodes. What is the wavelength of the standing wave?\nA.\t\nL\n2\nB.\t\n2\n3\nL\nC.\t\nL\nD.\t\n2L\n"
+    },
+    {
+      "number": 22,
+      "page": 14,
+      "bbox": [
+        30.0,
+        273.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q22.png",
+      "figures": [
+        {
+          "file": "q22-fig1.png",
+          "bbox": [
+            123.6,
+            340.3,
+            233.1,
+            439.1
+          ]
+        },
+        {
+          "file": "q22-fig2.png",
+          "bbox": [
+            378.8,
+            340.3,
+            488.2,
+            439.1
+          ]
+        },
+        {
+          "file": "q22-fig3.png",
+          "bbox": [
+            123.6,
+            493.4,
+            233.1,
+            592.2
+          ]
+        },
+        {
+          "file": "q22-fig4.png",
+          "bbox": [
+            378.8,
+            493.4,
+            488.2,
+            592.2
+          ]
+        }
+      ],
+      "raw_text": "22.\t\nA heavily damped oscillator of natural frequency  f0  is driven by a periodic force of frequency  f . \nWhich graph shows how the amplitude of the oscillations varies with  f ?\nA.\namplitude\n0\n0\nf0\nf\nB.\namplitude\n0\n0\nf0\nf\nC.\namplitude\n0\n0\nf0\nf\nD.\namplitude\n0\n0\nf0\nf\n"
+    },
+    {
+      "number": 23,
+      "page": 15,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q23.png",
+      "figures": [
+        {
+          "file": "q23-fig1.png",
+          "bbox": [
+            173.0,
+            110.8,
+            417.4,
+            276.2
+          ]
+        }
+      ],
+      "raw_text": "23.\t\nA source S of a sound wave is moving at a constant velocity along a line joining stationary \nobservers X and Y. The diagram shows consecutive wavefronts of the sound.\nS\nY\nX\nConsider the following statements:\nI.\t\nMore wavefronts pass X in a unit time than Y. \nII.\t\nThe speed of the wavefronts is greater at X than at Y.\nIII.\t\nThe wavelength of the sound at X is less than the wavelength at Y.\nWhich statements are correct?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 24,
+      "page": 16,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q24.png",
+      "figures": [
+        {
+          "file": "q24-fig1.png",
+          "bbox": [
+            187.7,
+            124.0,
+            388.0,
+            266.5
+          ]
+        }
+      ],
+      "raw_text": "24.\t\nA space probe moves in a gravitational field. No other forces than the gravitational force act on \nthe probe. At one instant, the probe is at point P. The diagram shows the path of the probe and the \ngravitational field line through P.\nP\npath of the space probe  \ngravitational field line\nthrough P\nWhat is the direction of the acceleration of the probe at P?\nA.\t\nTangent to the path of the probe\nB.\t\nPerpendicular to the path of the probe\nC.\t\nTangent to the gravitational field line through P\nD.\t\nPerpendicular to the gravitational field line through P\n"
+    },
+    {
+      "number": 25,
+      "page": 17,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        462.9
+      ],
+      "crop": "q25.png",
+      "figures": [
+        {
+          "file": "q25-fig1.png",
+          "bbox": [
+            207.2,
+            110.8,
+            383.9,
+            286.6
+          ]
+        }
+      ],
+      "raw_text": "25.\t\nTwo satellites X and Y with the same mass orbit a planet. The scaled diagram shows the orbits of \nthe satellites.\nplanet\norbit of X\norbit of Y\nWhat is kinetic energy of X\nkinetic energy of Y ?\nA.\t\n2\nB.\t\n3\nC.\t\n4\nD.\t\n9\n"
+    },
+    {
+      "number": 26,
+      "page": 17,
+      "bbox": [
+        30.0,
+        457.9,
+        565.3,
+        774.0
+      ],
+      "crop": "q26.png",
+      "figures": [],
+      "raw_text": "26.\t\nTwo point charges, +Q and -Q, are at a distance d from each other.\nWhat is the magnitude of the electric field strength midway between the charges?\nA.\t\nZero\nB.\t\n2\n2\nkQ\nd\nC.\t\n4\n2\nkQ\nd\nD.\t\n8\n2\nkQ\nd\n"
+    },
+    {
+      "number": 27,
+      "page": 18,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        422.5
+      ],
+      "crop": "q27.png",
+      "figures": [],
+      "raw_text": "27.\t\nTwo points R and S are in a uniform electric field of strength E, directed vertically downwards. The \nhorizontal distance from R to S is ∆ x, and the vertical distance from R to S is ∆y. \nS\nE\nR\n∆y\n∆ x\nThe electric potential at R is zero. What is the electric potential at S?\nA.\t\nE V\nV\nx\ny\n2\n2\n1\nB.\t\nE∆y\nC.\t\n3\n1\nE V\nV\nx\ny\n2\n2\nD.\t\n-E∆y\n"
+    },
+    {
+      "number": 28,
+      "page": 18,
+      "bbox": [
+        30.0,
+        417.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q28.png",
+      "figures": [],
+      "raw_text": "28.\t\nAn electron moves with speed v in a region of a uniform magnetic field of strength B. The path of \nthe electron is a circle of radius R. The graph shows how R varies with v.\nR\nv\n0\n0\nWhat is the gradient of the graph?\nA.\t\nm B\ne\ne\nB.\t\neB\nme\nC.\t\nm\neB\ne\nD.\t\ne\nm B\ne\n"
+    },
+    {
+      "number": 29,
+      "page": 19,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        426.0
+      ],
+      "crop": "q29.png",
+      "figures": [],
+      "raw_text": "29.\t\nA proton enters a region where electric and magnetic fields are perpendicular to each other. The \ninitial velocity v of the proton is perpendicular to both fields. The path of the proton is not deflected \nin the fields.\nv\nmagnetic field\npath of the proton\nelectric field\nThe proton is replaced by an alpha particle that is also not deflected by the fields. What is the \nvelocity of the alpha particle?\nA.\t\nv\n2\nB.\t\nv\nC.\t\n2v\nD.\t\n4v\n"
+    },
+    {
+      "number": 30,
+      "page": 19,
+      "bbox": [
+        30.0,
+        421.0,
+        565.3,
+        774.0
+      ],
+      "crop": "q30.png",
+      "figures": [
+        {
+          "file": "q30-fig1.png",
+          "bbox": [
+            260.9,
+            479.2,
+            334.2,
+            552.5
+          ]
+        }
+      ],
+      "raw_text": "30.\t\nA conducting ring is perpendicular to a uniform magnetic field directed out of the page.\nThe magnitude of the magnetic field strength increases. What are the direction of the conventional \ncurrent induced in the ring and the net magnetic force on the ring?\nCurrent induced in the ring\nMagnetic force on the ring\nA.\nclockwise\nzero\nB.\ncounter-clockwise\nzero\nC.\nclockwise\nnon-zero\nD.\ncounter-clockwise\nnon-zero\n"
+    },
+    {
+      "number": 31,
+      "page": 20,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        459.1
+      ],
+      "crop": "q31.png",
+      "figures": [
+        {
+          "file": "q31-fig1.png",
+          "bbox": [
+            151.7,
+            110.6,
+            448.9,
+            266.0
+          ]
+        }
+      ],
+      "raw_text": "31.\t\nThe graph shows how the magnetic flux linked through a conducting coil varies with time. The coil \nhas only one turn.\n0\n0\n1\n2\n3\n4\n5\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\ntime / s\nmagnetic flux / Wb\nWhat is the maximum emf induced in the coil?\nA.\t\n0.40 V\nB.\t\n1.0 V\nC.\t\n2.0 V\nD.\t\n4.0 V\n"
+    },
+    {
+      "number": 32,
+      "page": 20,
+      "bbox": [
+        30.0,
+        454.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q32.png",
+      "figures": [],
+      "raw_text": "32.\t\nWhich claim about the structure of the atom is falsified by the results of  \nthe Geiger–Marsden–Rutherford experiment?\nA.\t\nThe nucleus is only made up of positively charged particles.\nB.\t\nThe electrons in the atom move in orbits of fixed radius.\nC.\t\nThe positive charge occupies all of the atom’s volume.\nD.\t\nThe electrons in the atom have continuous energy.\n"
+    },
+    {
+      "number": 33,
+      "page": 21,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        415.3
+      ],
+      "crop": "q33.png",
+      "figures": [],
+      "raw_text": "33.\t\nSome energy levels for a hydrogen atom are shown.\ndiagram not to scale\nn = 3\nn = 1\nn = 2\nX\nY\nWhat is energy absorbed in transition X\nenergy absorbed in transition Y ?\nA.\t\n32\n27\nB.\t\n3\n2\nC.\t\n2\nD.\t\n9\n4\n"
+    },
+    {
+      "number": 34,
+      "page": 21,
+      "bbox": [
+        30.0,
+        410.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q34.png",
+      "figures": [],
+      "raw_text": "34.\t\nMonochromatic electromagnetic radiation is incident on a metal surface. Three observations about \nthe electrons emitted from the surface are:\nI.\t\nThe maximum energy of the electrons does not depend on radiation intensity.\nII.\t\nThe number of electrons emitted in a unit time increases with radiation intensity.\nIII.\t\nNo electrons are emitted when the frequency of radiation is less than a threshold value.\nWhich observations are inconsistent with the wave model of electromagnetic radiation?\nA.\t\nI and II only\nB.\t\nI and III only\nC.\t\nII and III only\nD.\t\nI, II and III\n"
+    },
+    {
+      "number": 35,
+      "page": 22,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        292.6
+      ],
+      "crop": "q35.png",
+      "figures": [],
+      "raw_text": "35.\t\nA photon of wavelength λ0 scatters off an electron at rest. The shift in photon wavelength is ∆λ. \nWhat is the kinetic energy of the scattered electron?\nA.\t\nhc\nVó\nB.\t\nhc\nó\nó\n0 1 V\nC.\t\nhc\nhc\nó\nó\n0\n3 V\nD.\t\nhc\nhc\nó\nó\nó\n0\n0\n3\n1 V\n"
+    },
+    {
+      "number": 36,
+      "page": 22,
+      "bbox": [
+        30.0,
+        287.6,
+        565.3,
+        482.8
+      ],
+      "crop": "q36.png",
+      "figures": [],
+      "raw_text": "36.\t\nTwo particles are accelerated from rest through the same electric potential difference. The particles \nhave the same charge and different masses. Which row correctly compares the kinetic energy and \nthe de Broglie wavelength of the particles after the acceleration?\nKinetic energy\nDe Broglie wavelength\nA.\nsame\nsame\nB.\ndifferent\nsame\nC.\nsame\ndifferent\nD.\ndifferent\ndifferent\n"
+    },
+    {
+      "number": 37,
+      "page": 22,
+      "bbox": [
+        30.0,
+        477.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q37.png",
+      "figures": [],
+      "raw_text": "37.\t\nThe table shows how the count rate from a sample of a radioactive nuclide varies with time t. \nThe nuclide has a half-life of 50 s. The average background count rate is constant.\nt / s\nCount rate / s-1\n0\n72\n50\n40\nWhat count rate will the detector measure when t = 150 s?\nA.\t\n8 s-1\nB.\t\n16 s-1\nC.\t\n24 s-1\nD.\t\n32 s-1\n"
+    },
+    {
+      "number": 38,
+      "page": 23,
+      "bbox": [
+        30.0,
+        66.8,
+        565.3,
+        256.4
+      ],
+      "crop": "q38.png",
+      "figures": [],
+      "raw_text": "38.\t\nA nucleus of uranium-235 (\n92\n235U) absorbs a neutron and decays into two nuclides, \nxenon-140 ( 54\n140Xe) and strontium-94 ( 38\n94Sr). \nHow many neutrons are released in this reaction?\nA.\t\n1\nB.\t\n2\nC.\t\n3\nD.\t\n4\n"
+    },
+    {
+      "number": 39,
+      "page": 23,
+      "bbox": [
+        30.0,
+        251.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q39.png",
+      "figures": [],
+      "raw_text": "39.\t\nThe Hertzsprung–Russell diagram shows three stars X, Y and Z.\n1 000 000 L\n10 000 L\n100 L\nL\n10 000\n6000\n3000\n25 000\n1\n100\nL\n1\n10 000\nL\nX\nY\nZ\ntemperature / K\nluminosity\nWhich of the following lists the stars in the order of their evolutionary stage?\nA.\t\nX, Y, Z\nB.\t\nZ, Y, X\nC.\t\nY, X, Z\nD.\t\nY, Z, X\n"
+    },
+    {
+      "number": 40,
+      "page": 24,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q40.png",
+      "figures": [],
+      "raw_text": "40.\t\nThe stellar parallax method involves a measurement of...\nA.\t\nthe peak wavelength of radiation from a star.\nB.\t\nthe frequency shift of the lines in a stellar spectrum.\nC.\t\nthe position of a star in the sky at different times of year.\nD.\t\nthe intensity of radiation from a star at different wavelengths.\n\b\n"
+    }
+  ]
+}

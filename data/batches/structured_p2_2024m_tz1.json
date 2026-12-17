@@ -1,0 +1,680 @@
+{
+  "questions": [
+    {
+      "id": "p2-2024m-tz1-q01",
+      "source": {
+        "session": "p2-2024m-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 1,
+        "page": 3,
+        "marks": 8
+      },
+      "topic": "mechanics",
+      "subtopic": "弹丸嵌入摆球的动量与能量",
+      "syllabus": "2.4",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A stationary ball is hanging from a light string. A pellet from an air rifle is travelling horizontally and becomes embedded in the ball. Th",
+      "summary": "弹丸射入悬挂摆球并嵌入：求碰后速度、解释动能损失、画最高点受力图并求上升高度。",
+      "pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q01-p1.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q01-p2.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q01-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q01-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "momentum",
+        "inelastic-collision",
+        "energy-loss",
+        "free-body-diagram",
+        "energy-conservation"
+      ],
+      "covers": [
+        "momentum",
+        "energy-work",
+        "newton-laws"
+      ],
+      "diagnostics": {},
+      "raw_text": "1. A stationary ball is hanging from a light string. A pellet from an air rifle is travelling horizontally and becomes embedded in the ball. The velocity of the pellet when it strikes the ball is 160 m s-1. path of the pellet ball The following data are given. Mass of the ball = 250 g Mass of the pellet = 2.0 g (a) Calculate the speed of the ball and the pellet immediately after the impact. [2] (b) Suggest why the combined kinetic energy of the ball and the pellet after the impact is less than the initial kinetic energy of the pellet. [2] (This question continues on the following page) 3 2224 6702 (Question 1 continued) The ball with the embedded pellet rises to a maximum vertical height h. h (c) Draw and label the free-body diagram for the ball at height h. [2] string direction ball and pellet (d) Determine h. [2] Please do not write on this page. Answers written on this page will not be marked. 4 2224 6702 5 2224 6702"
+    },
+    {
+      "id": "p2-2024m-tz1-q02",
+      "source": {
+        "session": "p2-2024m-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 2,
+        "page": 6,
+        "marks": 7
+      },
+      "topic": "mechanics",
+      "subtopic": "斜抛运动分解与打墙高度",
+      "syllabus": "2.1",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "A student throws a ball towards a wall. The ball is released from a point 1.8 m above the ground and 8.0 m from the wall. The initial veloci",
+      "summary": "球斜抛向墙：画P点速度与加速度箭头，证明初速约9 m/s并求击中墙时高度。",
+      "pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q02-p1.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q02-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 5
+        }
+      ],
+      "tags": [
+        "projectile-motion",
+        "velocity-components",
+        "acceleration-vector",
+        "kinematics"
+      ],
+      "covers": [
+        "projectile",
+        "kin-equations"
+      ],
+      "diagnostics": {},
+      "raw_text": "2. A student throws a ball towards a wall. The ball is released from a point 1.8 m above the ground and 8.0 m from the wall. The initial velocity of the ball makes an angle of 48° with the horizontal. Air resistance is negligible. The diagram shows the initial path of the ball. P is a point on the path. 48º 1.8 m 8.0 m P (a) Draw, on the diagram, an arrow to show (i) the velocity of the ball at P. Label this arrow v. [1] (ii) the acceleration of the ball at P. Label this arrow a. [1] The ball takes 1.3 s to reach the wall. (b) (i) Show that the initial speed of the ball is about 9 m s-1. [2] (ii) Determine the height above the ground at which the ball hits the wall. [3] 6 2224 6702"
+    },
+    {
+      "id": "p2-2024m-tz1-q03",
+      "source": {
+        "session": "p2-2024m-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 3,
+        "page": 7,
+        "marks": 6
+      },
+      "topic": "thermal",
+      "subtopic": "等温压缩图像与气体动理论",
+      "syllabus": "3.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "A fixed quantity of 4.5 × 10-3 mol of air is compressed at a constant temperature. The graph shows the variation of pressure p with volume V",
+      "summary": "一定量空气等温压缩的p-V图：判断是否近似理想气体、求温度，并概述气体动理论。",
+      "pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q03-p1.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q03-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q03-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "ideal-gas-law",
+        "isothermal-process",
+        "kinetic-theory",
+        "p-V-graph"
+      ],
+      "covers": [
+        "ideal-gas-law",
+        "kinetic-theory"
+      ],
+      "diagnostics": {},
+      "raw_text": "3. A fixed quantity of 4.5 × 10-3 mol of air is compressed at a constant temperature. The graph shows the variation of pressure p with volume V of the air. 1 2 3 4 5 1 2 3 4 5 6 7 8 9 10 11 12 13 14 0 0 p / 105 Pa V / 10−5 m3 (a) Suggest whether the air behaves as an ideal gas during this change. [2] (b) Calculate the temperature of the air. [2] (This question continues on the following page) 7 2224 6702 (Question 3 continued) (c) Outline how the kinetic theory of gases relates observable properties of a gas to the motion of the molecules. [2] 8 2224 6702"
+    },
+    {
+      "id": "p2-2024m-tz1-q04",
+      "source": {
+        "session": "p2-2024m-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 4,
+        "page": 9,
+        "marks": 10
+      },
+      "topic": "waves",
+      "subtopic": "玻璃与水界面的折射和全反射",
+      "syllabus": "4.4",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A solid block of glass is covered with water. The diagram shows the path of a monochromatic light ray entering the water from the glass bloc",
+      "summary": "光从玻璃射入水：求水中光速与波长变化、反射光偏振，并判断改射入空气能否出射。",
+      "pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q04-p1.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q04-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q04-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "refraction",
+        "snells-law",
+        "wavelength",
+        "polarization",
+        "total-internal-reflection"
+      ],
+      "covers": [
+        "wave-basics",
+        "polarization"
+      ],
+      "diagnostics": {},
+      "raw_text": "4. A solid block of glass is covered with water. The diagram shows the path of a monochromatic light ray entering the water from the glass block. 71º 55º water glass The speed of light in the glass is 2.0 × 108 m s-1. (a) Calculate the speed of light in the water. State the answer to an appropriate number of significant figures. [3] (b) Explain the change in the wavelength of the light at the glass–water boundary. [2] (This question continues on the following page) 9 2224 6702 (Question 4 continued) The light ray is partly reflected from the glass–water boundary. (c) (i) Draw, on the diagram, the path of the reflected ray. [1] (ii) Identify the direction of polarization of the reflected ray. [1] The water is removed and replaced with air. The refractive index of air is 1.0. The direction of the incident light ray in the glass is unchanged. (d) Determine whether light emerges from the glass block into the air. [3] 10 2224 6702"
+    },
+    {
+      "id": "p2-2024m-tz1-q05",
+      "source": {
+        "session": "p2-2024m-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 5,
+        "page": 11,
+        "marks": 9
+      },
+      "topic": "electricity",
+      "subtopic": "内阻、并联电路与电阻率",
+      "syllabus": "5.3",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "A 50.0 Ω resistor is connected to a cell of emf 3.00 V. The voltmeter and the ammeter in the circuit are ideal. V A 50.0 Ω",
+      "summary": "电池接50 Ω电阻：由电流求内阻，解释并联后两表读数变化，并由电阻率求k及单位。",
+      "pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q05-p1.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q05-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q05-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q05-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 4
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "internal-resistance",
+        "parallel-circuit",
+        "ammeter",
+        "voltmeter",
+        "resistivity"
+      ],
+      "covers": [
+        "emf-internal-resistance",
+        "circuit-analysis",
+        "resistance-resistivity"
+      ],
+      "diagnostics": {},
+      "raw_text": "5. A 50.0 Ω resistor is connected to a cell of emf 3.00 V. The voltmeter and the ammeter in the circuit are ideal. V A 50.0 Ω (a) The current in the ammeter is 59.0 mA. Calculate the internal resistance of the cell. [2] The circuit is changed by connecting another resistor R in parallel to the 50.0 Ω resistor. V A 50.0 Ω R (b) Explain the effect of this change on (i) the reading of the ammeter. [2] (This question continues on the following page) 11 2224 6702 (Question 5 continued) (ii) the reading of the voltmeter. [2] R is made of a resistive wire of uniform cross-sectional area 3.1 × 10-8 m2, resistivity 4.9 × 10-7 Ω m and length L. The resistance of R is given by the equation R = kL where k is a constant. (c) Calculate k. State an appropriate unit for your answer. [3] 12 2224 6702"
+    },
+    {
+      "id": "p2-2024m-tz1-q06",
+      "source": {
+        "session": "p2-2024m-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 6,
+        "page": 13,
+        "marks": 9
+      },
+      "topic": "modern",
+      "subtopic": "半衰期、聚变与结合能",
+      "syllabus": "7.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "",
+      "summary": "氚衰变与氘氚聚变：求半衰期、产物X与释放能，估算1 kg燃料能量并说明聚变优点。",
+      "pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q06-p1.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q06-p2.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q06-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q06-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q06-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "marks": 1
+        },
+        {
+          "label": "(d)",
+          "marks": 4
+        },
+        {
+          "label": "(d)",
+          "marks": 1
+        }
+      ],
+      "tags": [
+        "half-life",
+        "nuclear-fusion",
+        "binding-energy",
+        "mass-defect",
+        "specific-energy"
+      ],
+      "covers": [
+        "radioactive-decay",
+        "nuclear-energy",
+        "energy-sources"
+      ],
+      "diagnostics": {},
+      "raw_text": "6. (a) State what is meant by the half-life of a radioactive nuclide. [1] Tritium, 1 3H, is a radioactive isotope of hydrogen. The activity of a sample of tritium decreases to A0 8 after a time of 37.0 years where A0 is the initial activity. (b) Calculate the half-life of tritium. [2] Deuterium, 1 2H, and tritium undergo nuclear fusion according to: 1 2 1 3 0 1 H H X 1 1 n (c) Identify nuclide X. [1] (This question continues on the following page) 13 2224 6702 (Question 6 continued) The following data are given for binding energies per nucleon. Nuclide Binding energy per nucleon / MeV 1 2H 1.112 1 3H 2.827 X 7.074 (d) (i) Show that the energy released in this reaction is about 18 MeV. [2] (ii) Hence, estimate the energy, in J, released as a result of fusion of 1 kg of nuclear fuel according to this reaction. [2] (iii) The specific energy of typical fossil fuels is about 107 J kg-1. Outline, with reference to your answer in (d)(ii), the advantage of nuclear fusion over fossil fuels as a source of energy. [1] Please do not write on this page. Answers written on this page will not be marked. 14 2224 6702 15 2224 6702"
+    },
+    {
+      "id": "p2-2024m-tz1-q07",
+      "source": {
+        "session": "p2-2024m-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 7,
+        "page": 16,
+        "marks": 4
+      },
+      "topic": "energy",
+      "subtopic": "温室效应与地球辐射平衡",
+      "syllabus": "8.2",
+      "difficulty": 3,
+      "type": "structured",
+      "option": null,
+      "stem": "In a simplified model of energy balance of the Earth: • the surface of the Earth absorbs incoming solar radiation of average global intensit",
+      "summary": "地球辐射平衡模型：解释温室气体增多使大气再辐射增强，并由辐射平衡求地表平均温度。",
+      "pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q07-p1.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q07-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 2
+        }
+      ],
+      "tags": [
+        "greenhouse-effect",
+        "energy-balance",
+        "stefan-boltzmann",
+        "black-body-radiation"
+      ],
+      "covers": [
+        "thermal-transfer"
+      ],
+      "diagnostics": {},
+      "raw_text": "7. In a simplified model of energy balance of the Earth: • the surface of the Earth absorbs incoming solar radiation of average global intensity I0 • the surface emits thermal radiation of average intensity I1 • some of the radiation emitted by the surface is absorbed by the atmosphere and re-emitted towards the surface. The average intensity of this radiation is I2. atmosphere surface surface radiation re-emitted by atmosphere absorbed solar radiation I0 I1 I2 (a) Explain the effect of an increase in the concentration of greenhouse gases in the atmosphere on I2. [2] The following data are given. I0 = 240 W m-2 I2 = 150 W m-2 (b) Determine the average temperature of the surface of the Earth according to this model. [2] 16 2224 6702"
+    },
+    {
+      "id": "p2-2024m-tz1-q08",
+      "source": {
+        "session": "p2-2024m-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 8,
+        "page": 17,
+        "marks": 9
+      },
+      "topic": "fields",
+      "subtopic": "引力势、卫星轨道与能量变化",
+      "syllabus": "6.2",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "At a distance r from the centre of a planet, the gravitational potential due to the planet is Vg and the gravitational field strength is g.",
+      "summary": "由引力势图求卫星轨道处的g与引力，说明半径微增时g近似不变，并求总轨道能量变化。",
+      "pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q08-p1.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q08-p2.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q08-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 3
+        },
+        {
+          "label": "(c)",
+          "marks": 5
+        }
+      ],
+      "tags": [
+        "gravitational-potential",
+        "gravitational-field-strength",
+        "orbital-motion",
+        "orbital-energy"
+      ],
+      "covers": [
+        "gravitational-field",
+        "orbital-motion"
+      ],
+      "diagnostics": {},
+      "raw_text": "8. At a distance r from the centre of a planet, the gravitational potential due to the planet is Vg and the gravitational field strength is g. (a) Show that Vg = -gr. [1] For the Earth, the variation of Vg with r is shown. 0 −1 −2 −3 −4 −5 −6 −7 0.5 1.0 1.5 2.0 Vg / 107 J kg−1 r / 107 m A satellite of mass 750 kg orbits the Earth in a circular orbit of radius 1.0 × 107 m. (b) Calculate the magnitude of (i) the gravitational field strength at the orbital radius of the satellite. [2] (This question continues on the following page) 17 2224 6702 (Question 8 continued) (ii) the gravitational force acting on the satellite. [1] The satellite is moved to a new circular orbit. The orbital radius of the satellite increases by 2.0 km. (c) (i) Outline why the magnitude of the gravitational field strength at the new orbit is approximately the same as at the old orbit. [2] (ii) Determine the change in the total orbital energy of the satellite. [3] 18 2224 6702"
+    },
+    {
+      "id": "p2-2024m-tz1-q09",
+      "source": {
+        "session": "p2-2024m-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 9,
+        "page": 19,
+        "marks": 9
+      },
+      "topic": "waves",
+      "subtopic": "简谐运动的能量图像与周期",
+      "syllabus": "9.1",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "An object attached to a spring oscillates with simple harmonic motion in a horizontal plane. The graph shows how the kinetic energy of the o",
+      "summary": "弹簧振子动能-位移图：求振幅、画势能曲线、判断能量相等次数，求周期与最大回复力。",
+      "pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q09-p1.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q09-p2.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q09-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q09-ms-p1.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q09-ms-p2.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 1
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 2
+        },
+        {
+          "label": "(d)",
+          "marks": 5
+        }
+      ],
+      "tags": [
+        "simple-harmonic-motion",
+        "energy-displacement-graph",
+        "amplitude",
+        "period",
+        "restoring-force"
+      ],
+      "covers": [
+        "shm",
+        "graph-analysis"
+      ],
+      "diagnostics": {},
+      "raw_text": "9. An object attached to a spring oscillates with simple harmonic motion in a horizontal plane. The graph shows how the kinetic energy of the object varies with the displacement x . 10 15 20 −6 −4 −2 0 0 5 2 4 6 energy / mJ x / cm (a) State the amplitude of the motion. [1] (b) Draw, on the axes above, the variation with x of the potential energy stored in the spring. [1] (c) Explain how many times during one oscillation the kinetic energy of the object and the potential energy stored in the spring are equal. [2] (This question continues on the following page) 19 2224 6702 (Question 9 continued) (d) The mass of the object is 0.15 kg. (i) Show that the period of the oscillations is about 0.7 s. [3] (ii) Calculate the maximum force exerted on the object by the spring. [2] Please do not write on this page. Answers written on this page will not be marked. 20 2224 6702 21 2224 6702"
+    },
+    {
+      "id": "p2-2024m-tz1-q10",
+      "source": {
+        "session": "p2-2024m-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 10,
+        "page": 22,
+        "marks": 10
+      },
+      "topic": "electricity",
+      "subtopic": "电容器充放电与整流滤波",
+      "syllabus": "11.3",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "A 1.0 mF capacitor is connected in series to a 2.3 kΩ resistor and a cell of negligible internal resistance. 2.3 kΩ 1.0 mF A B The capacitor",
+      "summary": "电容充放电与整流滤波：求电动势、解释电流衰减，由V-t图估算耗能并说明滤波作用。",
+      "pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q10-p1.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q10-p2.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q10-p3.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q10-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        },
+        {
+          "label": "(d)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "capacitor-charging",
+        "rc-discharge",
+        "energy-dissipation",
+        "rectification",
+        "smoothing"
+      ],
+      "covers": [
+        "capacitance",
+        "circuit-analysis"
+      ],
+      "diagnostics": {},
+      "raw_text": "10. A 1.0 mF capacitor is connected in series to a 2.3 kΩ resistor and a cell of negligible internal resistance. 2.3 kΩ 1.0 mF A B The capacitor is initially uncharged. At time t = 0 the switch is moved to position A. The initial current in the resistor is 3.9 mA. (a) (i) Calculate the emf of the cell. [1] (ii) Explain why the current in the resistor decreases with time. [2] At time t = 5.0 s the switch is moved to position B. (b) Draw, on the circuit diagram above, an arrow showing the direction of the conventional current in the resistor for t > 5.0 s. [1] (This question continues on the following page) 22 2224 6702 (Question 10 continued) The graph shows how the voltage across the capacitor varies with t. 0 0 2 4 6 8 1 2 3 4 5 6 7 8 10 voltage across the capacitor / V t / s (c) Estimate the energy dissipated in the resistor between t = 5.0 s and t = 8.0 s. [3] (This question continues on the following page) 23 2224 6702 (Question 10 continued) (d) A rectification circuit contains a diode bridge, an alternating current (ac) supply and a load resistor R. A capacitor C is added in parallel with the resistor. R C ac supply State and explain the effect of the capacitor on the current in R. [3] 24 2224 6702"
+    },
+    {
+      "id": "p2-2024m-tz1-q11",
+      "source": {
+        "session": "p2-2024m-tz1",
+        "paper": "Paper 2 (HL)",
+        "question": 11,
+        "page": 25,
+        "marks": 9
+      },
+      "topic": "modern",
+      "subtopic": "光电效应图像与逸出功",
+      "syllabus": "12.1",
+      "difficulty": 4,
+      "type": "structured",
+      "option": null,
+      "stem": "In an experiment to investigate the photoelectric effect, a beam of monochromatic light is incident on a metal surface. When the frequency o",
+      "summary": "光电效应：光子模型解释截止频率，I-V图的截止与饱和，由波长和遏止电压求逸出功。",
+      "pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q11-p1.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q11-p2.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q11-p3.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q11-p4.png"
+        },
+        {
+          "src": "figures/p2-2024m-tz1-q11-p5.png"
+        }
+      ],
+      "ms_pages": [
+        {
+          "src": "figures/p2-2024m-tz1-q11-ms-p1.png"
+        }
+      ],
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "marks": 4
+        },
+        {
+          "label": "(c)",
+          "marks": 3
+        }
+      ],
+      "tags": [
+        "photoelectric-effect",
+        "photon-model",
+        "threshold-frequency",
+        "stopping-potential",
+        "work-function"
+      ],
+      "covers": [
+        "photoelectric-effect",
+        "graph-analysis"
+      ],
+      "diagnostics": {},
+      "raw_text": "11. In an experiment to investigate the photoelectric effect, a beam of monochromatic light is incident on a metal surface. When the frequency of light is less than a certain threshold frequency f 0, no electrons are emitted from the surface. (a) Outline how this observation supports the photon model of light. [2] The collecting plate of the photoelectric cell is at a variable potential V relative to the metal surface. A V collecting plate beam of light metal surface The graph shows the variation of the current I in the ammeter with V, for light of wavelength 430 nm. −2.0 −1.5 −1.0 −0.5 0.5 1.0 1.5 2.0 0 0 10 20 30 40 50 I / nA V / V (This question continues on the following page) 25 2224 6702 (Question 11 continued) (b) Explain why I (i) is zero for large negative V. [2] (ii) approaches a constant value for large positive V. [2] (c) Calculate, in eV, (i) the energy of a photon of wavelength 430 nm. [1] (ii) the work function of the metal surface. [2] Please do not write on this page. Answers written on this page will not be marked. Please do not write on this page. Answers written on this page will not be marked. Please do not write on this page. Answers written on this page will not be marked."
+    }
+  ]
+}

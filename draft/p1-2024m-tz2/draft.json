@@ -1,0 +1,751 @@
+{
+  "source_pdf": "D:\\Education\\IB Studio\\Physic\\Test paper\\HL\\HL202405(1)-TZ2.pdf",
+  "page_count": 26,
+  "zoom": 2.6,
+  "questions": [
+    {
+      "number": 1,
+      "page": 3,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        238.5
+      ],
+      "crop": "q01.png",
+      "figures": [],
+      "raw_text": "1.\t\nA cart accelerates from (20 ± 1) m s-1 to (30 ± 1) m s-1.\nWhat is the percentage uncertainty in the change of speed of the cart?\nA.\t\n2 %\nB.\t\n4 %\nC.\t\n8 %\nD.\t\n20 %\n"
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "bbox": [
+        30.0,
+        233.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q02.png",
+      "figures": [],
+      "raw_text": "2.\t\nJim runs with a constant velocity v past Sally who is at rest. At this instant, Sally begins to chase \nJim with constant acceleration a.\nWhich expression gives the time Sally will catch Jim?\nA.\t\nv\n2a\nB.\t\nv\na\nC.\t\n2v\na\nD.\t\n4v\na\n"
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        413.5
+      ],
+      "crop": "q03.png",
+      "figures": [],
+      "raw_text": "3.\t\nA block X of weight 10 N is stacked on a block Y of weight 20 N. Block X is fixed to a wall with \na light string. The coefficients of static friction between the blocks and between block Y and the \nground are both 0.2.\nX\nY\nF\nWhat is the value of the minimum force F required to move block Y and what is the tension T in the \nstring immediately before block Y begins to move?\nMinimum force \nF / N\nTension in string \nT / N\nA.\n8\n2\nB.\n8\n6\nC.\n6\n2\nD.\n6\n6\n"
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "bbox": [
+        30.0,
+        408.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q04.png",
+      "figures": [
+        {
+          "file": "q04-fig1.png",
+          "bbox": [
+            185.8,
+            469.8,
+            409.4,
+            592.0
+          ]
+        }
+      ],
+      "raw_text": "4.\t\nTwo blocks of equal mass are connected by a light string that passes over a frictionless pulley.  \nThe blocks slide at a constant velocity on inclined planes that are at right angles to each other.  \nOne of the inclined planes makes an angle q  to the horizontal such that  q < 45°.\nθ\nWhich of the following statements is correct?\nA.\t\nThe net force acting on each block is the same.\nB.\t\nThe weight force acting on each block is different.\nC.\t\nThe magnitude of the normal force acting on each block is the same.\nD.\t\nThe magnitude of the force exerted by the string on each block is different.\n"
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q05.png",
+      "figures": [
+        {
+          "file": "q05-fig1.png",
+          "bbox": [
+            130.3,
+            94.1,
+            468.5,
+            260.3
+          ]
+        }
+      ],
+      "raw_text": "5. \nA ball is thrown from an aircraft in flight. \nWhich of the following shows the correct free-body diagram for the forces acting on the ball when \nterminal velocity is reached?\nD.\nB.\nC.\nA.\n"
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        384.6
+      ],
+      "crop": "q06.png",
+      "figures": [
+        {
+          "file": "q06-fig1.png",
+          "bbox": [
+            157.1,
+            110.8,
+            377.1,
+            221.8
+          ]
+        }
+      ],
+      "raw_text": "6.\t\nA stationary mass of 1 kg is pulled along a frictionless 3 m inclined plane by a constant force of 6 N. \nAt the top of the plane the mass has been displaced 1 m vertically. \n1 m\n3 m\n6 N\n1 kg\nWhat is the speed of the mass at the top of the incline?\nA.\t\n3 m s-1\nB.\t\n4 m s-1\nC.\t\n6 m s-1\nD.\t\n18 m s-1\n"
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "bbox": [
+        30.0,
+        379.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q07.png",
+      "figures": [],
+      "raw_text": "7.\t\n A firework rocket launched vertically explodes into two pieces X and Y when it reaches its \nmaximum height. The mass of X is greater than that of Y. \nThree statements are made about the pieces immediately after the explosion:\nI.\t\nThe kinetic energy of X is less than that of Y.\nII.\t\nThe magnitude of the momentum of X is equal to that of Y.\nIII.\t\nThe total momentum after the explosion has increased.\nWhich of these statements are correct? \nA.\t\nI and II only \nB.\t\nI and III only \nC.\t\nII and III only \nD.\t\nI, II and III \n"
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        443.5
+      ],
+      "crop": "q08.png",
+      "figures": [
+        {
+          "file": "q08-fig1.png",
+          "bbox": [
+            239.8,
+            113.3,
+            355.5,
+            279.7
+          ]
+        }
+      ],
+      "raw_text": "8. \nA layer of mercury traps a volume of gas in a tube. The tube is placed in a water bath and slowly \nheated. When the temperature of the water is 300 K the height of gas h in the tube is 150 mm.\nh\nWhat is h when the temperature of the water is 360 K?\nA. \n120 mm\nB. \n180 mm\nC. \n300 mm\nD. \n360 mm\n"
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "bbox": [
+        30.0,
+        438.5,
+        565.3,
+        774.0
+      ],
+      "crop": "q09.png",
+      "figures": [],
+      "raw_text": "9. \nA container is filled with equal mass of helium 2\n4He gas and neon 10\n20Ne gas at the same \ntemperature.\nWhich statement is correct?\nA. \nThe average kinetic energy of the helium particles is equal to the average kinetic energy of \nthe neon particles.\nB. \nHelium particles collide less frequently with the container walls compared to neon.\nC. \nThe container has equal numbers of helium and neon particles.\nD. \nThe internal energy of helium gas is equal to the internal energy of neon gas.\n"
+    },
+    {
+      "number": 10,
+      "page": 8,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        487.6
+      ],
+      "crop": "q10.png",
+      "figures": [
+        {
+          "file": "q10-fig1.png",
+          "bbox": [
+            199.4,
+            109.5,
+            344.5,
+            206.4
+          ]
+        }
+      ],
+      "raw_text": "10.\t\nUnpolarized light is incident on two polarizers X and Y. The transmission axis of X is vertical and \nthat of Y is horizontal. \nX\nY\nunpolarized light\nPolarizer Z can be placed \nI.\t\nbefore polarizer X.\nII.\t\nbetween polarizer X and Y.\nIII.\t\nafter polarizer Y.\nThe transmission axis of Z makes an angle of 45° with those of X and Y. \n \nAt which positions for Z will no light be transmitted?\nA.\t\nI and II only \nB.\t\nI and III only \nC.\t\nII and III only \nD.\t\nI, II and III \n"
+    },
+    {
+      "number": 11,
+      "page": 8,
+      "bbox": [
+        30.0,
+        482.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q11.png",
+      "figures": [],
+      "raw_text": "11.\t\nRadio waves are emitted spherically from a source. At a distance d from the source the amplitude \nof the waves is X. \nWhat is the amplitude at a distance 2d from the source?\nA.\t\nX\n8\nB.\t\nX\n2\nC.\t\nX\n2\nD.\t\nX\n"
+    },
+    {
+      "number": 12,
+      "page": 9,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        390.6
+      ],
+      "crop": "q12.png",
+      "figures": [],
+      "raw_text": "12.\t\nThe equilibrium positions of six particles in a medium are separated by a distance of 2 cm \nas shown.\n0\n2\n4\n6\n8\n10\ncm\nThe positions of these particles, when a longitudinal wave is transmitted through the medium, are \nnow shown.\n0\n2\n4\n6\n8\n10\ncm\nWhat is the wavelength of the wave?\nA.\t\n2 cm\nB.\t\n4 cm\nC.\t\n6 cm\nD.\t\n8 cm\n"
+    },
+    {
+      "number": 13,
+      "page": 9,
+      "bbox": [
+        30.0,
+        385.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q13.png",
+      "figures": [],
+      "raw_text": "13.\t\nLight passes from a medium into air. The critical angle is q c.\nWhich expression gives the speed of light in the medium?\nA.\t\n1\nc sinqc\nB.\t\nsinqc\nc\nC.\t\nc\nsinqc\nD.\t\nc sinq c\n"
+    },
+    {
+      "number": 14,
+      "page": 10,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        387.3
+      ],
+      "crop": "q14.png",
+      "figures": [
+        {
+          "file": "q14-fig1.png",
+          "bbox": [
+            222.1,
+            107.6,
+            380.9,
+            225.8
+          ]
+        }
+      ],
+      "raw_text": "14.\t\nTwo 1.0 Ω resistors are placed in a circuit with two 6 V cells of negligible internal resistance \nas shown.\n6 V\n6 V\n1.0 Ω\n1.0 Ω\nA\nWhat is the reading on the ideal ammeter? \nA.\t\n2.0 A\nB.\t\n3.0 A\nC.\t\n6.0 A\nD.\t\n12.0 A\n"
+    },
+    {
+      "number": 15,
+      "page": 10,
+      "bbox": [
+        30.0,
+        382.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q15.png",
+      "figures": [
+        {
+          "file": "q15-fig1.png",
+          "bbox": [
+            137.9,
+            430.4,
+            415.4,
+            522.9
+          ]
+        }
+      ],
+      "raw_text": "15.\t\nA sphere of mass m and positive charge q is at rest midway between two horizontal parallel plates \nseparated by a distance s. The potential difference across the plates is V.\ns\nV\nq\nm\nWhat is q ?\nA.\t\ns\nmgV\nB.\t\nV\nmgs\nC.\t\nmgV\ns\nD.\t\nmgs\nV\n"
+    },
+    {
+      "number": 16,
+      "page": 11,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q16.png",
+      "figures": [
+        {
+          "file": "q16-fig1.png",
+          "bbox": [
+            253.5,
+            123.2,
+            336.1,
+            215.8
+          ]
+        }
+      ],
+      "raw_text": "16.\t\nA 2.0 Ω and a 4.0 Ω resistor are connected in parallel to a cell with negligible internal resistance. An \nammeter placed in the circuit as shown measures a current of 1.0 A.\n4.0 Ω\nA\n2.0 Ω\nWhat is the current passing through the 2.0 Ω resistor?\nA.\t\n0.5 A\nB.\t\n1.0 A\nC.\t\n2.0 A\nD.\t\n4.0 A\n"
+    },
+    {
+      "number": 17,
+      "page": 12,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        524.7
+      ],
+      "crop": "q17.png",
+      "figures": [],
+      "raw_text": "17.\t\nElectrons in a conductor are moving down the page. A proton outside the wire is moving to \nthe right.\np\ne\ne\ne\ne\nWhat is the direction of the magnetic force acting on the proton?\nA.\t\nDown the page\nB.\t\nUp the page\nC.\t\nOut of the page\nD.\t\nInto the page\n"
+    },
+    {
+      "number": 18,
+      "page": 12,
+      "bbox": [
+        30.0,
+        519.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q18.png",
+      "figures": [],
+      "raw_text": "18.\t\nAn asteroid falling towards a planet has a speed of 20.0 km s-1 at point P. \n10 minutes later the asteroid is at point Q and its speed is 20.6 km s-1 .\nWhat is the average gravitational field strength between P and Q?\nA.\t\n0.001 N kg-1\nB.\t\n0.006 N kg-1\nC.\t\n1 N kg-1 \nD.\t\n6 N kg-1\n"
+    },
+    {
+      "number": 19,
+      "page": 13,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q19.png",
+      "figures": [
+        {
+          "file": "q19-fig1.png",
+          "bbox": [
+            230.2,
+            188.3,
+            362.7,
+            293.8
+          ]
+        }
+      ],
+      "raw_text": "19. \nAn old-fashioned bicycle is moving with a con stan t speed v. The front wheel has a radius 3 times \nthat of the rear wheel. Points X and Y are positioned on the front and rear wheel as shown.\nX\n3r\nr\nY\nWhat is acceleration of X\nacceleration of Y ?\nA. \n1\n9\nB. \n1\n3\nC. \n3\nD. \n9\n"
+    },
+    {
+      "number": 20,
+      "page": 14,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        360.8
+      ],
+      "crop": "q20.png",
+      "figures": [],
+      "raw_text": "20.\t\nA nucleus of uranium undergoes fission.\n0\n1\n92\n235\n56\n141\n36\n0\n1\nn+\nU \nBa+\nKr +3 n\n→\nx\nWhat is correct about the number of nucleons  x  in the Kr nucleus and the ratio\nbinding energy per nucleon of Kr\nbinding energy per nucleon of Ba\n?\nNumber of nucleons \nx  in Kr nucleus\nA.\n92\nGreater than 1\nB.\n92\nLess than 1\nC.\n94\nGreater than 1\nD.\n94\nLess than 1\n"
+    },
+    {
+      "number": 21,
+      "page": 14,
+      "bbox": [
+        30.0,
+        355.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q21.png",
+      "figures": [
+        {
+          "file": "q21-fig1.png",
+          "bbox": [
+            253.5,
+            398.3,
+            349.6,
+            507.7
+          ]
+        }
+      ],
+      "raw_text": "21.\t\nThe Feynman diagram shows a possible decay of a K- meson.\nK\n−\n0\nπ\nπ−\nu\nd\ns\nu\nu\nu\nWhich particle is represented by the wavy line?\nA.\t\nGluon\nB.\t\nZ0\nC.\t\nPhoton\nD.\t\nW-\n"
+    },
+    {
+      "number": 22,
+      "page": 15,
+      "bbox": [
+        30.0,
+        72.8,
+        565.3,
+        261.4
+      ],
+      "crop": "q22.png",
+      "figures": [],
+      "raw_text": "22.\t\nA 1000 kg car accelerates from rest to a speed of 20 m s-1. The car has an efficiency of 1\n3 and uses \nfuel of specific energy of 50 M J kg-1. \nWhat mass of fuel is used to accelerate the car?\nA.\t\n4 g\nB.\t\n6 g\nC.\t\n12 g\nD.\t\n36 g\n"
+    },
+    {
+      "number": 23,
+      "page": 15,
+      "bbox": [
+        30.0,
+        256.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q23.png",
+      "figures": [],
+      "raw_text": "23.\t\nThe wind generator equation can be used to estimate the power produced by a wind turbine from a \ngiven set of conditions.\nWhich assumption is not used in the derivation of this equation?\nA.\t\nThe number of blades on the turbine is a constant.\nB.\t\nSpeed of air particles after passing through the turbine is zero.\nC.\t\nSpeed of air particles approaching the turbine cross-sectional area is constant.\nD.\t\nTurbulence created by the spinning turbine is negligible.\n"
+    },
+    {
+      "number": 24,
+      "page": 16,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        494.8
+      ],
+      "crop": "q24.png",
+      "figures": [
+        {
+          "file": "q24-fig1.png",
+          "bbox": [
+            89.7,
+            122.9,
+            224.4,
+            264.8
+          ]
+        },
+        {
+          "file": "q24-fig2.png",
+          "bbox": [
+            89.7,
+            307.8,
+            224.4,
+            449.2
+          ]
+        },
+        {
+          "file": "q24-fig3.png",
+          "bbox": [
+            308.2,
+            307.8,
+            443.9,
+            449.2
+          ]
+        },
+        {
+          "file": "q24-fig4.png",
+          "bbox": [
+            308.2,
+            122.9,
+            443.9,
+            264.8
+          ]
+        }
+      ],
+      "raw_text": "24.\t\nA planet has a known albedo and emissivity. The average intensity received at the surface is  Is .\nWhich graph describes the variation of surface temperature T with  Is?\nT\nIs\nIs\nIs\nIs\nT\nT\nT\n0\n0\n0\n0\n0\n0\n0\n0\nA.\nC.\nD.\nB.\n"
+    },
+    {
+      "number": 25,
+      "page": 16,
+      "bbox": [
+        30.0,
+        489.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q25.png",
+      "figures": [],
+      "raw_text": "25.\t\nIn the fusion reaction 1\n2\n1\n2\n1\n3\n1\n1\nH + H\nH + H\n\u001f\n an energy of 4 MeV is released.\nWhat is the specific energy of deuterium 1\n2H ?\nA.\t\n102 M J kg-1\nB.\t\n108 M J kg-1\nC.\t\n1014 M J kg-1\nD.\t\n1027 M J kg-1\n"
+    },
+    {
+      "number": 26,
+      "page": 17,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        397.9
+      ],
+      "crop": "q26.png",
+      "figures": [
+        {
+          "file": "q26-fig1.png",
+          "bbox": [
+            234.7,
+            113.6,
+            360.6,
+            188.2
+          ]
+        }
+      ],
+      "raw_text": "26.\t\nA mass M oscillates with a period T when connected to a spring with spring stiffness constant k. A \nmass of 2M is connected to 2 identical springs, each with spring stiffness constant k.\n2M\nWhat is the period of the system?\nA.\t\nT\nB.\t\nT\n2\nC.\t\nT\n2\nD.\t\nT\n4\n"
+    },
+    {
+      "number": 27,
+      "page": 17,
+      "bbox": [
+        30.0,
+        392.9,
+        565.3,
+        774.0
+      ],
+      "crop": "q27.png",
+      "figures": [],
+      "raw_text": "27.\t\nWhite light is incident on a diffraction grating. The second order maximum of wavelength 600 nm \nfalls directly onto the third order maximum of a wavelength  l .\nWhat is  l ?\nA.\t\n250 nm\nB.\t\n400 nm\nC.\t\n900 nm\nD.\t\n1200 nm\n"
+    },
+    {
+      "number": 28,
+      "page": 18,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        774.0
+      ],
+      "crop": "q28.png",
+      "figures": [],
+      "raw_text": "28.\t\nLight of intensity  I  and wavelength  l  is incident on a single slit of width w. An interference pattern \nis formed on a screen located a distance d from the slits.\nincident light\nsingle slit\nscreen\nw\nd\nWhat change will increase the width of the central maximum?\nA.\t\nDecrease  l \nB.\t\nDecrease  I\nC.\t\nDecrease d\nD.\t\nDecrease w\n"
+    },
+    {
+      "number": 29,
+      "page": 19,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        423.7
+      ],
+      "crop": "q29.png",
+      "figures": [],
+      "raw_text": "29.\t\nA radar detector is used to measure the speed of a car. The car is moving with a speed v towards \nthe detector. \ncar\nspeed detector\nv\nThe detector emits microwaves of frequency f and speed c. Which of the following is the change in \nfrequency of the microwaves measured at the detector after reflection by the car?\nA.\t\n-2v\nc\nf\nB.\t\n-vf\nc\nC.\t\nvf\nc\nD.\t\n2vf\nc\n"
+    },
+    {
+      "number": 30,
+      "page": 19,
+      "bbox": [
+        30.0,
+        418.7,
+        565.3,
+        774.0
+      ],
+      "crop": "q30.png",
+      "figures": [],
+      "raw_text": "30.\t\nTwo planets X and Y have equal density. Planet X has a larger radius than planet Y.\nY\nX\nD\nA\nB\nC\nAt which position is the gravitational potential most negative?\n"
+    },
+    {
+      "number": 31,
+      "page": 20,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        308.2
+      ],
+      "crop": "q31.png",
+      "figures": [
+        {
+          "file": "q31-fig1.png",
+          "bbox": [
+            210.1,
+            109.5,
+            374.3,
+            252.7
+          ]
+        }
+      ],
+      "raw_text": "31.\t\nA positively charged particle is positioned in an electric field. Three equipotential lines are shown. \nThe particle is released. \n−10 V\n−20 V\nA\nB\nC\nD\n−30 V\nWhat is the initial direction of the velocity of the particle?\n"
+    },
+    {
+      "number": 32,
+      "page": 20,
+      "bbox": [
+        30.0,
+        303.2,
+        565.3,
+        774.0
+      ],
+      "crop": "q32.png",
+      "figures": [],
+      "raw_text": "32.\t\nWhich new concept was required to understand action at a distance?\nA.\t\nWave motion\nB.\t\n Atomic theory \nC.\t\nTunnelling\nD.\t\nFields\n"
+    },
+    {
+      "number": 33,
+      "page": 21,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q33.png",
+      "figures": [
+        {
+          "file": "q33-fig1.png",
+          "bbox": [
+            103.3,
+            360.8,
+            217.4,
+            421.1
+          ]
+        }
+      ],
+      "raw_text": "33.\t\nA square loop of wire of width w is pulled at a constant velocity v through a magnetic field of \nwidth 2w.\nw\nv\nv\n2 w\nWhich of the following shows the variation of current  I  in the loop with time t ?\nI\nt\nC.\nI\nt\nD.\nI\nt\nA.\nI\nt\nB.\n"
+    },
+    {
+      "number": 34,
+      "page": 22,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        255.4
+      ],
+      "crop": "q34.png",
+      "figures": [],
+      "raw_text": "34.\t\nAn ideal step-up transformer has 500 turns on the primary coil and 2000 turns on the secondary \ncoil. An alternating voltage with peak value of 250 V is supplied to the primary coil.\nWhat is the rms voltage on the secondary coil?\nA.\t\n500 V\nB.\t\n500 2 V\nC.\t\n1000 V\nD.\t\n1000 2 V\n"
+    },
+    {
+      "number": 35,
+      "page": 22,
+      "bbox": [
+        30.0,
+        250.4,
+        565.3,
+        774.0
+      ],
+      "crop": "q35.png",
+      "figures": [
+        {
+          "file": "q35-fig1.png",
+          "bbox": [
+            329.0,
+            622.2,
+            478.4,
+            674.8
+          ]
+        },
+        {
+          "file": "q35-fig2.png",
+          "bbox": [
+            97.3,
+            603.2,
+            273.0,
+            690.0
+          ]
+        },
+        {
+          "file": "q35-fig3.png",
+          "bbox": [
+            100.3,
+            470.0,
+            273.0,
+            543.5
+          ]
+        },
+        {
+          "file": "q35-fig4.png",
+          "bbox": [
+            325.9,
+            456.6,
+            478.4,
+            525.2
+          ]
+        }
+      ],
+      "raw_text": "35.\t\nAn ac generator rotating with period T is placed into a circuit with a resistor, a diode, and \na capacitor.\nX\nY\nac generator\nWhich graph shows the variation of potential difference V across terminals X and Y with time t ?\nA.\nB.\nC.\nD.\nV\nV\nV\nV\nt\nt\nt\nt\nT\n2T\n2T\n2T\n2T\nT\nT\nT\n"
+    },
+    {
+      "number": 36,
+      "page": 23,
+      "bbox": [
+        30.0,
+        62.8,
+        565.3,
+        774.0
+      ],
+      "crop": "q36.png",
+      "figures": [
+        {
+          "file": "q36-fig1.png",
+          "bbox": [
+            280.0,
+            120.2,
+            362.5,
+            239.6
+          ]
+        }
+      ],
+      "raw_text": "36.\t\nA charged capacitor is placed into a circuit with a resistor and an open switch. The time constant of \nthe circuit is t .\nWhen the switch is closed at time t = 0 the initial power dissipated by the resistor is P0.\nWhat is power dissipated by the resistor at t O•\nP0\n? \nA.\t\n1\ne\nB.\t\n1\ne\nC.\t\n1\n2\ne\nD.\t\n0\n"
+    },
+    {
+      "number": 37,
+      "page": 24,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        330.6
+      ],
+      "crop": "q37.png",
+      "figures": [],
+      "raw_text": "37.\t\nLight of intensity I and frequency  f , which is above the threshold frequency, is directed at \na polished metal surface. The following three claims are made about electrons ejected from \nthe surface.\nI.\t\nThe ejection is almost instantaneous.\nII.\t\nThe number ejected is proportional to I. \nIII.\t\nTheir kinetic energy is equal to Planck’s constant multiplied by  f .\nWhich statements are correct? \nA.\t\nI and II only \nB.\t\nI and III only \nC.\t\nII and III only \nD.\t\nI, II and III \n"
+    },
+    {
+      "number": 38,
+      "page": 24,
+      "bbox": [
+        30.0,
+        325.6,
+        565.3,
+        774.0
+      ],
+      "crop": "q38.png",
+      "figures": [],
+      "raw_text": "38.\t\nThe uncertainty in an electron’s position is  x . \nWhat is the uncertainty in the electron’s energy?\nA.\t\nh\nme\n16πx\nB.\t\nh\nme\n16\n2\nπx\nC.\t\nh\nme\n2\n2\n2\n32π x\nD.\t\nh\nme\n2\n2\n2\n32π x\n"
+    },
+    {
+      "number": 39,
+      "page": 25,
+      "bbox": [
+        30.0,
+        63.1,
+        565.3,
+        272.3
+      ],
+      "crop": "q39.png",
+      "figures": [],
+      "raw_text": "39.\t\n A radioactive substance has a half-life of 5 hours and a decay constant  l . At time t = 20 hours \nN nuclei are present in the sample. \nWhat was the activity of the sample at time t = 5 hours?\nA.\t\n4Nl\nB.\t\n8Nl\nC.\t\n4N\nl\nD.\t\n8N\nl\n"
+    },
+    {
+      "number": 40,
+      "page": 25,
+      "bbox": [
+        30.0,
+        267.3,
+        565.3,
+        774.0
+      ],
+      "crop": "q40.png",
+      "figures": [
+        {
+          "file": "q40-fig1.png",
+          "bbox": [
+            202.2,
+            334.1,
+            412.7,
+            462.8
+          ]
+        }
+      ],
+      "raw_text": "40.\t\nHigh speed electrons are directed at nuclei X. A graph of the variation of electron intensity with \ndiffraction angle q  is shown for nuclei X. The minimum intensity occurs at q = qmin. \nElectron intensity\nDiffraction angle\nθ min\nElectrons of the same speed are directed at nuclei Y which have double the diameter of nuclei X.\nWhat is correct about the nuclear density of Y and qmin for Y?\nNuclear density of Y \nqmin for Y\nA.\nSame as X\nDecrease\nB.\nSame as X\nIncrease\nC.\nMore than X\nDecrease\nD.\nMore than X\nIncrease\n\b\n"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+PAGE 26
+
+34.
+Wire XY moves perpendicular to a magnetic field in the direction shown.
+X
+magnetic field into the
+plane of paper
+Y
+The graph shows the variation with time of the displacement of XY.
+s
+t
+What is the graph of the electromotive force (emf) ε induced across XY?
+B.
+A.
+ε
+ε
+t
+t
+C.
+D.
+ε
+ε
+t
+t
+
+FIGURES: [q34-fig1.png, q34-fig2.png, q34-fig3.png, q34-fig4.png]

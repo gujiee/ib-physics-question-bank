@@ -1,0 +1,12 @@
+# ===== 本地构建产物与缓存（可由 tools/ 重新生成，不入库）=====
+# build_site.py 生成的站点（题页 HTML）
+/dist/
+# build_publish.py 生成的发布副本（站点仓库 gujiee/ib-physics-hl）
+/publish/
+# QA 截图 / 临时文件 / 便携版 git、gh（仅本机部署用）
+/_shots/
+/_tmp/
+/.tools/
+__pycache__/
+*.pyc
+*.log
