@@ -57,7 +57,14 @@ const CHECK = `(() => {
   for (const p of pages) {
     const url = `${base}/${p}`;
     await send("Page.navigate", { url });
-    await new Promise((r) => setTimeout(r, 600));
+    // 等页面真正加载完（公网/慢网下固定 600ms 会把"还没解析完"误报成缺按钮）
+    for (let i = 0; i < 60; i++) {
+      await new Promise((r) => setTimeout(r, 200));
+      try {
+        const rr = await send("Runtime.evaluate", { expression: "document.readyState", returnByValue: true });
+        if (rr.result && rr.result.value === "complete") break;
+      } catch (e) { /* ignore */ }
+    }
     try {
       await send("Runtime.evaluate", { expression: "document.fonts.ready", awaitPromise: true });
     } catch (e) { /* ignore */ }
@@ -78,8 +85,14 @@ const CHECK = `(() => {
       })`,
     });
     await new Promise((r) => setTimeout(r, 150));
-    const res = await send("Runtime.evaluate", { expression: CHECK, returnByValue: true });
-    const v = res.result.value || {};
+    let res = await send("Runtime.evaluate", { expression: CHECK, returnByValue: true });
+    let v = res.result.value || {};
+    // 选项按钮偶发"还没渲染完"：等 800ms 再复查一次
+    if (p.startsWith("q/") && !v.emptyOpts && !p.includes("p2-") && !p.includes("p3-") && !p.includes("p1b-")) {
+      await new Promise((r) => setTimeout(r, 800));
+      res = await send("Runtime.evaluate", { expression: CHECK, returnByValue: true });
+      v = res.result.value || {};
+    }
     if ((v.kerr || []).length) problems.push(`${p}: KaTeX 渲染错误 ${v.kerr.length} 处 → ${v.kerr[0]}`);
     if ((v.badimg || []).length) problems.push(`${p}: 失图 ${v.badimg.length} 张 → ${v.badimg.slice(0, 2).join(", ")}`);
     if ((v.pending || []).length) problems.push(`${p}: 图片未加载完 → ${v.pending.slice(0, 2).join(", ")}`);
