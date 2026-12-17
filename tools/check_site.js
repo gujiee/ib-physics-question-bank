@@ -52,7 +52,7 @@ async function evaluate(send, expression) {
   {
     const { target, ws, send } = await openPage(base + "/index.html");
     report.home = await evaluate(send, `(() => {
-      const visible = () => [...document.querySelectorAll('[data-card]')].filter(c => !c.hidden).length;
+      const visible = () => [...document.querySelectorAll('[data-card]')].filter(c => getComputedStyle(c).display !== 'none').length;
       const out = {};
       out.total = document.querySelectorAll('[data-card]').length;
       out.visibleAtStart = visible();
