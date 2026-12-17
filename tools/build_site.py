@@ -604,7 +604,7 @@ def copy_assets() -> None:
 def build_quiz(site: Site, questions: list[dict], taxonomy: dict) -> str:
     """自适应测验页：题目数据内嵌成 window.QB_QUIZ，file:// 打开也能用。"""
     keep = ("id", "topic", "difficulty", "subtopic", "stem", "options", "answer",
-            "explanation", "covers", "diagnostics", "figure")
+            "explanation", "covers", "diagnostics", "figure", "option_mode", "options_image")
     payload = {
         "topics": [{"id": t["id"], "name": t["name"], "color": t["color"]} for t in taxonomy["topics"]],
         "gaps": taxonomy.get("gaps", {}),
