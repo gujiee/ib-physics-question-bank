@@ -198,6 +198,29 @@
     screenQuestion();
   }
 
+  // The published image directory is flat. Older datasets retain source paths.
+  function quizImage(image, fallback) {
+    if (!image || !image.src) return "";
+    var name = image.src.split(/[\\/]/).pop();
+    var alt = esc(image.alt || fallback).replace(/"/g, "&quot;");
+    return '<figure class="figure"><img src="assets/img/' + encodeURIComponent(name) +
+      '" alt="' + alt + '">' +
+      (image.caption ? "<figcaption>" + esc(image.caption) + "</figcaption>" : "") + "</figure>";
+  }
+
+  function optionImage(q) {
+    if (q.options_image) return q.options_image;
+    // Compatibility with previously published quiz pages without options_image.
+    if (["A","B","C","D"].every(function (k) { return !q.options || !q.options[k]; })) {
+      return { src: q.id + "-options.png" };
+    }
+    return null;
+  }
+
+  function questionImages(q) {
+    return quizImage(q.figure, "题目示意图") + quizImage(optionImage(q), "选项 A、B、C、D");
+  }
+
   function screenQuestion() {
     var q = state.queue[state.index];
     var stage = state.stage;
@@ -207,15 +230,11 @@
       dots += '<span class="pdot' + (i < state.index ? (state.answers[i].ok ? " ok" : " bad") : i === state.index ? " now" : "") + '"></span>';
     }
 
-    var opts = Object.keys(q.options).map(function (k) {
-      return '<button class="opt" data-opt="' + k + '"><span class="letter">' + k + "</span>" +
-        '<span class="body">' + esc(q.options[k]) + "</span></button>";
+    var imageMode = !!optionImage(q);
+    var opts = ["A", "B", "C", "D"].map(function (k) {
+      return '<button type="button" class="opt" data-opt="' + k + '"><span class="letter">' + k + "</span>" +
+        (imageMode ? "" : '<span class="body">' + esc(q.options[k]) + "</span>") + "</button>";
     }).join("");
-
-    var fig = q.figure
-      ? '<figure class="figure"><img src="assets/img/' + esc(q.figure.src) + '" alt="' + esc(q.figure.alt || "") + '">' +
-        (q.figure.caption ? "<figcaption>" + esc(q.figure.caption) + "</figcaption>" : "") + "</figure>"
-      : "";
 
     app.innerHTML =
       '<div class="quiz-bar">' +
@@ -226,8 +245,8 @@
       '<div class="qmeta"><span class="qnum">第 ' + (state.index + 1) + " / " + total + " 题</span>" +
       '<span class="topic" style="--topic-color:' + topicInfo(q.topic).color + '">' + esc(topicInfo(q.topic).name) + "</span>" +
       '<span class="qsub">' + esc(q.subtopic || "") + "</span></div>" +
-      '<p class="qstem">' + esc(q.stem) + "</p>" + fig +
-      '<div class="options">' + opts + "</div>" +
+      '<p class="qstem">' + esc(q.stem) + "</p>" + questionImages(q) +
+      '<div class="options' + (imageMode ? " options-chips" : "") + '">' + opts + "</div>" +
       '<p class="quiz-feedback" data-feedback hidden></p>' +
       "</article>" +
       '<div class="quiz-actions"><button class="btn btn-primary" data-action="next" disabled>下一题</button></div>';
@@ -290,7 +309,7 @@
         '<details class="review-item ' + (a.ok ? "ok" : "bad") + '"' + (a.ok ? "" : " open") + '>' +
         "<summary>" + (a.ok ? "✓" : "✗") + " 第 " + (i + 1) + " 题 · " + esc(q.subtopic || plain(q.stem).slice(0, 28)) +
         "<span class=\"review-ans\">你的答案 " + esc(a.choice) + " · 正确答案 " + esc(q.answer) + "</span></summary>" +
-        '<div class="review-body"><p class="stem-small">' + esc(q.stem) + "</p>" +
+        '<div class="review-body"><p class="stem-small">' + esc(q.stem) + "</p>" + questionImages(q) +
         '<p class="review-exp"><b>解析：</b>' + esc(q.explanation || "") + "</p>" +
         (diag ? '<p class="review-diag"><b>诊断：</b>' + esc(diag.why || "") + "</p>" : "") +
         "</div></details>"
