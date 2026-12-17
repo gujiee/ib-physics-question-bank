@@ -2,11 +2,13 @@
 
 纯静态站点（HTML + CSS + JS + KaTeX），不需要服务器和数据库，手机、平板、教室电脑都能直接打开。
 
-> **当前为私有仓库**：GitHub Pages 不向免费账号的私有仓库开放（需公开仓库或 GitHub Pro 才能开启 Pages；其他托管方式见源仓库 [`docs/发布到GitHub-Pages.md`](https://github.com/gujiee/ib-physics-question-bank/blob/main/docs/发布到GitHub-Pages.md)）。
+在线地址：**https://gujiee.github.io/ib-physics-hl/**（公开仓库 → GitHub Pages，免费托管；仅构建产物在本仓库）
+
+> 题库源文件（608 题数据、插图、转录批次、脚本、前端源码、文档）在配套私有仓库 `gujiee/ib-physics-question-bank`；本仓库只放构建产物。
 >
 > 本地预览：在源仓库 `questionbank/` 中双击 `预览站点.cmd`（或运行 `python tools\serve.py`，默认 http://127.0.0.1:8000）。
 >
-> 题库源文件（608 题数据、插图、转录批次、脚本、前端源码、文档）在配套私有仓库 `gujiee/ib-physics-question-bank`；本仓库只放构建产物。
+> ⚠️ 本仓库公开即意味着题目、图表与评分细则对所有人可见；如只希望特定人访问，可改用 Cloudflare Pages + Access（见源仓库 `cloudflare/` 与 `docs/发布到GitHub-Pages.md`）。
 
 ## 内容
 
@@ -40,7 +42,7 @@ python tools\build_publish.py          # 重新生成 publish/
 .\发布到GitHub.ps1                      # 提交并推送到本仓库
 ```
 
-> 当前仓库为私有，GitHub Pages 不会自动发布；如需公网访问，按源仓库 `docs/发布到GitHub-Pages.md` 开启 Pages（公开仓库或 GitHub Pro）或改用其他托管。本地预览：`python tools\serve.py`（http://127.0.0.1:8000）。
+推送后 GitHub Pages 会在 1–2 分钟内自动刷新（可在仓库 **Actions / Settings → Pages** 查看构建状态）。
 
 ## 版权
 

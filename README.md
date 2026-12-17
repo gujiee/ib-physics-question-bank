@@ -331,7 +331,7 @@ python tools\build_publish.py
 
 | 仓库 | 内容 | 可见性 |
 | --- | --- | --- |
-| [`gujiee/ib-physics-hl`](https://github.com/gujiee/ib-physics-hl) | 构建好的网页题库（`publish/` 内容，GitHub Pages 站点） | 私有 |
+| [`gujiee/ib-physics-hl`](https://github.com/gujiee/ib-physics-hl) | 构建好的网页题库（`publish/` 内容），GitHub Pages 站点：https://gujiee.github.io/ib-physics-hl/ | 公开 |
 | [`gujiee/ib-physics-question-bank`](https://github.com/gujiee/ib-physics-question-bank) | 本目录的**题库源文件**：608 题数据、插图、转录批次、生成脚本、前端源码、文档 | 私有 |
 
 - 本目录 `.gitignore` 排除了可再生的 `dist/`、`publish/`、`_shots/`、`_tmp/`、`.tools/`；`data/`、`draft/`、`src/`、`tools/`、`docs/` 全部入库。
